@@ -1,0 +1,68 @@
+# ======================
+# Python
+# ======================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# ======================
+# Virtual Environments
+# ======================
+venv/
+.env
+
+# ======================
+# System Files
+# ======================
+.DS_Store
+snap/
+.config/
+.local/
+.cache/
+.github/
+.nv/
+config.txt
+
+# ======================
+# IDE
+# ======================
+.vscode/
+
+# ======================
+# Data & Outputs (IMPORTANT)
+# ======================
+dataset/
+data/
+datasets/
+outputs/
+output_trees/
+logs/
+models/
+
+# ======================
+# Large / Generated Files
+# ======================
+*.zip
+*.tar
+*.tar.gz
+
+# ======================
+# Project-specific
+# ======================
+problematic_nodes.csv
+quality_report.csv
+tmux.txt
+
+# ======================
+# Custom folders (your repo)
+# ======================
+MatSciBERT/
+matscibert_inf/
+sanket_code/
+
+# ======================
+# Optional (if not needed in repo)
+# ======================
+questions.txt
