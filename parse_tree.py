@@ -212,17 +212,23 @@ def pretty_print_nodes(results):
 # find problematic nodes 
 # keyword must appear EXACTLY in response (case insensitive)
 def find_problematic_nodes(root: TreeNode):
+    """
+    Find nodes where keyword does NOT appear in response.
+    Also include full structural info for debugging.
+    """
     problematic = []
 
-    for node in iter_nodes(root): # traversing each node in the tree
-        keyword = node.keyword.strip().lower() # target keyword
-        response = node.clean_response.lower() # definition of the keyword
+    for node in iter_nodes(root):
+        keyword = node.keyword.strip().lower()
+        response = node.clean_response.lower()
 
         pattern = rf'\b{re.escape(keyword)}\b'
 
         if not re.search(pattern, response):
             problematic.append({
                 "node_name": node.keyword,
+                "parent_name": node.parent.keyword if node.parent else None,
+                "children": [child.keyword for child in node.children],
                 "depth": node.depth,
                 "path": " > ".join(get_path_to_root(node)),
                 "response": node.clean_response
