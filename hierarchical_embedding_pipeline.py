@@ -1,50 +1,16 @@
-
-'''
-What this file do: 
-
-Class Hierarchical Embedding Pipeline
-    method_1 : constructor 
-    method_2 : create_embedding 
-
-
-Thoughts :
-
-
-
-
-
-Work done : 
-
-
-
-
-Work remaining :
-
-
-
-
-
-Problem and possible solutions :
-
-
-
-
-
-'''
-
-
 import os
 import time
-from tqdm import tqdm # progress bar
-import torch # for gpu memory caching 
+from tqdm import tqdm
+import torch
 
-import context_tree_builder as ctb # builds tree
-import hierarchical_emb_tree_builder as heb # builds embedding 
+import context_tree_builder as ctb
+import hierarchical_emb_tree_builder as heb
 
 class HierarchicalEmbPipeline:
 
-    def __init__(self, keyword:str, domain:str, MODEL_gen_llm:str='microsoft/Phi-3.5-mini-instruct', MODEL_emb:str='', BATCH_QUERY:bool=False):
-        """This Class is the entire pipeline that created the context-forest for a given keyword in domain. It runs both the LLM and the Embedding model to generate the "Context-Forest" for the given set of keyword and domain.
+    def __init__(self, keyword:str, domain:str, MODEL_gen_llm:str='microsoft/Phi-3.5-mini-instruct', MODEL_emb:str='Qwen/Qwen3-Embedding-8B', BATCH_QUERY:bool=False):
+        """This Class is the entire pipeline that created the context-forest for a given keyword in domain. It runs both the LLM and the Embedding model
+        to generate the "Context-Forest" for the given set of keyword and domain.
 
         Args:
             keyword (str): The keyword to build the tree for
@@ -54,41 +20,39 @@ class HierarchicalEmbPipeline:
             BATCH_QUERY (bool, optional): Boolean to enable batch-query for faster processing. Defaults to False.
         """
         self.PATH_self_dir = os.path.dirname(os.path.realpath(__file__))
-        self.MODEL_emb = MODEL_emb # saves model name
+        self.MODEL_emb = MODEL_emb
         
         # Initialize the Model objects and arguments - 
         self.OBJContextTree = ctb.ContextTree(starting_keyword=keyword, domain=domain, 
-                                                model_to_load=MODEL_gen_llm) # context tree object generation
-        self.OBJContextTree.reset_mem_ctx() # resetn llm memory
+                                                model_to_load=MODEL_gen_llm)
+        self.OBJContextTree.reset_mem_ctx()
         self.MODEL_ARGS_gen_llm = {"remember_raw_response" : False, "batch_query" : BATCH_QUERY,
-                            "no_history" : False, "use_random_seed" : False} # store model arguments 
+                            "no_history" : False, "use_random_seed" : False}
         
-        self.OBJHierarchEmb = heb.HierarchEmbdTree() # hierarchical tree emebedding object 
+        self.OBJHierarchEmb = heb.HierarchEmbdTree()
 
     def create_embedding(self, num_trees:int=2, depth_cap:int=2):
 
         TIME_context_tree_start = time.time()
 
         for run_n in tqdm(range(num_trees), desc="Creating Context Trees"):
-            NODE_root = self.OBJContextTree.bfs(self.OBJContextTree.STARTING_KEYWORD, depth_cap=depth_cap, **self.MODEL_ARGS_gen_llm) # generates multiple trees using BFS 
-            self.OBJContextTree.save_tree(self.OBJContextTree.STARTING_KEYWORD, NODE_root, run_n=run_n+1) # saves tree as json data 
+            NODE_root = self.OBJContextTree.bfs(self.OBJContextTree.STARTING_KEYWORD, depth_cap=depth_cap, **self.MODEL_ARGS_gen_llm)
+            self.OBJContextTree.save_tree(self.OBJContextTree.STARTING_KEYWORD, NODE_root, run_n=run_n+1)
 
-            # making sure to clear memory before each run- clears GPU memory and reset llm memory 
+            # making sure to clear memory before each run-
             torch.cuda.empty_cache()
             self.OBJContextTree.reset_mem_ctx()
-
         TIME_context_tree_total = time.time() - TIME_context_tree_start
-
         # Once all the context trees are created, we calculate the hierarchical-embeddings
         PATH_context_forest = os.path.join(self.OBJContextTree.PATH_output_trees,
                                            self.OBJContextTree.DOMAIN, 
-                                           self.OBJContextTree.STARTING_KEYWORD) # build path where all trees are stored 
-        TIME_embedding_tree_start = time.time() 
-        node_per_keyword = self.OBJHierarchEmb.create_embeddings(PATH_context_forest, layer_strategy='all', topic=self.OBJContextTree.STARTING_KEYWORD) # load trees and extract embedding for each keyword
-        torch.cuda.empty_cache() # clears the gpu memory again 
-        TIME_embedding_tree_total = time.time() - TIME_embedding_tree_start # record time 
+                                           self.OBJContextTree.STARTING_KEYWORD)
+        TIME_embedding_tree_start = time.time()
+        node_per_keyword = self.OBJHierarchEmb.create_embeddings(PATH_context_forest, layer_strategy='all', topic=self.OBJContextTree.STARTING_KEYWORD)
+        torch.cuda.empty_cache()
+        TIME_embedding_tree_total = time.time() - TIME_embedding_tree_start
 
-        return TIME_context_tree_total, TIME_embedding_tree_total, node_per_keyword # return times 
+        return TIME_context_tree_total, TIME_embedding_tree_total, node_per_keyword
 
 if __name__ == "__main__":
     temprature = 40

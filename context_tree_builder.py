@@ -43,6 +43,8 @@ class ContextTree:
     def __init__(self, starting_keyword:str, domain:str,
                  model_to_load:str="microsoft/Phi-3.5-mini-instruct"):
         
+        # test this llm before running the pipeline 
+        
         self.PATH_self_dir = os.path.dirname(os.path.realpath(__file__))
         self.PATH_output_trees = os.path.join(self.PATH_self_dir, 'output_trees')
         self.LOG_dir = os.path.join(self.PATH_output_trees, 'logs')
@@ -132,8 +134,19 @@ class ContextTree:
             tokenized_chat = self.LLM_tokenizer.apply_chat_template(messages, add_generation_prompt=True, return_tensors="pt")
         else:
             tokenized_chat = self.LLM_tokenizer.apply_chat_template(self.messages, add_generation_prompt=True, return_tensors="pt")
+            
+        print(DEVICE)
+
         tokenized_chat = tokenized_chat.to(DEVICE)
-        output = self.LLM_model.generate(tokenized_chat, **self.generation_args)
+
+        print(tokenized_chat)
+
+        # output = self.LLM_model.generate(tokenized_chat, **self.generation_args)
+        output = self.LLM_model.generate(
+            input_ids=tokenized_chat["input_ids"],
+            attention_mask=tokenized_chat["attention_mask"],
+            **self.generation_args
+        )
         output = self.LLM_tokenizer.batch_decode(output, skip_special_tokens=False, clean_up_tokenization_spaces=True)
         response = output[0].split("<|assistant|>")[-1].split("<|end|>")[0]
 
@@ -145,6 +158,9 @@ class ContextTree:
         else:
             self.messages.append({"role" : "assistant", "content" : response.split('\n\ntech_words=[')[0]})
         return response
+
+
+    
     
     def _query_batch(self, keywords:list, remember_raw_response:bool=True, no_history:bool=False, use_random_seed:bool=False):
         """Method similar to _query only it batch queries a batch on len(keywords) prompts where n is number of nodes in a level of context tree
@@ -173,8 +189,47 @@ class ContextTree:
   
         batch_tokenized_chat = self.LLM_tokenizer.apply_chat_template(batch_msgs, add_generation_prompt=True, return_tensors="pt", padding=True)
         batch_tokenized_chat = batch_tokenized_chat.to(DEVICE)
-        batch_output = self.LLM_model.generate(batch_tokenized_chat, **self.generation_args)
-        batch_output = self.LLM_tokenizer.batch_decode(batch_output, skip_special_tokens=False, clean_up_tokenization_spaces=True)
+
+
+        # adding something of mine - harsh 
+        # batch_output = self.LLM_model.generate(**batch_tokenized_chat, **self.generation_args)
+
+        batch_size = 2  # try 1 or 2 (start with 1 if still OOM)
+
+        all_outputs = []
+
+        for i in range(0, len(batch_msgs), batch_size):
+            sub_batch_msgs = batch_msgs[i:i+batch_size]
+
+            sub_tokenized = self.LLM_tokenizer.apply_chat_template(
+                sub_batch_msgs,
+                add_generation_prompt=True,
+                return_tensors="pt",
+                padding=True
+            ).to(DEVICE)
+
+            with torch.no_grad():
+                sub_output = self.LLM_model.generate(
+                    **sub_tokenized,
+                    **self.generation_args
+                )
+
+            decoded = self.LLM_tokenizer.batch_decode(
+                sub_output,
+                skip_special_tokens=False,
+                clean_up_tokenization_spaces=True
+            )
+
+            all_outputs.extend(decoded)
+
+            torch.cuda.empty_cache()  # important
+
+        batch_output = all_outputs
+
+        # adding done
+
+        
+        # batch_output = self.LLM_tokenizer.batch_decode(batch_output, skip_special_tokens=False, clean_up_tokenization_spaces=True)
 
         # Now, it is time to update the messages list to update the converation
         # This update needs to happen in the ordet the keywords are explored-

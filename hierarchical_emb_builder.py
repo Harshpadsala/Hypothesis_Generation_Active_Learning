@@ -22,9 +22,9 @@ class HierarchEmbdTree:
         Returns:
             dict: dictionary object of the context tree loaded from the json file
         """
-        with open (PATH_tree, 'r') as f:
-            json_tree = json.load(f)
-        return json_tree
+        with open (PATH_tree, 'r') as f:     
+            json_tree = json.load(f)  
+        return json_tree  
 
     def embed_texts(self, texts, layer_strategy:str='last_two'):
         """A method to get batch of embeddings for given batch of texts using the loaded self.MODEL_control and tokenizer self.TOKENIZER_control.

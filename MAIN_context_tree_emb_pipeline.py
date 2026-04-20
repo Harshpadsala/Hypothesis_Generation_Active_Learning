@@ -232,9 +232,15 @@ def run(PATH_output_dir, domain, keywords, temperature=40, num_trees=1, depth_ca
             )
 
 if __name__ == "__main__":
-    PATH_output_dir = "/Users/harshpadsala/Downloads/Hypothesis_Generation_Active_Learning-hierarchical_tree_embedding/output_trees/BATS" # static path 
+    PATH_output_dir = "output_trees"
     PATH_keywords_file = "/Users/harshpadsala/Downloads/Hypothesis_Generation_Active_Learning-hierarchical_tree_embedding/Theoretical Physics.txt" # static path 
     # domain = os.path.basename(PATH_keywords_file).split(".")[0]
+
+    keywords = ['fireman']
+    # keywords = ['actor', 'actress', 'batman', 'batwoman']
+    domain = "gender_noun"
+
+    run(PATH_output_dir, domain, keywords)
     
 
     # with open(PATH_keywords_file, 'r') as f:
@@ -250,4 +256,4 @@ if __name__ == "__main__":
     #              'son', 'stallion', 'stepfather', 'superman', 'tiger',
     #              'uncle', 'valet', 'waiter', 'webmaster']
     domain = "gender noun"
-    run(PATH_output_dir, domain, keywords)
+    # run(PATH_output_dir, domain, keywords)

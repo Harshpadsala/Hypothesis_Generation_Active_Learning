@@ -1,13 +1,13 @@
 import os
 import json
 from tqdm import tqdm
-import numpy as np
+import numpy as np # type: ignore
 import torch
 
-from transformers import AutoTokenizer, AutoModel
+from transformers import AutoTokenizer, AutoModel # type: ignore
 
 class HierarchEmbdTree:
-    def __init__(self, model_control:str='bert-base-uncased', device:str=DEVICE):
+    def __init__(self, model_control:str='bert-base-uncased', device:str='cuda'):
         """This class is used to created embedding tree from context trees
 
         Args:
@@ -45,7 +45,7 @@ class HierarchEmbdTree:
             tupple: (embeddings, input_ids, offsets)
         """
 
-        encoding = self.TOKENIZER_control.batch_encode_plus(
+        encoding = self.TOKENIZER_control(
             texts,
             max_length=512,
             return_offsets_mapping=True,
@@ -152,7 +152,7 @@ class HierarchEmbdTree:
 
         if layer_strategy == 'all':
             all_embeddings = {}
-            for strategy, emb in embedding.items():
+            for strategy, emb in embedding.items(): # type: ignore
                 keyword_matches = self.tokenize_and_find([response], keyword)
                 embs_batch = []
                 occurrence_idx = 0
@@ -296,4 +296,3 @@ if __name__ == '__main__':
                                       topic=topic, topic_idx=topic_idx)
         # except Exception as e:
         #     print(e)
-
