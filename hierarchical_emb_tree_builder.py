@@ -1,6 +1,6 @@
 import os
 import json
-from tqdm import tqdm
+from tqdm import tqdm # type: ignore
 import numpy as np # type: ignore
 import torch
 
@@ -136,7 +136,7 @@ class HierarchEmbdTree:
         return results
     
 
-    def fetch_embedding(self, keyword:str, response:str=None, layer_strategy:str='last_three'):
+    def fetch_embedding(self, keyword:str, response:str=None, layer_strategy:str='last_three'): # type: ignore
 
             # return self.emb_library[keyword]
 
@@ -184,7 +184,7 @@ class HierarchEmbdTree:
                     match_idx = keyword_matches[occurrence_idx][0]
                     if match_idx == i:
                         for token_group in keyword_matches[occurrence_idx][1]:
-                            embs_t.append(embedding[i, list(token_group), :].mean(dim=0).cpu().tolist())
+                            embs_t.append(embedding[i, list(token_group), :].mean(dim=0).cpu().tolist()) # type: ignore
                         occurrence_idx += 1
                     else:
                         embs_t = []
@@ -235,7 +235,7 @@ class HierarchEmbdTree:
                             embedding_coeff[keyword]["data"][1] += 1
                         else:
                             embedding_coeff[keyword] = {"data" : [node_dict['depth'], 1, node_dict['response']]}
-                            embedding_coeff[keyword]["raw_enc"] = embdg.tolist()
+                            embedding_coeff[keyword]["raw_enc"] = embdg.tolist() # type: ignore
                         # Using formula for weight = [(1 * # of occurances) / (depth of the node)] * embedding:
                         weight_coeff = (1 * embedding_coeff[keyword]["data"][1])/(embedding_coeff[keyword]["data"][0])
                         embedding_coeff[keyword]["w88_enc"] = (weight_coeff * np.array(embedding_coeff[keyword]["raw_enc"])).tolist()
@@ -293,6 +293,6 @@ if __name__ == '__main__':
         OBJ_EmbTree = HierarchEmbdTree()
         # try:
         OBJ_EmbTree.create_embeddings(PATH_current_topic, layer_strategy='all', 
-                                      topic=topic, topic_idx=topic_idx)
+                                      topic=topic, topic_idx=topic_idx) # type: ignore
         # except Exception as e:
         #     print(e)

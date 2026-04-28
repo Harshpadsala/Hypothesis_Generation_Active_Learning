@@ -1,14 +1,22 @@
+'''
+    Lets understand the code : 
+
+    keyword → LLM → definition + sub-words → expand → tree → save JSON
+'''
+
 import re
 from collections import deque
-from transformers import AutoTokenizer, AutoModelForCausalLM
+from transformers import AutoTokenizer, AutoModelForCausalLM # type: ignore # loads phi model 
 import os
 import torch
 import json
 from tqdm import tqdm
 import uuid
 
+
+
 def get_device():
-    if torch.cuda.is_available(): return "cuda"
+    if torch.cuda.is_available(): return "cuda" # loads gpu if available 
     elif torch.backends.mps.is_available(): return "mps"
     return "cpu"
 
@@ -18,54 +26,61 @@ class Node:
     """Class that is used for representing various keyword nodes. Can act as a double-ended-linklist if used like one.
     """
     def __init__(self, keyword:str, response:str, parent:object=None, depth:int=1):
-        self.keyword = keyword
-        self.response = response
-        self.parent = parent
-        self.children = []
-        self.depth = depth
+        self.keyword = keyword # word itself
+        self.response = response # definition
+        self.parent = parent # parent node if any
+        self.children = [] # all the child node 
+        self.depth = depth # depth of current node
 
-    def add_child(self, child_node):
-        child_node.depth = self.depth + 1
-        self.children.append(child_node)
+    def add_child(self, child_node): # takes child node (whole node with all 5 things)
+        child_node.depth = self.depth + 1 # depth increase 
+        self.children.append(child_node) # adding child node to main node
     
     def add_children(self, children_nodes):
-        for child_node in children_nodes:
+        for child_node in children_nodes: # just calling add_child for each child node 
             self.add_child(child_node)
 
-    def is_leaf(self):
+    def is_leaf(self): # checking if leaf or no : bool fun
         return len(self.children) == 0
 
-    def __repr__(self):
+    def __repr__(self): # node repr which shows 3 diff things  
         return f"Node(keyword={self.keyword}), depth={self.depth}\n\nResponse='{self.response}'"
     
 class ContextTree:
 
     def __init__(self, starting_keyword:str, domain:str,
-                 model_to_load:str="microsoft/Phi-3.5-mini-instruct"):
+                 model_to_load:str="microsoft/Phi-3.5-mini-instruct"): 
         
-        # test this llm before running the pipeline 
+        # test this llm before running the pipeline - microsoft/Phi-3.5-mini-instruct
+
+        '''
+            input params : 
+                starting_keyword
+                domain 
+                model_to_load 
+        '''
         
-        self.PATH_self_dir = os.path.dirname(os.path.realpath(__file__))
-        self.PATH_output_trees = os.path.join(self.PATH_self_dir, 'output_trees')
-        self.LOG_dir = os.path.join(self.PATH_output_trees, 'logs')
-        self.load_LLM(model_to_load)
+        self.PATH_self_dir = os.path.dirname(os.path.realpath(__file__)) # absolute path of file 
+        self.PATH_output_trees = os.path.join(self.PATH_self_dir, 'output_trees') # where results will be stored
+        self.LOG_dir = os.path.join(self.PATH_output_trees, 'logs') 
+        self.load_LLM(model_to_load) # loads llm 
         self.STARTING_KEYWORD = starting_keyword
         self.DOMAIN = domain
 
         self.generation_args = { 
                             "max_new_tokens": 512, 
-                            "temperature": 0.05,
-                            "do_sample": True
+                            "temperature": 0.05,# stable output 
+                            "do_sample": True # slight variation 
                         }
-        self.reset_mem()
+        self.reset_mem() # initalises logs + prompt 
 
     def reset_mem(self):
         """
         [EXPERIMENTAL] A Method to reset variable memories of commonly used variable. 
         Used for quick resets of data members for fresh tree generation, without needing to reload the models to save time.
         """
-        self.LOG_unparsed_response = []
-        self.LOG_empty_responses = []
+        self.LOG_unparsed_response = [] # stores failure 
+        self.LOG_empty_responses = [] # 
         self.messages = [
             {"role" : "system", 
              "content" : f"""You are a GPT that is a topic explorer that defines a given keyword using concise language and lists related sub-keywords in order of relevance.
@@ -113,7 +128,11 @@ class ContextTree:
                             f"E.g.Follow the output format for the technical keywords as mentioned before.")
 
     def load_LLM(self, model_to_load, LLM_device_map:str="auto"):
-        self.LLM_tokenizer = AutoTokenizer.from_pretrained(model_to_load, trust_remote_code=False, padding_side='left')
+
+        '''
+            loading llm
+        '''
+        self.LLM_tokenizer = AutoTokenizer.from_pretrained( model_to_load, trust_remote_code=False, padding_side='left')
         self.LLM_model = AutoModelForCausalLM.from_pretrained(model_to_load, device_map=LLM_device_map, torch_dtype="auto", trust_remote_code=False)
 
     def _query(self, prompt:str, remember_raw_response:bool=True, no_history:bool=False, use_random_seed:bool=False):
@@ -131,36 +150,53 @@ class ContextTree:
         prompt = prompt + '<' + str(uuid.uuid4()) + '>' if use_random_seed else prompt
         if no_history:
             messages = [self.messages[0], {"role" : "user", "content" : prompt}]
+            # converts conversation → tensor
             tokenized_chat = self.LLM_tokenizer.apply_chat_template(messages, add_generation_prompt=True, return_tensors="pt")
         else:
+            # converts conversation → tensor
             tokenized_chat = self.LLM_tokenizer.apply_chat_template(self.messages, add_generation_prompt=True, return_tensors="pt")
             
+        
+
         print(DEVICE)
 
+        # move to GPU 
         tokenized_chat = tokenized_chat.to(DEVICE)
 
+        print ("*" * 50 , " Tokenized chat below ")
         print(tokenized_chat)
+        print ("*" * 50 , " Tokenized chat above ")
 
         # output = self.LLM_model.generate(tokenized_chat, **self.generation_args)
+        # model predicts next tokens
         output = self.LLM_model.generate(
             input_ids=tokenized_chat["input_ids"],
             attention_mask=tokenized_chat["attention_mask"],
             **self.generation_args
         )
+
+        # decoding tokens into words 
         output = self.LLM_tokenizer.batch_decode(output, skip_special_tokens=False, clean_up_tokenization_spaces=True)
+        # remove system tokens like <Assistant> 
         response = output[0].split("<|assistant|>")[-1].split("<|end|>")[0]
 
+        # if history is not there then return reponse directly 
         if no_history:
             return response
         
+        # keeps conversation context 
         if remember_raw_response:
             self.messages.append({"role" : "assistant", "content" : response})
         else:
             self.messages.append({"role" : "assistant", "content" : response.split('\n\ntech_words=[')[0]})
+
+
+        # demo response : 
+        # Acetaminophen is a widely used analgesic and antipyretic drug that reduces pain and fever by acting on the central nervous system.
+        # tech_words=[analgesic, antipyretic, pain relief, fever reduction, liver metabolism]
+        
         return response
 
-
-    
     
     def _query_batch(self, keywords:list, remember_raw_response:bool=True, no_history:bool=False, use_random_seed:bool=False):
         """Method similar to _query only it batch queries a batch on len(keywords) prompts where n is number of nodes in a level of context tree
@@ -173,9 +209,11 @@ class ContextTree:
         Returns:
             list: a list of responses from the model with string elements as individual responses.
         """
-
+        # list of conversations 
         batch_msgs = []
+        # add seed if use_random_seed===True -> different output for each keyword 
         base_prompt = self.base_prompt + '<SEED=' + str(uuid.uuid4()) + '>' if use_random_seed else self.base_prompt
+
         # first we need to create the conversation history list for each keyword in the batch-
         # depending on cofig argument no_history, the length of the context varies. It is usually = 2 if the flag is True.
         for keyword in keywords:
@@ -186,9 +224,10 @@ class ContextTree:
                 curr_messages_tree.append({"role" : "user", "content" : base_prompt.replace("<KEYWORD>", keyword)})
             batch_msgs.append(curr_messages_tree)
 
-  
-        batch_tokenized_chat = self.LLM_tokenizer.apply_chat_template(batch_msgs, add_generation_prompt=True, return_tensors="pt", padding=True)
-        batch_tokenized_chat = batch_tokenized_chat.to(DEVICE)
+    
+        # Harsh - this code removed for breaking batch messages into chunks 
+        # batch_tokenized_chat = self.LLM_tokenizer.apply_chat_template(batch_msgs, add_generation_prompt=True, return_tensors="pt", padding=True)
+        # batch_tokenized_chat = batch_tokenized_chat.to(DEVICE)
 
 
         # adding something of mine - harsh 
@@ -198,9 +237,14 @@ class ContextTree:
 
         all_outputs = []
 
+        # batch_messages is too big - break it into chunks 
+
+        # chunk processing 
         for i in range(0, len(batch_msgs), batch_size):
+            # for 1 batch -> batch_size is managable 
             sub_batch_msgs = batch_msgs[i:i+batch_size]
 
+            # tokenized chat for each batch we call llm 
             sub_tokenized = self.LLM_tokenizer.apply_chat_template(
                 sub_batch_msgs,
                 add_generation_prompt=True,
@@ -208,21 +252,23 @@ class ContextTree:
                 padding=True
             ).to(DEVICE)
 
-            with torch.no_grad():
+            # now that we have tokenized chat - we call llm to generate tensor of token ids 
+            with torch.no_grad(): # turns off gradient tracking - faster inference 
                 sub_output = self.LLM_model.generate(
                     **sub_tokenized,
                     **self.generation_args
                 )
 
+            # converts tensor token id into human readable text 
             decoded = self.LLM_tokenizer.batch_decode(
                 sub_output,
                 skip_special_tokens=False,
                 clean_up_tokenization_spaces=True
             )
 
-            all_outputs.extend(decoded)
+            all_outputs.extend(decoded) # add decoded text to all_output 
 
-            torch.cuda.empty_cache()  # important
+            torch.cuda.empty_cache()  # important - frees gpu memory 
 
         batch_output = all_outputs
 
@@ -233,10 +279,10 @@ class ContextTree:
 
         # Now, it is time to update the messages list to update the converation
         # This update needs to happen in the ordet the keywords are explored-
-        batch_responses = []
-        for i, keyword in enumerate(keywords):
-            response = batch_output[i].split("<|assistant|>")[-1].split("<|end|>")[0]
-            batch_responses.append(response)
+        batch_responses = [] 
+        for i, keyword in enumerate(keywords): # for each keyword 
+            response = batch_output[i].split("<|assistant|>")[-1].split("<|end|>")[0] # splliting msg string 
+            batch_responses.append(response) # storing clean response 
 
             # Now, we only track the responses if no_history is False-
             if no_history == False:
@@ -287,7 +333,8 @@ class ContextTree:
             seed (int, optional): _description_. Defaults to 0.
         """
         # Starting with the BFS tree-
-        NODE_root = Node(keyword=starting_keyword, response=None)
+        # each node is tree for keyword kkkmj ņ33eernbnnnnnnnnnnnnnnnnnnnnnnnb 
+        NODE_root = Node(keyword=starting_keyword, response=None) # type: ignore
 
         queue = deque([NODE_root])
         while queue:
@@ -298,7 +345,7 @@ class ContextTree:
             # Now we wanna make sure the node we are about to explore has been prompted-
             if node.response == None:
                 node_response = self._query(self.base_prompt.replace("<KEYWORD>", starting_keyword), remember_raw_response, use_random_seed=use_random_seed)
-                node.response = node_response
+                node.response = node_response # response will be string 
 
             new_keywords = self.extract_info(node.response, node.keyword)
 
@@ -315,7 +362,7 @@ class ContextTree:
                 if keyword.lower() == node.keyword.lower():
                     continue
                 if batch_query:
-                    child_response = batch_responses[i]
+                    child_response = batch_responses[i] # type: ignore
                 else:
                     child_response = self._query(self.base_prompt.replace("<KEYWORD>", keyword), remember_raw_response, use_random_seed=use_random_seed)
                 child_node = Node(keyword=keyword, response=child_response, depth=node.depth + 1, parent=node)

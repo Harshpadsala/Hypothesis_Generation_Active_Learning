@@ -1,10 +1,10 @@
 import os
 import json
 from tqdm import tqdm
-import numpy as np
+import numpy as np # type: ignore
 import torch
 
-from transformers import AutoTokenizer, AutoModel
+from transformers import AutoTokenizer, AutoModel # type: ignore
 
 class HierarchEmbdTree:
     def __init__(self, model_control:str='allenai/scibert_scivocab_uncased', device:str='cuda'):

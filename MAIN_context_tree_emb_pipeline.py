@@ -51,9 +51,9 @@ Problem and possible solutions :
 import os
 # os.environ["CUDA_VISIBLE_DEVICES"] = "1, 2, 3"
 import time
-import pandas as pd
-import plotly.express as px
-import plotly.graph_objects as go
+import pandas as pd # type: ignore
+import plotly.express as px # type: ignore
+import plotly.graph_objects as go # type: ignore
 
 from hierarchical_embedding_pipeline import HierarchicalEmbPipeline
 
@@ -209,7 +209,8 @@ def run(PATH_output_dir, domain, keywords, temperature=40, num_trees=1, depth_ca
         TIME_embedding_tree.append(t_et)
 
         # Save number of nodes created for this keyword
-        node_per_keyword_list.extend(node_per_keyword)
+        # node_per_keyword_list.extend(node_per_keyword)
+        node_per_keyword_list.append(node_per_keyword)
 
 
         # ---- Calculate total runtime so far ----
@@ -233,10 +234,10 @@ def run(PATH_output_dir, domain, keywords, temperature=40, num_trees=1, depth_ca
 
 if __name__ == "__main__":
     PATH_output_dir = "output_trees"
-    PATH_keywords_file = "/Users/harshpadsala/Downloads/Hypothesis_Generation_Active_Learning-hierarchical_tree_embedding/Theoretical Physics.txt" # static path 
+    PATH_keywords_file = "/home/hpadsala/Research/Hypothesis_Generation_Active_Learning/BATS_3.0/3_Encyclopedic_semantics/E10 [male - female].txt" # static path 
     # domain = os.path.basename(PATH_keywords_file).split(".")[0]
 
-    keywords = ['fireman']
+    keywords = ['boar']
     # keywords = ['actor', 'actress', 'batman', 'batwoman']
     domain = "gender_noun"
 
@@ -245,7 +246,7 @@ if __name__ == "__main__":
 
     # with open(PATH_keywords_file, 'r') as f:
     #     keywords = f.readlines()
-    keywords = ['actor', 'actress', 'batman', 'batwoman']
+    keywords = ['boar']
     # keywords = ['actor', 'batman', 'boar', 'boy', 'brother', 'buck', 'bull', 
     #             'businessman', 'chairman', 'dad', 'daddy', 'duke', 'emperor',
     #              'father', 'fisherman', 'fox', 'gentleman', 'god', 'grandfather', 
@@ -255,5 +256,6 @@ if __name__ == "__main__":
     #              'prince', 'ram', 'rooster', 'sculptor', 'sir',
     #              'son', 'stallion', 'stepfather', 'superman', 'tiger',
     #              'uncle', 'valet', 'waiter', 'webmaster']
+    
     domain = "gender noun"
     # run(PATH_output_dir, domain, keywords)

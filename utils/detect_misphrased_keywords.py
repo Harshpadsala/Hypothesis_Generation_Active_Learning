@@ -20,7 +20,7 @@ import json
 import argparse
 import glob
 from collections import defaultdict
-from transformers import AutoTokenizer
+from transformers import AutoTokenizer # type: ignore
 
 
 # ---------------------------------------------------------------------------

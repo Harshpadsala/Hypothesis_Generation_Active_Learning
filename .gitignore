@@ -23,6 +23,7 @@ config.txt
 dataset/
 data/
 datasets/
+male_female_dataset/
 outputs/
 output_trees/
 logs/
@@ -34,7 +35,7 @@ models/
 
 problematic_nodes.csv
 quality_report.csv
-tmux.txt
+commands.txt
 
 MatSciBERT/
 matscibert_inf/
@@ -42,5 +43,4 @@ sanket_code/
 
 questions.txt
 /tests/Harsh_Unit_testing
-
-
+BATS_3.0

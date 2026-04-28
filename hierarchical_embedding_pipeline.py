@@ -8,7 +8,7 @@ import hierarchical_emb_tree_builder as heb
 
 class HierarchicalEmbPipeline:
 
-    def __init__(self, keyword:str, domain:str, MODEL_gen_llm:str='microsoft/Phi-3.5-mini-instruct', MODEL_emb:str='Qwen/Qwen3-Embedding-8B', BATCH_QUERY:bool=False):
+    def __init__(self, keyword:str, domain:str, MODEL_gen_llm:str='microsoft/Phi-3.5-mini-instruct', MODEL_emb='sentence-transformers/all-MiniLM-L6-v2', BATCH_QUERY:bool=False):
         """This Class is the entire pipeline that created the context-forest for a given keyword in domain. It runs both the LLM and the Embedding model
         to generate the "Context-Forest" for the given set of keyword and domain.
 

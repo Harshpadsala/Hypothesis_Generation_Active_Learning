@@ -1,8 +1,8 @@
 import os
 import json
-import numpy as np
-from numpy.linalg import norm
-from tqdm import tqdm
+import numpy as np # type: ignore
+from numpy.linalg import norm # type: ignore
+from tqdm import tqdm # type: ignore
 
 error_keywords = {}
 
@@ -35,6 +35,8 @@ def calculate_context_embedding(context_tree_embd, normalize=True):
             w88_embding = np.zeros_like(final_embedding)
         final_embedding += w88_embding
     return final_embedding
+
+
 
 
 def process_keyword_folder(keyword_path, save_dir):
@@ -76,8 +78,8 @@ def process_keyword_folder(keyword_path, save_dir):
                 continue
             emb = np.array(emb).flatten()
             # Extract the root node's raw_enc (first key in context_tree_embd)
-            root_key = next(iter(context_tree_embd))
-            raw_root_embedding = context_tree_embd[root_key].get('raw_enc', None)
+            root_key = next(iter(context_tree_embd)) # find key 
+            raw_root_embedding = context_tree_embd[root_key].get('raw_enc', None) # raw embedding
             strategy_results[strat_name][str(run_num)] = {
                 "final_embedding": emb.tolist(),
                 "raw_root_embedding": raw_root_embedding
@@ -99,9 +101,13 @@ def process_keyword_folder(keyword_path, save_dir):
             json.dump(result, f, indent=2)
 
 
+# def main():
+#     PATH_output_dir = "output_trees/"
+#     save_dir = os.path.join(os.path.dirname(PATH_output_dir), "male - female_final_embd")
 def main():
-    PATH_output_dir = "/home/ppathak2/Hypothesis_Generation_Active_Learning/output_trees/BATS_BERT/female-male-batch/male - female"
-    save_dir = os.path.join(os.path.dirname(PATH_output_dir), "male - female_final_embd")
+    PATH_output_dir = "output_trees/gender_noun"  # add /gender_noun (your domain folder)
+    save_dir = os.path.join(os.path.dirname(PATH_output_dir), "gender_noun_final_embd")
+    # this will save to output_trees/gender_noun_final_embd/
     list_of_keywords = os.listdir(PATH_output_dir)
     # list_of_keywords = ['pralidoxime', 'Topotecan', 'Oxytetracycline','Trimethoprim', 'Flutamide']
     # list_of_keywords = ['pralidoxime']
