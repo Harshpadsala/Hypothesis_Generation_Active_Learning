@@ -4,6 +4,19 @@ import numpy as np # type: ignore
 from numpy.linalg import norm # type: ignore
 from tqdm import tqdm # type: ignore
 
+'''
+LLM → tree.json
+        ↓
+hierarchical_emb_builder.py
+        ↓
+embdng_tree_v2_*.json   (node embeddings)
+        ↓
+create_embedding_database.py  ← YOU ARE HERE
+        ↓
+final_*.json   (final embedding per keyword)
+
+'''
+
 error_keywords = {}
 
 def polar_normalization(vec):
@@ -17,7 +30,6 @@ def polar_normalization(vec):
     scaled = (vec - min_val) / (max_val - min_val)
     normalized = scaled * 2 - 1
     return normalized
-
 
 def calculate_context_embedding(context_tree_embd, normalize=True):
     
@@ -35,9 +47,6 @@ def calculate_context_embedding(context_tree_embd, normalize=True):
             w88_embding = np.zeros_like(final_embedding)
         final_embedding += w88_embding
     return final_embedding
-
-
-
 
 def process_keyword_folder(keyword_path, save_dir):
     run_folders = [f for f in os.listdir(keyword_path)
@@ -99,7 +108,6 @@ def process_keyword_folder(keyword_path, save_dir):
         json_name = f"final_{run_count}_{strat_name}.json"
         with open(os.path.join(keyword_out_dir, json_name), "w") as f:
             json.dump(result, f, indent=2)
-
 
 # def main():
 #     PATH_output_dir = "output_trees/"

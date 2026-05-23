@@ -198,7 +198,7 @@ class ContextTree:
         return response
 
     
-    def _query_batch(self, keywords:list, remember_raw_response:bool=True, no_history:bool=False, use_random_seed:bool=False):
+    def  _query_batch(self, keywords:list, remember_raw_response:bool=True, no_history:bool=False, use_random_seed:bool=False):
         """Method similar to _query only it batch queries a batch on len(keywords) prompts where n is number of nodes in a level of context tree
 
         Args:

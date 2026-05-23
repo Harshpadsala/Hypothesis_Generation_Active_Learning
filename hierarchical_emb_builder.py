@@ -3,7 +3,6 @@ import json
 from tqdm import tqdm
 import numpy as np # type: ignore
 import torch
-
 from transformers import AutoTokenizer, AutoModel # type: ignore
 
 class HierarchEmbdTree:
@@ -47,14 +46,14 @@ class HierarchEmbdTree:
             return_tensors="pt",
             padding=True,
             truncation=True
-        )
+        ) # convert text into token ids
 
-        inputs = {k: encoding[k].to(self.device) for k in ["input_ids", "token_type_ids", "attention_mask"] if k in encoding}
-        input_ids = inputs["input_ids"]
-        attention_mask = inputs["attention_mask"].unsqueeze(-1).unsqueeze(0)
+        inputs = {k: encoding[k].to(self.device) for k in ["input_ids", "token_type_ids", "attention_mask"] if k in encoding}  # sends tensors to gpu
+        input_ids = inputs["input_ids"] # token ids
+        attention_mask = inputs["attention_mask"].unsqueeze(-1).unsqueeze(0) # which tokens are real (1) vs padding (1)
 
         if layer_strategy == 'static':
-            embeddings = self.MODEL_control.embeddings.word_embeddings(input_ids)
+            embeddings = self.MODEL_control.embeddings.word_embeddings(input_ids) 
             embeddings = embeddings.masked_fill(attention_mask.logical_not(), 0)
         elif layer_strategy == 'all':
             with torch.no_grad():

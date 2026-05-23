@@ -17,7 +17,7 @@ class HierarchEmbdTree:
         self.device = device
         self.PATH_self_dir = os.path.dirname(os.path.realpath(__file__))
         self.MODEL_control = AutoModel.from_pretrained(model_control, output_hidden_states=True).to(self.device)
-        self.TOKENIZER_control = AutoTokenizer.from_pretrained(model_control)
+        self.TOKENIZER_control = AutoTokenizer.from_pretrained(model_control) # converts text into token ids
 
     def load_json_tree(self, PATH_tree:str):
         """Function to load the json tree, pretty self explainatory
@@ -29,7 +29,7 @@ class HierarchEmbdTree:
             dict: dictionary object of the context tree loaded from the json file
         """
         with open (PATH_tree, 'r') as f:
-            json_tree = json.load(f)
+            json_tree = json.load(f) # reads json file into python dictionary
         return json_tree
 
     def embed_texts(self, texts, layer_strategy:str='last_two'):
@@ -70,7 +70,8 @@ class HierarchEmbdTree:
             # Precompute all strategies in one pass
             emb_dict = {}
             # Layer indices: 1-based for transformer layers, -1 is last, etc.
-            emb_dict['first'] = hidden_states[0].masked_fill(attention_mask.logical_not(), 0)
+            emb_dict['first'] = self.MODEL_control.embeddings.word_embeddings(input_ids) # check shape 
+            # emb_dict['first'] = hidden_states[0].masked_fill(attention_mask.logical_not(), 0)
             emb_dict['first_two'] = torch.mean(torch.stack(hidden_states[0:2]), dim=0).masked_fill(attention_mask.logical_not(), 0)
             emb_dict['first_three'] = torch.mean(torch.stack(hidden_states[0:3]), dim=0).masked_fill(attention_mask.logical_not(), 0)
             emb_dict['last'] = hidden_states[-1].masked_fill(attention_mask.logical_not(), 0)
@@ -86,9 +87,11 @@ class HierarchEmbdTree:
             hidden_states = outputs.hidden_states
 
             if layer_strategy == 'first':
-                embeddings = hidden_states[0]
+                embeddings = self.MODEL_control.embeddings.word_embeddings(input_ids)
             elif layer_strategy == 'first_three':
                 embeddings = torch.mean(torch.stack(hidden_states[0:3]), dim=0)
+            elif layer_strategy == 'first_two':
+                embeddings = torch.mean(torch.stack(hidden_states[0:2]), dim=0)
             elif layer_strategy == 'last':
                 embeddings = hidden_states[-1]
             elif layer_strategy == 'last_two':
@@ -197,6 +200,7 @@ class HierarchEmbdTree:
         if layer_strategy == 'all':
             # Will collect a dict of dicts: {strategy: {keyword: ...}}
             strategy_dicts = {}
+
             def process_nodes_all(tree_dict:dict):
                 nonlocal num_nodes
                 for keyword, node_dict in tree_dict.items():
@@ -220,10 +224,12 @@ class HierarchEmbdTree:
                     # Now recurse for children for all strategies
                     if (len(node_dict['children']) != 0):
                         process_nodes_all(node_dict["children"])
+
             process_nodes_all(tree_dict=tree_dict)
             return strategy_dicts, num_nodes
         else:
             embedding_coeff = {}    # the format for data key is - [node's depth, node's num of occurances, the response from LLM]
+
             def process_nodes(tree_dict:dict):
                 nonlocal num_nodes
                 for keyword, node_dict in tree_dict.items():
