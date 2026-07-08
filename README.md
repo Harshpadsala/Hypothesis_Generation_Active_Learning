@@ -45,108 +45,295 @@ This branch explores **hierarchical embeddings**, a novel approach where knowled
 
 # Hierarchical Embedding Pipeline Guide
 
-This section explains the overarching process and architecture of the codebase used for hypothesis generation via context-aware hierarchical embeddings. The central concept involves defining scientific keywords by building a tree of related concepts (Context Tree), extracting deep contextual embeddings for these concepts (Context Forest / Embedding Trees), and evaluating the output against scientific or analogy datasets (e.g., BATS).
+This section explains the overarching process and architecture of the codebase used for hypothesis generation via context-aware hierarchical embeddings. The central concept involves defining scientific keywords by building a tree of related concepts (Context Tree), extracting deep contextual embeddings for these concepts (Context Forest / Embedding Trees), and evaluating the output against analogy datasets (e.g., BATS).
+
+---
 
 ## 1. High-Level Process Overview
 
 The research flow consists of four primary stages.
 
 ### Stage 1: Context-Tree Creation
-A purely text-based knowledge tree is generated for a given starting keyword. An LLM (Language Model) is prompted to define the target word and list related sub-keywords. These sub-keywords become branches. The model recursively queries these new branches up to a maximum depth, creating a hierarchy of related terms and definitions centered on the root keyword.
 
-### Stage 2: Embedding-Tree (Context Forest) Creation
-Once the text-based Context Tree is built, it needs to be mapped to a continuous vector space so that semantic relationships can be analyzed mathematically. A scientific BERT model (e.g., SciBERT, MatSciBERT) ingests each node’s text and definition. The text is passed through the model, and embeddings from specific layers (typically the last few hidden layers) are extracted to form the corresponding Embedding Tree (or Context Forest).
+A purely text-based knowledge tree is generated for a given starting keyword. An LLM (Phi-3.5-mini-instruct) is prompted to define the target word and list related sub-keywords. These sub-keywords become branches. The model recursively queries these new branches up to a maximum depth using BFS, creating a hierarchy of related terms and definitions centered on the root keyword. One tree is generated per keyword and saved directly in the keyword's folder as `tree.json`.
 
-### Stage 3: Final Embedding Aggregation
-Due to the LLM's non-deterministic nature and varying contexts, multiple Context Trees are generated for the same starting keyword across different "runs". This stage aggregates the resulting embedding trees into a single, cohesive representation (the "Final Embedding") for the root keyword, establishing a robust vector that captures its multidimensional scientific context.
+### Stage 2: Embedding-Tree Creation
 
-### Stage 4: Evaluation (BATS Test)
-The Bigger Analogy Test Set (BATS) is used to evaluate the semantic properties of the final embeddings. It tests whether the vector arithmetic of the hierarchical embeddings appropriately models semantic analogies (e.g., inflectional morphology, lexicographic semantics).
+Once the text-based Context Tree is built, it is mapped to a continuous vector space. BERT (bert-base-uncased) ingests each node's definition text. Embeddings are extracted from 6 different layer strategies in a single forward pass:
 
+| Strategy | Description |
+|----------|-------------|
+| `first` | Raw word embeddings (no transformer context) |
+| `first_two` | Average of hidden layers 0–1 |
+| `first_three` | Average of hidden layers 0–2 |
+| `last` | Final transformer layer (layer 12) |
+| `last_two` | Average of last 2 layers |
+| `last_three` | Average of last 3 layers |
 
-## 2. Project Scripts and their Dependencies
+Each node in the tree is stored with key `keyword||parent` instead of just `keyword` — this preserves duplicate keywords that appear under different parents with different contextual meanings. For example, "water" under "aquarium" and "water" under "desert" get separate embeddings.
 
-The repository utilizes a modular structure. Here are the core scripts, their purposes, and their interdependencies:
+Output: 6 files per keyword (`embdng_tree_v2_*.json`), each containing all node embeddings for that layer strategy.
 
-*   **`MAIN_context_tree_emb_pipeline.py`**
-    *   **Role:** The entry point for running the embedding creation process. It handles batch processing of multiple keywords from a given domain.
-    *   **Dependencies:** Imports `HierarchicalEmbPipeline` from `hierarchical_embedding_pipeline.py`.
-    *   **Output:** Generates execution time analysis plots and coordinates the output directories.
-
-*   **`hierarchical_embedding_pipeline.py`**
-    *   **Role:** The orchestrator class. It coordinates the creation of both the initial text tree and the corresponding embedding tree. It heavily relies on the builder scripts.
-    *   **Dependencies:** Imports `context_tree_builder.py` and `hierarchical_emb_tree_builder.py`.
-
-*   **`context_tree_builder.py`**
-    *   **Role:** Manages interactions with the generation LLM (e.g., Phi-3.5-mini-instruct). Provides the `ContextTree` and `Node` classes. Uses a breadth-first search (BFS) approach to construct the text-based tree.
-    *   **Dependencies:** Runs largely independently but relies on `transformers` and HuggingFace models.
-
-*   **`hierarchical_emb_tree_builder.py`**
-    *   **Role:** Houses the `HierarchEmbdTree` class. It loads the output JSON from the `context_tree_builder` and processes the text through a specified embedding model.
-    *   **Dependencies:** Dependent on the JSON output structure defined by `context_tree_builder.py`.
-
-*   **`create_embedding_database.py`** (and utilities like `check_final_embedding_sizes.py`)
-    *   **Role:** Reads the raw embedding JSONs (representing individual runs) and aggregates them into the final structured embeddings, performing any necessary normalization (e.g., polar normalization).
-    *   **Dependencies:** Relies on the JSON outputs from `hierarchical_emb_tree_builder.py`.
-
-*   **`tests/run_bats_test.py`** (and associated notebooks)
-    *   **Role:** Evaluates the generated final embeddings against the BATS analogy datasets.
-    *   **Dependencies:** Requires the aggregated final embedding outputs from the database creation stage.
-
-
-## 3. Detailed Execution Steps within Scripts
-
-### Step 1: `context_tree_builder.py` (Text Generation)
-1.  **Initialization:** The `ContextTree` class is initialized with a starting keyword, a domain, and an LLM identifier.
-2.  **Breadth-First Search (BFS):** The `bfs` method starts with the root keyword. It passes a customized prompt to the LLM requesting a definition and related sub-keywords.
-3.  **Parsing:** `extract_info` isolates the definition and the list of related terms from the LLM's response.
-4.  **Tree Expansion:** New `Node` objects are created for the related terms and added as children to the current node. The process repeats until the `depth_cap` is reached.
-5.  **Output:** The tree structure is serialized and saved as `tree.json`.
-
-**Example JSON Data (`tree.json` structure):**
+**Example `embdng_tree_v2_last.json` structure:**
 ```json
 {
-    "keyword": "General relativity",
-    "response": "General relativity is a fundamental theory... tech_words=[gravity, spacetime, mass, energy]",
-    "depth": 1,
-    "children": [
-        {
-            "keyword": "gravity",
-            "response": "Gravity is the phenomenon... tech_words=[force, mass, attraction]",
-            "depth": 2,
-            "children": [...]
-        }
-    ]
-}
-```
-
-### Step 2: `hierarchical_emb_tree_builder.py` (Embedding Extraction)
-1.  **Loading:** The `HierarchEmbdTree` loads the `tree.json` outputted by the context tree builder.
-2.  **Tokenization & Model Inference:** The text in the tree is tokenized. A scientific BERT model processes the text to map semantic features to hidden layer weights.
-3.  **Layer Selection:** The `embed_texts` method applies a specific layer strategy (e.g., extracting embeddings from the `last_three` layers, or `all` layers) to derive vectors.
-4.  **Vector Mapping:** Word tokens within the text matching the node's keyword are located, and their specific token embeddings are pulled to represent the concept.
-5.  **Output:** An output JSON mapping nodes and their depths to their corresponding multi-dimensional vectors (`embdng_tree_v2_*.json`).
-
-**Example JSON Data (`embdng_tree_v2_*.json` structure):**
-```json
-{
-    "General relativity": {
-        "depth": 1,
-        "occurrences": 1,
-        "embedding": [0.12, -0.45, 0.89, ...]
+    "aquarium||None": {
+        "data": [1, "An aquarium is a water-filled enclosure..."],
+        "raw_enc": [[0.12, -0.45, 0.89, ...]]
     },
-    ...
+    "water||aquarium": {
+        "data": [2, "Water is the primary medium..."],
+        "raw_enc": [[0.33, 0.21, -0.54, ...], [0.31, 0.19, -0.52, ...]]
+    }
 }
 ```
 
-### Step 3: `create_embedding_database.py` (Aggregation)
-1.  **Folder Scanning:** Searches output directories for all `embdng_tree_v2_*.json` files belonging to the multiple runs of a specific keyword.
-2.  **Vector Stacking:** Consolidates embeddings utilizing mathematical models (e.g. averaging vector coordinates across runs).
-3.  **Output:** Produces combined files typically prefixed as `final_<runs>_<strategy>.json` ensuring a consistent matrix form utilized for evaluation.
+Note: `raw_enc` is a list of vectors — one per occurrence of the keyword in its definition text. Multiple occurrences are preserved independently, not averaged.
 
-### Step 4: `tests/run_bats_test.py` (Evaluation)
-1.  **Setup:** Loads the BATS dataset containing pairs of words defining specific relationships (e.g., male-female pairs).
-2.  **Analogy Processing:** Loads the aggregated final embeddings for these specific words.
-3.  **Arithmetic:** Uses vector arithmetic logic: `A - B + C = D` (e.g., `King - Man + Woman`) and checks the proximity of the resultant vector to the target embedding `Queen`.
-4.  **Reporting:** Outputs accuracy scores determining the contextual mapping integrity engineered by the hierarchical embeddings.
+### Stage 3: Final Weighted Embedding Aggregation
 
+Each keyword's hierarchical tree contains nodes at different depths. Nodes closer to the root carry more semantic weight since they represent broader, more central concepts. The final embedding for a keyword is computed using a depth-weighted aggregation formula:
+
+$$\text{final} = \frac{\displaystyle\sum_{\text{all nodes}} \frac{E_{\text{node}}}{\text{depth} + 1}}{\displaystyle\sum_{\text{all nodes}} \frac{1}{\text{depth} + 1}}$$
+
+Key design decisions:
+- **Depth weighting** — root node (depth=1) gets weight `1/2`, depth-2 nodes get `1/3`, etc.
+- **Per-layer** — one final 768-dim vector is computed for each of the 6 layer strategies
+
+Output: `final_embedding.json` saved next to `tree.json` in the keyword's folder.
+
+**Example `final_embedding.json` structure:**
+```json
+{
+    "aquarium": {
+        "first":       [0.12, -0.45, 0.89, ...],
+        "first_two":   [0.15, -0.41, 0.92, ...],
+        "first_three": [0.14, -0.43, 0.90, ...],
+        "last":        [0.21, -0.38, 0.85, ...],
+        "last_two":    [0.19, -0.40, 0.87, ...],
+        "last_three":  [0.18, -0.39, 0.88, ...]
+    }
+}
+```
+
+### Stage 4: Evaluation (BATS Analogy Test)
+
+The Bigger Analogy Test Set (BATS) is used to evaluate the semantic properties of the final embeddings. For each word pair in a BATS file (e.g., male-female: `actor-actress`), the pipeline tests whether vector arithmetic holds:
+
+$$\text{predicted\_actor} = \text{king} - \text{queen} + \text{actress}$$
+
+The predicted vector is compared against all keyword embeddings using cosine similarity. The rank of the true keyword (`actor`) in the sorted similarity list is recorded. This is repeated for every pair against every other pair in the file, producing an N×N rank matrix. Lower rank = better performance.
+
+Evaluation runs separately for each of the 6 layer strategies, enabling direct comparison of which BERT layer best captures analogical relationships.
+
+---
+
+## 2. Project Scripts and Their Dependencies
+
+```
+MAIN_context_tree_emb_pipeline.py       ← Entry point for embedding generation
+    └── hierarchical_embedding_pipeline.py  ← Orchestrates full pipeline per keyword
+        ├── context_tree_builder.py          ← LLM-based context tree generation
+        └── hierarchical_emb_tree_builder.py ← BERT embedding extraction
+
+compute_final_weighted_embeddings.py    ← Standalone: recompute final embeddings
+
+MAIN_eval_pipeline.py                   ← Entry point for evaluation
+    ├── files_check_before_evaluation.py ← Reports missing files before eval
+    ├── Evaluate_BATS.py                 ← Builds N×N rank matrices
+    └── summarise_BATS_results.py        ← Computes summary statistics
+```
+
+### `MAIN_context_tree_emb_pipeline.py`
+Entry point for the embedding generation pipeline. Loops over a list of keywords, skips already-processed ones, calls the full pipeline per keyword, and generates an interactive time analysis plot.
+
+### `hierarchical_embedding_pipeline.py`
+Orchestrator for one keyword. Runs context tree generation (LLM), then embedding extraction (BERT), then final weighted embedding computation. Explicitly deletes the LLM model from GPU before loading BERT to avoid memory offloading on machines with limited VRAM.
+
+### `context_tree_builder.py`
+Manages interactions with Phi-3.5-mini-instruct. Implements BFS tree expansion, batch querying for speed, and saves `tree.json`, `lookup_table.json`, `conversation.json`, and `LOG_failed_responses.json` directly in the keyword folder (no run subfolders).
+
+### `hierarchical_emb_tree_builder.py`
+Houses the `HierarchEmbdTree` class. Loads `tree.json`, runs BERT in a single forward pass for all 6 layer strategies, stores each node as `keyword||parent` to handle duplicates, and saves 6 `embdng_tree_v2_*.json` files per keyword.
+
+### `compute_final_weighted_embeddings.py`
+Standalone script for computing or recomputing `final_embedding.json` for all keywords in `context_trees/`. Reads the 6 embedding files, applies the depth-weighted formula, and saves results. Useful when re-aggregating without rerunning the full pipeline.
+
+### `Evaluate_BATS.py`
+Loads BATS word pairs and `final_embedding.json` files, builds N×N rank matrices for all 6 layers, and saves crosstab (human-readable) and flat (machine-readable) CSVs. Skips already-complete files to allow resuming interrupted runs.
+
+### `files_check_before_evaluation.py`
+Validates that every keyword folder has all 8 required files (`tree.json`, 6 embedding files, `final_embedding.json`). Reports missing files but does not abort — missing keywords are simply skipped during evaluation.
+
+### `summarise_BATS_results.py`
+Reads flat evaluation CSVs, excludes self-pair diagonal entries, and computes mean, variance, standard deviation, and 5-point summary (min, Q1, median, Q3, max) per BATS file per layer. Saves per-category and top-level summary CSVs across all 4 BATS categories.
+
+### `MAIN_eval_pipeline.py`
+Entry point for the full evaluation pipeline. Runs all three evaluation steps in sequence: file validation, rank matrix generation, and summary statistics.
+
+---
+
+## 3. Detailed Execution Steps
+
+### Step 1: `context_tree_builder.py` — Text Generation
+
+1. `ContextTree` is initialized with a starting keyword, domain, and LLM.
+2. `bfs()` starts at the root keyword, queries the LLM for a definition and sub-keywords.
+3. `extract_info()` parses the `tech_words=[...]` list from the LLM response using regex.
+4. New `Node` objects are created for each sub-keyword and added to the BFS queue.
+5. Expansion stops when `depth_cap` is reached.
+6. Tree is saved as `tree.json` directly in `output_trees/<domain>/<keyword>/`.
+
+**Example `tree.json` structure:**
+```json
+{
+    "aquarium": {
+        "depth": 1,
+        "response": "An aquarium is a water-filled enclosure designed to house aquatic life...",
+        "children": {
+            "water-filled enclosure": {
+                "depth": 2,
+                "response": "A water-filled enclosure is a sealed container...",
+                "children": {}
+            }
+        }
+    }
+}
+```
+
+### Step 2: `hierarchical_emb_tree_builder.py` — Embedding Extraction
+
+1. `load_json_tree()` reads `tree.json`.
+2. `process_tree()` recursively walks all nodes.
+3. For each node, `fetch_embedding()` calls `embed_texts()` which runs BERT once and returns all 6 layer tensors simultaneously.
+4. `tokenize_and_find()` locates the keyword's token positions within the definition text.
+5. Token embeddings at those positions are mean-pooled into a node vector.
+6. Node is stored as `keyword||parent` key — preserving duplicates under different parents.
+7. 6 JSON files are saved next to `tree.json`.
+
+### Step 3: `hierarchical_embedding_pipeline.py` — Final Weighted Embedding
+
+1. After BERT embeddings are generated, `_compute_final_embeddings()` reads all 6 layer files.
+2. For each layer file, every node's `raw_enc` vectors are weighted by `1/(depth+1)`.
+3. Each occurrence vector within a node contributes independently — no mean-pooling at any stage.
+4. Weighted sum is normalized by total weight to produce one 768-dim vector per layer.
+5. All 6 layer results are saved together in `final_embedding.json`.
+
+### Step 4: `Evaluate_BATS.py` — BATS Analogy Evaluation
+
+1. BATS txt file is loaded — one pair per line, first female variant only (e.g., `dad-mom`, not `mum`).
+2. For each BATS file and layer, all keyword embeddings are loaded and L2-normalized.
+3. For each pair `(male, female)` and every reference pair `(ref_male, ref_female)`:
+   ```
+   predicted_male = ref_male - ref_female + female
+   ```
+4. Cosine similarity search ranks all keywords by similarity to `predicted_male`.
+5. Rank of the true `male` keyword is recorded in the N×N rank matrix.
+6. Self-pairs (diagonal) are included — they should always return rank 1 as a sanity check.
+7. Crosstab CSV (named rows/cols) and flat CSV (pair_id format) are saved per layer.
+
+### Step 5: `summarise_BATS_results.py` — Summary Statistics
+
+1. Flat CSVs are read for each BATS file and layer.
+2. Diagonal entries (self-pairs) are excluded — they would artificially lower the mean.
+3. Statistics computed: mean, variance, std, min, Q1, median, Q3, max.
+4. Results saved at two levels:
+   - Per category: `summary_<layer>.csv` and `summary_all_layers.csv`
+   - Global: `summary_all_categories_<layer>.csv` and `summary_all_categories_all_layers.csv`
+
+**Interpreting results:** Lower mean rank = better performance. A mean rank of 1 would mean the model perfectly predicts the target keyword every time.
+
+---
+
+## 4. Folder Structure
+
+```
+project/
+├── BATS_3.0/                           ← BATS analogy dataset (4 categories, 10 files each)
+├── output_trees/                       ← Generated context trees and embeddings
+│   └── <domain>/
+│       └── <keyword>/
+│           ├── tree.json
+│           ├── embdng_tree_v2_first.json
+│           ├── embdng_tree_v2_first_two.json
+│           ├── embdng_tree_v2_first_three.json
+│           ├── embdng_tree_v2_last.json
+│           ├── embdng_tree_v2_last_two.json
+│           ├── embdng_tree_v2_last_three.json
+│           ├── final_embedding.json
+│           ├── lookup_table.json
+│           ├── conversation.json
+│           └── LOG_failed_responses.json
+└── Evaluation_BATS/                    ← Evaluation results
+    ├── summary_all_categories_*.csv    ← Top-level stats across all BATS categories
+    └── <category>/
+        ├── summary_*.csv
+        └── <file_name>/
+            ├── lookup_table.csv
+            ├── eval_<layer>_crosstab.csv
+            └── eval_<layer>_flat.csv
+```
+
+---
+
+## 5. How to Run
+
+### Prerequisites
+
+```bash
+conda env create -f environment.yml
+conda activate research311
+```
+
+### Step 1 — Generate Context Trees and Embeddings
+
+Edit the `__main__` block in `MAIN_context_tree_emb_pipeline.py`:
+
+```python
+PATH_output_dir = "output_trees/"
+keywords = ['actor', 'actress', 'king', 'queen']   # keywords to process
+domain = "male - female"                             # BATS file name
+
+run(PATH_output_dir, domain, keywords, depth_cap=2)
+```
+
+Then run:
+
+```bash
+python MAIN_context_tree_emb_pipeline.py
+```
+
+This generates `tree.json`, 6 embedding files, and `final_embedding.json` for each keyword.
+
+### Step 2 — (Optional) Recompute Final Weighted Embeddings
+
+If you need to recompute `final_embedding.json` without regenerating trees:
+
+```bash
+python compute_final_weighted_embeddings.py
+```
+
+### Step 3 — Validate Pipeline Completeness
+
+```bash
+python files_check_before_evaluation.py
+```
+
+Reports any keywords missing required files. Fix any issues before running evaluation.
+
+### Step 4 — Run Evaluation
+
+```bash
+python MAIN_eval_pipeline.py
+```
+
+This runs all 3 evaluation steps in sequence:
+1. File validation report
+2. N×N rank matrix generation for all BATS files and all 6 layers
+3. Summary statistics (mean, variance, std, 5-point summary)
+
+Results are saved in `Evaluation_BATS/`.
+
+### Step 5 — Interpreting Results
+
+Open any `summary_all_categories_all_layers.csv` in Excel or pandas. Sort by `mean` ascending — lower mean rank = better layer performance. Compare across layers to find which BERT layer strategy best captures analogical semantic relationships for your domain.

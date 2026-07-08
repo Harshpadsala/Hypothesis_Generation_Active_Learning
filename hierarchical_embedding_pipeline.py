@@ -94,6 +94,7 @@ class HierarchicalEmbPipeline:
 
         TIME_context_tree_total = time.time() - TIME_context_tree_start
         print(f"Tree.json saved at: {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}")
+        
         del self.OBJContextTree.LLM_model
         torch.cuda.empty_cache()
         # then load BERT
