@@ -120,7 +120,7 @@ Output: `final_embedding.json` saved next to `tree.json` in the keyword's folder
 
 The Bigger Analogy Test Set (BATS) is used to evaluate the semantic properties of the final embeddings. For each word pair in a BATS file (e.g., male-female: `actor-actress`), the pipeline tests whether vector arithmetic holds:
 
-$$\text{predicted\_actor} = \text{king} - \text{queen} + \text{actress}$$
+$$\text{predicted actor} = \text{king} - \text{queen} + \text{actress}$$
 
 The predicted vector is compared against all keyword embeddings using cosine similarity. The rank of the true keyword (`actor`) in the sorted similarity list is recorded. This is repeated for every pair against every other pair in the file, producing an N×N rank matrix. Lower rank = better performance.
 
