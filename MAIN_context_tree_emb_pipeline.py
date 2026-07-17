@@ -138,7 +138,7 @@ if __name__ == "__main__":
 
     # ── Single domain run (for testing) ──────────────────────────────────────
     PATH_output_dir = "output_trees/"
-    keywords = ['table', 'sit']
+    keywords = ['corner','computer','phone','use']
     domain = "test1 - test2"
 
     run(PATH_output_dir, domain, keywords)

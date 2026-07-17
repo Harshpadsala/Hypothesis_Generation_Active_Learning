@@ -24,7 +24,7 @@ ipython==9.10.1
 ipython_pygments_lexers==1.1.1
 jedi==0.19.2
 Jinja2==3.1.6
-joblib @ file:///home/conda/feedstock_root/build_artifacts/joblib_1765794027227/work
+joblib==1.5.3
 jupyter_client==8.8.0
 jupyter_core==5.9.1
 kiwisolver==1.5.0
@@ -34,10 +34,10 @@ matplotlib==3.10.9
 matplotlib-inline==0.2.1
 mdurl==0.1.2
 mpmath==1.3.0
-narwhals==2.19.0
+narwhals==2.24.0
 nest-asyncio==1.6.0
 networkx==3.6.1
-numpy @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_numpy_1773839224/work/dist/numpy-2.4.3-cp311-cp311-linux_x86_64.whl#sha256=07ce628021dfd427015f36c6497941b9d6af20263c7e5caa4d6afa89b83686a6
+numpy==2.4.6
 nvidia-cublas-cu12==12.1.3.1
 nvidia-cuda-cupti-cu12==12.1.105
 nvidia-cuda-nvrtc-cu12==12.1.105
@@ -70,13 +70,13 @@ pyzmq==27.1.0
 regex==2026.4.4
 rich==15.0.0
 safetensors==0.7.0
-scikit-learn @ file:///home/conda/feedstock_root/build_artifacts/bld/rattler-build_scikit-learn_1765801236/work/dist/scikit_learn-1.8.0-cp311-cp311-linux_x86_64.whl#sha256=10e8a0aaf1f4d6aa57c1c153e69c928c295917ff92981937b342f55a31cdb18b
-scipy @ file:///home/conda/feedstock_root/build_artifacts/scipy-split_1771879143720/work/dist/scipy-1.17.1-cp311-cp311-linux_x86_64.whl#sha256=f015f9f22d3862e43fde9957ff53c8c012eaed642484f10b48295cd9d85ab732
+scikit-learn==1.9.0
+scipy==1.17.1
 shellingham==1.5.4
 six==1.17.0
 stack-data==0.6.3
 sympy==1.13.1
-threadpoolctl @ file:///home/conda/feedstock_root/build_artifacts/threadpoolctl_1741878222898/work
+threadpoolctl==3.6.0
 tokenizers==0.22.2
 torch==2.5.1+cu121
 torchvision==0.20.1+cu121

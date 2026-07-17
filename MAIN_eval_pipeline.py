@@ -14,7 +14,6 @@ Make sure embedding pipeline has been run first and context_trees/ is populated.
 """
 
 import os
-import sys
 import files_check_before_evaluation as validator
 import Evaluate_BATS as evaluator
 import summarise_BATS_results as summariser
@@ -23,8 +22,10 @@ import summarise_BATS_results as summariser
 def run_evaluation():
 
     # ── Step 1: Validate ─────────────────────────────────────────────────────
+    # Check that every keyword folder has all required files before evaluating.
+    # Aborts if anything is missing so we don't run evaluation on incomplete data.
     print("=" * 60)
-    print("Step 1: Checking pipeline completeness...")
+    print("Step 1: Validating pipeline completeness...")
     print("=" * 60)
 
     complete, missing = validator.validate(validator.BASE_DIR)
@@ -46,6 +47,14 @@ def run_evaluation():
     print("Step 2: Running pairwise analogy evaluation...")
     print("=" * 60)
 
+    # Load global corpus once — all keywords across all context_trees/ folders
+    # Reused for every BATS file and every layer during similarity search
+    print("Loading global corpus for all 6 layers...")
+    global_embeddings = {layer: evaluator.load_all_embeddings(layer) for layer in evaluator.LAYER_NAMES}
+    for layer in evaluator.LAYER_NAMES:
+        print(f"  {layer}: {len(global_embeddings[layer])} keywords")
+    print()
+
     for category in sorted(os.listdir(evaluator.BATS_PATH)):
         category_path = os.path.join(evaluator.BATS_PATH, category)
         if not os.path.isdir(category_path):
@@ -66,7 +75,7 @@ def run_evaluation():
                 continue
 
             print(f"  Processing: {file_name}")
-            evaluator.evaluate_file(txt_path, file_name, out_dir)
+            evaluator.evaluate_file(txt_path, file_name, out_dir, global_embeddings)
 
     print("\n[OK] Evaluation complete.\n")
 
