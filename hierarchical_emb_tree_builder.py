@@ -31,17 +31,16 @@ class HierarchEmbdTree:
         with open(PATH_tree, 'r') as f:
             json_tree = json.load(f) # reads json file into python dictionary
         return json_tree
-
+    
     def embed_texts(self, texts, layer_strategy:str='last_two'):
         """A method to get batch of embeddings for given batch of texts.
 
         Args:
             texts (list): list of sentences to get the embedding for
             layer_strategy (str): which BERT layer(s) to use. Options:
-                'static'      - raw word embeddings, no transformer blocks
-                'first'       - raw word embeddings (same as static, kept for compatibility)
-                'first_two'   - average of first 2 hidden layers
-                'first_three' - average of first 3 hidden layers
+                'first'       - raw word embeddings 
+                'first_two'   - average of raw word embeddings + output of transformer block 1
+                'first_three' - average of raw word embeddings + output of transformer block 1 + output of transformer block 2
                 'last'        - final transformer layer
                 'last_two'    - average of last 2 layers
                 'last_three'  - average of last 3 layers
@@ -49,8 +48,8 @@ class HierarchEmbdTree:
 
         Returns:
             tuple: (embeddings, input_ids, offsets)
-                   for 'all': embeddings is dict { strategy: list of numpy arrays per text }
-                   for others: embeddings is a tensor
+                for 'all': embeddings is dict { strategy: list of numpy arrays per text }
+                for others: embeddings is a tensor
         """
         encoding = self.TOKENIZER_control(
             texts,
@@ -78,13 +77,16 @@ class HierarchEmbdTree:
             with torch.no_grad():
                 outputs = self.MODEL_control(**inputs)
                 hidden_states = outputs.hidden_states  # tuple of 13 tensors
+
                 # 'first' uses raw word embeddings (static, no transformer context)
                 first_emb = self.MODEL_control.embeddings.word_embeddings(input_ids).masked_fill(attention_mask.logical_not(), 0)
 
             emb_dict = {
                 'first':       first_emb,
-                'first_two':   torch.mean(torch.stack(hidden_states[0:2]), dim=0).masked_fill(attention_mask.logical_not(), 0),
-                'first_three': torch.mean(torch.stack(hidden_states[0:3]), dim=0).masked_fill(attention_mask.logical_not(), 0),
+                # mean of raw word embeddings + output of transformer block 1
+                'first_two':   torch.mean(torch.stack([first_emb, hidden_states[1]]), dim=0).masked_fill(attention_mask.logical_not(), 0),
+                # mean of raw word embeddings + output of transformer block 1 + output of transformer block 2
+                'first_three': torch.mean(torch.stack([first_emb, hidden_states[1], hidden_states[2]]), dim=0).masked_fill(attention_mask.logical_not(), 0),
                 'last':        hidden_states[-1].masked_fill(attention_mask.logical_not(), 0),
                 'last_two':    torch.mean(torch.stack(hidden_states[-2:]), dim=0).masked_fill(attention_mask.logical_not(), 0),
                 'last_three':  torch.mean(torch.stack(hidden_states[-3:]), dim=0).masked_fill(attention_mask.logical_not(), 0),
@@ -107,9 +109,13 @@ class HierarchEmbdTree:
                 # Raw word embeddings — no transformer context
                 embeddings = self.MODEL_control.embeddings.word_embeddings(input_ids)
             elif layer_strategy == 'first_two':
-                embeddings = torch.mean(torch.stack(hidden_states[0:2]), dim=0)
+                # mean of raw word embeddings + output of transformer block 1
+                first_emb = self.MODEL_control.embeddings.word_embeddings(input_ids)
+                embeddings = torch.mean(torch.stack([first_emb, hidden_states[1]]), dim=0)
             elif layer_strategy == 'first_three':
-                embeddings = torch.mean(torch.stack(hidden_states[0:3]), dim=0)
+                # mean of raw word embeddings + output of transformer block 1 + output of transformer block 2
+                first_emb = self.MODEL_control.embeddings.word_embeddings(input_ids)
+                embeddings = torch.mean(torch.stack([first_emb, hidden_states[1], hidden_states[2]]), dim=0)
             elif layer_strategy == 'last':
                 embeddings = hidden_states[-1]
             elif layer_strategy == 'last_two':
@@ -123,6 +129,7 @@ class HierarchEmbdTree:
             embeddings = embeddings.masked_fill(attention_mask.logical_not(), 0)
 
         return embeddings, encoding["input_ids"], encoding["offset_mapping"]
+
 
     def tokenize_and_find(self, texts, keywords):
         """Find token-level positions of keywords inside texts.

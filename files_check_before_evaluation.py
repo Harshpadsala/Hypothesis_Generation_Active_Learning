@@ -1,18 +1,18 @@
 """
 Validate Pipeline Completeness
 ================================
-Checks that every keyword folder in context_trees/ has all required files:
+Checks that every keyword folder in output_trees/ has all required files:
     - tree.json
     - 6 layer embedding files (embdng_tree_v2_*.json)
     - final_embedding.json
 
 Usage:
-    python validate_pipeline.py
+    python files_check_before_evaluation.py
 """
 
 import os
 
-BASE_DIR = "context_trees"
+BASE_DIR = "output_trees"
 LAYER_NAMES = ["first", "first_two", "first_three", "last", "last_two", "last_three"]
 
 

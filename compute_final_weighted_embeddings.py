@@ -55,11 +55,9 @@ INPUT_DIR = "context_trees"   # folder with all keyword embeddings; output is sa
 # The 6 layer strategy names and their corresponding file names
 LAYER_NAMES = ["first", "first_two", "first_three", "last", "last_two", "last_three"]
 
-
 def layer_filename(layer_name):
     """Build the embedding file name for a given layer strategy."""
     return f"embdng_tree_v2_{layer_name}.json"
-
 
 def compute_weighted_embedding(layer_data):
     """
