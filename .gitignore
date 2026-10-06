@@ -1,0 +1,65 @@
+# ===================== Python =====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===================== Virtual environment =====================
+venv/
+.venv/
+env/
+ENV/
+
+# ===================== Secrets / config =====================
+.env
+
+# ===================== Databases =====================
+*.duckdb
+*.duckdb.wal
+abstract_embeddings.duckdb
+chunk_embeddings.duckdb
+English_Abstracts.duckdb
+
+# ===================== Model / binary assets =====================
+*.bin
+lid.176.bin
+
+# ===================== Project output directories =====================
+__pycache__/
+chunk_embeddings_output/
+cluster_representatives/
+embeddings_output/
+
+
+word_bank/
+context_trees/
+context-tree-viewer/
+
+# ===================== Generated per-keyword files =====================
+clusters_*.csv
+representatives_*.csv
+results_*.json
+generation_*.json
+relevancy_*.json
+groundedness_*.json
+
+
+# ===================== Notebooks =====================
+.ipynb_checkpoints/
+
+
+
+
+# ===================== Notes / scratch files =====================
+CLAUDE.md
+help.txt
+notes.txt
+
+# ===================== OS / editor cruft =====================
+.DS_Store
+*.swp
+.vscode/
+.idea/language_report_full.csv
+token_lengths.csv
+language_report_full.csv
+token_lengths.csv
