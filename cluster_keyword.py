@@ -29,6 +29,8 @@ For a given keyword, the pipeline is:
 Author: Harsh Padsala | Created: 2026-09-28
 Updated: 2026-09-30 (explicit FAISS GPU resource release, see CHANGE
 below near the end of cluster_chunks_and_select_representatives)
+Updated: 2026-10-07 (per step timing and memory checkpoints through
+abstract loading, chunk retrieval and clustering, see _checkpoint)
 """
 
 import gc  # CHANGE (2026-09-30): needed for the explicit GPU cleanup below
@@ -71,6 +73,24 @@ MAX_ABSTRACTS_PER_KEYWORD = 1_000_000
 TEST_KEYWORDS = ["endometriosis", "asthma"]
 
 
+def _rss_gb():
+    """Current resident memory of this process in GiB, read from /proc (Linux only); nan if unavailable."""
+    try:
+        with open("/proc/self/status") as f:
+            for line in f:
+                if line.startswith("VmRSS:"):
+                    return int(line.split()[1]) / 1024 ** 2  # kB -> GiB
+    except OSError:
+        pass
+    return float("nan")
+
+
+def _checkpoint(label, start, **info):
+    """Print one checkpoint line: step label, seconds since `start`, process RSS, and any extra key=value info."""
+    extras = "".join(f" | {k}={v}" for k, v in info.items())
+    print(f"  [checkpoint] {label}: {time.time() - start:.1f}s | RSS {_rss_gb():.1f} GiB{extras}")
+
+
 def get_matching_abstracts(keyword, max_abstracts=MAX_ABSTRACTS_PER_KEYWORD):
     """
     Return doc_id and abstract text for every abstract containing
@@ -94,14 +114,24 @@ def get_matching_abstracts(keyword, max_abstracts=MAX_ABSTRACTS_PER_KEYWORD):
     pandas.DataFrame
         Columns: doc_id, abstract.
     """
+    func_start = time.time()
+    step = time.time()
     # CHANGE: was duckdb.connect(SOURCE_DB_PATH, read_only=True)
     con = duckdb.connect(ENGLISH_ABSTRACTS_DB_PATH, read_only=True)
     pattern = rf"\b{re.escape(keyword)}\b"
+    _checkpoint("[abstract loading] connect", step)
 
-    matching_ids_df = con.execute(
+    # CHANGE (2026-10-07): execute and DataFrame conversion timed separately.
+    # Was: matching_ids_df = con.execute(<regex query>, [pattern]).df()
+    step = time.time()
+    con.execute(
         "SELECT doc_id FROM works WHERE regexp_matches(abstract, ?, 'i')",
         [pattern],
-    ).df()
+    )
+    _checkpoint("[abstract loading] regex scan over works (query execute)", step)
+    step = time.time()
+    matching_ids_df = con.df()
+    _checkpoint("[abstract loading] doc_ids to DataFrame", step, rows=f"{len(matching_ids_df):,}")
 
     match_count = len(matching_ids_df)
     if match_count > max_abstracts:
@@ -109,18 +139,27 @@ def get_matching_abstracts(keyword, max_abstracts=MAX_ABSTRACTS_PER_KEYWORD):
             f"'{keyword}' matched {match_count:,} abstracts, exceeding the "
             f"{max_abstracts:,} cap; sampling down."
         )
+        step = time.time()
         matching_ids_df = matching_ids_df.sample(n=max_abstracts, random_state=42)
+        _checkpoint("[abstract loading] sample down to cap", step, rows=f"{len(matching_ids_df):,}")
 
+    # CHANGE (2026-10-07): same split as above. Was: matches_df = con.execute(<join query>).df()
+    step = time.time()
     con.register("matching_ids", matching_ids_df)
-    matches_df = con.execute(
+    con.execute(
         """
         SELECT w.doc_id, w.abstract
         FROM matching_ids m
         JOIN works w ON m.doc_id = w.doc_id
         """
-    ).df()
+    )
+    _checkpoint("[abstract loading] join doc_ids to abstract text (query execute)", step)
+    step = time.time()
+    matches_df = con.df()
+    _checkpoint("[abstract loading] abstracts to DataFrame", step, rows=f"{len(matches_df):,}")
 
     con.close()
+    _checkpoint("[abstract loading] TOTAL", func_start)
     return matches_df
 
 
@@ -139,24 +178,38 @@ def get_chunks_for_abstracts(matches_df):
     pandas.DataFrame
         Columns: doc_id, chunk_id, embedding.
     """
+    func_start = time.time()
+    step = time.time()
     con = duckdb.connect(read_only=False)
     con.execute(f"ATTACH '{CHUNK_EMBEDDINGS_DB_PATH}' AS emb (READ_ONLY)")
+    _checkpoint("[clustering & selection] chunk retrieval: connect + attach chunk_embeddings.duckdb", step)
 
     # Registered as its own view and joined, rather than filtering and
     # joining in one query, so the query planner treats this small
     # matched set as the build side of the join instead of scanning
     # the full chunk embeddings table.
+    step = time.time()
     con.register("matched_docs", matches_df[["doc_id"]])
+    _checkpoint("[clustering & selection] chunk retrieval: register matched doc_ids", step, doc_ids=f"{len(matches_df):,}")
 
-    chunks_df = con.execute(
+    # CHANGE (2026-10-07): query execution and DataFrame conversion timed
+    # separately. Was:
+    # chunks_df = con.execute(<join query>).df()
+    step = time.time()
+    con.execute(
         f"""
         SELECT c.doc_id, c.chunk_id, c.embedding
         FROM matched_docs m
         JOIN emb.{CHUNK_EMBEDDINGS_TABLE} c ON m.doc_id = c.doc_id
         """
-    ).df()
+    )
+    _checkpoint("[clustering & selection] chunk retrieval: join against chunk_embeddings (query execute)", step)
+    step = time.time()
+    chunks_df = con.df()
+    _checkpoint("[clustering & selection] chunk retrieval: result to DataFrame (embedding lists)", step, rows=f"{len(chunks_df):,}")
 
     con.close()
+    _checkpoint("[clustering & selection] chunk retrieval: TOTAL", func_start)
     return chunks_df
 
 
@@ -256,13 +309,19 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
         Same value passed in, returned so the caller doesn't need to
         track it separately.
     """
+    func_start = time.time()
+
     # Stack the per-row embedding lists into one (n_chunks, dim) matrix.
+    step = time.time()
     raw_embeddings = np.vstack(chunks_df["embedding"].apply(np.array).values)
+    _checkpoint("[clustering & selection] stack embeddings (apply np.array + vstack)", step, shape=raw_embeddings.shape)
 
     # Scale every row to unit length. On unit-length vectors, smaller
     # Euclidean distance corresponds to higher cosine similarity, so
     # this is how cosine-based clustering is achieved below.
+    step = time.time()
     embeddings = normalize(raw_embeddings)
+    _checkpoint("[clustering & selection] L2 normalize", step)
 
     # nredo kept equal to sklearn's previous n_init, so this stays the
     # same number of independent full restarts (best one kept), just
@@ -275,12 +334,18 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     # Old block kept commented out just below for reference.
     # ------------------------------------------------------------------
     kmeans_start = time.time()
+    step = time.time()
     faiss_kmeans = faiss.Kmeans(
         d=embeddings.shape[1], k=k, niter=20, nredo=n_init,
         gpu=True, spherical=True, seed=42,
     )
+    _checkpoint("[clustering & selection] faiss.Kmeans init (GPU setup)", step)
+    step = time.time()
     faiss_kmeans.train(embeddings)
+    _checkpoint("[clustering & selection] faiss train", step)
+    step = time.time()
     squared_distances, assignments = faiss_kmeans.index.search(embeddings, 1)
+    _checkpoint("[clustering & selection] faiss assign all chunks (search)", step)
     cluster_labels = assignments.reshape(-1)  # cluster_labels[i] -> cluster of chunks_df.iloc[i]
     # index.search returns squared L2 distance; sqrt to get true L2,
     # matching what sklearn's np.linalg.norm produced before.
@@ -306,8 +371,10 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     # object (which holds the GPU index and its GPU resources) and force
     # garbage collection immediately, rather than letting it linger
     # until Python's GC gets to it on its own schedule.
+    step = time.time()
     del faiss_kmeans
     gc.collect()
+    _checkpoint("[clustering & selection] release FAISS GPU resources", step)
     # ------------------------------------------------------------------
     # CHANGE end. Old sklearn block, no longer run:
     #
@@ -321,6 +388,7 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     # distances = np.linalg.norm(cluster_embeddings - centroid, axis=1)
     # ------------------------------------------------------------------
 
+    step = time.time()
     representatives = []
     for cluster_id in range(k):
         cluster_mask = cluster_labels == cluster_id
@@ -348,6 +416,8 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
             "abstract": full_abstract,
         })
 
+    _checkpoint("[clustering & selection] select representatives (per cluster abstract lookup)", step)
+    _checkpoint("[clustering & selection] clustering step TOTAL", func_start)
     return pd.DataFrame(representatives), k
 
 

@@ -16,6 +16,10 @@ Run directly:
     python build_cluster_representatives.py
 
 Edit the KEYWORDS list below to change which keywords are processed.
+
+Author: Harsh Padsala
+Updated: 2026-10-07 (timing checkpoints for every step after clustering:
+model loading, chunk text lookup, embedding verification, CSV save)
 """
 
 import os
@@ -33,6 +37,7 @@ from cluster_keyword import (
     get_chunks_for_abstracts,
     choose_k,
     cluster_chunks_and_select_representatives,
+    _checkpoint,  # CHANGE (2026-10-07): shared timing/memory checkpoint printer
 )
 
 # Must match embed_abstracts_chunked.py exactly. If that script's
@@ -191,21 +196,36 @@ def score_chunk_text_against_stored_embeddings(representatives_df, chunks_df, en
         representatives_df with an added embedding_verification_score column.
     """
     scores = []
+    # CHANGE (2026-10-07): time spent scanning chunks_df for each
+    # representative's stored embedding vs. re-encoding its text, summed
+    # over all representatives and reported after the loop.
+    lookup_seconds = 0.0
+    encode_seconds = 0.0
 
     for _, row in representatives_df.iterrows():
+        step = time.time()
         stored_row = chunks_df[
             (chunks_df["doc_id"] == row["doc_id"]) & (chunks_df["chunk_id"] == row["chunk_id"])
         ]
+        lookup_seconds += time.time() - step
         if len(stored_row) == 0 or not row["chunk_text"]:
             scores.append(np.nan)
             continue
 
         stored_embedding = np.array(stored_row["embedding"].values[0])
+        step = time.time()
         reconstructed_embedding = encoder_model.encode(row["chunk_text"])
+        encode_seconds += time.time() - step
         similarity = np.dot(stored_embedding, reconstructed_embedding) / (
             np.linalg.norm(stored_embedding) * np.linalg.norm(reconstructed_embedding)
         )
         scores.append(similarity)
+
+    print(
+        f"  [checkpoint] [post-clustering] verification detail: "
+        f"stored-embedding lookups in chunks_df {lookup_seconds:.1f}s | "
+        f"re-encoding chunk_text {encode_seconds:.1f}s | rows scanned per lookup={len(chunks_df):,}"
+    )
 
     representatives_df = representatives_df.copy()
     representatives_df["embedding_verification_score"] = scores
@@ -250,6 +270,7 @@ def build_representatives_csv(keyword, output_dir=None):
         English_Abstracts.duckdb, already English-only, so there is no
         separate language filtering step here).
     """
+    func_start = time.time()
     step_start = time.time()
     matches_df = get_matching_abstracts(keyword)
     print(f"[timing] Abstract loading ('{keyword}'): {time.time() - step_start:.1f}s")
@@ -276,24 +297,34 @@ def build_representatives_csv(keyword, output_dir=None):
     representatives_df, k = cluster_chunks_and_select_representatives(chunks_df, matches_df, k)
     print(f"[timing] Clustering & representative selection ('{keyword}'): {time.time() - step_start:.1f}s")
 
+    # CHANGE (2026-10-07): every step below was previously untimed.
+    step = time.time()
     tokenizer = AutoTokenizer.from_pretrained(TOKENIZER_MODEL_NAME)
     encoder_model = SentenceTransformer(ENCODER_MODEL_NAME)
+    _checkpoint("[post-clustering] load tokenizer + encoder", step)
 
+    step = time.time()
     chunk_text_lookup = build_chunk_text_lookup(representatives_df, matches_df, tokenizer)
     representatives_df = representatives_df.copy()
     representatives_df["chunk_text"] = representatives_df.apply(
         lambda row: chunk_text_lookup.get((row["doc_id"], row["chunk_id"]), ""),
         axis=1,
     )
+    _checkpoint("[post-clustering] rebuild chunk_text for winning chunks", step, docs=representatives_df["doc_id"].nunique())
 
+    step = time.time()
     representatives_df = score_chunk_text_against_stored_embeddings(representatives_df, chunks_df, encoder_model)
+    _checkpoint("[post-clustering] embedding verification TOTAL", step)
 
+    step = time.time()
     target_dir = output_dir if output_dir is not None else OUTPUT_DIR
     os.makedirs(target_dir, exist_ok=True)
     out_path = os.path.join(target_dir, f"clusters_{keyword}.csv")
     representatives_df.to_csv(out_path, index=False)
     print(f"Saved {len(representatives_df)} representatives to {out_path}")
+    _checkpoint("[post-clustering] save CSV", step)
 
+    _checkpoint(f"[build_representatives_csv] TOTAL for '{keyword}'", func_start)
     return representatives_df
 
 
