@@ -18,6 +18,13 @@ Run directly:
     python generate_grounded_definitions.py
 
 Edit the KEYWORDS list below to change which keywords are processed.
+
+Author: Harsh Padsala
+Updated: 2026-10-14 (retry logic: a third check for too few technical
+keywords, a separate retry budget for each of the three checks, and a
+printed reason for every retry; see CHANGE comments)
+Updated: 2026-10-15 (log output reduced to timestamped one line messages:
+model loaded, retries and their reason, definition generated, total)
 """
 
 import os
@@ -60,18 +67,30 @@ GENERATION_ARGS = {
     "do_sample": True,     # minimal sampling retained even at low temperature
 }
 
-# Used only on retry, when the first attempt's definition didn't
-# contain the keyword. Slightly higher temperature gives the model
-# room to move away from whatever pattern produced the miss, rather
-# than regenerating the same near-identical response.
+# Used only on retries (output that did not parse, keyword missing from
+# the definition, or too few technical keywords). Slightly higher
+# temperature gives the model room to move away from whatever pattern
+# produced the miss, rather than regenerating the same near-identical
+# response.
 RETRY_GENERATION_ARGS = {
     **GENERATION_ARGS,
     "temperature": 0.3,
 }
 
-# Number of additional attempts allowed if the keyword is missing from
-# the definition. 1 means: first attempt, then one retry.
-MAX_KEYWORD_RETRIES = 1
+# CHANGE (2026-10-14): was MAX_KEYWORD_RETRIES = 1, one retry in total.
+# Each of the three checks in generate_grounded_definition (output does
+# not parse, keyword missing from the definition, too few technical
+# keywords) now has its own budget of this many retries. A keyword that
+# fails all three can therefore use up to 3 * MAX_RETRIES_PER_CHECK
+# retries.
+MAX_RETRIES_PER_CHECK = 2
+
+# CHANGE (2026-10-14): a definition whose cleaned technical_keywords list
+# (see clean_technical_keywords) has fewer entries than this is retried.
+# The cleaned list is what becomes a tree node's children. The prompt
+# text (SYSTEM_PROMPT rule 5 and the GroundedDefinition field description)
+# still says "2 to 5", so change those too if this value changes.
+MIN_TECHNICAL_KEYWORDS = 2
 
 
 def get_device():
@@ -102,7 +121,6 @@ def load_model_and_tokenizer(device):
     tuple
         (model, tokenizer)
     """
-    print(f"Loading {MODEL_ID}...")
     start = time.time()
 
     tokenizer = AutoTokenizer.from_pretrained(MODEL_ID, trust_remote_code=False)
@@ -113,9 +131,8 @@ def load_model_and_tokenizer(device):
         trust_remote_code=False,
     )
 
-    print(f"[timing] LLM loading: {time.time() - start:.1f}s")
-    if device == "cuda":
-        print(f"  GPU memory allocated: {torch.cuda.memory_allocated() / 1e9:.2f} GB")
+    gpu_note = f", {torch.cuda.memory_allocated() / 1e9:.2f} GB on the GPU" if device == "cuda" else ""
+    print(f"[{time.strftime('%H:%M:%S')}] model loaded: {MODEL_ID} on {device}{gpu_note} ({time.time() - start:.1f}s)")
 
     return model, tokenizer
 
@@ -128,14 +145,12 @@ def unload_model(model, device):
     model : transformers.PreTrainedModel
     device : str
     """
-    start = time.time()
     model.to("cpu")
     del model
     gc.collect()
     if device == "cuda":
         torch.cuda.empty_cache()
         torch.cuda.synchronize()
-    print(f"[timing] LLM unloading: {time.time() - start:.1f}s")
 
 
 # Structured output schema
@@ -302,6 +317,43 @@ def build_parse_failure_retry_prompt(keyword, evidence_rows):
 CORRECTION REQUIRED: your previous response did not produce a single valid JSON object (it was cut off, malformed, or never closed). This is usually caused by an overly long supporting_claims list that never finishes.
 
 Rewrite your response as ONE valid, complete JSON object matching the required schema. Keep supporting_claims short (no more than 15 doc_ids, fewer is fine) so the object closes properly. No text before or after the JSON, no markdown code fences."""
+    return base_prompt + correction
+
+
+def build_insufficient_keywords_retry_prompt(keyword, evidence_rows, previous_keywords):
+    """Construct the user-turn prompt for a retry attempt after the
+    previous attempt's technical_keywords list had fewer than
+    MIN_TECHNICAL_KEYWORDS usable entries once cleaned (see
+    clean_technical_keywords): either the model returned too few terms
+    outright, or what it returned was mostly generic words, duplicates
+    or the keyword itself, and cleanup stripped it below the minimum.
+
+    Same evidence as build_user_prompt, with an added correction quoting
+    back what it returned last time and re-stating the technical keyword
+    constraints it did not satisfy.
+
+    Parameters
+    ----------
+    keyword : str
+    evidence_rows : list[tuple[int, str]]
+    previous_keywords : list[str]
+        The raw (before cleanup) technical_keywords list from the failing
+        attempt, quoted back so the model sees exactly what fell short.
+
+    Returns
+    -------
+    str
+    """
+    base_prompt = build_user_prompt(keyword, evidence_rows)
+    previous_str = ", ".join(previous_keywords) if previous_keywords else "(empty list)"
+    correction = f"""
+
+CORRECTION REQUIRED: your previous technical_keywords list did not contain at least {MIN_TECHNICAL_KEYWORDS} usable technical or medical terms after cleanup:
+{previous_str}
+
+This happens when the list is too short, or when its entries are generic non-technical words (see the stoplist in rule 5: "part", "unit", "whole", "system", "component", "element", "size", "length", "degree", "amount", "type", "process", "result", "measurement", "assessment", "evaluation", "indicator", "factor", "characteristic", and similar), duplicates, or the keyword itself.
+
+Rewrite technical_keywords so that it contains at least {MIN_TECHNICAL_KEYWORDS}, and up to 5, genuine single-word technical or medical terms drawn from your definition sentence: a mechanism, condition, disease, treatment, biological process, chemical or anatomical term, or medical application. An empty list or a list with fewer than {MIN_TECHNICAL_KEYWORDS} terms is not acceptable. If the definition itself does not contain enough genuine technical terms, revise the definition (while still following all the other rules) so that it does."""
     return base_prompt + correction
 
 
@@ -486,13 +538,24 @@ def generate_grounded_definition(model, tokenizer, device, keyword, evidence_row
     technical_keywords, and verify the keyword actually appears in the
     definition.
 
-    Retries up to MAX_KEYWORD_RETRIES times, with RETRY_GENERATION_ARGS,
-    in two failure cases: the keyword missing from a successfully
-    parsed definition (retried with a stricter, corrective prompt
-    quoting the failed definition), or the response failing to parse
-    as JSON at all (retried with a prompt asking for a shorter, valid
-    JSON object). The last attempt's result (verified or not, parsed
-    or not) is kept once retries are exhausted.
+    CHANGE (2026-10-14): after every attempt three checks run in this
+    order, and the first one that fails triggers a retry with
+    RETRY_GENERATION_ARGS:
+
+        1. parse failure: the response did not parse as JSON at all
+           (retried with a prompt asking for a shorter, valid JSON object);
+        2. keyword missing: the keyword is not near the start of the
+           parsed definition (retried with a corrective prompt quoting
+           the failed definition);
+        3. too few technical keywords: fewer than MIN_TECHNICAL_KEYWORDS
+           survive clean_technical_keywords (retried with a prompt
+           quoting back what the model returned).
+
+    Each check has its own budget of MAX_RETRIES_PER_CHECK retries. Once
+    the check that is failing has used its retries, the loop stops and
+    the last attempt is kept as it is (verified or not, parsed or not,
+    however many technical_keywords it ended up with); it does not move
+    on to the later checks. Every retry prints which check triggered it.
 
     Parameters
     ----------
@@ -516,28 +579,57 @@ def generate_grounded_definition(model, tokenizer, device, keyword, evidence_row
         keyword_verified : bool
             True if the final parsed definition contains the keyword.
         retries_used : int
-            Number of retry attempts made beyond the first.
+            Total number of retry attempts made beyond the first, over
+            all three checks.
     """
     user_prompt = build_user_prompt(keyword, evidence_rows)
     result = _run_one_generation_attempt(model, tokenizer, device, user_prompt, GENERATION_ARGS)
     retries_used = 0
+    retries_by_check = {"parse failure": 0, "keyword missing": 0, "too few technical keywords": 0}
 
-    while retries_used < MAX_KEYWORD_RETRIES:
+    while True:
+        # Find the first check that fails for the current result.
         if result["parsed"] is None:
-            # Parsing itself failed (e.g. the model ran away into an
-            # unbounded list and never closed the JSON). Retry with a
-            # prompt asking for a shorter, valid object rather than
-            # giving up immediately.
-            retry_prompt = build_parse_failure_retry_prompt(keyword, evidence_rows)
-            result = _run_one_generation_attempt(model, tokenizer, device, retry_prompt, RETRY_GENERATION_ARGS)
-            retries_used += 1
-            continue
-        if keyword_in_definition(keyword, result["parsed"].definition):
-            break  # verified, no retry needed
+            check = "parse failure"
+            detail = "the output was not valid JSON"
+        elif not keyword_in_definition(keyword, result["parsed"].definition):
+            check = "keyword missing"
+            detail = "the keyword is not near the start of the definition"
+        else:
+            # Checked last, only once parsing succeeded and the keyword was
+            # verified, since there is no point demanding more technical
+            # keywords from a definition that is about to be thrown away
+            # anyway. It checks the cleaned count, not the raw one: a raw
+            # list can look long enough and still collapse below the
+            # minimum once stoplist words, duplicates and the keyword
+            # itself are stripped out, and the cleaned count is what
+            # becomes a tree node's children.
+            cleaned = clean_technical_keywords(result["parsed"].technical_keywords, keyword)
+            if len(cleaned) >= MIN_TECHNICAL_KEYWORDS:
+                break  # every check passes, no retry needed
+            check = "too few technical keywords"
+            detail = f"only {len(cleaned)} left after cleanup: {cleaned}"
 
-        retry_prompt = build_retry_user_prompt(keyword, evidence_rows, result["parsed"].definition)
-        result = _run_one_generation_attempt(model, tokenizer, device, retry_prompt, RETRY_GENERATION_ARGS)
+        if retries_by_check[check] >= MAX_RETRIES_PER_CHECK:
+            print(f"[{time.strftime('%H:%M:%S')}] {keyword}: no retries left for '{check}' ({detail}); keeping the last attempt.")
+            break
+
+        retries_by_check[check] += 1
         retries_used += 1
+        print(
+            f"[{time.strftime('%H:%M:%S')}] {keyword}: retry {retries_used} because of '{check}' ({detail}); "
+            f"{retries_by_check[check]} of {MAX_RETRIES_PER_CHECK} for this check."
+        )
+
+        if check == "parse failure":
+            retry_prompt = build_parse_failure_retry_prompt(keyword, evidence_rows)
+        elif check == "keyword missing":
+            retry_prompt = build_retry_user_prompt(keyword, evidence_rows, result["parsed"].definition)
+        else:
+            retry_prompt = build_insufficient_keywords_retry_prompt(
+                keyword, evidence_rows, result["parsed"].technical_keywords
+            )
+        result = _run_one_generation_attempt(model, tokenizer, device, retry_prompt, RETRY_GENERATION_ARGS)
 
     keyword_verified = result["parsed"] is not None and keyword_in_definition(keyword, result["parsed"].definition)
 
@@ -625,7 +717,6 @@ def run_keyword(keyword, model, tokenizer, device):
 
     keyword_results = []
     for level_name, column in CONTEXT_LEVELS.items():
-        print(f"[{keyword}] generating at context level '{level_name}'...")
         evidence_rows = list(zip(representatives_df["doc_id"], representatives_df[column].fillna("")))
         result = generate_grounded_definition(model, tokenizer, device, keyword, evidence_rows)
 
@@ -635,15 +726,14 @@ def run_keyword(keyword, model, tokenizer, device):
         elif result["retries_used"] > 0:
             status += f" (verified after {result['retries_used']} retry)"
         timing = f"{result['generation_seconds']:.1f}s" if result["generation_seconds"] is not None else "n/a (OOM)"
-        print(f"  -> {status} in {timing}")
+        print(f"[{time.strftime('%H:%M:%S')}] {keyword}: definition generated at '{level_name}' level, {status} ({timing})")
 
         keyword_results.append(serialize_result(model_name, keyword, level_name, result))
 
     output_path = os.path.join(RESULTS_DIR, f"results_{keyword}.json")
     with open(output_path, "w") as f:
         json.dump(keyword_results, f, indent=2)
-    print(f"Saved {len(keyword_results)} results to {output_path}")
-    print(f"[timing] Definition generation ('{keyword}', both context levels): {time.time() - keyword_start:.1f}s")
+    print(f"[{time.strftime('%H:%M:%S')}] {keyword}: done, total {time.time() - keyword_start:.1f}s")
 
     return keyword_results
 
@@ -651,19 +741,14 @@ def run_keyword(keyword, model, tokenizer, device):
 def main():
     """Run generation for every keyword in KEYWORDS, loading the model once."""
     device = get_device()
-    print(f"Device selected: {device}")
-
     model, tokenizer = load_model_and_tokenizer(device)
 
     try:
         for keyword in KEYWORDS:
-            print(f"\n{'=' * 60}")
-            print(f"Processing: '{keyword}'")
-            print(f"{'=' * 60}")
             run_keyword(keyword, model, tokenizer, device)
     finally:
         unload_model(model, device)
-        print("\nModel unloaded.")
+        print(f"[{time.strftime('%H:%M:%S')}] model unloaded")
 
 
 if __name__ == "__main__":

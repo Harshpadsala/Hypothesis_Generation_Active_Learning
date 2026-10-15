@@ -43,6 +43,10 @@ Run directly:
     python build_context_tree.py
 
 Edit ROOT_KEYWORDS below to change which trees get built.
+
+Author: Harsh Padsala
+Updated: 2026-10-15 (log output reduced to timestamped one line messages with
+the seconds of each step; banners and "Saved" or "Updated" lines removed)
 """
 
 import os
@@ -153,6 +157,7 @@ def process_keyword_into_word_bank(keyword, model, tokenizer, device):
         abstracts were found for `keyword`, no entry is written in
         that case.
     """
+    keyword_start = time.time()
     entry_dir = word_bank_dir_for(keyword)
     os.makedirs(entry_dir, exist_ok=True)
 
@@ -167,7 +172,7 @@ def process_keyword_into_word_bank(keyword, model, tokenizer, device):
     evidence_rows = list(zip(representatives_df["doc_id"], representatives_df["intermediate_context"].fillna("")))
     generation_start = time.time()
     result = gen_def.generate_grounded_definition(model, tokenizer, device, keyword, evidence_rows)
-    print(f"[timing] Definition generation ('{keyword}'): {time.time() - generation_start:.1f}s")
+    print(f"[{time.strftime('%H:%M:%S')}] {keyword}: definition generated ({time.time() - generation_start:.1f}s)")
 
     generation_path = os.path.join(entry_dir, f"generation_{keyword}.json")
     serialized = [gen_def.serialize_result("phi-3.5-mini", keyword, "intermediate", result)]
@@ -177,9 +182,7 @@ def process_keyword_into_word_bank(keyword, model, tokenizer, device):
     parsed = result["parsed"]
 
     if parsed is not None and not result["keyword_verified"]:
-        print(f"[{keyword}] WARNING: keyword still missing from definition after {result['retries_used']} retry.")
-    elif result["retries_used"] > 0:
-        print(f"[{keyword}] keyword verified after {result['retries_used']} retry.")
+        print(f"[{time.strftime('%H:%M:%S')}] {keyword}: WARNING, keyword still missing from definition after {result['retries_used']} retry.")
 
     entry = {
         "keyword": keyword,
@@ -191,6 +194,7 @@ def process_keyword_into_word_bank(keyword, model, tokenizer, device):
     with open(word_bank_definition_path(keyword), "w") as f:
         json.dump(entry, f, indent=2)
 
+    print(f"[{time.strftime('%H:%M:%S')}] {keyword}: done, total {time.time() - keyword_start:.1f}s")
     return entry
 
 
@@ -209,10 +213,9 @@ def get_or_build_word_bank_entry(keyword, model, tokenizer, device):
     dict or None
     """
     if word_bank_entry_exists(keyword):
-        print(f"[{keyword}] already in word bank, reusing.")
+        print(f"[{time.strftime('%H:%M:%S')}] {keyword}: already in word bank, reused")
         return load_word_bank_entry(keyword)
 
-    print(f"[{keyword}] not in word bank, running full pipeline.")
     return process_keyword_into_word_bank(keyword, model, tokenizer, device)
 
 
@@ -291,17 +294,14 @@ def fill_definitions(node):
 def main():
     """Build a context tree for every keyword in ROOT_KEYWORDS, loading
     the generation model once and reusing it across all of them."""
+    run_start = time.time()
     device = gen_def.get_device()
-    print(f"Device selected: {device}")
 
     model, tokenizer = gen_def.load_model_and_tokenizer(device)
 
     try:
         for root_keyword in ROOT_KEYWORDS:
-            print(f"\n{'#' * 60}")
-            print(f"# Building context tree: '{root_keyword}'")
-            print(f"{'#' * 60}")
-
+            print(f"[{time.strftime('%H:%M:%S')}] building context tree: '{root_keyword}'")
             tree_start = time.time()
             tree = build_context_tree(root_keyword, model, tokenizer, device)
 
@@ -310,11 +310,10 @@ def main():
             out_path = os.path.join(out_dir, "tree.json")
             with open(out_path, "w") as f:
                 json.dump(tree, f, indent=2)
-            print(f"Saved tree to {out_path}")
-            print(f"[timing] Context tree generation ('{root_keyword}', root to tree saving): {time.time() - tree_start:.1f}s")
+            print(f"[{time.strftime('%H:%M:%S')}] tree '{root_keyword}' saved to {out_path}, total {time.time() - tree_start:.1f}s")
     finally:
         gen_def.unload_model(model, device)
-        print("\nModel unloaded.")
+        print(f"[{time.strftime('%H:%M:%S')}] model unloaded, whole run total {time.time() - run_start:.1f}s")
 
 
 if __name__ == "__main__":

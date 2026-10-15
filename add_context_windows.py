@@ -27,6 +27,10 @@ Output: overwrites cluster_representatives/clusters_<keyword>.csv in
 Run directly:
 
     python add_context_windows.py
+
+Author: Harsh Padsala
+Updated: 2026-10-15 (log output reduced to timestamped one line messages with
+the seconds of each step; banners and "Saved" or "Updated" lines removed)
 """
 
 import os
@@ -166,20 +170,16 @@ def add_context_windows_to_csv(keyword, cluster_dir=None):
 
     missing = representatives_df[representatives_df["local_context"] == ""]
     if len(missing) > 0:
-        print(f"WARNING: {len(missing)} row(s) for '{keyword}' had no locatable keyword sentence:")
+        print(f"[{time.strftime('%H:%M:%S')}] {keyword}: WARNING, {len(missing)} row(s) had no locatable keyword sentence:")
         print(missing[["cluster_id", "doc_id", "chunk_id"]])
 
     representatives_df.to_csv(csv_path, index=False)
-    print(f"Updated {csv_path} with intermediate_context and local_context ({len(representatives_df)} rows)")
-    print(f"[timing] Context loading ('{keyword}'): {time.time() - step_start:.1f}s")
+    print(f"[{time.strftime('%H:%M:%S')}] {keyword}: context windows added ({time.time() - step_start:.1f}s)")
 
 
 def main():
     """Run add_context_windows_to_csv for every keyword in KEYWORDS."""
     for keyword in KEYWORDS:
-        print(f"\n{'=' * 60}")
-        print(f"Processing: '{keyword}'")
-        print(f"{'=' * 60}")
         add_context_windows_to_csv(keyword)
 
 

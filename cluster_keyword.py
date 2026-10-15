@@ -4,33 +4,51 @@ cluster_keyword.py
 Library for keyword based clustering over chunk level embeddings.
 This file is a library, not a standalone pipeline step. The actual
 per keyword output (with chunk_text and embedding verification added)
-is produced by cluster_representatives_with_text.py, which imports
+is produced by build_cluster_representatives.py, which imports
 the functions below. The __main__ block here only runs a quick test
 against a couple of keywords.
 
 For a given keyword, the pipeline is:
-1. Find every abstract containing it as an exact whole word.
+1. Find the doc_id of every abstract containing it as an exact whole
+   word, using word_index.duckdb (see build_word_index.py). A single
+   plain word is one lookup; a keyword with spaces or punctuation is
+   confirmed with the same regex the old scan used. The result matches
+   the old regex scan over English_Abstracts.duckdb, apart from a
+   handful of documents with the character U+0130 (capital I with a
+   dot), which lowercasing treats differently.
 2. If the match count exceeds MAX_ABSTRACTS_PER_KEYWORD, sample down
    to that many, so an overly generic term (a common English word
    matching a large fraction of the corpus) can't drive an unbounded
    clustering and memory cost.
-3. Retrieve every chunk level embedding belonging to the matched
-   abstracts (one abstract can contribute multiple chunks). No
-   language filtering step is needed here: abstracts are read from
-   English_Abstracts.duckdb, a local table already restricted to
+3. Read every chunk level embedding belonging to the matched
+   abstracts (one abstract can contribute multiple chunks) from the
+   english_chunk_embeddings folder (see
+   parquet_to_english_numpy_embeddings.py). No language filtering step
+   is needed here: that folder only holds chunks of documents that are
+   in English_Abstracts.duckdb, a local table already restricted to
    doc_ids all three language detectors agreed were English (see
    load_english_only_abstracts_database.py).
 4. Cluster the chunk embeddings into ABSTRACTS_PER_KEYWORD clusters
    (cosine similarity via L2-normalized, GPU-accelerated FAISS
    KMeans), capped at the number of matched abstracts if fewer.
-5. For each cluster, select the chunk closest to the centroid and
-   return its full parent abstract as the cluster representative.
+5. For each cluster, select the chunk closest to the centroid. Only
+   those winning chunks' parent abstracts are then fetched from
+   English_Abstracts.duckdb (get_abstracts_for_doc_ids), not the
+   abstracts of every matched document.
 
 Author: Harsh Padsala | Created: 2026-09-28
 Updated: 2026-09-30 (explicit FAISS GPU resource release, see CHANGE
 below near the end of cluster_chunks_and_select_representatives)
 Updated: 2026-10-07 (per step timing and memory checkpoints through
-abstract loading, chunk retrieval and clustering, see _checkpoint)
+abstract loading, chunk retrieval and clustering)
+Updated: 2026-10-14 (word index lookup instead of the regex scan,
+chunk embeddings read from english_chunk_embeddings instead of the
+chunk_embeddings.duckdb join, abstracts fetched only for the winning
+chunks, negative squared distances clipped at zero, PyTorch's cached GPU
+memory freed before the FAISS clustering step; see CHANGE comments)
+Updated: 2026-10-15 (log output reduced: the per step checkpoint lines
+and memory numbers are removed, build_cluster_representatives.py now
+prints one timestamped line per step; the _checkpoint function is gone)
 """
 
 import gc  # CHANGE (2026-09-30): needed for the explicit GPU cleanup below
@@ -43,28 +61,37 @@ import duckdb
 import faiss
 import numpy as np
 import pandas as pd
-import re
 from sklearn.preprocessing import normalize
 # from sklearn.cluster import KMeans  # CHANGE: old clustering engine, superseded by faiss.Kmeans (GPU)
+
+# CHANGE (2026-10-14): the keyword lookup and the chunk reader already
+# exist in the one time build scripts and are imported from there, so the
+# logic lives in one place. Both files must stay in this folder.
+from build_word_index import index_doc_ids
+from parquet_to_english_numpy_embeddings import load_chunks_for_docs
 
 # CHANGE (English-only DB): was SOURCE_DB_PATH, pointing at Dr.
 # Sourati's original works table on the shared filesystem. Replaced
 # with a local, English-only copy (see
 # load_english_only_abstracts_database.py). Every doc_id in here has
 # already been confirmed English by all three detectors, so
-# get_matching_abstracts no longer needs a separate language check.
+# no separate language check is needed.
 # SOURCE_DB_PATH = "/home/jsourati/embeddings/Hypothesis_Generation_Active_Learning/search_pipeline/biology_medicine_openalex.duckdb"  # CHANGE: old, superseded below
 ENGLISH_ABSTRACTS_DB_PATH = "/home/hpadsala/Research/Stage2/English_Abstracts.duckdb"
-CHUNK_EMBEDDINGS_DB_PATH = "chunk_embeddings.duckdb"
-CHUNK_EMBEDDINGS_TABLE = "chunk_embeddings"
-LANGUAGE_REPORT_PATH = "language_report_full.csv"  # CHANGE: only used by the now-legacy filter_to_english below
+ABSTRACTS_TABLE = "works"  # columns: doc_id, abstract
+
+# CHANGE (2026-10-14): word_index.duckdb (word, doc_id) and the flat numpy
+# files of the English chunk embeddings replace the regex scan over
+# English_Abstracts.duckdb and the join against chunk_embeddings.duckdb.
+WORD_INDEX_DB_PATH = "word_index.duckdb"
+EMBEDDINGS_FOLDER = "english_chunk_embeddings"
 
 ABSTRACTS_PER_KEYWORD = 50
 
 # Hard cap on matched abstracts fed into clustering. A generic term
 # (e.g. "disease", matching millions of rows) would otherwise pull an
 # unbounded number of chunk embeddings into memory in
-# get_chunks_for_abstracts, which can exhaust available RAM well
+# get_chunks_for_doc_ids, which can exhaust available RAM well
 # before clustering even starts.
 MAX_ABSTRACTS_PER_KEYWORD = 1_000_000
 
@@ -85,179 +112,141 @@ def _rss_gb():
     return float("nan")
 
 
-def _checkpoint(label, start, **info):
-    """Print one checkpoint line: step label, seconds since `start`, process RSS, and any extra key=value info."""
-    extras = "".join(f" | {k}={v}" for k, v in info.items())
-    print(f"  [checkpoint] {label}: {time.time() - start:.1f}s | RSS {_rss_gb():.1f} GiB{extras}")
-
-
-def get_matching_abstracts(keyword, max_abstracts=MAX_ABSTRACTS_PER_KEYWORD):
+def _free_gpu_cache_and_report():
     """
-    Return doc_id and abstract text for every abstract containing
-    `keyword` as an exact whole word (case insensitive), capped at
-    `max_abstracts`.
+    Hand PyTorch's cached but unused GPU memory back to the driver and
+    print how much GPU memory is free afterwards.
 
-    doc_ids are fetched first, without abstract text, so the match
-    count is known cheaply before deciding whether to sample; the
-    expensive part (pulling full abstract text, and later joining to
-    chunk embeddings) only ever touches at most `max_abstracts` rows.
+    CHANGE (2026-10-14): in a long build_context_tree.py run the language
+    model stays on the GPU, and PyTorch keeps the memory its generations
+    used in a cache. faiss.Kmeans then asks the GPU for a 1.5 GiB working
+    buffer in one piece, and failed with "cudaMalloc error out of memory"
+    on the keyword 'algorithm' after about ten keywords. Freeing the cache
+    right before clustering makes that memory available to FAISS. Nothing
+    is lost: PyTorch simply asks for the memory again when it needs it.
+
+    This never stops the pipeline: without torch or a GPU it does nothing,
+    and if the memory report fails it prints a short note instead.
+    """
+    try:
+        import torch
+        if not torch.cuda.is_available():
+            return
+        gc.collect()
+        torch.cuda.empty_cache()
+        free_bytes, total_bytes = torch.cuda.mem_get_info()
+        print(
+            f"[{time.strftime('%H:%M:%S')}] [gpu] before clustering: {free_bytes / 1e9:.1f} GB free of {total_bytes / 1e9:.1f} GB | "
+            f"PyTorch holds {torch.cuda.memory_reserved() / 1e9:.1f} GB "
+            f"({torch.cuda.memory_allocated() / 1e9:.1f} GB in use)"
+        )
+    except Exception as error:
+        print(f"[{time.strftime('%H:%M:%S')}] [gpu] could not free or report GPU memory before clustering: {error}")
+
+
+def get_matching_doc_ids(keyword, max_abstracts=MAX_ABSTRACTS_PER_KEYWORD):
+    """
+    Return the doc_id of every abstract containing `keyword` as an
+    exact whole word (case insensitive), capped at `max_abstracts`.
+
+    CHANGE (2026-10-14): replaces get_matching_abstracts. The regex scan
+    over every abstract is now a lookup in word_index.duckdb, and no
+    abstract text is loaded here at all: only the winning chunks'
+    abstracts are needed later (see get_abstracts_for_doc_ids).
 
     Parameters
     ----------
     keyword : str
     max_abstracts : int
         If more than this many abstracts match, a random subset of
-        this size is used instead (fixed seed, reproducible).
+        this size is used instead (fixed seed, reproducible; the
+        index returns the doc_ids sorted, so the same keyword always
+        gives the same subset).
 
     Returns
     -------
-    pandas.DataFrame
-        Columns: doc_id, abstract.
+    numpy.ndarray
+        Sorted doc_ids (int64).
     """
-    func_start = time.time()
-    step = time.time()
-    # CHANGE: was duckdb.connect(SOURCE_DB_PATH, read_only=True)
-    con = duckdb.connect(ENGLISH_ABSTRACTS_DB_PATH, read_only=True)
-    pattern = rf"\b{re.escape(keyword)}\b"
-    _checkpoint("[abstract loading] connect", step)
+    con = duckdb.connect(WORD_INDEX_DB_PATH, read_only=True)
+    con.execute(f"ATTACH '{ENGLISH_ABSTRACTS_DB_PATH}' AS src (READ_ONLY)")
 
-    # CHANGE (2026-10-07): execute and DataFrame conversion timed separately.
-    # Was: matching_ids_df = con.execute(<regex query>, [pattern]).df()
-    step = time.time()
-    con.execute(
-        "SELECT doc_id FROM works WHERE regexp_matches(abstract, ?, 'i')",
-        [pattern],
-    )
-    _checkpoint("[abstract loading] regex scan over works (query execute)", step)
-    step = time.time()
-    matching_ids_df = con.df()
-    _checkpoint("[abstract loading] doc_ids to DataFrame", step, rows=f"{len(matching_ids_df):,}")
+    try:
+        doc_ids = index_doc_ids(con, keyword, f"src.{ABSTRACTS_TABLE}")
+    finally:
+        con.close()
 
-    match_count = len(matching_ids_df)
+    match_count = len(doc_ids)
     if match_count > max_abstracts:
         print(
-            f"'{keyword}' matched {match_count:,} abstracts, exceeding the "
+            f"[{time.strftime('%H:%M:%S')}] '{keyword}' matched {match_count:,} abstracts, exceeding the "
             f"{max_abstracts:,} cap; sampling down."
         )
-        step = time.time()
-        matching_ids_df = matching_ids_df.sample(n=max_abstracts, random_state=42)
-        _checkpoint("[abstract loading] sample down to cap", step, rows=f"{len(matching_ids_df):,}")
+        doc_ids = np.sort(pd.Series(doc_ids).sample(n=max_abstracts, random_state=42).to_numpy())
 
-    # CHANGE (2026-10-07): same split as above. Was: matches_df = con.execute(<join query>).df()
-    step = time.time()
-    con.register("matching_ids", matching_ids_df)
-    con.execute(
-        """
-        SELECT w.doc_id, w.abstract
-        FROM matching_ids m
-        JOIN works w ON m.doc_id = w.doc_id
-        """
-    )
-    _checkpoint("[abstract loading] join doc_ids to abstract text (query execute)", step)
-    step = time.time()
-    matches_df = con.df()
-    _checkpoint("[abstract loading] abstracts to DataFrame", step, rows=f"{len(matches_df):,}")
-
-    con.close()
-    _checkpoint("[abstract loading] TOTAL", func_start)
-    return matches_df
+    return doc_ids
 
 
-def get_chunks_for_abstracts(matches_df):
+def get_chunks_for_doc_ids(doc_ids):
     """
-    Return every chunk level embedding for the given set of doc_ids.
-    One abstract can contribute multiple rows, one per chunk.
+    Return every chunk level embedding for the given doc_ids, read from
+    the english_chunk_embeddings folder. One abstract can contribute
+    multiple chunks.
+
+    CHANGE (2026-10-14): replaces get_chunks_for_abstracts, which joined
+    against chunk_embeddings.duckdb (about 170 seconds per keyword). The
+    result is now numpy arrays, not a table holding one Python list per
+    embedding, so the old stacking step is no longer needed.
 
     Parameters
     ----------
-    matches_df : pandas.DataFrame
-        Must contain a doc_id column.
+    doc_ids : array like of int
+
+    Returns
+    -------
+    tuple
+        (chunk_doc_ids, chunk_ids, embeddings): int64 array, int array and a
+        float32 array of shape (n_chunks, dim), ordered by doc_id then chunk_id.
+    """
+    chunk_doc_ids, chunk_ids, embeddings = load_chunks_for_docs(doc_ids, EMBEDDINGS_FOLDER)
+    return chunk_doc_ids, chunk_ids, embeddings
+
+
+def get_abstracts_for_doc_ids(doc_ids):
+    """
+    Return doc_id and abstract text for the given doc_ids.
+
+    CHANGE (2026-10-14): replaces the second half of
+    get_matching_abstracts. It is now called only for the winning
+    chunks' documents (at most one per cluster, so about 50), not for
+    every matched abstract (up to 1,000,000).
+
+    Parameters
+    ----------
+    doc_ids : array like of int
+        Duplicates are ignored.
 
     Returns
     -------
     pandas.DataFrame
-        Columns: doc_id, chunk_id, embedding.
+        Columns: doc_id, abstract. One row per distinct doc_id found.
     """
-    func_start = time.time()
-    step = time.time()
-    con = duckdb.connect(read_only=False)
-    con.execute(f"ATTACH '{CHUNK_EMBEDDINGS_DB_PATH}' AS emb (READ_ONLY)")
-    _checkpoint("[clustering & selection] chunk retrieval: connect + attach chunk_embeddings.duckdb", step)
+    wanted_df = pd.DataFrame({"doc_id": np.unique(np.asarray(doc_ids, dtype=np.int64))})
 
-    # Registered as its own view and joined, rather than filtering and
-    # joining in one query, so the query planner treats this small
-    # matched set as the build side of the join instead of scanning
-    # the full chunk embeddings table.
-    step = time.time()
-    con.register("matched_docs", matches_df[["doc_id"]])
-    _checkpoint("[clustering & selection] chunk retrieval: register matched doc_ids", step, doc_ids=f"{len(matches_df):,}")
+    con = duckdb.connect(ENGLISH_ABSTRACTS_DB_PATH, read_only=True)
+    try:
+        con.register("wanted_docs", wanted_df)
+        abstracts_df = con.execute(
+            f"""
+            SELECT w.doc_id, w.abstract
+            FROM wanted_docs m
+            JOIN {ABSTRACTS_TABLE} w ON m.doc_id = w.doc_id
+            """
+        ).df()
+    finally:
+        con.close()
 
-    # CHANGE (2026-10-07): query execution and DataFrame conversion timed
-    # separately. Was:
-    # chunks_df = con.execute(<join query>).df()
-    step = time.time()
-    con.execute(
-        f"""
-        SELECT c.doc_id, c.chunk_id, c.embedding
-        FROM matched_docs m
-        JOIN emb.{CHUNK_EMBEDDINGS_TABLE} c ON m.doc_id = c.doc_id
-        """
-    )
-    _checkpoint("[clustering & selection] chunk retrieval: join against chunk_embeddings (query execute)", step)
-    step = time.time()
-    chunks_df = con.df()
-    _checkpoint("[clustering & selection] chunk retrieval: result to DataFrame (embedding lists)", step, rows=f"{len(chunks_df):,}")
-
-    con.close()
-    _checkpoint("[clustering & selection] chunk retrieval: TOTAL", func_start)
-    return chunks_df
-
-
-# CHANGE: this function is no longer called anywhere (previously called
-# from both cluster_keyword.py's own __main__ test block and from
-# build_cluster_representatives.py's build_representatives_csv). Kept
-# below, unused, purely as reference.
-def filter_to_english(matches_df):
-    """
-    LEGACY, no longer called anywhere in the pipeline. Kept for
-    reference only, since get_matching_abstracts now reads from
-    English_Abstracts.duckdb (see load_english_only_abstracts_database.py),
-    where every row has already been confirmed English by all three
-    detectors. Calling this against that database would just re-verify
-    what's already guaranteed and cost the CSV merge again for nothing.
-
-    Keep only abstracts where all three language detectors (langdetect,
-    langid, fastText) agree the language is English. doc_ids missing
-    from the language report (not yet processed) are excluded.
-
-    Parameters
-    ----------
-    matches_df : pandas.DataFrame
-        Must contain doc_id and abstract columns.
-
-    Returns
-    -------
-    pandas.DataFrame
-        Columns: doc_id, abstract. Only the English-agreed subset.
-    """
-    lang_df = pd.read_csv(LANGUAGE_REPORT_PATH)
-    merged = matches_df.merge(lang_df, on="doc_id", how="inner")
-
-    is_english = (
-        (merged["langdetect"] == "en")
-        & (merged["langid"] == "en")
-        & (merged["fasttext"] == "en")
-    )
-
-    english_count = int(is_english.sum())
-    non_english_count = int((~is_english).sum())
-    unchecked_count = len(matches_df) - len(merged)
-    print(
-        f"Language filter: {english_count:,} English | {non_english_count:,} non-English (excluded) | "
-        f"{unchecked_count:,} not yet in language report (excluded)"
-    )
-
-    return merged[is_english][["doc_id", "abstract"]].reset_index(drop=True)
+    return abstracts_df
 
 
 def choose_k(n_abstracts):
@@ -276,11 +265,10 @@ def choose_k(n_abstracts):
     return min(ABSTRACTS_PER_KEYWORD, n_abstracts)
 
 
-def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
+def cluster_chunks_and_select_representatives(chunk_doc_ids, chunk_ids, embeddings, k):
     """
     Cluster chunk embeddings into k clusters and select one
-    representative per cluster: the chunk closest to its centroid,
-    reported as its full parent abstract.
+    representative per cluster: the chunk closest to its centroid.
 
     Embeddings are L2-normalized before clustering. Clustering itself
     runs on GPU via faiss.Kmeans with spherical=True, which
@@ -289,14 +277,21 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     the same logic as the previous sklearn KMeans-on-normalized-vectors
     approach, just executed on GPU instead of CPU.
 
+    CHANGE (2026-10-14): takes the arrays returned by
+    get_chunks_for_doc_ids instead of a table of chunks plus a table of
+    abstracts. The abstract is no longer attached here (see
+    get_abstracts_for_doc_ids); each winner instead carries matrix_row,
+    its row number in `embeddings`, so its stored embedding can be
+    looked up directly later.
+
     Parameters
     ----------
-    chunks_df : pandas.DataFrame
-        One row per chunk, columns doc_id, chunk_id, embedding
-        (embedding is a 384-element list of floats per row).
-    matches_df : pandas.DataFrame
-        One row per matched abstract, columns doc_id, abstract. Used to
-        look up the full abstract text for each cluster's winning chunk.
+    chunk_doc_ids : numpy.ndarray
+        doc_id of every chunk, shape (n_chunks,).
+    chunk_ids : numpy.ndarray
+        chunk_id of every chunk, shape (n_chunks,).
+    embeddings : numpy.ndarray
+        float32 array of shape (n_chunks, dim). Not modified.
     k : int
         Number of clusters to form.
 
@@ -304,24 +299,21 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     -------
     representatives_df : pandas.DataFrame
         One row per cluster, columns cluster_id, cluster_size_chunks,
-        doc_id, chunk_id, distance_to_centroid, abstract.
+        doc_id, chunk_id, distance_to_centroid, matrix_row.
     k : int
         Same value passed in, returned so the caller doesn't need to
         track it separately.
     """
-    func_start = time.time()
-
-    # Stack the per-row embedding lists into one (n_chunks, dim) matrix.
-    step = time.time()
-    raw_embeddings = np.vstack(chunks_df["embedding"].apply(np.array).values)
-    _checkpoint("[clustering & selection] stack embeddings (apply np.array + vstack)", step, shape=raw_embeddings.shape)
 
     # Scale every row to unit length. On unit-length vectors, smaller
     # Euclidean distance corresponds to higher cosine similarity, so
     # this is how cosine-based clustering is achieved below.
-    step = time.time()
-    embeddings = normalize(raw_embeddings)
-    _checkpoint("[clustering & selection] L2 normalize", step)
+    # CHANGE (2026-10-14): normalized in 64 bit exactly as before, then cast
+    # to float32 once here. FAISS casts its input to float32 anyway, so the
+    # clustering sees the same numbers; this only avoids two extra copies.
+    normalized = normalize(embeddings.astype(np.float64))
+    unit_embeddings = np.ascontiguousarray(normalized, dtype=np.float32)
+    del normalized
 
     # nredo kept equal to sklearn's previous n_init, so this stays the
     # same number of independent full restarts (best one kept), just
@@ -333,24 +325,22 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     # "CHANGE end" comment replaces the old sklearn CPU KMeans block.
     # Old block kept commented out just below for reference.
     # ------------------------------------------------------------------
-    kmeans_start = time.time()
-    step = time.time()
+    _free_gpu_cache_and_report()  # CHANGE (2026-10-14), see the function for why
     faiss_kmeans = faiss.Kmeans(
-        d=embeddings.shape[1], k=k, niter=20, nredo=n_init,
+        d=unit_embeddings.shape[1], k=k, niter=20, nredo=n_init,
         gpu=True, spherical=True, seed=42,
     )
-    _checkpoint("[clustering & selection] faiss.Kmeans init (GPU setup)", step)
-    step = time.time()
-    faiss_kmeans.train(embeddings)
-    _checkpoint("[clustering & selection] faiss train", step)
-    step = time.time()
-    squared_distances, assignments = faiss_kmeans.index.search(embeddings, 1)
-    _checkpoint("[clustering & selection] faiss assign all chunks (search)", step)
-    cluster_labels = assignments.reshape(-1)  # cluster_labels[i] -> cluster of chunks_df.iloc[i]
+    faiss_kmeans.train(unit_embeddings)
+    squared_distances, assignments = faiss_kmeans.index.search(unit_embeddings, 1)
+    cluster_labels = assignments.reshape(-1)  # cluster_labels[i] -> cluster of chunk row i
     # index.search returns squared L2 distance; sqrt to get true L2,
     # matching what sklearn's np.linalg.norm produced before.
-    all_distances = np.sqrt(squared_distances.reshape(-1))
-    print(f"k-means (k={k}, on {len(chunks_df):,} chunks, nredo={n_init}, GPU) finished in {time.time() - kmeans_start:.1f}s")
+    # CHANGE (2026-10-14): a squared distance can come back as a tiny negative
+    # number from floating point rounding, and np.sqrt of it is nan. np.argmin
+    # then returns the first nan position, so that cluster's winner was
+    # whichever chunk happened to come first, not the closest one. Clipping at
+    # zero keeps the true closest chunk as the winner.
+    all_distances = np.sqrt(np.maximum(squared_distances.reshape(-1), 0))
 
     # CHANGE (2026-09-30): faiss.Kmeans(gpu=True) allocates a fresh
     # StandardGpuResources() object internally on every call (i.e. once
@@ -371,10 +361,9 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     # object (which holds the GPU index and its GPU resources) and force
     # garbage collection immediately, rather than letting it linger
     # until Python's GC gets to it on its own schedule.
-    step = time.time()
     del faiss_kmeans
+    del unit_embeddings  # CHANGE (2026-10-14): not needed below, frees the 32 bit copy early
     gc.collect()
-    _checkpoint("[clustering & selection] release FAISS GPU resources", step)
     # ------------------------------------------------------------------
     # CHANGE end. Old sklearn block, no longer run:
     #
@@ -388,7 +377,6 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
     # distances = np.linalg.norm(cluster_embeddings - centroid, axis=1)
     # ------------------------------------------------------------------
 
-    step = time.time()
     representatives = []
     for cluster_id in range(k):
         cluster_mask = cluster_labels == cluster_id
@@ -397,27 +385,17 @@ def cluster_chunks_and_select_representatives(chunks_df, matches_df, k):
         # then distances = np.linalg.norm(cluster_embeddings - centroid, axis=1)
         distances = all_distances[cluster_indices]
         closest_local_idx = np.argmin(distances)
-        closest_global_idx = cluster_indices[closest_local_idx]  # map back to chunks_df row index
-
-        rep_chunk_row = chunks_df.iloc[closest_global_idx]
-
-        # The representative is reported as the full abstract, not just
-        # the winning chunk, so the parent abstract is looked up by doc_id.
-        full_abstract = matches_df.loc[
-            matches_df["doc_id"] == rep_chunk_row["doc_id"], "abstract"
-        ].values[0]
+        closest_global_idx = cluster_indices[closest_local_idx]  # row number of the winning chunk
 
         representatives.append({
             "cluster_id": cluster_id,
             "cluster_size_chunks": len(cluster_indices),
-            "doc_id": rep_chunk_row["doc_id"],
-            "chunk_id": rep_chunk_row["chunk_id"],
+            "doc_id": int(chunk_doc_ids[closest_global_idx]),
+            "chunk_id": int(chunk_ids[closest_global_idx]),
             "distance_to_centroid": distances[closest_local_idx],
-            "abstract": full_abstract,
+            "matrix_row": int(closest_global_idx),
         })
 
-    _checkpoint("[clustering & selection] select representatives (per cluster abstract lookup)", step)
-    _checkpoint("[clustering & selection] clustering step TOTAL", func_start)
     return pd.DataFrame(representatives), k
 
 
@@ -425,38 +403,30 @@ def main():
     """
     Quick manual test: run the pipeline end to end for each keyword in
     TEST_KEYWORDS and print a short report. Does not write any output
-    file, that is cluster_representatives_with_text.py's job.
+    file, that is build_cluster_representatives.py's job.
     """
     for keyword in TEST_KEYWORDS:
         print(f"\n{'=' * 60}")
         print(f"Searching for '{keyword}'...")
         search_start = time.time()
-        matches_df = get_matching_abstracts(keyword)
-        print(f"Found {len(matches_df):,} matching abstracts in {time.time() - search_start:.1f}s")
+        doc_ids = get_matching_doc_ids(keyword)
+        print(f"Found {len(doc_ids):,} matching abstracts in {time.time() - search_start:.1f}s")
 
-        if len(matches_df) == 0:
+        if len(doc_ids) == 0:
             print("No matches found.")
             continue
 
-        # CHANGE: matches_df used to be run through filter_to_english
-        # here before chunk retrieval. Removed, matches_df is already
-        # English-only (read from ENGLISH_ABSTRACTS_DB_PATH above).
-        # matches_df = filter_to_english(matches_df)
-        # if len(matches_df) == 0:
-        #     print("No English abstracts remain after filtering.")
-        #     continue
-
         print("Retrieving chunk embeddings for matched abstracts...")
         join_start = time.time()
-        chunks_df = get_chunks_for_abstracts(matches_df)
-        print(f"{len(matches_df):,} abstracts -> {len(chunks_df):,} chunks in {time.time() - join_start:.1f}s")
+        chunk_doc_ids, chunk_ids, embeddings = get_chunks_for_doc_ids(doc_ids)
+        print(f"{len(doc_ids):,} abstracts -> {len(chunk_ids):,} chunks in {time.time() - join_start:.1f}s")
 
-        k = choose_k(len(matches_df))
-        representatives_df, k = cluster_chunks_and_select_representatives(chunks_df, matches_df, k)
+        k = choose_k(len(doc_ids))
+        representatives_df, k = cluster_chunks_and_select_representatives(chunk_doc_ids, chunk_ids, embeddings, k)
 
         print(f"\nCLUSTERING REPORT: '{keyword}'")
-        print(f"English abstracts matched: {len(matches_df):,}")
-        print(f"Chunks clustered: {len(chunks_df):,}")
+        print(f"English abstracts matched: {len(doc_ids):,}")
+        print(f"Chunks clustered: {len(chunk_ids):,}")
         print(f"Clusters (k): {k} (target {ABSTRACTS_PER_KEYWORD}, capped at abstract count)")
         print(f"Cluster size range (chunks): {representatives_df['cluster_size_chunks'].min()} to {representatives_df['cluster_size_chunks'].max()}")
         print(f"Distinct representative abstracts: {representatives_df['doc_id'].nunique()} / {k} clusters")

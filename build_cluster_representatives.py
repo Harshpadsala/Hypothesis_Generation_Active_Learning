@@ -4,7 +4,7 @@ build_cluster_representatives.py
 Builds the final per-keyword cluster representative file: runs the
 clustering pipeline from cluster_keyword.py, attaches the actual
 chunk_text for each winning chunk, and verifies that text against the
-embedding already stored for it in chunk_embeddings.duckdb.
+embedding already stored for it in the english_chunk_embeddings files.
 
 Input:  KEYWORDS (list of str, set below)
 Output: one CSV per keyword in cluster_representatives/, each with
@@ -20,8 +20,16 @@ Edit the KEYWORDS list below to change which keywords are processed.
 Author: Harsh Padsala
 Updated: 2026-10-07 (timing checkpoints for every step after clustering:
 model loading, chunk text lookup, embedding verification, CSV save)
+Updated: 2026-10-14 (uses the word index and the english_chunk_embeddings
+files through cluster_keyword.py; abstracts are fetched only for the
+winning chunks; the verification reads each stored embedding straight
+from its row; the tokenizer and encoder are loaded once per run; see
+CHANGE comments)
+Updated: 2026-10-15 (log output reduced to one timestamped line per step
+with its seconds; the checkpoint, memory and "Saved" lines are removed)
 """
 
+import gc
 import os
 import time
 
@@ -32,18 +40,17 @@ from sentence_transformers import SentenceTransformer
 from transformers import AutoTokenizer
 
 from cluster_keyword import (
-    get_matching_abstracts,
-    # filter_to_english,  # CHANGE: no longer imported/used, matches_df is already English-only
-    get_chunks_for_abstracts,
+    get_matching_doc_ids,  # CHANGE (2026-10-14): was get_matching_abstracts
+    get_chunks_for_doc_ids,  # CHANGE (2026-10-14): was get_chunks_for_abstracts
+    get_abstracts_for_doc_ids,  # CHANGE (2026-10-14): new, abstracts of the winners only
     choose_k,
     cluster_chunks_and_select_representatives,
-    _checkpoint,  # CHANGE (2026-10-07): shared timing/memory checkpoint printer
 )
 
 # Must match embed_abstracts_chunked.py exactly. If that script's
 # chunking parameters ever change, the chunk boundaries reconstructed
 # here will drift from the chunk_ids already stored in
-# chunk_embeddings.duckdb, and the verification step below will catch it.
+# the english_chunk_embeddings files, and the verification step below will catch it.
 #
 # SentenceTransformer resolves the short name "all-MiniLM-L6-v2" through
 # its own internal mapping; AutoTokenizer needs the full Hub repo id.
@@ -61,10 +68,46 @@ SIMILARITY_WARNING_THRESHOLD = 0.999
 OUTPUT_DIR = "cluster_representatives"
 os.makedirs(OUTPUT_DIR, exist_ok=True)
 
+# Column order of clusters_<keyword>.csv. Unchanged from before the
+# 2026-10-14 update, so everything that reads these files still works.
+OUTPUT_COLUMNS = [
+    "cluster_id", "cluster_size_chunks", "doc_id", "chunk_id",
+    "distance_to_centroid", "abstract", "chunk_text", "embedding_verification_score",
+]
+
+# CHANGE (2026-10-14): the tokenizer and encoder (about 90 MB together)
+# are loaded on first use and kept for the rest of the run, instead of
+# being reloaded for every keyword. Only this one pair is ever held.
+_tokenizer_and_encoder = None
+
 # Keywords to process when this script is run directly. Edit this list
 # to change what gets processed, no command-line arguments needed.
 # KEYWORDS = ["endometriosis", "covid", "asthma", "ketamine"]
 KEYWORDS = ["covid"]
+
+
+def get_tokenizer_and_encoder():
+    """
+    Return (tokenizer, encoder_model), loading them on the first call only.
+
+    Returns
+    -------
+    tuple
+        (transformers.PreTrainedTokenizer, sentence_transformers.SentenceTransformer)
+    """
+    global _tokenizer_and_encoder
+    if _tokenizer_and_encoder is None:
+        step = time.time()
+        tokenizer = AutoTokenizer.from_pretrained(TOKENIZER_MODEL_NAME)
+        encoder_model = SentenceTransformer(ENCODER_MODEL_NAME)
+        first_parameter = next(encoder_model.parameters())
+        size_mb = sum(p.numel() * p.element_size() for p in encoder_model.parameters()) / 1e6
+        print(
+            f"[{time.strftime('%H:%M:%S')}] encoder loaded on {first_parameter.device}, {size_mb:.0f} MB "
+            f"(first keyword of the run only, {time.time() - step:.1f}s)"
+        )
+        _tokenizer_and_encoder = (tokenizer, encoder_model)
+    return _tokenizer_and_encoder
 
 
 def reconstruct_chunk_sentences(sentences, tokenizer, max_tokens=MAX_TOKENS, overlap_sentences=OVERLAP_SENTENCES):
@@ -149,8 +192,9 @@ def build_chunk_text_lookup(representatives_df, matches_df, tokenizer):
         Output of cluster_chunks_and_select_representatives, one row
         per cluster with doc_id and chunk_id identifying the winning chunk.
     matches_df : pandas.DataFrame
-        doc_id, abstract for every matched abstract, used to look up
-        source text for chunking.
+        doc_id, abstract for at least the winning documents (since the
+        2026-10-14 update, exactly those), used to look up source text
+        for chunking.
     tokenizer : transformers.PreTrainedTokenizer
         Tokenizer matching TOKENIZER_MODEL_NAME.
 
@@ -172,21 +216,25 @@ def build_chunk_text_lookup(representatives_df, matches_df, tokenizer):
     return lookup
 
 
-def score_chunk_text_against_stored_embeddings(representatives_df, chunks_df, encoder_model):
+def score_chunk_text_against_stored_embeddings(representatives_df, stored_embeddings, encoder_model):
     """
     Re-embed each representative's chunk_text and compare it, by
     cosine similarity, against the embedding already stored for that
-    exact (doc_id, chunk_id) in chunk_embeddings.duckdb. A score at or
-    near 1.0 confirms the reconstructed chunk matches what was
-    originally embedded; anything lower means chunking has drifted.
+    exact (doc_id, chunk_id) in the english_chunk_embeddings files. A
+    score at or near 1.0 confirms the reconstructed chunk matches what
+    was originally embedded; anything lower means chunking has drifted.
+
+    CHANGE (2026-10-14): the stored embedding is read straight from the
+    winner's matrix_row. It used to be found by scanning every chunk of
+    the keyword for the matching (doc_id, chunk_id), once per cluster.
 
     Parameters
     ----------
     representatives_df : pandas.DataFrame
-        Must already have a chunk_text column.
-    chunks_df : pandas.DataFrame
-        doc_id, chunk_id, embedding for every chunk retrieved for the
-        current keyword's matches.
+        Must already have chunk_text and matrix_row columns.
+    stored_embeddings : numpy.ndarray
+        The float32 embeddings array the clustering ran on, shape
+        (n_chunks, dim). matrix_row indexes into it.
     encoder_model : sentence_transformers.SentenceTransformer
         Model matching ENCODER_MODEL_NAME, used to re-embed chunk_text.
 
@@ -196,36 +244,19 @@ def score_chunk_text_against_stored_embeddings(representatives_df, chunks_df, en
         representatives_df with an added embedding_verification_score column.
     """
     scores = []
-    # CHANGE (2026-10-07): time spent scanning chunks_df for each
-    # representative's stored embedding vs. re-encoding its text, summed
-    # over all representatives and reported after the loop.
-    lookup_seconds = 0.0
-    encode_seconds = 0.0
 
     for _, row in representatives_df.iterrows():
-        step = time.time()
-        stored_row = chunks_df[
-            (chunks_df["doc_id"] == row["doc_id"]) & (chunks_df["chunk_id"] == row["chunk_id"])
-        ]
-        lookup_seconds += time.time() - step
-        if len(stored_row) == 0 or not row["chunk_text"]:
+        if not row["chunk_text"]:
             scores.append(np.nan)
             continue
 
-        stored_embedding = np.array(stored_row["embedding"].values[0])
-        step = time.time()
+        stored_embedding = np.asarray(stored_embeddings[int(row["matrix_row"])], dtype=np.float64)
         reconstructed_embedding = encoder_model.encode(row["chunk_text"])
-        encode_seconds += time.time() - step
         similarity = np.dot(stored_embedding, reconstructed_embedding) / (
             np.linalg.norm(stored_embedding) * np.linalg.norm(reconstructed_embedding)
         )
         scores.append(similarity)
 
-    print(
-        f"  [checkpoint] [post-clustering] verification detail: "
-        f"stored-embedding lookups in chunks_df {lookup_seconds:.1f}s | "
-        f"re-encoding chunk_text {encode_seconds:.1f}s | rows scanned per lookup={len(chunks_df):,}"
-    )
 
     representatives_df = representatives_df.copy()
     representatives_df["embedding_verification_score"] = scores
@@ -240,8 +271,6 @@ def score_chunk_text_against_stored_embeddings(representatives_df, chunks_df, en
             f"from what was originally embedded:"
         )
         print(below_threshold[["doc_id", "chunk_id", "embedding_verification_score"]])
-    else:
-        print(f"All {len(representatives_df)} chunks verified (score >= {SIMILARITY_WARNING_THRESHOLD})")
 
     return representatives_df
 
@@ -256,7 +285,7 @@ def build_representatives_csv(keyword, output_dir=None):
     ----------
     keyword : str
         Keyword to search for and cluster, matched as an exact whole
-        word (see cluster_keyword.get_matching_abstracts).
+        word (see cluster_keyword.get_matching_doc_ids).
     output_dir : str or None
         Directory to save clusters_<keyword>.csv into. Defaults to
         OUTPUT_DIR if not given.
@@ -264,77 +293,78 @@ def build_representatives_csv(keyword, output_dir=None):
     Returns
     -------
     pandas.DataFrame or None
-        One row per cluster representative, with chunk_text and
-        embedding_verification_score added. None if no matching
-        abstracts were found for `keyword` (matches_df is read from
-        English_Abstracts.duckdb, already English-only, so there is no
-        separate language filtering step here).
+        One row per cluster representative, with the columns in
+        OUTPUT_COLUMNS. None if no matching abstracts (or no chunk
+        embeddings for them) were found for `keyword`. Documents come
+        from English_Abstracts.duckdb, already English-only, so there is
+        no separate language filtering step here.
     """
-    func_start = time.time()
-    step_start = time.time()
-    matches_df = get_matching_abstracts(keyword)
-    print(f"[timing] Abstract loading ('{keyword}'): {time.time() - step_start:.1f}s")
-    print(f"Matched abstracts for '{keyword}': {len(matches_df):,}")  # TEMP diagnostic
-    if len(matches_df) == 0:
-        print(f"No matches found for '{keyword}'.")
+    now = lambda: time.strftime("%H:%M:%S")
+    step = time.time()
+    doc_ids = get_matching_doc_ids(keyword)
+    print(f"[{now()}] {keyword}: {len(doc_ids):,} documents found ({time.time() - step:.1f}s)")
+    if len(doc_ids) == 0:
+        print(f"[{now()}] {keyword}: no matches found")
         return None
 
-    # CHANGE: this used to be here before chunk retrieval:
-    #
-    # step_start = time.time()
-    # matches_df = filter_to_english(matches_df)
-    # print(f"[timing] Language detection ('{keyword}'): {time.time() - step_start:.1f}s")
-    # if len(matches_df) == 0:
-    #     print(f"No English abstracts remain for '{keyword}' after filtering.")
-    #     return None
-    #
-    # Removed: matches_df already came from English_Abstracts.duckdb via
-    # get_matching_abstracts above, so this step is no longer needed.
-
-    step_start = time.time()
-    chunks_df = get_chunks_for_abstracts(matches_df)
-    k = choose_k(len(matches_df))
-    representatives_df, k = cluster_chunks_and_select_representatives(chunks_df, matches_df, k)
-    print(f"[timing] Clustering & representative selection ('{keyword}'): {time.time() - step_start:.1f}s")
-
-    # CHANGE (2026-10-07): every step below was previously untimed.
     step = time.time()
-    tokenizer = AutoTokenizer.from_pretrained(TOKENIZER_MODEL_NAME)
-    encoder_model = SentenceTransformer(ENCODER_MODEL_NAME)
-    _checkpoint("[post-clustering] load tokenizer + encoder", step)
+    chunk_doc_ids, chunk_ids, embeddings = get_chunks_for_doc_ids(doc_ids)
+    print(f"[{now()}] {keyword}: {len(chunk_ids):,} chunks read ({time.time() - step:.1f}s)")
+    if len(chunk_ids) == 0:
+        print(f"[{now()}] {keyword}: no chunk embeddings found for the {len(doc_ids):,} matched documents")
+        return None
 
     step = time.time()
-    chunk_text_lookup = build_chunk_text_lookup(representatives_df, matches_df, tokenizer)
+    k = choose_k(len(doc_ids))
+    representatives_df, k = cluster_chunks_and_select_representatives(chunk_doc_ids, chunk_ids, embeddings, k)
+    print(f"[{now()}] {keyword}: {len(representatives_df)} clusters selected ({time.time() - step:.1f}s)")
+
+    # CHANGE (2026-10-14): abstracts are fetched only for the winning
+    # documents (at most k), not for every matched abstract.
+    step = time.time()
+    abstracts_df = get_abstracts_for_doc_ids(representatives_df["doc_id"])
+    n_winners = len(representatives_df)
+    representatives_df = representatives_df.merge(abstracts_df, on="doc_id", how="left")
+    if len(representatives_df) != n_winners:
+        raise RuntimeError(f"Abstract lookup for '{keyword}' changed the number of representatives ({n_winners} to {len(representatives_df)}).")
+    print(f"[{now()}] {keyword}: abstracts of {abstracts_df['doc_id'].nunique()} winning documents loaded ({time.time() - step:.1f}s)")
+
+    # CHANGE (2026-10-14): loaded once per run, see get_tokenizer_and_encoder.
+    step = time.time()
+    tokenizer, encoder_model = get_tokenizer_and_encoder()
+
+    chunk_text_lookup = build_chunk_text_lookup(representatives_df, abstracts_df, tokenizer)
     representatives_df = representatives_df.copy()
     representatives_df["chunk_text"] = representatives_df.apply(
         lambda row: chunk_text_lookup.get((row["doc_id"], row["chunk_id"]), ""),
         axis=1,
     )
-    _checkpoint("[post-clustering] rebuild chunk_text for winning chunks", step, docs=representatives_df["doc_id"].nunique())
 
-    step = time.time()
-    representatives_df = score_chunk_text_against_stored_embeddings(representatives_df, chunks_df, encoder_model)
-    _checkpoint("[post-clustering] embedding verification TOTAL", step)
+    representatives_df = score_chunk_text_against_stored_embeddings(representatives_df, embeddings, encoder_model)
+    n_verified = int((representatives_df["embedding_verification_score"] >= SIMILARITY_WARNING_THRESHOLD).sum())
+    print(f"[{now()}] {keyword}: {n_verified} of {len(representatives_df)} chunks verified ({time.time() - step:.1f}s)")
 
-    step = time.time()
+    # CHANGE (2026-10-14): the large per keyword arrays are released here,
+    # so nothing from this keyword stays in memory while the next one runs.
+    del embeddings, chunk_doc_ids, chunk_ids
+    gc.collect()
+
+    representatives_df = representatives_df[OUTPUT_COLUMNS]
+
     target_dir = output_dir if output_dir is not None else OUTPUT_DIR
     os.makedirs(target_dir, exist_ok=True)
     out_path = os.path.join(target_dir, f"clusters_{keyword}.csv")
     representatives_df.to_csv(out_path, index=False)
-    print(f"Saved {len(representatives_df)} representatives to {out_path}")
-    _checkpoint("[post-clustering] save CSV", step)
 
-    _checkpoint(f"[build_representatives_csv] TOTAL for '{keyword}'", func_start)
     return representatives_df
 
 
 def main():
     """Run build_representatives_csv for every keyword in KEYWORDS."""
     for keyword in KEYWORDS:
-        print(f"\n{'=' * 60}")
-        print(f"Processing: '{keyword}'")
-        print(f"{'=' * 60}")
+        keyword_start = time.time()
         build_representatives_csv(keyword)
+        print(f"[{time.strftime('%H:%M:%S')}] {keyword}: done, total {time.time() - keyword_start:.1f}s")
 
 
 if __name__ == "__main__":
