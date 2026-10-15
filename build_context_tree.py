@@ -65,7 +65,7 @@ CONTEXT_TREES_DIR = "context_trees"
 
 # Root keywords to build trees for. Edit this list to change what gets
 # run, no command-line arguments needed.
-ROOT_KEYWORDS = ["endometriosis"]
+ROOT_KEYWORDS = ["endometriosis","covid","ketamine","iodine","covid","hypertension"]
 
 # Maximum number of technical_keywords that become child nodes per keyword.
 MAX_CHILDREN = 5
