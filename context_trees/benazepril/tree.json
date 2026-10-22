@@ -1,0 +1,123 @@
+{
+  "keyword": "benazepril",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "nephropathy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "albuminuria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Albuminuria is a condition characterized by the presence of albumin in urine, often indicative of kidney damage or disease, and is associated with an increased risk of chronic kidney disease (CKD) and cardiovascular events."
+        },
+        {
+          "keyword": "glomerulosclerosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glomerulosclerosis is a pathological condition characterized by the scarring or hardening of the glomeruli within the kidney, often leading to chronic kidney disease and end-stage renal disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nephropathy refers to kidney disease or damage, often indicated by high levels of albumin in urine and associated with conditions such as diabetic nephropathy and glomerulosclerosis."
+    },
+    {
+      "keyword": "amlodipine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blocker",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "angina",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Angina is a medical condition characterized by chest pain or discomfort that occurs when the heart muscle does not receive enough oxygen-rich blood, often manifesting as symptoms such as dyspnea, angina, and syncope."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A calcium channel blocker used in the treatment of hypertension and angina, and studied for its effects on various physiological parameters and interactions with other medications."
+    },
+    {
+      "keyword": "hydrochlorothiazide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diuretic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "diameter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The diameter of a network, which influences the expected stabilization time of self-stabilizing protocols and the running time of gossiping algorithms, as well as the size of structures like trichobezoars and the diameter of uncertainty sets in stochastic systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hydrochlorothiazide is a diuretic used in the treatment of hypertension and edema, which has been shown to reduce blood pressure and increase arteriolar diameter."
+    }
+  ],
+  "definition": "Benazepril is a medication commonly prescribed for hypertension and diabetic nephropathy, often in combination with other antihypertensive agents such as amlodipine or hydrochlorothiazide."
+}

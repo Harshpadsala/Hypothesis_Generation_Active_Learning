@@ -1,0 +1,80 @@
+{
+  "keyword": "cloxacillin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "penicillin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "samples",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Samples are discrete observations or measurements collected for analysis, such as urine samples in medical studies, or data samples used in simulations and control systems."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Penicillin is a compound used in the treatment of bacterial infections, characterized by its use in capturing biological samples and its significant role in the history of antibiotic development."
+    },
+    {
+      "keyword": "aureus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Gram-positive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
+    },
+    {
+      "keyword": "methicillin-susceptible",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "aureus",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
+        },
+        {
+          "keyword": "beta-lactam",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Beta-lactam antibiotics are associated with resistance mechanisms in bacteria, such as the production of beta-lactamases and alterations in penicillin-binding proteins, leading to methicillin resistance in Staphylococcus aureus and reduced efficacy against a range of Gram-negative organisms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Methicillin-susceptible Staphylococcus aureus (MSSA) refers to strains of Staphylococcus aureus that are sensitive to methicillin and other beta-lactam antibiotics."
+    }
+  ],
+  "definition": "Cloxacillin is a beta-lactam penicillin antibiotic used in the treatment of infections caused by methicillin-susceptible Staphylococcus aureus, particularly in intensive care units, and is also effective against certain gram-positive organisms."
+}

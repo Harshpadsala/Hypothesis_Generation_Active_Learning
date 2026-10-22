@@ -1,0 +1,137 @@
+{
+  "keyword": "methylphenobarbital",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "barbiturate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sedative",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+        },
+        {
+          "keyword": "anesthetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "epilepticus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Status epilepticus is a neurological condition characterized by prolonged seizures or a series of seizures without full recovery of consciousness between them, often associated with metabolic acidosis, shock, severe anaemia, hypoglycaemia, impaired consciousness, raised intracranial pressure, and a high risk of mortality."
+        },
+        {
+          "keyword": "anoxia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anoxia refers to conditions of deficient oxygen supply, leading to cellular and tissue damage, and is associated with various clinical and experimental scenarios such as cardiac failure, diabetic cardiomyopathy, and perinatal complications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
+    },
+    {
+      "keyword": "sedative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Haldol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Haldol is an antipsychotic medication, specifically a typical antipsychotic, used in the treatment of schizophrenia and other psychotic disorders, known for its potential to lower the seizure threshold and induce seizures, hyperthermia, and neuroleptic malignant syndrome."
+        },
+        {
+          "keyword": "Lorazepam",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lorazepam is a medication used for its anxiolytic, sedative, and anticonvulsant properties, often administered intravenously or intramuscularly for conditions such as anxiety, insomnia, and seizures."
+        },
+        {
+          "keyword": "hydrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrate refers to the process of adding water or the state of being saturated with water, as used in various contexts such as materials science and biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "CYP2C19",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "clopidogrel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clopidogrel is an antiplatelet medication that blocks the ADP receptor on platelets, reducing their ability to aggregate and form clots, and is used in the treatment and prevention of thrombotic events."
+        },
+        {
+          "keyword": "inhibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CYP2C19 is an enzyme that plays a critical role in the metabolic activation of clopidogrel, with reduced function variants associated with lower levels of clopidogrel metabolites and diminished platelet inhibition."
+    }
+  ],
+  "definition": "Methylphenobarbital is a barbiturate derivative used in the treatment of epilepsy and as a sedative, with pharmacokinetic properties including one-compartment and two-compartment drug distribution models, and is a substrate for the CYP2C19 enzyme."
+}

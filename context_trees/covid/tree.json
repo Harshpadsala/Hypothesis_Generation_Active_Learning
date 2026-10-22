@@ -1,0 +1,72 @@
+{
+  "keyword": "covid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "pandemic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "community",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A collective of individuals engaged in shared activities or interests, often within a specific geographical area or organization, as referenced in studies on public health, control systems, and social dynamics."
+        },
+        {
+          "keyword": "number",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "number refers to a mathematical concept used to quantify and measure various attributes including the number of components in a system, the number of states in a quantum system, or the number of levels in an inverter."
+        },
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+        }
+      ],
+      "duplicate": false,
+      "definition": "pandemic is a widespread occurrence of an infectious disease affecting a large number of people in a community at the same time"
+    },
+    {
+      "keyword": "(SARS-CoV-2)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coronavirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "coronavirus is a severe acute respiratory syndrome identified in Wuhan, China in 2019, caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), and declared a pandemic by WHO"
+        },
+        {
+          "keyword": "syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+        },
+        {
+          "keyword": "pandemic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "pandemic is a widespread occurrence of an infectious disease affecting a large number of people in a community at the same time"
+        }
+      ],
+      "duplicate": false,
+      "definition": "(SARS-CoV-2) is a severe acute respiratory syndrome coronavirus that caused a global pandemic, affecting millions of people worldwide."
+    }
+  ],
+  "definition": "covid is a global pandemic caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), leading to widespread healthcare system pressure and varying clinical care for patients."
+}

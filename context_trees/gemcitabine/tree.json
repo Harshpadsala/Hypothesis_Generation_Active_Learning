@@ -1,0 +1,101 @@
+{
+  "keyword": "gemcitabine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    }
+  ],
+  "definition": "gemcitabine is a chemotherapy drug used to treat various cancers, including pancreatic cancer, and is associated with specific pharmacokinetic properties and potential interactions with other drugs."
+}

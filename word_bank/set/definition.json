@@ -1,0 +1,13 @@
+{
+  "keyword": "set",
+  "definition": "educeRegion is a function that aggregates data within a specified region using a reducer, with parameters for geometry, scale, and optional settings for native resolution and maxPixels.",
+  "context_level_used": "intermediate",
+  "keyword_verified": false,
+  "children": [
+    "educeRegion",
+    "reducer",
+    "geometry",
+    "scale",
+    "resolution"
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "keyword": "ruplizumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "ligand",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "binds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of 'binds' encompasses the linking or connecting of entities, processes, or ideas, ranging from social connections within art collectives, dynamic web service compositions, ecological relationships between a city and its watershed, to the integration of theory and practice in humanities, the influence of social reality on individual behavior, the combination of data and ownership in data-centric architectures, the unification of various industries through tourism, the cohesion of thematic digital collections, the synchronization of Ca2+ and cAMP oscillations in pancreatic \u03b2-cells, the regulation of cAMP dynamics by Ca2+ and G protein-coupled receptors, the attachment of a monoclonal antibody to CD45 protein in cancer treatment, the interplay between cooperation and competition in industrial districts, the spiritual development in education, the formation of identity and social dominance, the critique of neoclassical theory by institutional economists, the creation of a shared sense of 'home', the chemical binding in the production of charcoal briquettes, and the binding of cisplatin to DNA in cancer treatment."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
+    }
+  ],
+  "definition": "Ruplizumab is an antibody that binds to the CD40 ligand."
+}

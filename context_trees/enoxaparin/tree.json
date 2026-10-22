@@ -1,0 +1,79 @@
+{
+  "keyword": "enoxaparin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "heparin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anticoagulation refers to the use of medications to prevent blood clot formation, typically prescribed for conditions such as atrial fibrillation and deep vein thrombosis."
+        },
+        {
+          "keyword": "clots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clots refer to blood clots, which are aggregates of blood components that can obstruct blood vessels, leading to conditions such as thrombosis, pulmonary embolism, and stroke."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        },
+        {
+          "keyword": "embolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Embolism refers to the obstruction of a blood vessel by a blood clot or other foreign matter circulating in the bloodstream, leading to complications such as pulmonary embolism, deep vein thrombosis, and arterial embolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Heparin is a medication used for anticoagulation, often administered to prevent blood clots in patients with conditions such as deep vein thrombosis or pulmonary embolism."
+    },
+    {
+      "keyword": "anticoagulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "formation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
+        },
+        {
+          "keyword": "medications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+        },
+        {
+          "keyword": "fibrillation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticoagulation refers to the use of medications to prevent blood clot formation, typically prescribed for conditions such as atrial fibrillation and deep vein thrombosis."
+    }
+  ],
+  "definition": "Enoxaparin is a low-molecular-weight heparin used for anticoagulation therapy, particularly in the prevention of deep vein thrombosis and pulmonary embolism."
+}

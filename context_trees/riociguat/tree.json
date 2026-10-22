@@ -1,0 +1,123 @@
+{
+  "keyword": "riociguat",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "stimulator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pad",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A pad is a device or component used in various contexts such as controlling body potential in electronic circuits, providing orthotic support in footwear, serving as a grounding pad in radiofrequency applications, and as part of rectenna associations in energy harvesting systems."
+        },
+        {
+          "keyword": "thermode",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A thermode is a device used to apply controlled thermal stimuli for the assessment of pain thresholds and thermal sensitivity in various medical and research settings."
+        },
+        {
+          "keyword": "controller",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A person or entity that exercises authority, regulates, or manages a system, process, or organization, often influencing strategic decisions and outcomes."
+        },
+        {
+          "keyword": "microcontroller",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A microcontroller is utilized to arrange the work of a logger, process potential values, synchronize a camera with an LED array, control an irrigation system, manage data acquisition, and perform various automated tasks in different systems."
+        },
+        {
+          "keyword": "broadband",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Broadband is a technology that enables high-speed data transmission and supports a wide range of frequencies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A device or system that initiates, promotes, or enhances a particular process or activity"
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "cGMP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "messenger",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A messenger is an individual or entity that conveys messages, information, or objects from one person or place to another, often playing a role in communication, transportation, or ceremonial functions."
+        },
+        {
+          "keyword": "neuroplasticity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuroplasticity refers to the ability of the brain to form new neural pathways and synaptic connections, often in response to learning or experience, and is implicated in recovery from brain injury and adaptation to environmental changes."
+        },
+        {
+          "keyword": "vasodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+        },
+        {
+          "keyword": "oxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
+    },
+    {
+      "keyword": "vasodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+    }
+  ],
+  "definition": "Riociguat is a soluble guanylate cyclase stimulator used in the treatment of pulmonary hypertension, including chronic thromboembolic pulmonary hypertension (CTEPH) and pulmonary arterial hypertension (PAH), that sensitizes guanylate cyclase to nitric oxide, enhancing cGMP production and exerting vasodilatory effects."
+}

@@ -1,0 +1,86 @@
+{
+  "keyword": "sertraline",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antidepressant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "neurotransmitters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
+    },
+    {
+      "keyword": "depression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sadness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sadness is a general emotional state characterized by feelings of discomfort, sorrow, or distress, often associated with loss, disappointment, or despair, and can influence various physiological and psychological responses."
+        },
+        {
+          "keyword": "interest",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+    },
+    {
+      "keyword": "disorders",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+    }
+  ],
+  "definition": "Sertraline is an antidepressant medication used to treat depression, anxiety disorders, and certain other mental/mood conditions, often in combination with other treatments like therapy."
+}

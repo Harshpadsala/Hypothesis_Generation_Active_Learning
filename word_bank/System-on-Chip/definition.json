@@ -1,0 +1,13 @@
+{
+  "keyword": "System-on-Chip",
+  "definition": "A System-on-Chip integrates various components, such as neural recording front-ends, feature extraction units, neural stimulators, and controllers, onto a single chip, often programmable and capable of wireless communication, optimized for specific applications like autonomous vehicles or neural interfaces.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "front-end",
+    "stimulator",
+    "controllers",
+    "FPGA",
+    "network"
+  ]
+}

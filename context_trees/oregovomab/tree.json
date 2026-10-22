@@ -1,0 +1,145 @@
+{
+  "keyword": "oregovomab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "CA125",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
+        },
+        {
+          "keyword": "survival",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Survival refers to the ability to continue existing or recovering from adverse conditions, often following a biological, ecological, or mechanical challenge."
+        },
+        {
+          "keyword": "metastasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CA125 mRNA expression is significantly higher in primary epithelial ovarian cancer (EOC) compared to benign tumors, borderline tumors, and normal ovarian tissue, and higher CA125 mRNA expression is associated with decreased frequency of lymph node metastasis and better overall survival in EOC patients."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "chemoimmunotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "immunotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemoimmunotherapy refers to the combined use of chemotherapy and immunotherapy to treat cancer, often resulting in prolonged remission but with a risk of relapse."
+    },
+    {
+      "keyword": "immunotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "kinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinetics refers to the study of rates of chemical processes, including the rates of reaction and the mechanisms by which reactions occur, as well as the motion and behavior of particles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+    }
+  ],
+  "definition": "Oregovomab is a murine IgG\u03ba1 monoclonal antibody targeting CA125, used in chemoimmunotherapy for ovarian cancer, acting as a therapeutic vaccine to induce immune responses against CA125-expressing tumor cells."
+}

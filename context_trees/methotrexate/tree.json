@@ -1,0 +1,159 @@
+{
+  "keyword": "methotrexate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "arthritis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "joints",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Joints are structures that connect bones and facilitate movement, often susceptible to conditions like arthritis and experiencing wear and tear or damage."
+        },
+        {
+          "keyword": "articular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Refers to the joints in the body, particularly the knee joint where articular cartilage is present and can be affected by conditions such as osteoarthritis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
+    },
+    {
+      "keyword": "psoriasis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "antineoplastic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "osteotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteotoxicity refers to the toxic effects on bone tissue, often characterized by disturbances in bone mineralization, structure, and function."
+        },
+        {
+          "keyword": "nephrotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+        },
+        {
+          "keyword": "mitochondria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mitochondria are organelles responsible for energy generation in the form of ATP, with roles in cellular respiration, calcium uptake, and regulation of apoptosis."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antineoplastic agents are drugs used to treat cancer by inhibiting the growth of malignant cells, often with significant side effects such as ototoxicity and nephrotoxicity."
+    }
+  ],
+  "definition": "Methotrexate is a medication used in the treatment of various conditions, including rheumatoid arthritis, psoriasis, and certain types of cancer, often in combination with other drugs or as part of chemotherapy."
+}

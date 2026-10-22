@@ -1,0 +1,65 @@
+{
+  "keyword": "ipilimumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "CTLA-4",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "(PD-1)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PD-1 is a co-stimulatory molecule encoded by the PDCD-1 gene, associated with immune responses, tolerance, and implicated in the pathogenesis of autoimmune diseases, chronic infections, and cancers, and is a target for immune checkpoint inhibitor therapies."
+        },
+        {
+          "keyword": "(CTLA-4)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CTLA-4 is a genetic polymorphism associated with osteosarcoma risk and is involved in the regulation of immune responses, particularly the expression of CTLA-4 and Foxp3 in regulatory T cells, which can be influenced by HMGB1 and TLR4."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CTLA-4 is a protein that plays a role in forming and maintaining peripheral tolerance of T cells, which control the activation and reactivity of T cells themselves, and is targeted by immune checkpoint inhibitors to treat various malignancies."
+    }
+  ],
+  "definition": "Ipilimumab is a fully humanized monoclonal antibody that blocks the activity of CTLA4, used in the treatment of metastatic melanoma and other cancers."
+}

@@ -1,0 +1,10 @@
+{
+  "keyword": "machine",
+  "definition": "A CNC machine consists of a sequence of variables associated with a domain, a set of constraints on these variables, and an objective function, represented by an incidence matrix called machine-part, which indicates the parts processed by different machines.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "matrix",
+    "machine-part"
+  ]
+}

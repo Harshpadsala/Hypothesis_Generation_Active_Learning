@@ -1,0 +1,129 @@
+{
+  "keyword": "paromomycin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "aminoglycoside",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "nephrotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aminoglycosides are a group of antibiotics used to treat Gram-negative bacterial infections, but their use is limited due to nephrotoxicity induced by oxidative stress in the kidneys."
+    },
+    {
+      "keyword": "ribosome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "translation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Translation refers to the process of converting text or speech from one language into another."
+        },
+        {
+          "keyword": "rRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "rRNA is a ribosomal RNA component that exhibits species-specific structural features and differences in sequence and protein composition, as demonstrated by its comparison with Bacillus subtilis 50S in studies using 2DTM."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "initiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "initiation is the process of starting or commencing an action, event, or procedure, often involving the establishment of a new system, control, or operation"
+        },
+        {
+          "keyword": "elongation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elongation is the process of increasing length or extending in a particular direction, observed in various biological, physical, and technological contexts such as cell growth, plasma shaping, and signal processing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ribosome is a molecular machine that translates mRNA into protein, involving stages of initiation, elongation, and termination, and is composed of rRNA and proteins, with distinct regions for binding mRNA and tRNAs."
+    },
+    {
+      "keyword": "translation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "language",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Language refers to the system of communication used by a particular community or country, encompassing spoken, written, or signed forms."
+        },
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "text",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "text refers to the encoded characters used in digital communication and computing"
+        },
+        {
+          "keyword": "speech",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Speech refers to the expression of thoughts and feelings through vocal sounds, including human communication and various animal vocalizations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Translation refers to the process of converting text or speech from one language into another."
+    }
+  ],
+  "definition": "Paromomycin is an aminoglycoside-type antibiotic that interferes with the recognition of cognate codon-anti-codon binding within the ribosomes during translation."
+}

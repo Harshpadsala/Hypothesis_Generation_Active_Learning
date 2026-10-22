@@ -25,6 +25,16 @@ keywords, a separate retry budget for each of the three checks, and a
 printed reason for every retry; see CHANGE comments)
 Updated: 2026-10-15 (log output reduced to timestamped one line messages:
 model loaded, retries and their reason, definition generated, total)
+Updated: 2026-10-15 (prompt size line before each generation, OOM named as the
+retry reason instead of a parse failure)
+Updated: 2026-10-15 (each evidence row cut to MAX_EVIDENCE_CHARS in the prompt)
+Updated: 2026-10-16 (result also carries total_generation_seconds, all attempts added up)
+Updated: 2026-10-17 (SYSTEM_PROMPT rule 5 reworded: technical keywords must be directly
+related to the keyword being defined, at least 2 are always returned, and both
+words of a related phrase may be listed as separate single words, and an organ
+named in the definition is listed as a term)
+Updated: 2026-10-16 (MAX_EVIDENCE_CHARS raised from 1500 to 2000)
+Updated: 2026-10-16 (rule 5, generic words bullet and single words bullet shortened)
 """
 
 import os
@@ -45,7 +55,7 @@ os.makedirs(RESULTS_DIR, exist_ok=True)
 # Keywords to process. Edit this list to change what gets generated,
 # no command-line arguments needed.
 # KEYWORDS = ["endometriosis", "covid", "asthma", "ketamine"]
-KEYWORDS = ["xanthinol"]
+KEYWORDS = ["buyers"]
 
 # Model used for generation.
 MODEL_ID = "microsoft/Phi-3.5-mini-instruct"
@@ -91,6 +101,14 @@ MAX_RETRIES_PER_CHECK = 2
 # text (SYSTEM_PROMPT rule 5 and the GroundedDefinition field description)
 # still says "2 to 5", so change those too if this value changes.
 MIN_TECHNICAL_KEYWORDS = 2
+
+# CHANGE (2026-10-15): longest text of one evidence row sent to the model.
+# A few rows (for example an abstract that is really a pasted reference list)
+# can be tens of thousands of characters long, and one such prompt of about
+# 28,000 tokens ran the GPU out of memory (keyword 'buyers'). Longer rows are
+# cut to this many characters around the keyword's first occurrence. Only the
+# prompt is shortened: clusters_<keyword>.csv keeps the full context text.
+MAX_EVIDENCE_CHARS = 2000
 
 
 def get_device():
@@ -169,7 +187,7 @@ class GroundedDefinition(BaseModel):
     # this field can reduce output fidelity on phi-3.5-mini.
     technical_keywords: list[str] = Field(
         default_factory=list,
-        description="2 to 5 single-word technical or medical terms from the definition sentence that characterize the keyword, ordered most to least relevant. No phrases, no duplicates, no generic non-technical words, does not include the keyword itself."
+        description="2 to 5 single-word technical or medical terms from the definition sentence that characterize the keyword and are directly related to it, ordered most to least relevant. No phrases, no duplicates, no generic non-technical words, does not include the keyword itself."
     )
     supporting_claims: list[int] = Field(
         ..., description="doc_ids from the evidence that support the definition. Each must be one of the doc_ids given in the evidence. No more than 15."
@@ -208,15 +226,40 @@ Rules you always follow:
    - If the evidence is contradictory across sources, write the definition in a way that reflects the most commonly supported view across the evidence, and do not silently pick one side without basis.
 
 5. TECHNICAL KEYWORDS
-   - List single-word technical or medical terms from the definition sentence you just wrote (not the evidence) that characterize the keyword: a mechanism, condition, disease, treatment, biological process, chemical/anatomical term, or medical application.
-   - Do NOT include generic English words that could describe anything, not specific to medicine or science: no "part", "unit", "whole", "system", "component", "element", "size", "length", "degree", "amount", "type", "process", "result", "measurement", "assessment", "evaluation", "indicator", "factor", "characteristic", or similar structural/quantity words. If nothing in the definition is a genuine technical or medical term, return fewer than 5 rather than padding with generic words.
+   - List single-word technical or medical terms from the definition sentence you just wrote (not the evidence) that characterize the keyword: a mechanism, condition, disease, treatment, biological process, chemical/anatomical term, or medical application. Every term must be directly related to the keyword and useful for explaining it.
+   - Do NOT include generic English words that are not specific to medicine or science, such as "part", "unit", "system", "type", "process", "result", "factor". If nothing in the definition is a genuine technical or medical term, still return at least 2 terms closest in meaning to the keyword.
    - List at least 2 and no more than 5.
-   - Single words only, no phrases. For a multi-word concept, extract its single most important word instead of dropping it (e.g. "blood pressure" -> "pressure", "iodine deficiency" -> "deficiency"). Hyphenated terms like "povidone-iodine" count as one word.
+   - If the definition names the organ or body part the keyword affects or belongs to (for example "lung" for asthma), include that organ as one of the terms.
+   - Single words only, no phrases. For a multi-word concept use its most important word (e.g. "blood pressure" -> "pressure"). If both words are directly related to the keyword, list each separately (e.g. keyword "heart", "oxygen pumping" -> "oxygen", "pumping"). Hyphenated terms like "povidone-iodine" count as one word.
    - Order most to least relevant. No duplicates, no single characters, no the keyword itself.
 
 6. OUTPUT FORMAT
    Output ONLY a single valid JSON object matching the required schema. No text before or after the JSON. No markdown code fences. No commentary.
 """
+
+
+def cap_evidence_text(text, keyword, max_chars=MAX_EVIDENCE_CHARS):
+    """Return `text` cut to at most `max_chars` characters, as a window
+    centered on the first whole word occurrence of `keyword` (the start
+    of the text if the keyword is not found). Short text is returned unchanged.
+
+    Parameters
+    ----------
+    text : str
+    keyword : str
+    max_chars : int
+
+    Returns
+    -------
+    str
+    """
+    text = str(text)
+    if len(text) <= max_chars:
+        return text
+    match = re.search(r"(?<!\w)" + re.escape(keyword) + r"(?!\w)", text, re.IGNORECASE)
+    center = match.start() + len(keyword) // 2 if match else max_chars // 2
+    start = max(0, min(center - max_chars // 2, len(text) - max_chars))
+    return text[start:start + max_chars].strip()
 
 
 def build_user_prompt(keyword, evidence_rows):
@@ -582,8 +625,20 @@ def generate_grounded_definition(model, tokenizer, device, keyword, evidence_row
             Total number of retry attempts made beyond the first, over
             all three checks.
     """
+    n_cut = sum(len(str(text)) > MAX_EVIDENCE_CHARS for _, text in evidence_rows)
+    evidence_rows = [(doc_id, cap_evidence_text(text, keyword)) for doc_id, text in evidence_rows]
     user_prompt = build_user_prompt(keyword, evidence_rows)
+    # CHANGE (2026-10-15): prompt size is logged so a GPU out of memory error
+    # can be traced to an unusually long prompt (one long context is enough).
+    longest_chars = max((len(str(text)) for _, text in evidence_rows), default=0)
+    print(
+        f"[{time.strftime('%H:%M:%S')}] {keyword}: prompt {len(tokenizer(user_prompt)['input_ids']):,} tokens, "
+        f"{len(evidence_rows)} contexts ({n_cut} cut to {MAX_EVIDENCE_CHARS:,} characters), "
+        f"longest context {longest_chars:,} characters"
+    )
+    attempt_start = time.time()
     result = _run_one_generation_attempt(model, tokenizer, device, user_prompt, GENERATION_ARGS)
+    total_generation_seconds = time.time() - attempt_start  # CHANGE (2026-10-16): all attempts added together
     retries_used = 0
     retries_by_check = {"parse failure": 0, "keyword missing": 0, "too few technical keywords": 0}
 
@@ -591,7 +646,7 @@ def generate_grounded_definition(model, tokenizer, device, keyword, evidence_row
         # Find the first check that fails for the current result.
         if result["parsed"] is None:
             check = "parse failure"
-            detail = "the output was not valid JSON"
+            detail = "GPU out of memory" if str(result["parse_error"]).startswith("OOM") else "the output was not valid JSON"
         elif not keyword_in_definition(keyword, result["parsed"].definition):
             check = "keyword missing"
             detail = "the keyword is not near the start of the definition"
@@ -629,7 +684,9 @@ def generate_grounded_definition(model, tokenizer, device, keyword, evidence_row
             retry_prompt = build_insufficient_keywords_retry_prompt(
                 keyword, evidence_rows, result["parsed"].technical_keywords
             )
+        attempt_start = time.time()
         result = _run_one_generation_attempt(model, tokenizer, device, retry_prompt, RETRY_GENERATION_ARGS)
+        total_generation_seconds += time.time() - attempt_start
 
     keyword_verified = result["parsed"] is not None and keyword_in_definition(keyword, result["parsed"].definition)
 
@@ -647,6 +704,10 @@ def generate_grounded_definition(model, tokenizer, device, keyword, evidence_row
 
     result["keyword_verified"] = keyword_verified
     result["retries_used"] = retries_used
+    # CHANGE (2026-10-16): wall clock seconds of every attempt added together
+    # (first attempt plus all retries), used by the keyword log in
+    # build_context_tree.py. generation_seconds still means the last attempt only.
+    result["total_generation_seconds"] = total_generation_seconds
     return result
 
 

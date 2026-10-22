@@ -1,0 +1,159 @@
+{
+  "keyword": "cethromycin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "ketolide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "macrolide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Macrolide is a class of antibiotics that includes erythromycin and clarithromycin, used to treat a variety of bacterial infections and known for their ability to suppress inflammatory reactions."
+        },
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ketolide is a modified macrolide antibiotic that retains activity against resistant respiratory pathogens and blocks protein synthesis by binding to bacterial ribosomal RNA."
+    },
+    {
+      "keyword": "macrolide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "erythromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Erythromycin is a macrolide antibiotic used in the treatment of various bacterial infections, including pertussis, streptococcal pharyngitis, and cat-scratch disease, and is known to confer resistance to certain bacteria through mechanisms such as the erm gene."
+        },
+        {
+          "keyword": "clarithromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clarithromycin is an antibiotic used in the treatment of various bacterial infections, including upper respiratory tract infections and Helicobacter pylori eradication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Macrolide is a class of antibiotics that includes erythromycin and clarithromycin, used to treat a variety of bacterial infections and known for their ability to suppress inflammatory reactions."
+    },
+    {
+      "keyword": "pneumoniae",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pneumonia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "meningitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Meningitis is an inflammation of the meninges, which covers the brain and spinal cord."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pneumoniae refers to the bacterium Streptococcus pneumoniae, which causes inflammation in the lungs and can lead to severe diseases such as pneumococcal meningitis."
+    },
+    {
+      "keyword": "erythromycin-resistant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "erythromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Erythromycin is a macrolide antibiotic used in the treatment of various bacterial infections, including pertussis, streptococcal pharyngitis, and cat-scratch disease, and is known to confer resistance to certain bacteria through mechanisms such as the erm gene."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "mutations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+        },
+        {
+          "keyword": "genes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genes are represented as binary sequences in computational models, which are converted into decimal variables according to specific constraints for further analysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Erythromycin-resistant refers to bacterial strains that have developed mechanisms to survive exposure to erythromycin, an antibiotic, often involving genetic mutations or the acquisition of resistance genes."
+    },
+    {
+      "keyword": "pharmacodynamic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacodynamic refers to the study of the biochemical and physiological effects of drugs and their mechanisms of action on the body."
+    }
+  ],
+  "definition": "Cethromycin is a ketolide, a new class of semisynthetic macrolide derivatives, with activity against Streptococcus pneumoniae, including erythromycin-resistant isolates, and potentially improved pharmacodynamic and therapeutic benefits compared to other macrolides."
+}

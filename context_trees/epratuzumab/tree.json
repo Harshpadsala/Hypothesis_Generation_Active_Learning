@@ -1,0 +1,109 @@
+{
+  "keyword": "epratuzumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "CD22",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "conjugates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conjugates are used in various biomedical applications, including the formation of antibody-drug conjugates, the conjugation of enzymes and proteins, and the linking of complex biological molecules for therapeutic purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD22 is a cell surface marker typically expressed on B cells, targeted by certain monoclonal antibodies and antibody-drug conjugates for therapeutic purposes in B-cell malignancies."
+    },
+    {
+      "keyword": "neoplasms",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "equilibrium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equilibrium refers to a state of balance or stability, often involving equal forces or influences, where there is no net change over time, as seen in various biological, chemical, physical, and economic systems."
+        },
+        {
+          "keyword": "regeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regeneration refers to the process of renewal, restoration, or growth in biological organisms, including the regeneration of liver tissue, blood components, and neural pathways, as well as the restoration of function in damaged organs such as the heart and the liver."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neoplasms are dissipative structures formed de novo in the host organism under conditions far from thermodynamic equilibrium, often described as a form of random blastoid regeneration."
+    },
+    {
+      "keyword": "immunotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "kinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinetics refers to the study of rates of chemical processes, including the rates of reaction and the mechanisms by which reactions occur, as well as the motion and behavior of particles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+    }
+  ],
+  "definition": "Epratuzumab is a humanized monoclonal antibody targeting CD22, used in clinical trials for lymphoid neoplasms and autoimmune diseases, demonstrating therapeutic activity by modulating B-cell activation and signaling."
+}

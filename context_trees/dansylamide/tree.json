@@ -1,0 +1,115 @@
+{
+  "keyword": "dansylamide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "fluorophore",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fluorescence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
+        },
+        {
+          "keyword": "emission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Emission is the release or discharge of energy, particles, or waves, especially as a product of a particular process or activity."
+        },
+        {
+          "keyword": "wavelength",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Wavelength is a physical property of light or other electromagnetic radiation related to the distance between successive peaks or troughs, used in various contexts such as laser treatment, flagella identification, vacuum spectrometry, and HPLC analysis."
+        },
+        {
+          "keyword": "excitation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excitation refers to the process of stimulating a system or substance to a higher energy state, often involving the spread of excitation over physiological systems such as the heart, or the use of computers to simulate and visualize system responses."
+        },
+        {
+          "keyword": "lines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various technologies and biological structures, 'lines' refer to specific configurations such as transmission lines, coplanar waveguides, and microstrip lines, which are integral components in microwave engineering and medical imaging techniques."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A fluorophore is a fluorescent chemical compound that can re-emit light when excited by a specific wavelength, used in various biomedical applications such as tagging proteins for imaging, measuring glucose levels, and detecting biomarkers."
+    },
+    {
+      "keyword": "binding",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "contiguous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+    },
+    {
+      "keyword": "rOv20",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DAUDA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DAUDA is a fluorescent fatty acid analogue that is released upon binding of liver fatty acid-binding protein (FABP) to anionic phospholipid vesicles, resulting in a loss of fluorescence intensity."
+        },
+        {
+          "keyword": "emission",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Emission is the release or discharge of energy, particles, or waves, especially as a product of a particular process or activity."
+        },
+        {
+          "keyword": "peak",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Peak refers to the highest point or maximum level reached by a wave, quantity, or value, often used to describe the maximum gain or performance in various contexts such as antenna design, security vulnerabilities, and biological studies."
+        },
+        {
+          "keyword": "nano-meters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": null
+        }
+      ],
+      "duplicate": false,
+      "definition": "rOv20 shifts the peak emission of DAUDA from 541 nm to 485 nm, increasing emission intensity."
+    }
+  ],
+  "definition": "Dansylamide exhibits minimal binding to rOv20, indicating that its fluorophore group does not contribute to the binding of dansylated fatty acids."
+}

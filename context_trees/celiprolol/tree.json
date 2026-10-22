@@ -1,0 +1,108 @@
+{
+  "keyword": "celiprolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "beta-blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "falls",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Falls refers to the decrease in pressure in a fluid leading to cavitation phenomena that can damage devices or machine parts such as pumps, propellers, and impellers."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+        },
+        {
+          "keyword": "metoprolol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metoprolol is a medication commonly used to reduce heart rate and blood pressure, typically administered orally or intravenously."
+        },
+        {
+          "keyword": "carvedilol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carvedilol is a nonselective beta-blocker with partial alpha-1 adrenergic antagonistic activity, used in the treatment of hypertension, heart failure, and other cardiovascular conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A nonselective beta-blocker associated with an increased risk of falls, especially when replacing metoprolol with carvedilol."
+    },
+    {
+      "keyword": "selective",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "parameters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+        },
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        },
+        {
+          "keyword": "accuracy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Selective refers to methods or processes that are designed to target or focus on specific elements, conditions, or parameters, often to improve efficiency, accuracy, or performance, while excluding others."
+    },
+    {
+      "keyword": "vasodilating",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vasodilator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+        },
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilating agent is a substance that induces vasodilation, the widening of blood vessels, which can decrease blood pressure and increase blood flow."
+    }
+  ],
+  "definition": "Celiprolol is a beta-1 selective beta-blocker with high intrinsic sympathomimetic activity, used in the treatment of hypertension and shown to have vasodilating properties."
+}

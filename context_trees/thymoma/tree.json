@@ -1,0 +1,87 @@
+{
+  "keyword": "thymoma",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "malignant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "growths",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growths are undesirable developments that may require surgical removal, such as tumors or vestigial organs, and are to be avoided in design or biological contexts."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Malignant refers to a condition or process that is harmful, progressive, and potentially life-threatening, often used to describe cancerous growths or aggressive diseases."
+    },
+    {
+      "keyword": "tumor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "benign",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Benign refers to conditions, behaviors, or characteristics that are harmless, non-threatening, or having a neutral effect."
+        },
+        {
+          "keyword": "malignant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Malignant refers to a condition or process that is harmful, progressive, and potentially life-threatening, often used to describe cancerous growths or aggressive diseases."
+        },
+        {
+          "keyword": "invade",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Invade refers to the act of entering or forcing entry into a space, territory, or domain, often without permission, as demonstrated in various contexts such as drone surveillance, medical invasion of tissues, and unauthorized access to systems."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A tumor is an abnormal mass of tissue that arises from uncontrolled cell growth, which can be benign or malignant, and may invade nearby tissues or spread to other parts of the body."
+    },
+    {
+      "keyword": "thymus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "T-Cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "T-Cells are immune cells that can interact with DNA through groove binding or intercalation, exhibit cytotoxic activity against cancer cells, and are involved in immune responses, including the response to radiotherapy and the potential for cross-priming of tumor-specific effector T-cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The thymus is an immune organ that produces T-Cells, which are crucial for protecting the body against foreign organisms, and is involved in immune system regulation, particularly through its role in T-cell development."
+    }
+  ],
+  "definition": "Thymoma is a type of malignant tumor that originates from the thymic gland."
+}

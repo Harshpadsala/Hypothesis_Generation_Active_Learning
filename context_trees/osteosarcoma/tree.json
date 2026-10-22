@@ -1,0 +1,123 @@
+{
+  "keyword": "osteosarcoma",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "resection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "surgical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surgical refers to procedures involving incision of the body tissues to treat disease, injury, or deformity."
+        },
+        {
+          "keyword": "removal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Removal is the act of eliminating or taking away something, often resulting in a decrease in quantity or value."
+        },
+        {
+          "keyword": "organ",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An anatomical structure within the body that performs a specific function, such as a sensory organ, a component of the circulatory system, or a part of the musculoskeletal system."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resection refers to the surgical removal of part of an organ or tissue, often performed to treat disease or injury."
+    },
+    {
+      "keyword": "response",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "effectiveness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effectiveness is the capacity of a method, treatment, or system to produce a desired or intended result, as demonstrated through experimental results, simulations, or comparative analysis in various contexts such as medical treatments, technological advancements, and educational interventions."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+    }
+  ],
+  "definition": "Osteosarcoma is the most common primary bone cancer, whose standard treatment includes pre-operative chemotherapy followed by resection, with chemotherapy response used for prognosis and management."
+}

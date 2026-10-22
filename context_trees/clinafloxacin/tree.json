@@ -1,0 +1,123 @@
+{
+  "keyword": "clinafloxacin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "fluoroquinolone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pump",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A device that mechanically moves fluids or gases, typically used to transfer liquids or circulate fluids within a system"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fluoroquinolone is a class of broad-spectrum antibiotics used for prophylaxis of infection following transrectal prostate biopsy, associated with resistance mutations and efflux pumps like NorA in Staphylococcus aureus."
+    },
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "strains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+    },
+    {
+      "keyword": "gyrase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fluoroquinolones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fluoroquinolones are a class of antibiotics commonly used in human and veterinary medicine, associated with resistance mechanisms, environmental presence, and potential adverse effects such as tendinopathy and tendon rupture."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gyrase is an enzyme targeted by fluoroquinolones, involved in bacterial DNA replication, with mutations conferring antibiotic resistance."
+    },
+    {
+      "keyword": "IV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+        },
+        {
+          "keyword": "members",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Members are individuals who are part of a group, organization, or system, often with specific roles or functions within that context."
+        },
+        {
+          "keyword": "heads",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heads is the uppermost part of the human body, often associated with leadership roles and frequently featured in cultural and historical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IV communication involves direct or indirect exchanges between cluster members and cluster heads, encompassing various inter-cluster communication forms."
+    }
+  ],
+  "definition": "Clinafloxacin is a fluoroquinolone antibiotic that exhibits activity against a range of bacteria, including drug-resistant strains, and targets DNA gyrase and topoisomerase IV, showing synergy with certain antibiotics and independent action with others."
+}

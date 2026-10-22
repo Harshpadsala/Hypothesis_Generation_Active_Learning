@@ -1,0 +1,94 @@
+{
+  "keyword": "nadroparin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "heparin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulation refers to the use of medications to prevent blood clot formation, typically prescribed for conditions such as atrial fibrillation and deep vein thrombosis."
+        },
+        {
+          "keyword": "clots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clots refer to blood clots, which are aggregates of blood components that can obstruct blood vessels, leading to conditions such as thrombosis, pulmonary embolism, and stroke."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        },
+        {
+          "keyword": "embolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Embolism refers to the obstruction of a blood vessel by a blood clot or other foreign matter circulating in the bloodstream, leading to complications such as pulmonary embolism, deep vein thrombosis, and arterial embolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Heparin is a medication used for anticoagulation, often administered to prevent blood clots in patients with conditions such as deep vein thrombosis or pulmonary embolism."
+    },
+    {
+      "keyword": "thromboembolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "clot",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A blood clot is a collection of blood that has changed from a liquid to a gel, forming a semi-solid mass that can obstruct blood vessels and lead to conditions such as deep vein thrombosis, pulmonary embolism, stroke, and myocardial infarction."
+        },
+        {
+          "keyword": "vessel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A vessel is a structure that can be used as a substitute for arteries, tolerating arterial pressure without aneurysm formation, as demonstrated by Carrel and Guthrie."
+        },
+        {
+          "keyword": "embolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Embolism refers to the obstruction of a blood vessel by a blood clot or other foreign matter circulating in the bloodstream, leading to complications such as pulmonary embolism, deep vein thrombosis, and arterial embolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thromboembolism refers to the formation of a blood clot within a blood vessel that subsequently dislodges and obstructs blood flow, potentially causing life-threatening complications such as pulmonary embolism."
+    },
+    {
+      "keyword": "syndromes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "pathology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathology is the study and diagnosis of diseases with a focus on the structural and functional changes in tissues or organs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndromes are a general term for a collection of symptoms that consistently occur together or a condition characterized by a set of associated signs and characteristics, often indicating a common pathology."
+    }
+  ],
+  "definition": "Nadroparin is a low-molecular-weight heparin (LMWH) used for the prevention and treatment of venous thromboembolism and in patients with non-ST-segment-elevation acute coronary syndromes."
+}

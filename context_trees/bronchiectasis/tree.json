@@ -1,0 +1,130 @@
+{
+  "keyword": "bronchiectasis",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+    },
+    {
+      "keyword": "infection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "multiplication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Multiplication refers to the process of increasing in number or quantity, as observed in various biological and physical contexts such as cell multiplication, swarm operation, and wave growth."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+    },
+    {
+      "keyword": "response",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "effectiveness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effectiveness is the capacity of a method, treatment, or system to produce a desired or intended result, as demonstrated through experimental results, simulations, or comparative analysis in various contexts such as medical treatments, technological advancements, and educational interventions."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+    },
+    {
+      "keyword": "damage",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "congestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+    }
+  ],
+  "definition": "Bronchiectasis is a progressive respiratory disease characterized by repeated lower respiratory tract infections and exaggerated inflammatory responses to respiratory pathogens, leading to serious heart and lung problems."
+}

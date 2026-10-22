@@ -27,6 +27,7 @@ from its row; the tokenizer and encoder are loaded once per run; see
 CHANGE comments)
 Updated: 2026-10-15 (log output reduced to one timestamped line per step
 with its seconds; the checkpoint, memory and "Saved" lines are removed)
+Updated: 2026-10-16 (NO_RESULT records why no result was produced, for the keyword log)
 """
 
 import gc
@@ -84,6 +85,11 @@ _tokenizer_and_encoder = None
 # to change what gets processed, no command-line arguments needed.
 # KEYWORDS = ["endometriosis", "covid", "asthma", "ketamine"]
 KEYWORDS = ["covid"]
+
+# CHANGE (2026-10-16): why build_representatives_csv last returned None
+# ("no documents found" or "no chunk embeddings found"), so the caller can
+# record the reason. Overwritten on every call that returns None.
+NO_RESULT = {"reason": ""}
 
 
 def get_tokenizer_and_encoder():
@@ -305,6 +311,7 @@ def build_representatives_csv(keyword, output_dir=None):
     print(f"[{now()}] {keyword}: {len(doc_ids):,} documents found ({time.time() - step:.1f}s)")
     if len(doc_ids) == 0:
         print(f"[{now()}] {keyword}: no matches found")
+        NO_RESULT["reason"] = "no documents found"  # CHANGE (2026-10-16): read by build_context_tree.py for its keyword log
         return None
 
     step = time.time()
@@ -312,6 +319,7 @@ def build_representatives_csv(keyword, output_dir=None):
     print(f"[{now()}] {keyword}: {len(chunk_ids):,} chunks read ({time.time() - step:.1f}s)")
     if len(chunk_ids) == 0:
         print(f"[{now()}] {keyword}: no chunk embeddings found for the {len(doc_ids):,} matched documents")
+        NO_RESULT["reason"] = "no chunk embeddings found"
         return None
 
     step = time.time()

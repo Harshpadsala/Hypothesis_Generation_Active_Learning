@@ -1,0 +1,101 @@
+{
+  "keyword": "tramadol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "analgesic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "relief",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relief refers to the alleviation of distress, pain, or difficulty, often through the provision of services or solutions in various contexts such as disaster response, healthcare, and technology."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "formulations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formulations refer to different methodologies and structures applied in various biomedical and pharmaceutical contexts, such as embedding pixel-wise contextual attention mechanisms in neural networks, creating lipid nanoparticle formulations for siRNA delivery, establishing methods for tracking performance, and developing cosmetic formulations for hair growth."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+    },
+    {
+      "keyword": "opioid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analgesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analgesia refers to the therapeutic relief of pain without loss of consciousness."
+        },
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "addiction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Addiction is a persistent pattern of behaviors that is typically characterized by an overwhelming desire or compulsion to engage in a specific activity or consume a substance, often leading to negative consequences and requiring significant psychological or physiological dependence."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        },
+        {
+          "keyword": "treatments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
+    },
+    {
+      "keyword": "non-opioid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A non-opioid refers to a class of analgesic medications that act through mechanisms other than opioid receptor activation, offering an alternative to opioids with potentially fewer side effects and lower risk of dependency."
+    }
+  ],
+  "definition": "Tramadol hydrochloride is a synthetic analgesic drug with opioid and non-opioid characteristics, primarily affecting the central nervous system, used to relieve pain and treat other neurotic and psychotic diseases."
+}

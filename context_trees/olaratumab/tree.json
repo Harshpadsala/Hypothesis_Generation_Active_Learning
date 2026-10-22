@@ -1,0 +1,72 @@
+{
+  "keyword": "olaratumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "(PDGFR\u03b1)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "metastasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
+        },
+        {
+          "keyword": "stage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stage refers to a specific phase or period within a sequence of events or development, often characterized by distinct features or conditions."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "(PDGFR\u03b1) is a protein significantly expressed in colorectal cancer and correlates with lymph node metastasis and Duke stage, playing a role in the development, invasion, and metastasis of colorectal cancer."
+    }
+  ],
+  "definition": "Olaratumab is a fully human monoclonal antibody specific for platelet-derived growth factor receptor alpha (PDGFR\u03b1), used in combination with doxorubicin for the treatment of advanced soft tissue sarcoma."
+}

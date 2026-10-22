@@ -1,0 +1,101 @@
+{
+  "keyword": "androstanedione",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "dihydrotestosterone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "androgen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Androgen is a steroid hormone that plays a crucial role in the development and maintenance of male characteristics, and is involved in various physiological processes including the regulation of spermatogenesis and the growth of prostate cancer."
+        },
+        {
+          "keyword": "testosterone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Testosterone is a steroid hormone with a core structure of cyclo-pentenophenanthrene ring, which forms the C-19 ring when a 19th carbon atom is added, and the C-21 pregnane ring when a two-carbon lateral chain is added."
+        },
+        {
+          "keyword": "5-alpha-reductase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "5-alpha-reductase is an enzyme that converts testosterone into dihydrotestosterone, playing a role in prostatic development and affected by treatments such as finasteride and Serenoa repens."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dihydrotestosterone is a potent androgen derived from testosterone by 5-alpha-reductase conversion, involved in male genital development, immune function modulation, and various physiological effects."
+    },
+    {
+      "keyword": "5\u03b1-reductase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "testosterone",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Testosterone is a steroid hormone with a core structure of cyclo-pentenophenanthrene ring, which forms the C-19 ring when a 19th carbon atom is added, and the C-21 pregnane ring when a two-carbon lateral chain is added."
+        },
+        {
+          "keyword": "dihydrotestosterone",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Dihydrotestosterone is a potent androgen derived from testosterone by 5-alpha-reductase conversion, involved in male genital development, immune function modulation, and various physiological effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "5\u03b1-reductase is an enzyme that converts testosterone to dihydrotestosterone, playing a critical role in conditions such as benign prostatic hyperplasia and androgenic alopecia."
+    },
+    {
+      "keyword": "dehydrogenase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "hydrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+    }
+  ],
+  "definition": "Androstanedione is a metabolite of testosterone and androstenedione, involved in the conversion to dihydrotestosterone and 5\u03b1-androstanedione-3,17-dione, with enzymes such as 5\u03b1-reductase and hydroxysteroid dehydrogenases playing a role in its metabolism."
+}

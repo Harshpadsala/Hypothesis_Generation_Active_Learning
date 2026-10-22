@@ -1,0 +1,137 @@
+{
+  "keyword": "copper",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electropermeabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+        },
+        {
+          "keyword": "spindle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        },
+        {
+          "keyword": "centrosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    },
+    {
+      "keyword": "wiring",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "circuits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Circuits refer to the pathways or channels through which electrical signals are transmitted in various systems, including semiconductor manufacturing, neural networks, and fluid dynamics."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Wiring is the process of connecting different elements to enable communication or functionality, often used in the context of electrical circuits, medical procedures, or structural support systems."
+    },
+    {
+      "keyword": "disinfection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "cross-contamination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cross-contamination is the unintended mixing or transfer of microorganisms, such as bacteria or viruses, between substances, environments, or individuals, often leading to infection or compromised sample integrity."
+        },
+        {
+          "keyword": "settings",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Settings refer to the configuration parameters or conditions established for the optimal operation or performance of a system, device, or process."
+        },
+        {
+          "keyword": "safety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Disinfection refers to the process of eliminating or reducing pathogenic microorganisms on surfaces, objects, or in the air to prevent infection and cross-contamination, particularly important in medical settings and food safety."
+    },
+    {
+      "keyword": "needles",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "injections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injections refer to the administration of medication, substances, or other treatments through injections, as described in various medical and treatment contexts."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "experiments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+        }
+      ],
+      "duplicate": false,
+      "definition": "needles are instruments used for various purposes such as medical injections, surgical procedures, and scientific experiments"
+    }
+  ],
+  "definition": "Copper is utilized in various applications, including as a material for electrical wiring, in photovoltaic cells, and in medical treatments such as copper sulfate for disinfection and copper needles for therapeutic purposes."
+}

@@ -1,0 +1,115 @@
+{
+  "keyword": "cisplatin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "nephrotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "vancomycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vancomycin is an antibiotic used to treat serious bacterial infections, particularly those caused by Gram-positive bacteria, including methicillin-resistant Staphylococcus aureus (MRSA) and vancomycin-resistant enterococci (VRE)."
+        },
+        {
+          "keyword": "cisplatin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+    },
+    {
+      "keyword": "neuropathy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nerves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nerves are structures that transmit signals between different parts of the body and the brain, often associated with sensations, movements, and autonomic functions."
+        },
+        {
+          "keyword": "diabetes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+        },
+        {
+          "keyword": "ulcers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ulcers are open sores or lesions that develop when the skin or mucous membranes are eroded away, often due to prolonged pressure or underlying disease, and can be found in various locations such as the stomach, intestines, and extremities."
+        },
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neuropathy is a condition that affects the nerves, often associated with diabetes, leading to symptoms such as numbness, tingling, and pain, and can result in complications like foot ulcers and infections."
+    }
+  ],
+  "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+}

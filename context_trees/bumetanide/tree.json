@@ -1,0 +1,87 @@
+{
+  "keyword": "bumetanide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "diuretic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diuresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diuresis refers to the increased production of urine by the kidneys, often induced by medications such as furosemide or as a physiological response to conditions like hypervolemia."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
+    },
+    {
+      "keyword": "NKCC1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cotransporter",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A cotransporter is a membrane transport protein that moves more than one species of molecule or ion through a membrane in the same direction, exemplified by the Na+/K+/2Cl\u2212 cotransporter and SGLT2."
+        },
+        {
+          "keyword": "chloride",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chloride is involved in establishing Gibbs-Donnan equilibrium, where the product of the concentrations of Na+ and Cl\u2212 ions is constant across a membrane, and is a component in various biological and chemical processes such as mucociliary clearance, antifungal activity, and the synthesis of ionic compounds."
+        },
+        {
+          "keyword": "potassium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Potassium plays a critical role in cardiovascular function, affecting heart rate, blood pressure, and ventricular depolarization, and is involved in the pathophysiology of conditions like cirrhosis and portal hypertension, as well as in the immune response and electrolyte balance."
+        },
+        {
+          "keyword": "sodium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sodium is a chemical element that is essential for life and is commonly used in various biomedical applications such as nuclear reactors, fermentation processes, and as an electrolyte in medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NKCC1 is a sodium-potassium-chloride cotransporter that regulates the transportation of chloride, potassium, and sodium across cell membranes, and is key in modulating ion movement across the epithelium, the volume of cells, and antimicrobial activity."
+    },
+    {
+      "keyword": "cotransporter",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "SGLT2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SGLT2 is a low affinity, high capacity sodium-glucose cotransporter located mainly in the S1 segment of the proximal tubule of the kidney, used as second-line antidiabetics by enhancing glycemic control through increased urinary glucose excretion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A cotransporter is a membrane transport protein that moves more than one species of molecule or ion through a membrane in the same direction, exemplified by the Na+/K+/2Cl\u2212 cotransporter and SGLT2."
+    }
+  ],
+  "definition": "Bumetanide is a loop diuretic identified in drug analysis for treating cancer, heart diseases, edema, and breast cancer, and is involved in ion transport inhibition studies, particularly affecting NKCC1 and Na+-K+-2Cl- cotransport."
+}

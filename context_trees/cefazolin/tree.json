@@ -1,0 +1,152 @@
+{
+  "keyword": "cefazolin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cefalosporin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "beta-lactamase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Beta-lactamase refers to enzymes produced by some bacteria that hydrolyze beta-lactam antibiotics such as penicillins, cephalosporins, cephamycins, and carbapenems, causing bacterial resistance to these antibiotics."
+        },
+        {
+          "keyword": "coli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
+        },
+        {
+          "keyword": "pneumonia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
+        },
+        {
+          "keyword": "baumannii",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "baumannii is a bacterium frequently associated with hospital-acquired infections and known for its multidrug resistance, particularly in the context of Acinetobacter baumannii strains isolated from various clinical settings and their resistance profiles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cefalosporin is a class of antibiotics to which certain bacterial strains, including extended-spectrum beta-lactamase producing Escherichia coli, Klebsiella pneumonia, and multi-drug resistant Acinetobacter baumannii, are highly sensitive, particularly when combined with beta-lactamase inhibitors, but resistant to ampicillin and Gentamicin."
+    },
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "strains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+    },
+    {
+      "keyword": "preoperative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "preparation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+        },
+        {
+          "keyword": "planning",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Planning refers to the systematic process of making decisions and allocating resources to achieve specific goals, often involving the organization and layout of space, the development of strategies, and the anticipation of future needs or events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "preoperative refers to the period or phase before a surgical operation, involving patient evaluation, preparation, and planning."
+    },
+    {
+      "keyword": "aureus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Gram-positive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
+    },
+    {
+      "keyword": "epidermidis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biofilm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biofilm is a structured community of microorganisms adhering to a surface, enclosed in a self-produced extracellular polymeric matrix and exhibiting distinct phenotypic characteristics."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "penicillins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Penicillins are a class of antibiotics used to treat various bacterial infections, characterized by their ability to inhibit the synthesis of bacterial cell walls and are effective against Gram-positive bacteria, with some resistance noted in certain strains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Staphylococcus epidermidis is a bacterium that has been isolated from various environments and is known for its resistance to semisynthetic penicillins and its ability to produce biofilms."
+    }
+  ],
+  "definition": "cefazolin is a first-generation cephalosporin antibiotic typically administered preoperatively to prevent infection, with common pathogens including Staphylococcus aureus and Staphylococcus epidermidis, and used in various clinical settings such as peritoneal dialysis catheter insertion and postoperative prophylaxis."
+}

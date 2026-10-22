@@ -1,0 +1,123 @@
+{
+  "keyword": "butabarbital",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "barbiturate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sedative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+        },
+        {
+          "keyword": "anesthetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "epilepticus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Status epilepticus is a neurological condition characterized by prolonged seizures or a series of seizures without full recovery of consciousness between them, often associated with metabolic acidosis, shock, severe anaemia, hypoglycaemia, impaired consciousness, raised intracranial pressure, and a high risk of mortality."
+        },
+        {
+          "keyword": "anoxia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anoxia refers to conditions of deficient oxygen supply, leading to cellular and tissue damage, and is associated with various clinical and experimental scenarios such as cardiac failure, diabetic cardiomyopathy, and perinatal complications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
+    },
+    {
+      "keyword": "site",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "apparatus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An instrument or device used for a specific purpose, particularly in scientific, medical, or technical contexts."
+        },
+        {
+          "keyword": "insulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulation refers to materials and methods used to prevent the transfer of heat, sound, or electricity, commonly applied in construction, electronics, and environmental control to enhance energy efficiency and safety."
+        },
+        {
+          "keyword": "network",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
+    },
+    {
+      "keyword": "[14C]amobarbital",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "status": "failed",
+      "definition": null
+    },
+    {
+      "keyword": "IC50",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+        },
+        {
+          "keyword": "inhibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IC50 refers to the concentration of a substance that inhibits a specific biological process or biological component by 50%"
+    }
+  ],
+  "definition": "Butabarbital is a barbiturate with a stoichiometry of one barbiturate-binding site per acetylcholine-binding site, as indicated by the complete inhibition of displaceable [14C]amobarbital binding by other barbiturates, except for barbital, which has a higher IC50."
+}

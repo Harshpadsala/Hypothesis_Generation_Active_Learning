@@ -1,0 +1,159 @@
+{
+  "keyword": "dalteparin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "anticoagulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "formation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
+        },
+        {
+          "keyword": "medications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+        },
+        {
+          "keyword": "fibrillation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticoagulation refers to the use of medications to prevent blood clot formation, typically prescribed for conditions such as atrial fibrillation and deep vein thrombosis."
+    },
+    {
+      "keyword": "subcutaneously",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "skin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Subcutaneously refers to the administration of substances directly into the subcutaneous tissue layer beneath the skin."
+    },
+    {
+      "keyword": "oral",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oral refers to the administration of medication by mouth, as opposed to other routes such as intravenous or topical."
+    },
+    {
+      "keyword": "INR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Ratio",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ratio refers to the quantitative relationship between two numbers showing how many times the first number contains the second, used in various contexts such as teacher-to-student ratio, ideas-to-examples ratio, and risk factors ratio."
+        },
+        {
+          "keyword": "anticoagulants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants are medications used to prevent or treat blood clots, with specific considerations for their use in patients with contraindications such as high INR levels, large wounds, or peripheral arterial disease."
+        },
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+        }
+      ],
+      "duplicate": false,
+      "definition": "INR refers to the International Normalized Ratio, a standardized measure used to determine the effectiveness of anticoagulants and monitor blood clotting time."
+    },
+    {
+      "keyword": "warfarin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        },
+        {
+          "keyword": "poison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Poison is a substance or agent that can cause harm or death, used in various contexts such as network security vulnerabilities, medical conditions, and chemical reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Warfarin is an anticoagulant medication used to prevent and treat thrombosis and is also an effective rat poison, with its mechanism involving the inhibition of vitamin K-dependent coagulation factors."
+    }
+  ],
+  "definition": "Dalteparin is administered subcutaneously and orally for anticoagulation, with a typical dosage of 10,000 U/kg once daily and an INR target of 2.0."
+}

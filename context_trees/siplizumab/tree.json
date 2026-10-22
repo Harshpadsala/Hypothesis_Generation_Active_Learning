@@ -1,0 +1,165 @@
+{
+  "keyword": "siplizumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "IgG1\u03ba",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "IgG",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IgG is a type of immunoglobulin that is produced in response to infection and is the most abundant antibody in the blood, playing a crucial role in the immune response."
+        },
+        {
+          "keyword": "subclass",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A specific category within a broader class, often defined by additional constraints or characteristics, and frequently used in the context of model selection, biological classification, or technological categorization."
+        },
+        {
+          "keyword": "Fas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "FAS refers to Feature-Aggregation-Separation, a method proposed for crossing-scene pedestrian identification to improve recognition accuracy by aggregating and separating features twice."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        },
+        {
+          "keyword": "carcinoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+        }
+      ],
+      "duplicate": false,
+      "definition": "IgG1\u03ba is a subclass of IgG antibodies characterized by its association with Fas-mediated apoptosis induction in lung carcinoma cells."
+    },
+    {
+      "keyword": "CD2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "CD7",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CD7 is a molecule typically expressed on normal CD4+ T cells, often deficient on malignant T cells in cutaneous T cell lymphoma, and is used in immunophenotyping for various hematological conditions."
+        },
+        {
+          "keyword": "eosinophil",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Eosinophil is a type of white blood cell characterized by numerous clear vacuoles and an association with allergic responses and inflammation, often observed in increased numbers in conditions such as asthma and hypersensitivity pneumonitis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD2 is a marker expressed on mature 'memory' helper T cells and is involved in T cell receptor signaling, often deficient in CD7 expression, and plays a role in the immune response to infection and autoimmune diseases."
+    },
+    {
+      "keyword": "T-cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "intercalation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intercalation is the process of inserting molecules between the layers of another material, affecting their physical and chemical properties."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "cross-priming",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cross-priming is a mechanism by which dendritic cells present extracellular antigens to CD8+ T cells through MHC class I molecules, requiring cognate CD4+ T cell help, and is essential for inducing CD8+ cytotoxic T lymphocyte responses in both viral infections and cancer."
+        }
+      ],
+      "duplicate": false,
+      "definition": "T-cells are immune cells that can interact with DNA through groove binding or intercalation, exhibit cytotoxic activity against cancer cells, and are involved in immune responses such as cross-priming of tumor-specific effector T-cells and recognition of antigens presented by the major histocompatibility complex."
+    },
+    {
+      "keyword": "NK-cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lymphocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "granularity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Granularity refers to the level of detail or precision in measurement, data representation, or analysis, often affecting the interpretation of results or the identification of patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NK-cells are a type of large granular lymphocytes that can generate a fast immune response against infected or transformed cells."
+    }
+  ],
+  "definition": "siplizumab is a humanized IgG1\u03ba class monoclonal antibody that binds to the CD2 receptor on human T- and NK-cells."
+}

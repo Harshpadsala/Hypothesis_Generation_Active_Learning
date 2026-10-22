@@ -1,0 +1,11 @@
+{
+  "keyword": "VI",
+  "definition": "Virtual Instrument, a client in a TCP DAQ server that acquires data from sensors for processing",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "server",
+    "sensors",
+    "acquisition"
+  ]
+}

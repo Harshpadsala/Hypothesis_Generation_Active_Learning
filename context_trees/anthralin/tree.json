@@ -1,0 +1,94 @@
+{
+  "keyword": "anthralin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "psoriasis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+    },
+    {
+      "keyword": "cytokines",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemokines are a large family of structurally homologous cytokines that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes through peripheral lymphoid tissues, playing a critical role in the defense against intracellular bacteria by orchestrating cell traffic and recirculation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "lymphocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+    },
+    {
+      "keyword": "dermatitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "(Th2)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "(Th2) cells are a subset of T-helper cells that secrete immunoregulatory cytokines, particularly IL-4, IL-5, and IL-13, and are implicated in allergic inflammatory responses."
+        },
+        {
+          "keyword": "impairment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impairment is a condition or action that limits, reduces, or hinders the normal function, performance, or quality of a system, process, or individual, often leading to a decrease in efficiency or effectiveness."
+        },
+        {
+          "keyword": "pruritus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pruritus is a sensation of itching that can be associated with various conditions, including allergic reactions, chronic diseases, and as a side effect of certain medications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dermatitis is a chronic inflammatory skin disease characterized by T helper 2 cell (Th2)-shifted abnormal immunity, skin barrier impairment, and pruritus."
+    }
+  ],
+  "definition": "Anthralin is a topical medication used in the treatment of psoriasis that induces irritant dermatitis and has been shown to modulate cytokine expression and inhibit proinflammatory cytokines while stimulating immunosuppressive cytokines."
+}

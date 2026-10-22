@@ -1,0 +1,13 @@
+{
+  "keyword": "risk",
+  "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "saturation",
+    "zero",
+    "fault",
+    "runaway",
+    "oscillation"
+  ]
+}

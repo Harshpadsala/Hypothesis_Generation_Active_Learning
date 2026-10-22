@@ -1,0 +1,74 @@
+{
+  "keyword": "vitamin_d",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "pregnancy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mellitus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+        },
+        {
+          "keyword": "ultrasound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ultrasound is a diagnostic imaging technique using high-frequency sound waves to produce images of structures within the body, commonly used for examining the abdomen, heart, blood vessels, and other organs, and for guiding needle placement in minimally invasive procedures."
+        },
+        {
+          "keyword": "malformation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malformation refers to an abnormal structure or position of an organ or tissue, often present from birth and potentially associated with genetic syndromes or environmental factors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pregnancy is a condition in which a female's uterus supports the development of an embryo and fetus, as evidenced by ultrasound detection of fetal malformations and gestational diabetes mellitus."
+    },
+    {
+      "keyword": "predictive_performance",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "status": "failed",
+      "definition": null
+    },
+    {
+      "keyword": "ROC_curve",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ability is the capacity to anticipate and navigate through challenging situations, which is refined through experience and volume."
+        },
+        {
+          "keyword": "threshold",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Threshold is a predefined value used to determine the point at which a particular condition is met, such as the onset of a physiological response, the initiation of a control mechanism, or the transition between different states or phases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ROC_curve is a graphical plot illustrating the diagnostic ability of a binary classifier system as its discrimination threshold is varied."
+    },
+    {
+      "keyword": "area_under_curve",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "status": "failed",
+      "definition": null
+    }
+  ],
+  "definition": "Vitamin_D is a significant factor associated with pregnancy outcomes, as indicated by its moderate predictive performance in ROC curve analysis."
+}

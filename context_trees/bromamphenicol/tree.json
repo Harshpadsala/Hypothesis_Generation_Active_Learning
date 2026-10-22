@@ -1,0 +1,137 @@
+{
+  "keyword": "bromamphenicol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "strains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+    },
+    {
+      "keyword": "adhesin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biofilm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biofilm is a structured community of microorganisms adhering to a surface, enclosed in a self-produced extracellular polymeric matrix and exhibiting distinct phenotypic characteristics."
+        },
+        {
+          "keyword": "pathogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A potentially lethal, highly contagious pathogen elicits cell-mediated immunity involving cytokines and chemokines, primarily forming and maintaining granulomas to contain its spread within the body."
+        },
+        {
+          "keyword": "attachment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Attachment is the act of connecting or fastening something to another, often used in the context of network connections, surgical procedures, or molecular interactions."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adhesin is a molecule that facilitates the attachment of a pathogen to host cells, often playing a role in biofilm formation and infection, as exemplified by YadA in Yersinia enterocolitica and FadA in Fusobacterium nucleatum."
+    },
+    {
+      "keyword": "haemagglutinin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+        },
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A biological agent that can infect organisms and cause disease, often studied through models of transmission dynamics, detection methods, and impacts on health systems"
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "agglutination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agglutination refers to the clumping or sticking together of cells, particles, or molecules, often detected through specific serological tests such as slide agglutination, indicating reactions like auto-agglutination in pathological blood or iso-agglutination among patients with the same disease."
+        },
+        {
+          "keyword": "attachment",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Attachment is the act of connecting or fastening something to another, often used in the context of network connections, surgical procedures, or molecular interactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Haemagglutinin is a glycoprotein that causes red blood cells to agglutinate, characteristic of influenza virus structure and function, and involved in virus attachment and entry into host cells."
+    },
+    {
+      "keyword": "interactions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coupling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coupling refers to the process of connecting or joining two or more entities, systems, or concepts, often to enhance performance, functionality, or security."
+        },
+        {
+          "keyword": "exchange",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exchange is the process involving the reciprocal giving and receiving of items, information, or services between parties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+    }
+  ],
+  "definition": "Bromamphenicol is an antibiotic that binds to the adhesin subunit of Dr haemagglutinin, inhibiting its receptor interactions."
+}

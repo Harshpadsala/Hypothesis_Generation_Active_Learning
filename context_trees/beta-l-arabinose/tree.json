@@ -1,0 +1,80 @@
+{
+  "keyword": "beta-l-arabinose",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "monosaccharide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+    },
+    {
+      "keyword": "mutarotase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "anomers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anomers are specific forms of sugar molecules distinguished by the configuration around the anomeric carbon, affecting their interaction with proteins and their biological activity."
+        },
+        {
+          "keyword": "catalysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Catalysis is a key phenomenon in various energy processes, including feedstock conversion, tar cracking, emission abatement, and optimizations of energy use, particularly within heterogeneous, catalytic nano-scale systems where chemical reactions typically proceed at very high rates at a gas-solid interface."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mutarotase is an enzyme that catalyzes the interconversion between the \u03b1 and \u03b2 anomers of certain sugars, including D-glucose and D-galactose."
+    },
+    {
+      "keyword": "fluoride-hydrolase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "alpha-d-glucosyl",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "alpha-d-glucosyl is a monosaccharide residue involved in specific binding properties to neoglycoprotein-substituted microcarriers, distinguishing between glucose-receptor-rich and glucose-receptor-poor cell subpopulations, and part of the reaction sequence in enzyme action involving ion-pair intermediates and a covalent enzyme intermediate."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fluoride-hydrolase is an enzyme associated with alpha-d-glucosyl activity."
+    }
+  ],
+  "definition": "beta-l-arabinose is a monosaccharide that serves as a substrate for specific enzymes, such as mutarotase, but is not hydrolyzed by glucosyl fluoride-hydrolase."
+}

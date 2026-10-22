@@ -1,0 +1,130 @@
+{
+  "keyword": "basiliximab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conflict",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+        },
+        {
+          "keyword": "opposition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "transplantation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer is the act of moving or conveying something from one place to another, as seen in various contexts such as the transfer of power, goods, or knowledge."
+        },
+        {
+          "keyword": "replacement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "replacement is the act of substituting one element, component, or method with another, often to improve functionality, performance, or to address specific issues or limitations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+    },
+    {
+      "keyword": "immunosuppression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transplantation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunosuppression refers to the reduction of the activation or efficacy of the immune system, often induced therapeutically to prevent the rejection of transplanted organs or to treat autoimmune diseases."
+    }
+  ],
+  "definition": "Basiliximab is an IL-2 receptor antagonist used as an induction therapy in organ transplantation to prevent the initial immune response and allow for a lower overall intensity of maintenance immunosuppression."
+}

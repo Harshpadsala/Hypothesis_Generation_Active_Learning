@@ -1,0 +1,108 @@
+{
+  "keyword": "fibrosis",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "tissue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cellular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cellular automata are discrete dynamical systems that consist of patterns of symbols on a grid, which change according to a locally determined transition rule."
+        },
+        {
+          "keyword": "organizational",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organizational refers to the structured arrangement and management of activities, resources, and people within an entity, often to achieve specific goals or functions."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+    },
+    {
+      "keyword": "scarring",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "healing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Healing refers to the biological and physiological processes involved in the repair and regeneration of tissues and organs, including the restoration of normal function after injury or disease."
+        },
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+        },
+        {
+          "keyword": "fibrosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
+        },
+        {
+          "keyword": "strictures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strictures refer to narrowed or constricted areas that can occur in various anatomical and physiological contexts, such as ureteral, esophageal, biliary, ductal, and vascular systems, often requiring medical intervention or management."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Scarring refers to the process of forming fibrous tissue in an organ or area of the body as a natural part of healing after an injury or surgery, which can lead to fibrosis, strictures, and stenosis."
+    },
+    {
+      "keyword": "dysfunction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "outcomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
+    }
+  ],
+  "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
+}

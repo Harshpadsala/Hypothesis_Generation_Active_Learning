@@ -1,0 +1,137 @@
+{
+  "keyword": "prulifloxacin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "ulifloxacin",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": null
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "Cmax",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+        },
+        {
+          "keyword": "plasma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cmax refers to the maximum concentration achieved in plasma following a single dose."
+    },
+    {
+      "keyword": "Tmax",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "temperature",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Temperature is a measure of the thermal state of a system, often associated with heat and environmental conditions affecting biological processes and human comfort."
+        },
+        {
+          "keyword": "bath",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A facility for bathing, including communal bathhouses in Japan for various disorders and a bath in a learning platform for keeping participants engaged, as well as a bath in a home environment for elderly care."
+        },
+        {
+          "keyword": "cofiring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cofiring refers to the process of burning two or more different types of fuel simultaneously in a combustion device, such as a power plant, to reduce emissions and improve efficiency."
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "density",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tmax refers to the maximum temperature reached during a process, such as in coal cofiring experiments, pharmacokinetic studies, or the peak temperature in a thermal bath affecting relic density."
+    }
+  ],
+  "definition": "Prulifloxacin is a prodrug whose active compound, ulifloxacin, is derived from its transformation after oral administration and intestinal absorption, with pharmacokinetic parameters including Cmax, Tmax, AUC, and t1/2 measured in healthy volunteers."
+}

@@ -1,0 +1,159 @@
+{
+  "keyword": "palbociclib",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "kinases",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        },
+        {
+          "keyword": "autophagy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Autophagy is a cellular degradation process involving the lysosomal breakdown of cellular components, regulated by a signaling system and playing roles in cell growth, aging, stress resistance, and disease processes."
+        },
+        {
+          "keyword": "maintenance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "maintenance is the process of preserving and maintaining an operational state or condition, often involving regular checks, repairs, and updates to prevent deterioration or failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Kinases are a family of serine/threonine kinases that produce multiple cellular responses, including changes in cell-cycle control, DNA repair, apoptosis, autophagy, and telomere maintenance, as well as pathways involving RNA processing and modulation of energy metabolism, especially when human mutations in key components of this signaling cascade cause genome instability and cancer."
+    },
+    {
+      "keyword": "CDK4",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        },
+        {
+          "keyword": "family",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
+        },
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "CDK4 is a protein serine/threonine kinase that belongs to the CMGC family and is a target of selective reversible inhibitors approved for the treatment of hormone receptor-positive metastatic breast cancer."
+    },
+    {
+      "keyword": "CDK6",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CDK6 is a cyclin-dependent kinase that, along with CDK4, is selectively reversibly inhibited by drugs approved for hormone receptor-positive metastatic breast cancer treatment and is involved in cell cycle regulation."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    }
+  ],
+  "definition": "palbociclib is a selective inhibitor of cyclin-dependent kinases CDK4 and CDK6, used in combination with endocrine therapy for the treatment of hormone receptor-positive advanced breast cancer, showing efficacy in prolonging the first cleavage in SCNT embryos and improving developmental competence of SCNT derived embryos in vitro, and identified as a potential target in KRAS-mutant NSCLC"
+}

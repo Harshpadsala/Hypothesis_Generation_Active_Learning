@@ -1,0 +1,144 @@
+{
+  "keyword": "idronoxil",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "radiosensitizer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "doses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A radiosensitizer is a substance that sensitizes cells to the lethal effects of ionizing radiation, allowing the use of lower radiation doses for equivalent cancer control while minimizing adverse effects to normal tissues."
+    },
+    {
+      "keyword": "ENOX2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oxidase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidase is an enzyme activity initially thought exclusive to phagocytes of the immune system, but discovered in vascular smooth muscle cells, which has since been identified as a homolog of phagocyte NADPH Oxidase called Nox1, with a family of Nox enzymes investigated for their roles in vascular pathologies."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        },
+        {
+          "keyword": "cytotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ENOX2, also known as tumor-associated NADH oxidase (tNOX), is a growth-related protein expressed in transformed cells, correlating with malignant phenotype, and is a target of certain compounds inducing apoptosis and cytotoxicity."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes, systems, or methods that are in the stage of growth, maturation, or progression towards a more advanced or complex state."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to processes or systems that are controlled or maintained within set parameters or limits, often to achieve a desired outcome or maintain stability."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    },
+    {
+      "keyword": "microenvironment",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The microenvironment refers to the immediate physical and biochemical surroundings of cells, including factors such as cytokines, cellular interactions, and extracellular matrix components, which influence cellular functions and behaviors."
+    }
+  ],
+  "definition": "Idronoxil (NOX66) is a radiosensitizer that targets ENOX2, an enzyme expressed on cancer cells, to promote apoptosis and modulate the immune microenvironment, particularly in non-small cell lung cancer (NSCLC) and metastatic prostate cancer (mCRPC)."
+}

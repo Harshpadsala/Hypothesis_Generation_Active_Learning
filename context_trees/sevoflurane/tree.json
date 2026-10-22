@@ -1,0 +1,123 @@
+{
+  "keyword": "sevoflurane",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transactions refer to the exchange of goods, services, or financial instruments between parties, often involving the transfer of ownership and the management of expense accountability records."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+    },
+    {
+      "keyword": "anesthesia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+    },
+    {
+      "keyword": "propofol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anesthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+        },
+        {
+          "keyword": "isoflurane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isoflurane is a volatile anesthetic agent used for the induction and maintenance of general anesthesia, often in combination with other drugs or gases."
+        },
+        {
+          "keyword": "remifentanil",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Remifentanil is an opioid analgesic that can cause myocardial oxidative stress in rats when administered at high rates for prolonged periods and is known for its rapid hydrolysis in blood, unaffected by liver function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Propofol is a widely used agent for induction of anesthesia in patients, administered intravenously and maintained with isoflurane or remifentanil, known for rapid wake-up times and low postoperative nausea and vomiting rates."
+    },
+    {
+      "keyword": "fentanyl",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "opioid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
+        },
+        {
+          "keyword": "transdermal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transdermal delivery is a method of administering medications through the skin, typically using patches, to achieve systemic effects without the need for injections or oral routes."
+        },
+        {
+          "keyword": "IV",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IV communication involves direct or indirect exchanges between cluster members and cluster heads, encompassing various inter-cluster communication forms."
+        },
+        {
+          "keyword": "propofol",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Propofol is a widely used agent for induction of anesthesia in patients, administered intravenously and maintained with isoflurane or remifentanil, known for rapid wake-up times and low postoperative nausea and vomiting rates."
+        },
+        {
+          "keyword": "remifentanil",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Remifentanil is an opioid analgesic that can cause myocardial oxidative stress in rats when administered at high rates for prolonged periods and is known for its rapid hydrolysis in blood, unaffected by liver function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fentanyl is a potent opioid used for pain management, often administered via transdermal patches, IV boluses, or as part of anesthesia protocols, including in combination with other agents like propofol and remifentanil."
+    }
+  ],
+  "definition": "Sevoflurane is an inhaled anesthetic agent used for the induction and maintenance of general anesthesia, often combined with other drugs like fentanyl and propofol."
+}

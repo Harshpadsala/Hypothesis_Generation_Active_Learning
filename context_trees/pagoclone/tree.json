@@ -1,0 +1,94 @@
+{
+  "keyword": "pagoclone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cyclopyrrolone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+        },
+        {
+          "keyword": "GABA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "GABA is the principal inhibitory neurotransmitter in the human brain, measurable with magnetic resonance spectroscopy, and has varying effects on cortical levels across the lifespan, with structural analogs tested for CNS depressant and muscle relaxant activities."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "profile",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "profile is a detailed description or characteristic representation of an individual, situation, or concept, often used to assess or highlight specific attributes or achievements."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A cyclopyrrolone is a nonbenzodiazepine hypnotic agent used in the treatment of insomnia, which increases the normal transmission of the neurotransmitter GABA in the central nervous system similarly to benzodiazepines but through a different mechanism, and has a unique binding profile at the GABAA receptor complex."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    }
+  ],
+  "definition": "Pagoclone is a novel cyclopyrrolone that acts as a partial GABA A receptor agonist."
+}

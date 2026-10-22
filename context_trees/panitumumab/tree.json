@@ -1,0 +1,158 @@
+{
+  "keyword": "panitumumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "(EGFR)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "expression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+        },
+        {
+          "keyword": "carcinoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EGFR is a receptor that is expressed at higher levels in asthmatic animals than controls, and its expression is significantly correlated with the occurrence and development of hepatocellular carcinoma (HCC), and is associated with the prognosis of nasopharyngeal cancer (NPC), involved in airway mucin production, and targeted by anti-cancer agents."
+    },
+    {
+      "keyword": "(mCRC)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "metastatic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metastatic refers to the spread of cancer cells from the original site to distant parts of the body, forming new tumors in organs or tissues not originally involved."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "mutation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metastatic colorectal cancer (mCRC) treatment is based on tumor and patient-related factors, molecular information, and the use of molecular targeting agents such as anti-angiogenic agents and EGFR antibodies, with the choice of treatment influenced by the presence of specific mutations like RAS and KRAS."
+    },
+    {
+      "keyword": "KRAS",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oncogene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An oncogene is a gene that, when altered by mutation, amplification, or other genetic changes, can lead to the development of cancer by promoting cell growth and proliferation."
+        },
+        {
+          "keyword": "mutation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
+        },
+        {
+          "keyword": "adenocarcinoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenocarcinoma is a type of cancer that forms in mucus-secreting glands throughout the body, including the lungs, pancreas, and breast."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "G12V",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "G12V is a mutation that locks the ROP2 GTPase in the GTP bound form, causing it to become constitutively active and consequently activate downstream signaling events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "KRAS is an oncogene frequently mutated in various forms of cancer, including adenocarcinoma of the lung and colorectal cancer, with specific mutations such as KRAS G12V associated with a worse prognosis in pancreatic ductal adenocarcinoma."
+    }
+  ],
+  "definition": "Panitumumab is a humanized IgG2 monoclonal antibody targeting the epidermal growth factor receptor (EGFR), used in the treatment of metastatic colorectal cancer (mCRC), with efficacy limited to patients harboring tumors with wild-type KRAS."
+}

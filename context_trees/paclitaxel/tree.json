@@ -1,0 +1,145 @@
+{
+  "keyword": "paclitaxel",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "mitigate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mitigate refers to the action of reducing the severity, seriousness, or painfulness of something; to make less severe or less problematic."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+    },
+    {
+      "keyword": "species",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "taxonomy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Taxonomy refers to a systematic classification of models and methods for the control, analysis, operation, and planning of UPFCs in smart power systems."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        }
+      ],
+      "duplicate": false,
+      "definition": "species is a category used in biological taxonomy to classify and name groups of organisms sharing common characteristics"
+    },
+    {
+      "keyword": "carboplatin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Carboplatin is a platinum-based chemotherapeutic drug often used in combination with other agents for the treatment of various cancers, including non-small cell lung cancer (NSCLC), ovarian cancer, and esophageal cancer."
+    },
+    {
+      "keyword": "cisplatin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "nephrotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+        },
+        {
+          "keyword": "neuropathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuropathy is a condition that affects the nerves, often associated with diabetes, leading to symptoms such as numbness, tingling, and pain, and can result in complications like foot ulcers and infections."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+    },
+    {
+      "keyword": "fungi",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "perspiration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Perspiration is a physiological process that involves the production and excretion of sweat, often as a response to heat, exercise, or stress, and can be influenced by various factors such as ambient temperature and emotional states."
+        },
+        {
+          "keyword": "waste",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waste is a byproduct resulting from various processes, including industrial production, agricultural practices, and human activities, that is often considered undesirable and requires management or disposal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+    }
+  ],
+  "definition": "Paclitaxel is a chemotherapeutic drug derived from Yew (Taxus species) trees, used in combination with other agents like carboplatin and cisplatin, and known for its production by endophytic fungi associated with yew trees."
+}

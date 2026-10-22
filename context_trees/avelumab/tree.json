@@ -1,0 +1,101 @@
+{
+  "keyword": "avelumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "IgG1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "immunoglobulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunoglobulin is a protein used in various diagnostic and therapeutic applications, including detection of specific antigens, measurement of immunoglobulin levels, and as a component of therapeutic agents like intravenous immunoglobulin."
+        },
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "IgG",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IgG is a type of immunoglobulin that is produced in response to infection and is the most abundant antibody in the blood, playing a crucial role in the immune response."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IgG1 is a subclass of immunoglobulin G monoclonal antibody, often used in therapeutic applications and as a marker in diagnostic assays."
+    },
+    {
+      "keyword": "anti-PD-L1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "(PD-L1)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PD-L1 is a protein associated with higher grade tumors and a lower survival rate for several neoplasms, and its expression is generally low in prostate cancer but high in enzalutamide-resistant cases."
+        },
+        {
+          "keyword": "microenvironment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The microenvironment refers to the immediate physical and biochemical surroundings of cells, including factors such as cytokines, cellular interactions, and extracellular matrix components, which influence cellular functions and behaviors."
+        },
+        {
+          "keyword": "immunotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-PD-L1 refers to monoclonal antibodies targeting the programmed death-ligand 1 (PD-L1) surface receptor, used in cancer immunotherapy to release immune response inhibition within the tumor microenvironment."
+    },
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    }
+  ],
+  "definition": "Avelumab is a human IgG1 anti-PD-L1 monoclonal antibody approved for the treatment of metastatic Merkel cell carcinoma and platinum-treated urothelial carcinoma."
+}

@@ -1,0 +1,94 @@
+{
+  "keyword": "phenytoin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "anti-epileptic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "osteoarthritis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteoarthritis is a degenerative joint disease characterized by the progressive loss of cartilage and changes in bone, often leading to pain, stiffness, and functional impairment, commonly affecting the knee and hip joints."
+        },
+        {
+          "keyword": "photolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Photolysis refers to the chemical process in which a chemical compound is broken down by photons, typically involving the absorption of light and subsequent cleavage of chemical bonds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-epileptic drugs are used in the management of epilepsy, with some having side effects on bone and vitamin-D metabolism, and are also employed in conditions like PTSD, obesity, and as alternatives to surgery or other treatments."
+    },
+    {
+      "keyword": "seizures",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+    },
+    {
+      "keyword": "forms",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "work",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Work refers to the physical or mental effort put into tasks, including the design, simulation, and fabrication of antennas and the application of various technologies and methodologies in diverse fields such as veterinary diagnostics, infrastructure studies, and optical communications."
+        },
+        {
+          "keyword": "waveguides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waveguides are structures used to guide electromagnetic waves, optical fibers, or acoustic waves, with applications in telecommunications, sensing, and integrated circuits."
+        },
+        {
+          "keyword": "cavities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cavities are spaces or depressions found within various structures, such as teeth, where decay can occur, or within organs or tissues where abnormalities or diseases may develop."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Forms refer to various configurations and arrangements, such as the interplay between different forms of institutional work in cultural institutions or the structural design of photonic crystal waveguides and resonant cavities."
+    }
+  ],
+  "definition": "Phenytoin is a medication used for its anti-epileptic properties to treat and prevent seizures, and is commercially available in various dosage forms."
+}

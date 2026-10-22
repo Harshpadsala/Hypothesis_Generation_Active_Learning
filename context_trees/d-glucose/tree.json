@@ -1,0 +1,94 @@
+{
+  "keyword": "d-glucose",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "monosaccharide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+    },
+    {
+      "keyword": "isomer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "variant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A variant is a different form or version of something, often used to describe different implementations or adaptations within a particular context."
+        },
+        {
+          "keyword": "bond",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+        },
+        {
+          "keyword": "orientation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Orientation refers to the alignment or positioning of an object or system, often in a specific direction or path, and is a critical factor in various scientific and technical contexts such as graph theory, medical diagnostics, and network management."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An isomer is a structural variant of a molecule differing from another in the position of a single bond or in spatial orientation, without altering the number of atoms of each element, typically affecting the physical and/or chemical properties."
+    },
+    {
+      "keyword": "L-glucose",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enantiomer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
+        },
+        {
+          "keyword": "barrier",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A barrier is an obstacle or hindrance that prevents or restricts passage, understanding, or effective communication, as illustrated in various contexts such as geometric illustrations, sign language comprehension, climate change impacts, hearing protection, and technological challenges."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "L-glucose is a non-nutritive enantiomer of D-glucose that is not metabolized by cells and does not readily cross the blood\u2013brain barrier, used as an osmotic control in various biological experiments."
+    }
+  ],
+  "definition": "d-glucose is a monosaccharide that is a complete mirror-image isomer of L-glucose, used in various biological and medical applications."
+}

@@ -1,0 +1,79 @@
+{
+  "keyword": "n-methylnicotinamide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "MATE1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "extrusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Extrusion is the process involving the forcing of material through a die or orifice to create a specific shape or pattern, commonly used in manufacturing, biological systems, and various scientific applications."
+        },
+        {
+          "keyword": "cation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A positively charged ion, typically found in biological systems and involved in various cellular processes such as signaling and enzyme function."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        },
+        {
+          "keyword": "metformin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metformin is a biguanide medication primarily used to treat type 2 diabetes by improving insulin sensitivity and lowering blood glucose levels."
+        }
+      ],
+      "duplicate": false,
+      "definition": "MATE1 is a multidrug and toxin extrusion protein that facilitates the excretion of organic cations into bile and urine, and is involved in the pharmacokinetics of various drugs."
+    },
+    {
+      "keyword": "MATE2-K",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transporter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
+        },
+        {
+          "keyword": "cation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A positively charged ion, typically found in biological systems and involved in various cellular processes such as signaling and enzyme function."
+        },
+        {
+          "keyword": "kidney",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The kidney is a vital organ responsible for filtering waste products from the blood and regulating electrolyte balance, blood pressure, and fluid balance in the body."
+        },
+        {
+          "keyword": "gene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "MATE2-K is an efflux transporter protein of organic cation primarily expressed in the kidney and encoded by the SLC47A2 gene, impacting the pharmacokinetics of various drugs."
+    }
+  ],
+  "definition": "n-methylnicotinamide is an endogenous substrate of MATE1 and MATE2-K, involved in the efflux of cationic drugs into the urine, and a basolateral influx transporter, organic cation transporter 2."
+}

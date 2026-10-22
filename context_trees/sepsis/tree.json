@@ -1,0 +1,129 @@
+{
+  "keyword": "sepsis",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    },
+    {
+      "keyword": "dysfunction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "outcomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
+    },
+    {
+      "keyword": "care",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "accuracy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
+        },
+        {
+          "keyword": "outcomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Care involves meticulous handling and attention to detail in various contexts such as numerical methods, system stability, and control systems to ensure accuracy, stability, and desired performance outcomes."
+    },
+    {
+      "keyword": "protocols",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Protocols are systematic procedures or sets of rules designed to guide actions, particularly in healthcare, drug testing, fabrication, and user networks, ensuring standardized practices and outcomes."
+    }
+  ],
+  "definition": "Sepsis is a systemic inflammatory response syndrome that can lead to organ dysfunction and is associated with high mortality rates, often requiring intensive care and specific treatment protocols."
+}

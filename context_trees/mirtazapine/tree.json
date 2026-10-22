@@ -1,0 +1,152 @@
+{
+  "keyword": "mirtazapine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antidepressant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "neurotransmitters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
+    },
+    {
+      "keyword": "tetracyclic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "rings",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rings are circular formations or series, often used in various contexts such as jewelry, road infrastructure, biological structures, and system components."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A compound characterized by a tetracyclic structure, which is a chemical configuration involving four interconnected carbon rings, typically found in various bioactive compounds and pharmaceuticals."
+    },
+    {
+      "keyword": "piperazine-azepine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tetracyclic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A compound characterized by a tetracyclic structure, which is a chemical configuration involving four interconnected carbon rings, typically found in various bioactive compounds and pharmaceuticals."
+        },
+        {
+          "keyword": "antidepressant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
+        },
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "headache",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Headache is a symptom that can be caused by various factors including excessive noradrenaline release, certain foods like tyramine, mental depression treatment with MAOI drugs, and historical anecdotes such as Zeus swallowing Metis, leading to a headache."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Piperazine-azepine is a tetracyclic antidepressant that also exhibits analgesic properties, particularly used in the treatment of medication overuse headache."
+    },
+    {
+      "keyword": "noradrenergic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "noradrenaline",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Noradrenaline is a neurotransmitter that diminishes the CL intensity of a Si-CD-HCO3\u2212-H2O2-CTAB system and is involved in the modulation of vasopressor response, sympathetic nervous system activity, and the biosynthesis of catecholamines."
+        },
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Noradrenergic refers to processes, structures, or substances related to noradrenaline, a neurotransmitter involved in the regulation of arousal, blood pressure, and the fight-or-flight response."
+    },
+    {
+      "keyword": "serotonergic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        },
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "serotonergic refers to neurons and pathways that utilize or are influenced by serotonin, a neurotransmitter, often implicated in various physiological and pathological processes."
+    }
+  ],
+  "definition": "mirtazapine is a tetracyclic piperazine-azepine antidepressant marketed as a noradrenergic and specific serotonergic antidepressant (NaSSA) and is also an analgesic, used in various types of headache and considered a second-choice drug for tension-type headache."
+}

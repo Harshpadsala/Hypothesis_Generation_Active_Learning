@@ -1,0 +1,108 @@
+{
+  "keyword": "cemiplimab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "PD-1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "inhibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "CTLA-4",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CTLA-4 is a protein that plays a role in forming and maintaining peripheral tolerance of T cells, which control the activation and reactivity of T cells themselves, and is targeted by immune checkpoint inhibitors to treat various malignancies."
+        },
+        {
+          "keyword": "PD-L1",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "PD-L1 is a protein targeted by immunotherapies, including monoclonal antibodies like avelumab and durvalumab, and is associated with the efficacy of treatments such as nivolumab and pembrolizumab in various cancers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PD-1 is a target for immune checkpoint inhibitors used in cancer therapy, including CTLA-4 and PD-L1, and is involved in T cell inhibition pathways for treating various malignancies."
+    },
+    {
+      "keyword": "PD-L1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "immunotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PD-L1 is a protein targeted by immunotherapies, including monoclonal antibodies like avelumab and durvalumab, and is associated with the efficacy of treatments such as nivolumab and pembrolizumab in various cancers."
+    }
+  ],
+  "definition": "Cemiplimab is a monoclonal antibody that works by binding to PD-1 and blocking its interaction with PD-L1, enhancing antitumor activity and upregulating cytotoxic T cells."
+}

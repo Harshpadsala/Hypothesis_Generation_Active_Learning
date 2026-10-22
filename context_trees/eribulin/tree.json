@@ -1,0 +1,115 @@
+{
+  "keyword": "eribulin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "dynamics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFQ",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFQ-PCR is a method used for detecting the expression level of specific genes, such as APRIL, in various tissues, with high sensitivity and reproducibility, suitable for clinical use."
+        },
+        {
+          "keyword": "MPC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Model predictive control (MPC) is a method that optimizes output voltage control performance in a T-type inverter and is used in various applications such as electrical machine fault detection, spectrum scarcity in cognitive radio networks, and control strategies for PEMFC hydrogen flow."
+        },
+        {
+          "keyword": "optimization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Optimization refers to the process of making the best or most effective use of a situation, resource, or system, often involving the transformation of the Chinese state into a machinery of economic optimization and capitalization during the reform era, distinct from Maoist state logic."
+        },
+        {
+          "keyword": "uncertainties",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uncertainties refer to unknown factors or variables that affect outcomes, such as the exact location of future extraction operations impacting pollutant reduction estimates, the variability in worker obstacles in consumer-directed jobs post-agency employment, the influence of drawing process on nanoparticle characteristics, and the unpredictable nature of network uncertainties on web content downloading time."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "metastatic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "tumors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tumors are characterized by uncontrolled cell division and the potential to metastasize, often causing pressure on surrounding tissues such as the stomach."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metastatic refers to the spread of cancer cells from the original site to distant parts of the body, forming new tumors in organs or tissues not originally involved."
+    }
+  ],
+  "definition": "Eribulin is a synthetic analogue of halichondrin B which inhibits microtubule dynamics and is approved for the treatment of metastatic breast cancer."
+}

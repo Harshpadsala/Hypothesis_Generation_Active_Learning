@@ -1,0 +1,110 @@
+{
+  "keyword": "mogamulizumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "(CCR4)",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "status": "failed",
+      "definition": null
+    },
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "cytotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "viability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
+        },
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+    },
+    {
+      "keyword": "IIIa",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        },
+        {
+          "keyword": "heating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heating refers to the process of raising the temperature of an object or space, often for comfort, preservation, or to facilitate chemical or physical reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IIIa is a subclass of shock/shock interaction configuration that can induce severe aerodynamic heating, more so than Type IV interaction, which is considered the most serious in literature."
+    },
+    {
+      "keyword": "CD16",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Fc\u03b3RIIIb",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fc\u03b3RIIIb is a low-affinity IgG receptor mainly expressed on neutrophils, involved in immune complex clearance and inflammatory responses."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "(ADCC)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "(ADCC) is a mechanism where serum antibodies target cells for destruction by immune cells, as evidenced by reduced ADCC and EMAb levels in the treatment of Graves\u2019 ophthalmopathy and the effects of Yupingfeng Powder on immune function in vitro."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD16 is a low-affinity receptor for IgG (Fc\u03b3RIIIb) expressed on natural killer (NK) cells and certain subsets of T cells, involved in antibody-dependent cellular cytotoxicity (ADCC)."
+    }
+  ],
+  "definition": "Mogamulizumab is a humanized anti-CC chemokine receptor 4 (CCR4) monoclonal antibody that mediates antibody-dependent cellular cytotoxicity (ADCC) using Fc\u03b3R IIIa (CD16)-expressing effector cells, approved for treatment of CCR4-positive adult T-cell leukemia (ATL) in Japan, with varying responses to treatment."
+}

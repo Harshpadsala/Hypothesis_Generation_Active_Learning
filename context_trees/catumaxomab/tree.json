@@ -1,0 +1,116 @@
+{
+  "keyword": "catumaxomab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "EpCAM",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cancers are a group of diseases characterized by uncontrolled cell growth and the potential to invade or spread to other parts of the body, often evaluated in terms of their incidence, types, and associated risk factors."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "marker",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A marker is used to denote specific locations, states, or events, such as on a geographical map, in particle tracking, or to identify objects or conditions in various scientific and technical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EpCAM is a cell surface marker highly expressed on the membrane of most solid epithelial cancers and is used as a tumor antigen for cancer cell isolation and characterization."
+    },
+    {
+      "keyword": "CD3",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "transduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transduction is identified as a key characteristic of technology in the relational process of becoming, described as bringing together disparate things into composites of relations that evolve and propagate a structure throughout a domain, or 'overflow existing modalities of perception and movement on many scales.'"
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD3 is a protein complex involved in T cell receptor signal transduction, characterized by its presence on T cells and its role in T cell activation and cytolytic activity."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    }
+  ],
+  "definition": "Catumaxomab is a trifunctional, bispecific antibody targeting EpCAM and CD3, redirecting T-cells to EpCAM expressing tumor cells and evoking T-cell cytotoxic responses, with a hybrid Fc region binding and activating Fc\u03b3 receptor-positive accessory cells."
+}

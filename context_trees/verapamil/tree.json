@@ -1,0 +1,87 @@
+{
+  "keyword": "verapamil",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radio frequency identification (RFID) is a technology used for tracking purposes that employs radio waves for identification without the need for contact, and is utilized in various sectors including supply chain management, waste management, and healthcare."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        },
+        {
+          "keyword": "tag",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tag is a label or marker used in various contexts such as cloning detection, circuit modeling, and variable identification in systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+    },
+    {
+      "keyword": "rate",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+    },
+    {
+      "keyword": "infarction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        },
+        {
+          "keyword": "ischemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
+    },
+    {
+      "keyword": "vasodilatation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vasodilatation refers to the widening of blood vessels, resulting in increased blood flow, often induced by pharmacological agents or physiological mechanisms."
+    }
+  ],
+  "definition": "Verapamil is a calcium channel blocker that reduces heart rate and has been shown to blunt the morning peak in onset of infarction, with similar effects on reinfarction as other heart rate\u2013reducing calcium antagonists, contrasting with heart rate\u2013increasing calcium antagonists."
+}

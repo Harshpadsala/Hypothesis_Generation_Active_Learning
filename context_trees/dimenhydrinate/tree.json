@@ -1,0 +1,79 @@
+{
+  "keyword": "dimenhydrinate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antiemetic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "nausea",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nausea is a symptom characterized by an unpleasant sensation often preceded by dizziness, typically leading to vomiting, and is commonly experienced in various medical conditions and as a side effect of treatments."
+        },
+        {
+          "keyword": "vomiting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antiemetic refers to drugs used to prevent or alleviate nausea and vomiting."
+    },
+    {
+      "keyword": "(PONV)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vomiting",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
+        },
+        {
+          "keyword": "antagonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+        },
+        {
+          "keyword": "ondansetron",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ondansetron is a 5-HT3 receptor antagonist used to treat nausea and vomiting, with applications in various clinical settings including postoperative care, pregnancy, and as an antiemetic during radiotherapy."
+        },
+        {
+          "keyword": "dexamethasone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dexamethasone is a potent, long-acting glucocorticoid extensively used in the perioperative setting and for its analgesic and anti-inflammatory benefits."
+        },
+        {
+          "keyword": "metoclopramide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metoclopramide is a medication used to prevent nausea and vomiting, stimulate gastric emptying, and treat delayed gastric emptying, often in the context of chemotherapy or postoperative care."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Postoperative nausea and vomiting (PONV) is a common complication in operational patients, influenced by factors such as anesthesia type, gender, and health status, and can be effectively prevented using 5-HT3 receptor antagonists, ondansetron combined with dexamethasone or metoclopramide, and tramadol preemptive analgesia."
+    }
+  ],
+  "definition": "Dimenhydrinate is an antiemetic medication administered intravenously, typically at 0.5\u20131 mg kg\u22121 every 6 h, used for the prevention of postoperative nausea and vomiting (PONV)."
+}

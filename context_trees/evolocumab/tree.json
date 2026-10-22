@@ -1,0 +1,87 @@
+{
+  "keyword": "evolocumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "PCSK9",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cholesterol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+        },
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "lipoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipoprotein is a biochemical assembly that consists of a lipid core and one or more proteins, called apolipoproteins, that enable fats to be transported within the water-based solution of the bloodstream."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PCSK9 is an enzyme expressed and secreted into the bloodstream predominantly by the liver, playing a crucial role in cholesterol metabolism and modulating hypertension, with loss-of-function mutations associated with low circulating low-density lipoprotein cholesterol levels and reduced cardiovascular risk."
+    },
+    {
+      "keyword": "LDL-C",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cholesterol",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+        },
+        {
+          "keyword": "triglyceride",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid molecule that is an ester formed from glycerol and three fatty acid groups, often measured in blood to assess metabolic health and associated with various diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "LDL-C refers to low-density lipoprotein cholesterol, a type of cholesterol for which antilipidemic drug therapy should be instituted for patients with plasma levels greater than 4.9 mmol/L (190 mg/dL), and is a key focus in managing dyslipidemia and cardiovascular risk."
+    }
+  ],
+  "definition": "Evolocumab is a fully human anti-PCSK9 monoclonal antibody that lowers LDL-C by approximately 60% in patients with atherosclerosis on statin therapy."
+}

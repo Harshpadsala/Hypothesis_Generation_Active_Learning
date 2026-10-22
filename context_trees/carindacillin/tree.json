@@ -1,0 +1,65 @@
+{
+  "keyword": "carindacillin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "neutropenia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutrophils",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutrophils are immune cells recruited to sites of inflammation in response to cytokines, playing a key role in the body's defense against pathogens."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neutropenia is a condition characterized by an abnormally low count of neutrophils, a type of white blood cell, often leading to a heightened risk of infection and requiring interventions such as the use of myelopoietic growth factors or dose adjustments in treatments."
+    },
+    {
+      "keyword": "penicillin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "samples",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Samples are discrete observations or measurements collected for analysis, such as urine samples in medical studies, or data samples used in simulations and control systems."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Penicillin is a compound used in the treatment of bacterial infections, characterized by its use in capturing biological samples and its significant role in the history of antibiotic development."
+    }
+  ],
+  "definition": "Carindacillin is associated with a higher risk of neutropenia when compared with ticarcillin-clavulanate in children."
+}

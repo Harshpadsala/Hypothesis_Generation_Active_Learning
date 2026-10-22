@@ -1,0 +1,72 @@
+{
+  "keyword": "serotonin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "neurotransmitter",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "impulses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrical impulses in biological systems and semiconductor devices, characterized by their frequency-based signal transmission rather than voltage, influencing muscle contraction and neural activity."
+        },
+        {
+          "keyword": "synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are the junctions between neurons where neurotransmitters are released to propagate nerve signals, characterized by their role in neurotransmission, their involvement in various physiological processes such as learning and memory, and their susceptibility to disruption by neurotoxins like neonicotinoids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+    },
+    {
+      "keyword": "5-HTP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "precursor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+        },
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        },
+        {
+          "keyword": "melatonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Melatonin is a hormone synthesized and secreted principally by the pineal gland at night under normal environmental conditions, regulating day and night rhythms, inhibiting tumor development, and regulating immunity."
+        },
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "5-HTP is a precursor of serotonin, melatonin, and other neurotransmitters in the central nervous system."
+    }
+  ],
+  "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+}

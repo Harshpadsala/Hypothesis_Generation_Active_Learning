@@ -1,0 +1,116 @@
+{
+  "keyword": "arotinolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "beta-blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "falls",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Falls refers to the decrease in pressure in a fluid leading to cavitation phenomena that can damage devices or machine parts such as pumps, propellers, and impellers."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+        },
+        {
+          "keyword": "metoprolol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metoprolol is a medication commonly used to reduce heart rate and blood pressure, typically administered orally or intravenously."
+        },
+        {
+          "keyword": "carvedilol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carvedilol is a nonselective beta-blocker with partial alpha-1 adrenergic antagonistic activity, used in the treatment of hypertension, heart failure, and other cardiovascular conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A nonselective beta-blocker associated with an increased risk of falls, especially when replacing metoprolol with carvedilol."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "failure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inefficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inefficiency refers to a general lack of effectiveness or productivity, often due to wastefulness or poor management, as observed in various contexts such as algorithm optimization, whistleblowing discouragement, sound-field threshold testing, guanosine sensitivity, and resource material use in sericulture."
+        },
+        {
+          "keyword": "malfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": null
+        }
+      ],
+      "duplicate": false,
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+    },
+    {
+      "keyword": "tremor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "contractions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contractions are processes involving the shortening or tightening of muscles or materials, often observed in various physiological, material, and mechanical contexts."
+        },
+        {
+          "keyword": "movements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tremor is a symptom characterized by involuntary, rhythmic muscle contractions and relaxations, leading to shaking movements in one or more parts of the body, commonly observed in Parkinson's disease and other neurological disorders."
+    }
+  ],
+  "definition": "Arotinolol is a beta-blocker used in the treatment of hypertension, heart failure, and essential tremor, with studies demonstrating its efficacy in blood pressure control and improvement of exercise capacity."
+}

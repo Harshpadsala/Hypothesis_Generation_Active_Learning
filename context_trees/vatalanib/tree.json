@@ -1,0 +1,101 @@
+{
+  "keyword": "vatalanib",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "VEGF",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "angiogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
+        },
+        {
+          "keyword": "factor-alpha",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "factor-alpha is a pro-inflammatory cytokine involved in antitumor immunity and promotion of liver tumorigenesis, also known as tumor necrosis factor-alpha."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "VEGF is a protein that plays a crucial role in angiogenesis and is targeted by anti-angiogenic therapies such as Avastin\u00ae, with implications in cancer treatment, diabetic nephropathy, and wound healing."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electropermeabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+        },
+        {
+          "keyword": "spindle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        },
+        {
+          "keyword": "centrosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    }
+  ],
+  "definition": "Vatalanib is a VEGF receptor inhibitor that, when used in cultured kidney explants, abolishes CD31+ endothelial cell network formation."
+}

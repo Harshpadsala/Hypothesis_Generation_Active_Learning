@@ -1,0 +1,87 @@
+{
+  "keyword": "raxibacumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "anthracis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anthrax",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anthrax is a zoonotic disease primarily caused by the bacterium Bacillus anthracis, which can be transmitted to humans through direct or indirect contact with infected animals or contaminated animal products, and is associated with spores that are resistant to inactivation by boiling water."
+        },
+        {
+          "keyword": "bacillus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacillus is a genus of bacteria that includes species such as Bacillus anthracis, Bacillus cereus, and Bacillus thuringiensis, known for their diverse roles ranging from pathogenicity to biocontrol and industrial applications."
+        },
+        {
+          "keyword": "spores",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spores are microscopic, reproductive units that can develop into new organisms, often observed in various fungi and bacteria, with specific characteristics such as size and shape, and are involved in processes like germination and disease transmission."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bacillus anthracis is a large non-motile, rod-shaped bacillus that causes anthrax, characterized by spore formation and resistance to destruction, and is responsible for the zoonotic disease presenting in gastrointestinal, inhalational, and cutaneous forms."
+    },
+    {
+      "keyword": "antigen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+    }
+  ],
+  "definition": "Raxibacumab is a human IgG1 monoclonal antibody directed against Bacillus anthracis protective antigen, approved for the treatment and prophylaxis of inhalational anthrax in combination with appropriate antibiotic drugs."
+}
