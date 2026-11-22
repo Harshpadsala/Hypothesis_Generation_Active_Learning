@@ -46,114 +46,6 @@
       "definition": "Antipsychotic medications are primarily used to treat schizophrenia, particularly targeting positive symptoms, and are also associated with treatment of other mental disorders, with implications for various physiological and behavioral outcomes."
     },
     {
-      "keyword": "dopamine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "neurotransmitter",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
-        },
-        {
-          "keyword": "brain",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
-        },
-        {
-          "keyword": "movements",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
-        },
-        {
-          "keyword": "reward",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reward is a stimulus or benefit given in response to an action or behavior, often used to reinforce or encourage that behavior."
-        },
-        {
-          "keyword": "pleasure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pleasure is the feeling of enjoyment or satisfaction derived from engaging in an activity, often associated with positive emotions and experiences."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
-    },
-    {
-      "keyword": "serotonin",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "neurotransmitter",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
-        },
-        {
-          "keyword": "5-HTP",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "5-HTP is a precursor of serotonin, melatonin, and other neurotransmitters in the central nervous system."
-        }
-      ],
-      "duplicate": false,
-      "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
-    },
-    {
-      "keyword": "5-HT1A",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "propranolol",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Propranolol is a \u03b2-blocker used in the treatment of various cardiovascular conditions, demonstrated to cause bradycardia and hypotension, and is sensitive to genetic polymorphisms affecting drug metabolism."
-        },
-        {
-          "keyword": "methysergide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Methysergide is a nonselective antagonist of 5-HT1 and 5-HT2 receptors, used as a prophylactic treatment for migraine and associated with vascular insufficiency states."
-        },
-        {
-          "keyword": "head-weaving",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Head-weaving is a stereotyped behavior characterized by repetitive side-to-side head movements, induced by pharmacological agents acting on serotonin receptors, particularly the 5-HT1A subtype, and modulated by dopaminergic and serotonergic neuronal functions."
-        },
-        {
-          "keyword": "serotonin",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
-        }
-      ],
-      "duplicate": false,
-      "definition": "5-HT1A is a receptor subtype that, when antagonized, can suppress behaviors such as head-weaving in streptozotocin-diabetic mice and is implicated in the modulation of micturition reflexes, mood, and neuroprotection."
-    },
-    {
       "keyword": "agonist",
       "depth": 2,
       "children": [
@@ -168,7 +60,7 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
@@ -176,5 +68,5 @@
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
     }
   ],
-  "definition": "Bifeprunox is a novel third-generation antipsychotic that exhibits partial agonist properties for dopamine D2 and serotonin 5-HT1A receptors."
+  "definition": "Bifeprunox is a novel antipsychotic drug designed to treat schizophrenia, exhibiting partial agonist properties for dopamine D2 and serotonin 5-HT1A receptors."
 }

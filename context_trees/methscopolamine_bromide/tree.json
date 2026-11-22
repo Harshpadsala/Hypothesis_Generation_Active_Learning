@@ -1,7 +1,129 @@
 {
   "keyword": "methscopolamine_bromide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "anti-cholinergic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acetylcholine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "bladder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The bladder is an organ that stores urine, with documented involvement in conditions such as overactive bladder, urinary tract infections, and cancer, and is also a component in various medical devices and studies."
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-cholinergic refers to a drug property that blocks the action of acetylcholine, often used to treat conditions like overactive bladder, asthma, and certain symptoms of Sj\u00f6gren's syndrome, but can complicate diagnostic processes and cause side effects such as dry mouth."
+    },
+    {
+      "keyword": "ulcers",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sores",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sores are localized areas of tissue damage or inflammation that can occur in various parts of the body, often as a result of pressure, injury, or disease, and can lead to complications such as infection or delayed wound healing."
+        },
+        {
+          "keyword": "lesions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
+        },
+        {
+          "keyword": "membranes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+        },
+        {
+          "keyword": "skin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
+        },
+        {
+          "keyword": "extremities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Extremities refer to the outermost or furthest points of an object or structure, often associated with limbs or specific anatomical regions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ulcers are open sores or lesions that develop when the skin or mucous membranes are eroded away, often due to prolonged pressure or underlying disease, and can be found in various locations such as the stomach, intestines, and extremities."
+    },
+    {
+      "keyword": "rate",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+    },
+    {
+      "keyword": "responses",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "output",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
+        },
+        {
+          "keyword": "stimuli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+    }
+  ],
+  "definition": "Methscopolamine bromide is an anti-cholinergic agent that prevents cysteamine-induced duodenal ulcers and modulates heart rate and secretory responses."
 }

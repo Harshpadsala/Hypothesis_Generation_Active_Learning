@@ -1,9 +1,14 @@
 {
   "keyword": "hypotensive",
-  "definition": "Refers to a condition characterized by abnormally low blood pressure, which can lead to symptoms such as dizziness, fainting, and in severe cases, shock or organ damage.",
+  "search_phrase": "hypotensive",
+  "search_forms": [
+    "hypotensive"
+  ],
+  "definition": "Hypotensive refers to a state of abnormally low blood pressure.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "pressure"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

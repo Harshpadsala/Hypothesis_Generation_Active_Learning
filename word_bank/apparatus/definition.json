@@ -1,11 +1,15 @@
 {
   "keyword": "apparatus",
-  "definition": "An instrument or device used for a specific purpose, particularly in scientific, medical, or technical contexts.",
+  "search_phrase": "apparatus",
+  "search_forms": [
+    "apparatus"
+  ],
+  "definition": "Apparatus is a general term for devices or equipment used for a specific purpose, often in scientific experiments or medical procedures.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "scientific",
-    "medical",
-    "technical"
-  ]
+    "devices",
+    "equipment"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -72,18 +72,18 @@
           "definition": "The eye is a sensory organ responsible for vision."
         },
         {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
           "keyword": "photoreceptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Photoreceptors are cellular structures in the retina that respond to light and initiate the process of vision by converting photons into electrical signals."
+        },
+        {
+          "keyword": "lens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lens is used for stereoscopic fundus examination to classify diabetic retinopathy (DR) according to the modified Airlie House system with a 90 diopter lens."
         },
         {
           "keyword": "rhabdomere",
@@ -94,7 +94,7 @@
         }
       ],
       "duplicate": false,
-      "definition": "Pseudocone is a structure in the Drosophila compound eye that secretes the corneal lens and stretches apicobasally between photoreceptors, capping the rhabdomere and forming the pore for photoreceptor exit."
+      "definition": "Pseudocone refers to the structure in the Drosophila compound eye that stretches apicobasally between photoreceptors, caps the rhabdomere, and forms the pore for photoreceptor exit, while also secreting the corneal lens and underlying structure."
     },
     {
       "keyword": "glia",
@@ -104,7 +104,7 @@
           "keyword": "cells",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {

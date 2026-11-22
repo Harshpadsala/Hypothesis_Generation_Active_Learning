@@ -17,21 +17,21 @@
           "keyword": "anxiolytic",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Anxiolytic refers to a substance that reduces anxiety, often used as a premedication in surgical procedures to maintain haemodynamic stability and modulate postoperative pain."
         },
         {
           "keyword": "sedative",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
         },
         {
           "keyword": "hypnotic",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "A hypnotic is a substance that produces sedation or sleep, often used in medical settings for anesthesia or to treat insomnia."
         },
         {
@@ -46,114 +46,128 @@
       "definition": "Benzodiazepine is a class of psychoactive drugs that includes medications with anxiolytic, sedative, hypnotic, and anticonvulsant properties, often used for treating anxiety, insomnia, and seizure disorders."
     },
     {
-      "keyword": "anxiolytic",
+      "keyword": "tranquilizer",
       "depth": 2,
       "children": [
         {
-          "keyword": "premedication",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Premedication refers to the administration of medication before a medical procedure or treatment to prevent or alleviate side effects, reduce anxiety, or manage pain."
-        },
-        {
-          "keyword": "stability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
-        },
-        {
-          "keyword": "pain",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Anxiolytic refers to a substance that reduces anxiety, often used as a premedication in surgical procedures to maintain haemodynamic stability and modulate postoperative pain."
-    },
-    {
-      "keyword": "sedative",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Haldol",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Haldol is an antipsychotic medication, specifically a typical antipsychotic, used in the treatment of schizophrenia and other psychotic disorders, known for its potential to lower the seizure threshold and induce seizures, hyperthermia, and neuroleptic malignant syndrome."
-        },
-        {
-          "keyword": "Lorazepam",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lorazepam is a medication used for its anxiolytic, sedative, and anticonvulsant properties, often administered intravenously or intramuscularly for conditions such as anxiety, insomnia, and seizures."
-        },
-        {
-          "keyword": "hydrate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hydrate refers to the process of adding water or the state of being saturated with water, as used in various contexts such as materials science and biological systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
-    },
-    {
-      "keyword": "monotherapy",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "drug",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
-        },
-        {
-          "keyword": "modality",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Modality refers to a method, approach, or system used in various contexts such as medical treatment, signal processing, or transportation."
-        },
-        {
-          "keyword": "therapy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Monotherapy refers to the use of a single drug or treatment modality for managing a condition, as opposed to combination therapy which involves multiple drugs or treatments."
-    },
-    {
-      "keyword": "hypnotic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "sedative",
+          "keyword": "anxiety",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
         },
         {
-          "keyword": "anesthesia",
+          "keyword": "calm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+          "definition": "Calm refers to a state of tranquility, composure, and lack of agitation, often associated with serene environments, controlled emotional responses, and efficient, unstressed processes."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "A hypnotic is a substance that produces sedation or sleep, often used in medical settings for anesthesia or to treat insomnia."
+      "definition": "A tranquilizer is a substance used to induce calm or reduce anxiety, often administered in various forms such as pills, injections, or inhalers, and used in medical treatments for conditions like anxiety, insomnia, and muscle spasms."
+    },
+    {
+      "keyword": "anxiety",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "range",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Range refers to a span of values extending from a minimum to a maximum, as used in various contexts such as the range of flagella conformations affecting cell movement, the range of microwave frequencies for antenna design, the range of video resolutions influencing QoE, the range of expression frequencies in blood cells, the range of factors affecting dividend policy, the range of ages for new organization members, the range of continuous ups or downs impacting stock earnings, and the range of temperatures affecting anaerobic reactor performance."
+        },
+        {
+          "keyword": "safety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+        },
+        {
+          "keyword": "issues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Issues are concerns or problems that require attention or resolution in various scientific, medical, and social contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+    },
+    {
+      "keyword": "spasticity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reflex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reflex refers to an involuntary and nearly instantaneous movement in response to a stimulus, which is mediated by the nervous system."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "speed",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Spasticity is a stretch reflex disorder characterized by an abnormal increase in muscle resistance that is dependent on passive stretch speed, potentially interfering with daily activities, movement, speech, and associated with muscle pain and discomfort."
+    },
+    {
+      "keyword": "side-effects",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "treatments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+        },
+        {
+          "keyword": "interventions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interventions refer to actions taken to manage, alter, or improve a health condition or system function, often involving medical, technological, or behavioral strategies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Side-effects refer to the adverse reactions or complications that arise from medical treatments, procedures, or interventions, which can range from mild to severe and may affect various aspects of health."
     }
   ],
-  "definition": "ketazolam is a benzodiazepine used for its anxiolytic and sedative properties, often prescribed as a monotherapy or in combination with other hypnotics or anxiolytics, and noted for its efficacy in treating anxiety with fewer and milder side effects compared to other benzodiazepines like diazepam."
+  "definition": "ketazolam is a benzodiazepine used as a minor tranquilizer, effective in reducing anxiety symptoms with fewer and milder side effects when compared to diazepam, and effective in treating neurologic spasticity without significant side effects."
 }

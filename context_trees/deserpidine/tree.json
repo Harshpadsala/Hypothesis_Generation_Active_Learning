@@ -3,56 +3,178 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antihypertensive",
+      "keyword": "alkaloid",
       "depth": 2,
       "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "atoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Atoms are the fundamental constituents of matter, forming the basic building blocks of molecules and compounds, and are involved in various scientific processes such as nuclear reactions, molecular configurations, and chemical bonding."
+        },
+        {
+          "keyword": "plants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plants are utilized by the Mambruk bird for nesting material, with 32 species from 25 families identified, predominantly woody plants, climb plants, herbs, shrubs, and various parts like leaves, twigs, and branches."
+        },
+        {
+          "keyword": "medicine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medicine is a field that encompasses the application of scientific knowledge, including biology, chemistry, and physics, for the diagnosis, treatment, and prevention of disease."
+        },
         {
           "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        },
-        {
-          "keyword": "pressure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         }
       ],
       "duplicate": false,
-      "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
+      "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
     },
     {
-      "keyword": "peripheral",
+      "keyword": "Rauwolfia",
       "depth": 2,
       "children": [
         {
-          "keyword": "subsystems",
+          "keyword": "plant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Subsystems are distinct components or divisions within a larger system, each with specific functions or roles, often used to simplify complex systems for analysis or management."
+          "definition": "Plant is a living organism that typically grows in a natural or cultivated environment and is capable of photosynthesis."
         },
         {
-          "keyword": "communication",
+          "keyword": "hypertension",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
         },
         {
-          "keyword": "control",
+          "keyword": "reserpine",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+          "duplicate": true,
+          "definition": "Reserpine is a drug used in the treatment of hypertension and certain psychiatric disorders, known for its ability to deplete monoamines such as dopamine, norepinephrine, and serotonin."
         }
       ],
       "duplicate": false,
-      "definition": "Peripheral refers to external devices, subsystems, or components that interface with a core system, often requiring monitoring, control, or communication for system integrity and functionality."
+      "definition": "Rauwolfia is a medicinal plant known for its use in traditional medicine to treat a variety of conditions, including hypertension, and contains alkaloids such as reserpine."
+    },
+    {
+      "keyword": "11-desmethoxy-reserpine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "alkaloid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
+        },
+        {
+          "keyword": "reserpine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Reserpine is a drug used in the treatment of hypertension and certain psychiatric disorders, known for its ability to deplete monoamines such as dopamine, norepinephrine, and serotonin."
+        }
+      ],
+      "duplicate": false,
+      "definition": "11-desmethoxy-reserpine is an alkaloid identified as a substance isolated in 1955 by Stoll and Hofman."
+    },
+    {
+      "keyword": "reserpine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "monoamines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monoamines are biogenic chemicals that include noradrenaline, dopamine, and serotonin, involved in various physiological processes and studied for their roles in conditions such as depression, anxiety, and neurodevelopment."
+        },
+        {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        },
+        {
+          "keyword": "norepinephrine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norepinephrine is a neurotransmitter and hormone associated with the body's stress response, involved in emotional reactions to stress, and can lead to depression when chronically released."
+        },
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reserpine is a drug used in the treatment of hypertension and certain psychiatric disorders, known for its ability to deplete monoamines such as dopamine, norepinephrine, and serotonin."
+    },
+    {
+      "keyword": "spectrophotometry",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorbance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorbance refers to the measurement of the absorption of light by a sample, typically quantified through spectrophotometry at specific wavelengths."
+        },
+        {
+          "keyword": "quantification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantification is the process of measuring and analyzing numerical values to determine the quantity, extent, or volume of a variable or phenomenon."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "spectroscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Spectrophotometry is a technique used to measure the amount of light absorbed by a sample, typically for quantifying substances such as DNA, proteins, or metals, and involves methods like atomic absorption spectrophotometry, UV/visible spectrophotometry, and fluorescence spectroscopy."
     }
   ],
-  "definition": "Deserpidine is a compound isolated from the roots of Rauvolfia serpentina, used in Ayurvedic medicine, with antihypertensive effects primarily at peripheral sites and minimal central nervous system depressant activity."
+  "definition": "Deserpidine is an alkaloid identified as 11-desmethoxy-reserpine, isolated from Rauwolfia species, used in clinical trials as a substitute for reserpine due to its similar clinical effects without troublesome toxic effects."
 }

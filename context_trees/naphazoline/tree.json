@@ -7,36 +7,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "medication",
+          "keyword": "sphincter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+          "definition": "A circular muscle that normally maintains constriction of a natural opening or passage or acts as a valve, such as the lower esophageal sphincter or the anal sphincter."
         },
         {
-          "keyword": "receptors",
+          "keyword": "glaucoma",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "Glaucoma is a leading cause of irreversible visual impairment and blindness, characterized by increased intraocular pressure and damage to the optic nerve, often associated with conditions like hypertension and diabetic retinopathy."
         },
         {
-          "keyword": "vasoconstriction",
+          "keyword": "procedure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
         },
         {
-          "keyword": "pressure",
+          "keyword": "vasodilation",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+          "duplicate": false,
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+        },
+        {
+          "keyword": "hypotension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypotension is a clinical condition characterized by a drop in systolic blood pressure (SBP) greater than 20 mmHg upon postural changes, often leading to symptoms such as dizziness or fainting."
         }
       ],
       "duplicate": false,
-      "definition": "An \u03b1-agonist is a type of medication that selectively stimulates alpha-adrenergic receptors, leading to vasoconstriction and increased blood pressure."
+      "definition": "An \u03b1-agonist is a medication used to increase urethral sphincter tone for urinary incontinence, lower energy laser treatment in glaucoma, and as a pressure-lowering treatment in conjunction with laser procedures, and is also used to counteract vasodilation in hypotension."
     },
     {
       "keyword": "glands",

@@ -79,22 +79,36 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "dyslipidemia",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dyslipidemia is a condition characterized by abnormal levels of cholesterol or lipids in the blood, associated with increased risk of cardiovascular disease and metabolic syndrome."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "complications",
+          "keyword": "suppression",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Complications refer to the various challenges, difficulties, and uncertainties encountered in different scientific and technological contexts, such as in digital circuit applications, magnetic nanosystems, agricultural robotics, climate change impacts, and remote sensing."
+          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+        },
+        {
+          "keyword": "mortality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mortality refers to the state of being subject to death or the risk of death, often used to describe the risk or rate of death in a population or the death rate of a particular condition or treatment."
+        },
+        {
+          "keyword": "morbidity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Morbidity refers to the rates of illness, complications, and adverse outcomes associated with various medical conditions, treatments, or procedures."
         }
       ],
       "duplicate": false,
-      "definition": "HAART is associated with dyslipidemia in patients and some of them have an increased risk of cardiovascular complications."
+      "definition": "HAART is a combination of anti-HIV drugs used to rapidly reduce the mortality and morbidity related to HIV/AIDS by achieving long-term suppression of HIV."
     },
     {
       "keyword": "HIV",

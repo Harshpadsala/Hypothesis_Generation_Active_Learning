@@ -50,43 +50,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "activity",
+          "keyword": "secretion",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "duplicate": true,
+          "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
         },
         {
-          "keyword": "signaling",
+          "keyword": "regulation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
         },
         {
-          "keyword": "insulin",
+          "keyword": "diabetes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "microvessels",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microvessels are small blood vessels that include arterioles, capillaries, and venules, involved in tissue perfusion and angiogenesis, and are subject to remodeling and permeability changes in various diseases."
+          "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
         }
       ],
       "duplicate": false,
-      "definition": "\u03b2-cells exhibit significantly higher angiogenic activity compared to freshly isolated islets, cultured islets, and non-prevascularized islet organoids, which is caused by paracrine signaling between the \u03b2-cells and the microvessels, mediated by insulin binding to its corresponding receptor on endothelial cells, leading to rapid blood perfusion after transplantation by the interconnection of their autochthonous microvasculature with surrounding blood vessels."
+      "definition": "\u03b2-cells are responsible for insulin secretion and glucose regulation, often implicated in diabetes through genetic mutations, autoimmune destruction, or metabolic dysfunction."
     },
     {
       "keyword": "hypoglycemia",
@@ -110,7 +96,7 @@
           "keyword": "insulin",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
         }
       ],

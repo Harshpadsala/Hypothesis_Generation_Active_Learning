@@ -1,13 +1,16 @@
 {
   "keyword": "semaxanib",
-  "definition": "Semaxanib is a tyrosine kinase inhibitor that potently inhibits VEGFR-2 and has been shown to significantly inhibit tumor growth, angiogenesis, and metastasis in a mouse orthotopic model of melanoma.",
+  "search_phrase": "semaxanib",
+  "search_forms": [
+    "semaxanib"
+  ],
+  "definition": "Semaxanib is a small molecule tyrosine kinase inhibitor that targets the vascular endothelial growth factor (VEGF) signaling pathway, used in the treatment of colorectal cancer and other malignancies, and has been studied for its effects on pulmonary arterial hypertension and angiogenesis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitor",
-    "VEGFR-2",
-    "growth",
+    "(VEGF)",
     "angiogenesis",
-    "metastasis"
+    "hypertension"
   ]
 }

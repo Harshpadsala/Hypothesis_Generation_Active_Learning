@@ -25,6 +25,49 @@
       "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
     },
     {
+      "keyword": "chymotrypsin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protease is an enzyme that cleaves peptide bonds within proteins, as demonstrated by its role in the cleavage of insulin-like growth factor-binding protein (IGFBP)-3 and its involvement in the processing of the mitochondrial fusion protein OPA1."
+        },
+        {
+          "keyword": "bond",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+        },
+        {
+          "keyword": "specificity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Specificity is the degree to which a method, test, or procedure accurately identifies or measures the specific characteristic or condition it is intended to assess, without being influenced by other variables."
+        },
+        {
+          "keyword": "coagulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coagulation is a biological process involving the transformation of blood from a liquid to a gel, forming a blood clot, which is crucial in stopping bleeding after vascular injury."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chymotrypsin is a serine protease that cleaves peptide bonds in proteins, characterized by its specificity for certain amino acid side-chains and its role in various biological processes such as digestion, blood coagulation, and inflammation."
+    },
+    {
       "keyword": "(PABA)",
       "depth": 2,
       "children": [
@@ -36,81 +79,66 @@
           "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
-          "keyword": "metabolite",
+          "keyword": "biosynthesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
         },
         {
-          "keyword": "HPLC",
+          "keyword": "complex",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "HPLC is a technique in analytical chemistry used for separating, identifying, and quantifying compounds in a mixture, utilizing shared instruments like plate readers, centrifuges, and HPLC systems."
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
         },
         {
-          "keyword": "wavelength",
+          "keyword": "targets",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Wavelength is a physical property of light or other electromagnetic radiation related to the distance between successive peaks or troughs, used in various contexts such as laser treatment, flagella identification, vacuum spectrometry, and HPLC analysis."
+          "definition": "In various contexts, 'targets' refer to specific goals, objects, or entities that are aimed at or addressed by a particular action, process, or system."
+        },
+        {
+          "keyword": "sunscreen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sunscreen is a topical product applied to the skin to protect against the harmful effects of ultraviolet (UV) radiation from the sun."
         }
       ],
       "duplicate": false,
-      "definition": "(PABA) is p-aminobenzoic acid, a major metabolite of procaine hydrochloride, which can be quantified using HPLC with a detection wavelength of 283 nm."
+      "definition": "PABA, or para-aminobenzoic acid, is a compound that serves as a precursor in the folate biosynthesis pathway and is utilized in the synthesis of vitamin B complex, with applications in antibacterial drug targets and as a component in sunscreens."
     },
     {
-      "keyword": "a-chymotrypsin",
+      "keyword": "excretion",
       "depth": 2,
       "children": [
         {
-          "keyword": "trypsin",
+          "keyword": "urine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "trypsin is an enzyme that facilitates the detachment of cells from culture dishes by cleaving adhesive proteins, observed in cell behavior and utilized in various biological processes such as sperm-egg fusion and proteolytic studies"
+          "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
         },
         {
-          "keyword": "BT-PABA",
+          "keyword": "products",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "BT-PABA is a synthetic substrate used in tests to assess pancreatic exocrine function by measuring urinary excretion of paraamine benzoic acid."
+          "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
         },
         {
-          "keyword": "diagnostant",
+          "keyword": "body",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pancreatic function diagnostant (PFD) test is an exocrine function test in which synthetic substrate BT-PABA (bentiromide) is specifically decomposed by a-chymotrypsin, and urinary excretion of paraamine benzoic acid (PABA), a decomposition product, is measured to assess pancreatic function."
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
         }
       ],
       "duplicate": false,
-      "definition": "A-chymotrypsin specifically decomposes synthetic substrate BT-PABA in pancreatic function diagnostant tests and is inhibited by trypsin but not by other proteases."
-    },
-    {
-      "keyword": "tests",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "experimentation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Experimentation is the process of conducting controlled tests or investigations to establish facts, principles, or hypotheses."
-        },
-        {
-          "keyword": "observation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "observation is the act of noting and recording occurrences or phenomena, often as a basis for analysis or inference."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+      "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
     }
   ],
-  "definition": "Bentiromide is a nonabsorbable substrate used in urine tests to assess exocrine pancreatic function by measuring the recovery of p-aminobenzoic acid (PABA) following its oral administration and decomposition by a-chymotrypsin."
+  "definition": "Bentiromide is a synthetic peptide used as a test for pancreatic exocrine function, cleaved by chymotrypsin in the intestine to release p-aminobenzoic acid (PABA) for measurement."
 }

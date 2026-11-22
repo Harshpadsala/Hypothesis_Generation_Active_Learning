@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "tetracycline",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Tetracycline is an antibiotic that has been used to treat various bacterial infections and has shown resistance in certain bacterial strains, with varying degrees of effectiveness against different pathogens."
-        },
-        {
           "keyword": "antibiotic",
           "depth": 3,
           "children": [],
@@ -21,22 +14,36 @@
           "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
         },
         {
-          "keyword": "bacteria",
+          "keyword": "tetracycline",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+          "duplicate": true,
+          "definition": "Tetracycline is an antibiotic that has been used to treat various bacterial infections and has shown resistance in certain bacterial strains, with varying degrees of effectiveness against different pathogens."
         },
         {
-          "keyword": "mechanisms",
+          "keyword": "Gram-negative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
+          "definition": "Gram-negative bacteria are characterized by a cell wall structure with a thin peptidoglycan layer located in the periplasmic space between the inner and outer membranes."
+        },
+        {
+          "keyword": "Gram-positive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
+        },
+        {
+          "keyword": "multidrug-resistant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Multidrug-resistant refers to organisms, particularly bacteria, that have developed resistance to multiple antimicrobial drugs, making them difficult to treat with standard antibiotic therapies."
         }
       ],
       "duplicate": false,
-      "definition": "Fluorocycline is a novel, fully synthetic antibiotic belonging to the tetracycline class, with broad-spectrum activity and a high level of effectiveness against Grampositive and Gram-negative bacterial strains that have developed tetracycline-specific resistance mechanisms."
+      "definition": "Fluorocycline is a novel, fully synthetic antibiotic within the tetracycline class, exhibiting broad-spectrum activity against resistant Gram-negative and Gram-positive bacteria, including multidrug-resistant pathogens."
     },
     {
       "keyword": "tetracycline",

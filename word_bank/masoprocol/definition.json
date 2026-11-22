@@ -1,13 +1,17 @@
 {
   "keyword": "masoprocol",
-  "definition": "Masoprocol is a potent sensitizer and directly inhibits activation of two receptor tyrosine kinases (RT Ks), the insulin-like growth factor receptor (IGF-1R) and the c-erbB2/HER2/neu receptor, resulting in decreased proliferation of susceptible tumor cell populations and may induce apoptosis in susceptible tumor cell populations as a result of disruption of the actin cytoskeleton in association with the activation of stress activated protein kinases (SAPKs). It also inhibits arachidonic acid 5-lipoxygenase (5LOX), resulting in diminished synthesis of inflammatory mediators such as prostaglandins and leukotrienes, potentially preventing leukocyte infiltration into tissues and the release of reactive oxygen species.",
+  "search_phrase": "masoprocol",
+  "search_forms": [
+    "masoprocol"
+  ],
+  "definition": "Masoprocol is a lipoxygenase inhibitor isolated from the creosote bush, used to treat type 2 diabetes and actinic keratoses, and has demonstrated effects on serum glucose, triglyceride levels, and enzyme inhibition.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "sensitizer",
-    "kinases",
-    "receptor",
-    "cytoskeleton",
-    "5-lipoxygenase"
-  ]
+    "inhibitor",
+    "diabetes",
+    "triglyceride",
+    "inhibition"
+  ],
+  "fix": "07 few-shot retry"
 }

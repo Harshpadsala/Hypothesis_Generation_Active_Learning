@@ -1,7 +1,144 @@
 {
   "keyword": "acetrizoic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "echinocytes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "erythrocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Erythrocytes are cells that, when infected by Plasmodium falciparum, exhibit dramatic changes in morphology during egress as studied through segmentation of electron and soft X-ray tomography reconstructions."
+        },
+        {
+          "keyword": "Yoda1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yoda1 is a chemical activator of the Piezo1 calcium channel, which presumably lowers the channel\u2019s mechanical threshold for activation and slows inactivation."
+        },
+        {
+          "keyword": "KCa3.1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "KCa3.1 is a calcium-activated potassium channel that is downregulated in high-virus Balb/c mice and upregulated in C57Bl/6 mice, correlating with immune response and disease severity during M-CoV infection."
+        },
+        {
+          "keyword": "influx",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Influx refers to a significant increase or arrival of substances, people, or data into a place or system."
+        },
+        {
+          "keyword": "fragility",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fragility refers to the susceptibility of various systems or components to damage or failure, often due to environmental stressors or inherent weaknesses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Echinocytes are erythrocyte shapes that progress from discocytes to echinocytes to spherocytes upon treatment with Yoda1, mediated by KCa3.1 activation and Ca2+ influx, independent of DNA interaction and singlet oxygen production."
+    },
+    {
+      "keyword": "erythrocytes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "falciparum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasmodium falciparum is a protozoan parasite that infects nearly one-third of the world's population and causes malaria."
+        },
+        {
+          "keyword": "segmentation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Segmentation refers to the process of dividing a whole into parts for analysis, such as in medical imaging, geographical analysis, or electrical engineering."
+        },
+        {
+          "keyword": "tomography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tomography is a general imaging technique that creates detailed cross-sectional images of the body for medical diagnosis, often used to evaluate vitreoretinal diseases, spinal structures, and detect abnormalities such as tumors or aneurysms."
+        },
+        {
+          "keyword": "morphology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Morphology is the study of the form, structure, and configuration of objects or systems, often used to describe the shape and structure of biological entities or physical phenomena."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Erythrocytes are cells that, when infected by Plasmodium falciparum, exhibit dramatic changes in morphology during egress as studied through segmentation of electron and soft X-ray tomography reconstructions."
+    },
+    {
+      "keyword": "changes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protocol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "protocol is a set of rules or procedures to be followed, as in a systematic plan of action, especially one designed to ensure consistency and efficiency in a process or series of events"
+        },
+        {
+          "keyword": "parameters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+    }
+  ],
+  "definition": "Acetrizoic acid induces echinocytic transformation of erythrocytes in vitro, even under equiosmolar conditions."
 }

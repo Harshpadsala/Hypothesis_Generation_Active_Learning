@@ -43,6 +43,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
           "keyword": "cancer",
           "depth": 3,
           "children": [],
@@ -57,13 +64,6 @@
           "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         },
         {
-          "keyword": "fluoropyrimidines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fluoropyrimidines are chemotherapeutic agents used in the treatment of various cancers, including colorectal cancer, with a known association with toxicity that can be influenced by genetic variants such as DPYD variants."
-        },
-        {
           "keyword": "TS-1",
           "depth": 3,
           "children": [],
@@ -72,7 +72,7 @@
         }
       ],
       "duplicate": false,
-      "definition": "Osteracil is a component of the combination drug Tegafur-Gimeracil-Osteracil (TS-1\u00ae) used in the treatment of gastric cancer, evaluated for its efficacy relative to DPD activity."
+      "definition": "Osteracil is a component of the combination chemotherapy drug TS-1, used in the treatment of gastric cancer, where its efficacy is evaluated relative to DPD activity."
     }
   ],
   "definition": "Gimeracil is a component of the oral fluoropyrimidine formulation S-1, which consists of tegafur, gimeracil, and oteracil, used in the treatment of various cancers including colorectal and pancreatic cancer."

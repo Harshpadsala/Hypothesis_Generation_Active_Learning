@@ -1,13 +1,17 @@
 {
   "keyword": "spectrum-specific",
-  "definition": "Spectrum-specific refers to the use of spectrum-specific chemical shift lists in CANDID runs to check the consistency of subsequent runs and verify manual NOE peak assignments.",
+  "search_phrase": "spectrum-specific",
+  "search_forms": [
+    "spectrum-specific"
+  ],
+  "definition": "Spectrum-specific refers to factors or analyses that are tailored to particular spectra, such as in the evaluation of cognitive disorders using electroencephalography and structural magnetic resonance imaging, or in the development of MS/MS search tools like RAId_aPS that provide spectrum-specific E-values.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "shift",
-    "CANDID",
-    "assignments",
-    "Ramachandran",
-    "angle"
+    "electroencephalography",
+    "imaging",
+    "tool",
+    "RAId_aPS",
+    "E-value"
   ]
 }

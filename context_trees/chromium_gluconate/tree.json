@@ -1,7 +1,110 @@
 {
   "keyword": "chromium_gluconate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "chromium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metal refers to a solid material that is typically hard, shiny, malleable, fusible, ductile, and opaque, with good electrical and thermal conductivity, used in various applications such as construction, manufacturing, and jewelry."
+        }
+      ],
+      "duplicate": false,
+      "definition": "chromium is a metal utilized in medical applications such as in lumbar fusion cages and in the study of its cytotoxicity in lymphokine-activated killer cells, as well as its presence in various biological samples and environmental contexts"
+    },
+    {
+      "keyword": "gluconate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Fe(II)-gluconate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fe(II)-gluconate is an oral contrast agent used in various concentrations for imaging."
+        },
+        {
+          "keyword": "Fe(II,III)-oxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fe(II,III)-oxide is an oral contrast agent used in various concentrations for imaging."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gluconate is a salt or ester of gluconic acid, used in various medical and biological applications such as in the treatment of hyperkalemia, as a contrast agent in imaging, in the preparation of carbon nanosheets, and in the synthesis of polyaniline."
+    },
+    {
+      "keyword": "weight",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "heaviness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heaviness generally refers to a sensation of increased weight or pressure, often associated with symptoms such as chest heaviness, leg heaviness, and respiratory heaviness, and is a significant clinical sign in various medical conditions including cardiovascular diseases, venous disorders, and certain types of cancer."
+        },
+        {
+          "keyword": "object",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Object is an entity that can be identified and is often the focus of study or interaction within various contexts, such as research, technology, or daily activities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "weight is the measure of the heaviness of an object, often quantified in units such as pounds or kilograms."
+    },
+    {
+      "keyword": "sugar",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "crystalline",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Crystalline refers to a structured, solid state of matter characterized by a well-ordered arrangement of atoms or molecules, often resulting in a rigid and fixed shape."
+        },
+        {
+          "keyword": "sweetener",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A sweetener is a substance used to impart sweetness, often employed as a sugar substitute in foods and beverages, with various types including artificial sweeteners like aspartame and sucralose, and natural alternatives like stevia."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+    },
+    {
+      "keyword": "lipids",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lipids are one of the six bulk elements and the second most common element in the human body, forming the majority of major molecules such as DNA, proteins, carbohydrates, and themselves, playing a crucial role in the carbon cycle."
+    }
+  ],
+  "definition": "Chromium gluconate is a compound used in experimental studies to assess its effects on body weight, blood sugar, and blood lipids in animal models."
 }

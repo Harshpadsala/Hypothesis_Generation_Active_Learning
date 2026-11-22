@@ -1,7 +1,159 @@
 {
   "keyword": "testosterone_undecanoate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ester",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An ester is a chemical compound derived from an acid by replacing the hydrogen of the carboxyl group with an alkyl or aryl group."
+    },
+    {
+      "keyword": "testosterone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "cyclo-pentenophenanthrene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyclo-pentenophenanthrene is the core structure shared by steroid hormones, differentiated by the addition of carbon atoms to form estrogen, androgens, and pregnane rings."
+        },
+        {
+          "keyword": "androgen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Androgen is a steroid hormone that plays a crucial role in the development and maintenance of male characteristics, and is involved in various physiological processes including the regulation of spermatogenesis and the growth of prostate cancer."
+        },
+        {
+          "keyword": "C-19",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C-19 refers to a specific genotype of European carrot found promising in a study, and is also associated with various antibodies and enzymes in different biological contexts."
+        },
+        {
+          "keyword": "C-21",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C-21 is a positional notation in steroidal compounds, often associated with modifications that affect biological activity or pharmacological properties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Testosterone is a steroid hormone with a core structure of cyclo-pentenophenanthrene ring, which forms the C-19 ring when a 19th carbon atom is added, and the C-21 pregnane ring when a two-carbon lateral chain is added."
+    },
+    {
+      "keyword": "contraceptive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "prevention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevention refers to strategies and measures implemented to avoid, reduce, or mitigate the occurrence, spread, or impact of diseases, accidents, or other adverse events."
+        },
+        {
+          "keyword": "pills",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pills are solid oral dosage forms designed for ingestion to deliver pharmaceutical compounds for medicinal purposes."
+        },
+        {
+          "keyword": "devices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
+        },
+        {
+          "keyword": "condoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Condoms are barrier devices used during sexual intercourse to reduce the risk of sexually transmitted infections and unwanted pregnancies, and are effective in preventing the transmission of HIV and other pathogens when used correctly."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Contraceptive is a method or device used to prevent pregnancy, including oral contraceptive pills, intrauterine devices, and condoms."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    }
+  ],
+  "definition": "Testosterone undecanoate is a long-chain ester of testosterone used as a male contraceptive and hormone replacement therapy, subjected to first-pass metabolism, and associated with potential risks such as pulmonary microembolism and anaphylaxis."
 }

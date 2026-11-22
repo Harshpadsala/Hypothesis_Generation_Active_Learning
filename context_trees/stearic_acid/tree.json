@@ -1,7 +1,144 @@
 {
   "keyword": "stearic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "emollient",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cosmetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cosmetics are products used for enhancing or altering the appearance, typically including items like makeup, toothpaste, and hair care products, and also encompass a range of applications in industries such as pharmaceuticals and food."
+        },
+        {
+          "keyword": "conditioner",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditioner is a component in a system design process that involves prototyping techniques, specifically within the editor, conditioner, simulator, and verifier parts."
+        },
+        {
+          "keyword": "thickener",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thickener is a substance used to increase the viscosity of a fluid, often employed in various industries including food, pharmaceuticals, and textiles to stabilize, emulsify, or improve texture."
+        },
+        {
+          "keyword": "surfaces",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, surfaces refer to metal components of anesthesia machines, chip surfaces in quantum processors, and the surfaces of immobilized pellets in wastewater treatment, as well as the surfaces of THz systems and intelligent reflecting surfaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An emollient is a substance used in cosmetics as a conditioner, thickener, and emollient, particularly at concentrations of \u22640.1%\u20135%, that has low penetration potential but is adsorbed by keratinous surfaces."
+    },
+    {
+      "keyword": "ceramide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
+        },
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "diacylglycerol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diacylglycerol is a lipid molecule that is involved in cellular signaling pathways, particularly as a product of phospholipase C activation and as an activator of protein kinase C, and is associated with various physiological processes and pathological conditions."
+        },
+        {
+          "keyword": "sphingomyelin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sphingomyelin is a major lipid component of cell membranes, involved in the synthesis of ceramide and sphingosine, and plays a role in apoptotic signaling pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ceramide is a bioactive lipid first reported to play a role in apoptotic cell death, involved in sphingolipid metabolism, and implicated in various cellular processes including apoptosis, immune response, and lipid signaling."
+    },
+    {
+      "keyword": "intermediates",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transduction is identified as a key characteristic of technology in the relational process of becoming, described as bringing together disparate things into composites of relations that evolve and propagate a structure throughout a domain, or 'overflow existing modalities of perception and movement on many scales.'"
+        },
+        {
+          "keyword": "specificity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Specificity is the degree to which a method, test, or procedure accurately identifies or measures the specific characteristic or condition it is intended to assess, without being influenced by other variables."
+        },
+        {
+          "keyword": "amidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amidation is a biochemical process involving the conversion of carboxylic acids to amides, typically catalyzed by enzymes such as peptidylglycine \u03b1-hydroxylating monooxygenase (PHM) and peptidylhydroxyglycine N-C lyase (PHL), and is crucial for the activation of peptide hormones and the amidation of opioid peptides."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In biological systems, intermediates are substances that exist transiently during a chemical reaction or signaling pathway, serving as a bridge between reactants and products. They are characterized by their role in facilitating processes such as metabolic reactions, signal transduction, and genetic expression."
+    }
+  ],
+  "definition": "stearic acid is a saturated fatty acid that is used in various applications, including as an emollient in medical devices and as a component in the synthesis of ceramide analogs and stearic imidazoline intermediates."
 }

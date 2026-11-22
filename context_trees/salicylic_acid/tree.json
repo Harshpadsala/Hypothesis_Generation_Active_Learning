@@ -1,7 +1,173 @@
 {
   "keyword": "salicylic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "readings",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "assessments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Assessments involve calculating the electric field distribution for spectral positions and polarizations to confirm observations in spectra, particularly noting the asymmetric broadening of resonance at around 400 THz for specific polarizations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Readings refer to the quantitative measurements obtained from various sources such as blood pressure, sensor outputs, and radiographic assessments."
+    },
+    {
+      "keyword": "monitoring",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "EEG",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "EEG is a method to record electrical activity of the brain via electrodes placed on the scalp, often used to analyze brain function and diagnose neurological disorders."
+        },
+        {
+          "keyword": "fMRI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fMRI is a technique used to measure brain activities and has been applied in studies involving emotional processing, motor cortical activation, and resting-state functional connectivity."
+        },
+        {
+          "keyword": "video-EEG",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "video-EEG is a diagnostic method combining video monitoring with electroencephalogram (EEG) to record bioelectrical activity of the cerebral cortex and explore its relationship with various clinical manifestations, such as seizures, sleep disorders, and developmental disorders."
+        },
+        {
+          "keyword": "estimation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estimation is the process of determining values or magnitudes based on available data, often involving mathematical calculations or models."
+        },
+        {
+          "keyword": "filter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+    },
+    {
+      "keyword": "doses",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "metabolites",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolites are secondary compounds produced by organisms, often with specific biological functions, that are highly species-specific and play a role in the survival of the producing organism within its natural habitat."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "warfarin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Warfarin is an anticoagulant medication used to prevent and treat thrombosis and is also an effective rat poison, with its mechanism involving the inhibition of vitamin K-dependent coagulation factors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
+    },
+    {
+      "keyword": "sensors",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "quality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "quality refers to the standard or level of excellence associated with a particular process, product, or service, often evaluated through feedback, measurements, or comparisons."
+        },
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+        },
+        {
+          "keyword": "warfare",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Warfare is specialized combat with unique characteristics that require military leaders and soldiers to be trained and experienced to understand the peculiarities of environments, such as mountainous terrains, and how they affect combat."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
+    },
+    {
+      "keyword": "polymer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chains refer to various systems and structures such as kinematic chains in human motion, image acquisition chains in stereo imaging, pulsatile flow chains in blood flow analysis, DVB-T signal chains in communication systems, EVA graft copolymer chains in polymer modification, and parallel processing chains in motion simulators and neural networks."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        },
+        {
+          "keyword": "repeating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repeating is the process of performing the same action or series of actions multiple times, often to confirm results or achieve a desired outcome."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A polymer is a substance consisting of long, repeating chains of molecules, exemplified by its use in lithium/polymer/insertion cells and as a component of human milk."
+    }
+  ],
+  "definition": "Salicylic acid is a compound that can affect glucose readings in CGM systems, potentially causing false high or low values, and is used in various concentrations for different therapeutic and experimental applications, including its role in plant defense mechanisms and its use in combination with other substances for medical treatments."
 }

@@ -1,13 +1,17 @@
 {
   "keyword": "vinylglycine",
-  "definition": "Vinylglycine is a substrate analog that inhibits PAM with an apparentKi of 20 \u03bcm and is involved in the biosynthesis of AVG, showing affinities with glycine-extended neuropeptides.",
+  "search_phrase": "vinylglycine",
+  "search_forms": [
+    "vinylglycine"
+  ],
+  "definition": "Vinylglycine is a compound that acts as a mechanism-based inhibitor of 1-aminocyclopropane-1-carboxylate (ACC) synthase and a substrate analog inhibiting PAM, and is involved in sulfur metabolism and as a substrate in transamination reactions, with varying effects on enzyme activity depending on the presence of co-substrates and cellular conditions.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "analog",
+    "inhibitor",
+    "synthase",
     "PAM",
-    "inhibition",
-    "apparentKi",
-    "neuropeptides"
+    "transamination",
+    "metabolism"
   ]
 }

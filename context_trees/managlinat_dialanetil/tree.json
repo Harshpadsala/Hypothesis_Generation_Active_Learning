@@ -1,7 +1,130 @@
 {
   "keyword": "managlinat_dialanetil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "weight",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "heaviness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heaviness generally refers to a sensation of increased weight or pressure, often associated with symptoms such as chest heaviness, leg heaviness, and respiratory heaviness, and is a significant clinical sign in various medical conditions including cardiovascular diseases, venous disorders, and certain types of cancer."
+        },
+        {
+          "keyword": "object",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Object is an entity that can be identified and is often the focus of study or interaction within various contexts, such as research, technology, or daily activities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "weight is the measure of the heaviness of an object, often quantified in units such as pounds or kilograms."
+    },
+    {
+      "keyword": "analog",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "choices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+    },
+    {
+      "keyword": "gluconeogenesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gluconeogenesis is a metabolic pathway that results in the generation of glucose from certain non-carbohydrate carbon substrates."
+    },
+    {
+      "keyword": "diabetes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+    }
+  ],
+  "definition": "Managlinat dialanetil is a low-molecular weight purine nucleotide analog that inhibits gluconeogenesis, being developed for the potential treatment of type 2 diabetes."
 }

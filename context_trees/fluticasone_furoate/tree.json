@@ -1,7 +1,201 @@
 {
   "keyword": "fluticasone_furoate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "corticosteroid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "cortisol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cortisol is a steroid hormone produced in the human body by the adrenal gland in response to elevated levels of stress, with normal levels ranging from 6-23 microgram per deciliter."
+        },
+        {
+          "keyword": "glucocorticoid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
+        },
+        {
+          "keyword": "suppression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
+    },
+    {
+      "keyword": "\u03b22-agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        },
+        {
+          "keyword": "COPD",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chronic obstructive pulmonary disease (COPD) is a preventable and curable condition that is a leading cause of chronic morbidity and mortality worldwide, characterized by difficulty in breathing and airflow obstruction, often resulting in increased CO2 concentration and hypercapnic respiratory failure."
+        },
+        {
+          "keyword": "bronchodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bronchodilation refers to the widening of the bronchi and bronchioles in the lungs, typically induced by pharmacological agents or physiological mechanisms, to improve airflow."
+        },
+        {
+          "keyword": "corticosteroids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Corticosteroids are used in the treatment of various conditions, including severe asthma, pericarditis, BOOP, and inflammatory myopathy, often with the goal of reducing inflammation and suppressing immune responses, but they can also cause side effects such as weight gain and suppress the synthesis of certain fatty acids."
+        },
+        {
+          "keyword": "antagonists",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A \u03b22-agonist is a medication class used in the treatment of asthma and COPD, characterized by bronchodilation effects and often combined with inhaled corticosteroids or long-acting muscarinic antagonists for enhanced control of respiratory symptoms."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "opposition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+    },
+    {
+      "keyword": "asthma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "passages",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Passages are utilized in various contexts such as vehicle communication in 6G V2X systems, clustering of training sequences, characterization of tumors, antigen preparation, nonadiabatic passages in quantum systems, longitudinal studies on reading skills, optimization of cell culture conditions, fabrication of internal cooling passages, deposition of metallic nanoparticles, generation of synthetic passages in perovskite-based solar cells, and the creation of cryptographic mix-zones for enhanced protection in communication systems."
+        },
+        {
+          "keyword": "lungs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+        },
+        {
+          "keyword": "tightening",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tightening refers to the process of making something more compact or less relaxed, often to improve security or performance, as in securing a connection or optimizing a system's operation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+    },
+    {
+      "keyword": "disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+    }
+  ],
+  "definition": "fluticasone furoate is a once-daily inhaled corticosteroid used in combination with long-acting \u03b22-agonist vilanterol and/or long-acting muscarinic antagonist for the treatment of asthma and chronic obstructive pulmonary disease, demonstrated in clinical trials to reduce exacerbation rates and improve lung function and health status."
 }

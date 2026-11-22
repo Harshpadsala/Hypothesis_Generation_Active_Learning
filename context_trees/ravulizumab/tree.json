@@ -48,46 +48,74 @@
     {
       "keyword": "(PNH)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "mutation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
+        },
+        {
+          "keyword": "gene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
+        },
+        {
+          "keyword": "PIG-A",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PIG-A is a gene encoding a component in the early step of GPI-anchor biosynthesis, whose mutation leads to deficiency of GPI-anchored proteins causing paroxysmal nocturnal hemoglobinuria."
+        },
+        {
+          "keyword": "(GPI)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "GPI refers to a variety of contexts including a protein-lipid anchor in cellular membranes, a diagnostic tool in nuclear fusion research, and a method for analyzing enzyme activity in biological samples."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "Paroxysmal nocturnal hemoglobinuria (PNH) is a rare, clonal haematopoietic stem cell disease resulting from the non-malignant clonal expression of one or several HSCs with a somatic mutation of the X-chromosome gene PIG-A, required for the synthesis of glycosyl phosphatidylinositol (GPI)."
     },
     {
       "keyword": "(aHUS)",
       "depth": 2,
       "children": [
         {
-          "keyword": "thrombocytopenia",
+          "keyword": "activation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Thrombocytopenia is a condition characterized by an abnormally low number of platelets, which can lead to increased bleeding risk, particularly evident in clinical settings such as liver disease, severe infections, and certain genetic disorders."
+          "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with reference to the reduction of activation voltage and increase of switching speed in electronic components."
         },
         {
-          "keyword": "anemia",
+          "keyword": "microangiopathy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+          "definition": "Microangiopathy is characterized by pathologic alterations of the microvasculature, leading to endothelial engorgement, platelet aggregation, damage to the microcirculation, manifesting clinically as microangiopathic hemolytic anemia, thrombocytopenia, and end-organ ischemic injury."
         },
         {
-          "keyword": "failure",
+          "keyword": "damage",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
-        },
-        {
-          "keyword": "dysregulation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dysregulation refers to the abnormal or impaired control or function of biological processes, often leading to disease states such as synaptic dysregulation in brain disorders, immune system dysregulation in leukemogenesis, and autonomic dysregulation in ALS."
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
         }
       ],
       "duplicate": false,
-      "definition": "(aHUS) is an uncommon condition characterized by thrombocytopenia, hemolytic anemia, and acute renal failure, associated with complement system dysregulation, but not necessarily linked to CFH gene mutations."
+      "definition": "aHUS, atypical hemolytic uremic syndrome, is a rare, genetic, life-threatening disease marked by chronic, uncontrolled complement activation leading to thrombotic microangiopathy and severe end-organ damage, often associated with mutations in complement regulation genes."
     },
     {
       "keyword": "complex",

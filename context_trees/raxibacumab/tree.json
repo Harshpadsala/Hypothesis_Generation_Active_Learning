@@ -32,7 +32,7 @@
           "keyword": "anthrax",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Anthrax is a zoonotic disease primarily caused by the bacterium Bacillus anthracis, which can be transmitted to humans through direct or indirect contact with infected animals or contaminated animal products, and is associated with spores that are resistant to inactivation by boiling water."
         },
         {
@@ -81,7 +81,72 @@
       ],
       "duplicate": false,
       "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+    },
+    {
+      "keyword": "anthrax",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anthracis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacillus anthracis is a large non-motile, rod-shaped bacillus that causes anthrax, characterized by spore formation and resistance to destruction, and is responsible for the zoonotic disease presenting in gastrointestinal, inhalational, and cutaneous forms."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "spores",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Spores are microscopic, reproductive units that can develop into new organisms, often observed in various fungi and bacteria, with specific characteristics such as size and shape, and are involved in processes like germination and disease transmission."
+        },
+        {
+          "keyword": "water",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Water is a vital resource utilized in various applications such as household appliances, agriculture, and industrial processes, characterized by its role in reducing torque ripples in motor-drive systems, contributing to hygiene, economic activities, and being a critical component in environmental and agricultural management."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anthrax is a zoonotic disease primarily caused by the bacterium Bacillus anthracis, which can be transmitted to humans through direct or indirect contact with infected animals or contaminated animal products, and is associated with spores that are resistant to inactivation by boiling water."
+    },
+    {
+      "keyword": "antibiotics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
     }
   ],
-  "definition": "Raxibacumab is a human IgG1 monoclonal antibody directed against Bacillus anthracis protective antigen, approved for the treatment and prophylaxis of inhalational anthrax in combination with appropriate antibiotic drugs."
+  "definition": "Raxibacumab is a human IgG1 monoclonal antibody directed against Bacillus anthracis protective antigen, approved for the treatment and prophylaxis of inhalational anthrax in combination with antibiotics."
 }

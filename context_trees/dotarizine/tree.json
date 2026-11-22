@@ -3,92 +3,114 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "blocker",
+      "keyword": "Ca2+-antagonistic",
       "depth": 2,
       "children": [
         {
-          "keyword": "RFID",
+          "keyword": "channels",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Radio frequency identification (RFID) is a technology used for tracking purposes that employs radio waves for identification without the need for contact, and is utilized in various sectors including supply chain management, waste management, and healthcare."
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
         },
         {
-          "keyword": "authentication",
+          "keyword": "vasodilation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
         },
         {
-          "keyword": "tag",
+          "keyword": "antihypertensive",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tag is a label or marker used in various contexts such as cloning detection, circuit modeling, and variable identification in systems."
+          "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
         }
       ],
       "duplicate": false,
-      "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+      "definition": "Ca2+-antagonistic refers to the property of certain drugs that block or inhibit calcium channels, leading to vasodilation and various cardiovascular effects such as reduced contraction and antihypertensive actions."
     },
     {
-      "keyword": "vasospasm",
+      "keyword": "antagonist",
       "depth": 2,
       "children": [
         {
-          "keyword": "hemorrhage",
+          "keyword": "opposition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hemorrhage is a condition characterized by excessive bleeding, either internally or externally, often resulting from injury, disease, or other medical complications, and can lead to significant health risks such as stroke or organ failure."
+          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
         },
         {
-          "keyword": "narrowing",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Narrowing refers to the process of reducing the size, scope, or range of something, often to improve efficiency, focus, or accuracy, as seen in various applications such as reducing the scan pulse width in electronic systems, optimizing control strategies, or minimizing the input options in control protocols."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "Vasospasm refers to the delayed-onset cerebral arterial narrowing in response to blood clots left in the subarachnoid space after spontaneous aneurysmal subarachnoid hemorrhage (SAH)."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "antimigraine",
+      "keyword": "antiserotoninergic",
       "depth": 2,
       "children": [
         {
-          "keyword": "migraine",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Migraine is a neuro-vascular syndrome characterized by headache attacks associated with photophobia, phonophobia, nausea, and vomiting, often linked to vasomotor instability and susceptibility to triggers such as stress and insomnia."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "drugs",
+          "keyword": "cyproheptadine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+          "definition": "Cyproheptadine is an antihistamine with antiserotonin properties, used in the treatment of various conditions such as primary acquired cold urticaria, pituitary pars intermedia dysfunction, and as an adjunct treatment for anorexia nervosa, with effects on appetite stimulation and potential curative effects against akathisia."
         },
         {
-          "keyword": "serotonin",
+          "keyword": "ketanserine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
-        },
-        {
-          "keyword": "receptors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "Ketanserine is a selective antagonist of serotonin receptors, particularly affecting 5-HT2 receptors, and is used to modulate respiratory rhythm generation and has applications in treating conditions like fibromyalgia and Raynaud's syndrome."
         }
       ],
       "duplicate": false,
-      "definition": "Antimigraine refers to drugs and treatments that are effective in alleviating or preventing migraine headaches, often by targeting serotonin receptors or other pathways involved in migraine pathophysiology."
+      "definition": "Antiserotoninergic refers to the action or effect of antagonizing serotonin receptors, particularly the 5-HT2 subtype, often used in pharmacological contexts to reduce serotonin-mediated physiological responses."
+    },
+    {
+      "keyword": "vasodilatatory",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dilation refers to the enlargement or expansion of an organ, vessel, or body part, often due to increased pressure or volume, as observed in the dilation of blood vessels, veins, and ducts."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vasodilatatory refers to the process of dilating blood vessels to increase blood flow."
     }
   ],
-  "definition": "Dotarizine is a Ca2+ channel blocker used experimentally to treat cerebral vasospasm after subarachnoid hemorrhage and has antimigraine properties."
+  "definition": "dotarizine is a diphenylmethyl-piperazine derivative with Ca2+ and 5-HT1/5-HT2-receptor antagonistic action, exhibiting antiserotoninergic properties and calcium-antagonistic effects, used in the treatment of cerebrovascular disorders and showing vasodilatory and anxiolytic properties."
 }

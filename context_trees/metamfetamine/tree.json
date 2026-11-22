@@ -39,65 +39,73 @@
       "definition": "A stimulant is a substance that increases activity in the body or brain, often used to enhance alertness, attention, and energy, or as a treatment for certain medical conditions."
     },
     {
-      "keyword": "pharmacokinetics",
+      "keyword": "suppressant",
       "depth": 2,
       "children": [
         {
-          "keyword": "absorption",
+          "keyword": "inhibitor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
-        },
-        {
-          "keyword": "distribution",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
-        },
-        {
-          "keyword": "metabolism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-        },
-        {
-          "keyword": "excretion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+      "definition": "A suppressant is a substance or agent that inhibits, restrains, or diminishes a particular physiological or pathological process, such as tumor growth, acid production, or cough reflex."
     },
     {
-      "keyword": "pharmacodynamics",
+      "keyword": "reactions",
       "depth": 2,
       "children": [
         {
-          "keyword": "effects",
+          "keyword": "bonding",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+          "definition": "Bonding refers to the process of forming connections or relationships, either in a biological context such as calcium ion bonding with organic and inorganic molecules, or in various applications like channel bonding in WLANs, or in the context of executive contracts and family ties."
         },
         {
-          "keyword": "action",
+          "keyword": "shell",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+          "definition": "Shell is a protective outer layer, often found in marine organisms and vehicles, that can be manipulated via simple keystrokes or mouse clicks."
         },
         {
-          "keyword": "concentration",
+          "keyword": "development",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+        },
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+    },
+    {
+      "keyword": "impact",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "influence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'influence' refers to the effect or impact that various factors, parameters, or conditions have on different outcomes or processes, such as photon generation rate, laser line shape, quantum particle energy levels, or the performance of optical devices and systems."
         },
         {
           "keyword": "effect",
@@ -105,40 +113,75 @@
           "children": [],
           "duplicate": false,
           "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
+        },
+        {
+          "keyword": "variable",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variable refers to a quantity that can change or vary, as demonstrated in the context of RF plasma treatment effects on a-SiC film conductivity, risk factor data analysis over 2-year study periods, and the variability in oxygen ratio affecting lead selenide diode properties."
+        },
+        {
+          "keyword": "states",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
+        },
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacodynamics refers to the study of the biochemical and physiological effects of drugs on the body, including the mechanisms of drug action and the relationship between drug concentration and effect."
+      "definition": "Impact refers to the significant influence or effect one variable has on another, as observed in various contexts such as the influence of device properties on quantum states, oscillator dynamics, and research outcomes across different fields."
     },
     {
-      "keyword": "stereoisomers",
+      "keyword": "risks",
       "depth": 2,
       "children": [
         {
-          "keyword": "formula",
+          "keyword": "pollutants",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A mathematical expression that defines a relationship between variables, specifically used for calculating estimates, describing physical properties, or representing relationships in biological processes."
+          "definition": "Pollutants are substances that can cause harm to the environment, human health, and various materials, often characterized by their presence in air, water, or soil and their potential to induce adverse effects such as toxicity, eutrophication, and contribution to climate change."
         },
         {
-          "keyword": "orientations",
+          "keyword": "cyberattacks",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Orientations refer to the specific arrangements or directions in which processes, structures, or entities are aligned or positioned, often affecting their function or interaction, as observed in various scientific and technical contexts."
+          "definition": "Cyberattacks are security threats that target various industries and systems, including finance, healthcare, IoT devices, wireless communication networks, and critical infrastructure, often aiming to compromise sensitive data or disrupt operations."
         },
         {
-          "keyword": "space",
+          "keyword": "operation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Space refers to the vast, seemingly boundless three-dimensional extent in which objects and events have relative position and direction, encompassing everything from celestial bodies to the concept of outer limits beyond Earth's atmosphere."
+          "definition": "Operation refers to an action performed to achieve a specific purpose, particularly in a medical context, which may involve surgical intervention or a series of procedural steps."
+        },
+        {
+          "keyword": "safety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+        },
+        {
+          "keyword": "grids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Grids are utilized in various contexts, including power distribution systems, experimental setups, and data analysis, to manage, control, or analyze different parameters such as voltage, biological samples, or data points."
         }
       ],
       "duplicate": false,
-      "definition": "Stereoisomers are distinct molecular entities that have the same molecular formula and sequence of bonded atoms (constitution), but differ in the three-dimensional orientations of their atoms in space."
+      "definition": "Risks refer to potential dangers or adverse outcomes associated with various activities, conditions, or substances, including environmental pollutants, cyberattacks on CAVs, battery safety concerns, and the operation of electrical grids and medical devices."
     }
   ],
-  "definition": "Metamfetamine is a central nervous system stimulant used in the treatment of attention deficit hyperactivity disorder and obesity, and is the subject of studies comparing its pharmacokinetics and pharmacodynamics with its stereoisomers."
+  "definition": "Metamfetamine is a central nervous system stimulant and appetite suppressant that is included in reviews of adverse drug reactions and is associated with various health effects, including potential for abuse, neurological impact, and cardiovascular risks."
 }

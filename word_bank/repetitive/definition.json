@@ -1,10 +1,15 @@
 {
   "keyword": "repetitive",
-  "definition": "Refers to actions, patterns, or processes that occur repeatedly over time or in a recurring manner.",
+  "search_phrase": "repetitive",
+  "search_forms": [
+    "repetitive"
+  ],
+  "definition": "Repetitive refers to a pattern or process that occurs repeatedly over time or in a cyclical manner.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "actions",
-    "patterns"
-  ]
+    "cyclical",
+    "pattern"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,13 +1,17 @@
 {
   "keyword": "tosedostat",
-  "definition": "Tosedostat is an orally bioavailable novel chemotherapeutic that functions through enzymatic blockade of intracellular protein degradation and re-synthesis, showing efficacy in Phase I and II trials for relapsed and refractory elderly AML patients.",
+  "search_phrase": "tosedostat",
+  "search_forms": [
+    "tosedostat"
+  ],
+  "definition": "Tosedostat is an orally bioavailable inhibitor of members of the M1 and M17 classes of aminopeptidases, demonstrated to be effective in both de novo and relapsed acute myeloid leukemia (AML).",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitor",
-    "degradation",
-    "re-synthesis",
-    "trials",
-    "AML"
+    "(AML)",
+    "classes",
+    "bioavailability",
+    "metabolite"
   ]
 }

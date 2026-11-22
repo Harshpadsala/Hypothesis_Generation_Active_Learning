@@ -1,7 +1,187 @@
 {
   "keyword": "phenylalanine_amide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "amidation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "amides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amides are organic compounds characterized by a carbonyl group (C=O) linked to a nitrogen atom (N), typically found in biological molecules such as proteins and pharmaceuticals, and involved in various biological processes and drug metabolism."
+        },
+        {
+          "keyword": "monooxygenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "monooxygenase is an enzyme that catalyzes the incorporation of one atom of oxygen into its substrate while reducing the other atom to water, often involved in the metabolism of xenobiotics and the synthesis of biologically active compounds"
+        },
+        {
+          "keyword": "lyase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lyase is a type of enzyme that catalyzes the breaking of various chemical bonds by means other than hydrolysis and oxidation, often forming a new double bond or a new ring structure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Amidation is a biochemical process involving the conversion of carboxylic acids to amides, typically catalyzed by enzymes such as peptidylglycine \u03b1-hydroxylating monooxygenase (PHM) and peptidylhydroxyglycine N-C lyase (PHL), and is crucial for the activation of peptide hormones and the amidation of opioid peptides."
+    },
+    {
+      "keyword": "phenylalanine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "code",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Code is a systematic method of arranging written language, numbers, or symbols according to a set of agreed-upon rules for communication, particularly in computing and data processing."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phenylalanine is an essential amino acid that is incorporated into peptide chains during protein synthesis, and its genetic code was deciphered by Nirenberg."
+    },
+    {
+      "keyword": "glycine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycine is an amino acid that serves as a building block for proteins and is involved in various biological processes, including as a neurotransmitter and in the synthesis of other compounds."
+    },
+    {
+      "keyword": "residues",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mobility",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mobility refers to the ability to move or be moved freely and easily, which is essential for health, proper musculoskeletal functioning, and is a focus of research in various conditions such as flatfoot."
+        },
+        {
+          "keyword": "existence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of existence refers to the state or fact of being, particularly in the context of phenomena, events, or entities being present or operational, such as the operational existence of MIMO antennas, the existence of spiral-type beams, the presence of critical motion sequences, or the existence of echo chambers influencing fake news detection."
+        },
+        {
+          "keyword": "catalysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Catalysis is a key phenomenon in various energy processes, including feedstock conversion, tar cracking, emission abatement, and optimizations of energy use, particularly within heterogeneous, catalytic nano-scale systems where chemical reactions typically proceed at very high rates at a gas-solid interface."
+        },
+        {
+          "keyword": "substrates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substrates are organic matters utilized by microbial fuel cells to generate electricity through the metabolism of aquatic microorganisms, serving as the chemical energy source for the conversion process."
+        },
+        {
+          "keyword": "members",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Members are individuals who are part of a group, organization, or system, often with specific roles or functions within that context."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In various contexts, residues refer to remnants, traces, or vestiges left behind, such as legal, historical, or biochemical remnants that influence current conditions or states."
+    },
+    {
+      "keyword": "enzymatic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "catalyze",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyze is to initiate or accelerate a process, development, or change."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "collagenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Collagenase is an enzyme used to isolate hepatocytes intact by digesting liver tissue, with historical significance marked by its commercial availability and use in cell isolation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Enzymatic refers to processes involving enzymes, which are proteins that catalyze chemical reactions, often with high specificity and efficiency, as demonstrated in the isolation of intact hepatocytes using collagenase and the study of kinesin motor proteins."
+    }
+  ],
+  "definition": "Phenylalanine amide refers to a compound where phenylalanine is enzymatically amidated, typically requiring adjacent glycine and a pair of basic amino acid residues for its formation."
 }

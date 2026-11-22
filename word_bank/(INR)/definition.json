@@ -1,11 +1,17 @@
 {
   "keyword": "(INR)",
-  "definition": "International Normalized Ratio (INR) values ranging from 1.7 to 3.0 are associated with reduced destination events and no rise in bleeding events in Chinese patients with paroxysmal non-valvular atrial fibrillation, indicating safe and effective anticoagulation intensities for this condition.",
+  "search_phrase": "INR",
+  "search_forms": [
+    "(INR)",
+    "INR"
+  ],
+  "definition": "INR is an international normalized ratio used to monitor the effects of warfarin and other oral anticoagulants, reflecting coagulation factor deficiencies or inhibitors.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "Ratio",
-    "anticoagulation",
-    "events"
+    "ratio",
+    "coagulation",
+    "anticoagulants",
+    "warfarin"
   ]
 }

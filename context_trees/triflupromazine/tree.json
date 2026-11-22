@@ -43,11 +43,18 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "meiosis",
+          "keyword": "spermatogenesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Meiosis refers to a biological process essential for achieving accurate chromosome segregation during mitosis and meiosis, involving the formation of kinetochores marked by modified histone H3, CENP-A, at centromeric chromatin."
+          "definition": "Spermatogenesis is the process of sperm cell development and maturation in the testes, involving stages such as spermatogonia, spermatocytes, spermatids, and spermatozoa, and is influenced by hormonal regulation and can be affected by various factors including genetic mutations, environmental stressors, and certain medical treatments."
+        },
+        {
+          "keyword": "division",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Division refers to the process of splitting or categorizing into parts, as exemplified by the categorization of wavelengths in wavelength division multiplexing and the subdivision of flux space vector hexagons into smaller sectors for controller optimization."
         },
         {
           "keyword": "spermatozoa",
@@ -55,17 +62,10 @@
           "children": [],
           "duplicate": false,
           "definition": "Spermatozoa are cells that, upon maturation, have a limited viability outside the cauda epididymis, which is modulated by the lower temperature of the scrotum, affecting their ionic and protein composition for prolonged sperm viability."
-        },
-        {
-          "keyword": "azoospermia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Azoospermia refers to the absence of spermatozoa in the ejaculate, a condition that can be caused by factors such as Y chromosome microdeletions, testicular abnormalities, or other underlying health issues."
         }
       ],
       "duplicate": false,
-      "definition": "A cell in the process of meiosis that can generate multiple spermatozoa but is arrested before completing meiosis in certain conditions such as non-obstructive azoospermia."
+      "definition": "Spermatocyte refers to a cell in the process of spermatogenesis that undergoes meiotic division to eventually form spermatozoa."
     },
     {
       "keyword": "spermatogonial",

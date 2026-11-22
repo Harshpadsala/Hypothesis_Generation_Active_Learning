@@ -1,7 +1,115 @@
 {
   "keyword": "aminocaproic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "antifibrinolytic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "plasminogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasminogen is a precursor to plasmin, involved in the degradation of fibrin in blood clots, with its activity influenced by factors such as plasminogen activator inhibitor-1 (PAI-1) and thrombin activatable fibrinolysis inhibitor (TAFI)."
+        },
+        {
+          "keyword": "plasmin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasmin is an enzyme that binds to fibrin polymers within a thrombus, converting plasminogen to plasmin, leading to subsequent degradation of fibrin polymers and the thrombus, and is involved in the fibrinolytic system responsible for the proteolytic degradation of fibrin and fibrinogen."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antifibrinolytic agent that reduces postoperative blood loss and rates of erythrocyte transfusion and reoperation in cardiopulmonary bypass surgery, and inhibits the conversion of plasminogen to plasmin."
+    },
+    {
+      "keyword": "loss",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "power",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Power is the ability to influence or control the course of events, as demonstrated by the strategic decisions and actions of historical figures, the effectiveness of medical treatments, and the operational capabilities of technological systems."
+        },
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        },
+        {
+          "keyword": "coherence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coherence refers to the logical connection and consistency within a text or system, ensuring that various elements are well-integrated and contribute to a unified whole."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Loss refers to a general concept that encompasses various phenomena such as energy loss, reduction in power, decrease in efficiency, and the diminishing of coherence or phase in different systems, including biological, physical, and informational contexts."
+    },
+    {
+      "keyword": "transfusion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "platelets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
+        },
+        {
+          "keyword": "plasma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
+        },
+        {
+          "keyword": "cryoprecipitate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryoprecipitate is a pooled allogeneic frozen blood product used primarily to raise fibrinogen levels in patients with acquired hypofibrinogenemia and massive bleeding, containing factor VIII, von Willebrand factor, fibrinogen, fibronectin, factor XIII, and platelet microparticles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Transfusion is the therapeutic use of whole blood or its components (red cells, platelets, fresh frozen plasma, cryoprecipitate) for medical treatment."
+    }
+  ],
+  "definition": "Aminocaproic acid is a lysine analog used as an antifibrinolytic to reduce blood loss and the need for transfusion in various medical conditions."
 }

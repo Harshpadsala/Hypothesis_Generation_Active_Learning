@@ -3,35 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "renin",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        },
-        {
-          "keyword": "angiotensin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Angiotensin is a hormone that contracts blood vessels and reduces water excretion through the kidneys, playing a crucial role in blood pressure regulation and involved in the renin-angiotensin system."
-        },
-        {
-          "keyword": "vasoconstrictor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A substance that induces vasoconstriction, reducing the diameter of blood vessels, thereby increasing blood pressure and reducing blood flow to certain areas of the body."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Renin is an enzyme critical in the formation of angiotensin, a potent vasoconstrictor, and its expression in juxtaglomerular cells suppresses the release of renin."
-    },
-    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -118,48 +89,27 @@
       "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
     },
     {
-      "keyword": "II",
+      "keyword": "hypertension",
       "depth": 2,
       "children": [
         {
-          "keyword": "compensator",
+          "keyword": "pressure",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A device or mechanism designed to adjust, correct, or counterbalance another system or process, often to maintain stability or achieve a desired performance, such as in dynamic positioning, reactive power compensation, or motion compensation."
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         },
         {
-          "keyword": "capacitor",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A capacitor is a device that stores and releases electrical energy, typically represented in circuits by a parallel resistor-capacitor configuration, and used in various applications such as energy storage, filtering, and timing."
-        },
-        {
-          "keyword": "resistor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A resistor is a component designed to limit the flow of electrical current in a circuit, characterized by its ability to introduce a known resistance to the flow of electricity."
-        },
-        {
-          "keyword": "controller",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A person or entity that exercises authority, regulates, or manages a system, process, or organization, often influencing strategic decisions and outcomes."
-        },
-        {
-          "keyword": "filter",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         }
       ],
       "duplicate": false,
-      "definition": "A type-II compensator implemented with a capacitor and resistor in the loop filter for a voltage-to-duty-cycle controller."
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
     }
   ],
-  "definition": "Remikiren is a potent orally active inhibitor of human renin, synthesized in-house, and used in the study of its distribution and effects on blood pressure and renin activity."
+  "definition": "Remikiren is a potent, orally active, selective renin inhibitor with established blood pressure-lowering effects in patients with essential hypertension."
 }

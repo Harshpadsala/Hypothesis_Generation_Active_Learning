@@ -1,7 +1,80 @@
 {
   "keyword": "malate_ion",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "anion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ion is the quintessential mechanism for dealing with complexity in design and control systems, particularly in automated planning and large search spaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An anion is a negatively charged ion, typically involved in physiological processes such as redox regulation in cerebral oxygen sensing and anion transport in various biological systems."
+    },
+    {
+      "keyword": "malate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "adhesive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adhesive is a substance or material used to bind or stick objects together, often applied in medical procedures, material science, and various applications requiring bonding."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Malate is involved in various metabolic processes, including the citric acid cycle, respiratory activities, and as a substrate in the glyoxylate cycle, and is also a component of certain denture adhesives."
+    },
+    {
+      "keyword": "active",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Active refers to protocols and systems that are designed to resist active attacks, where adversaries deviate from the protocol description and engage in hostile actions, such as wiretapping or impersonation."
+    }
+  ],
+  "definition": "The malate ion is a bivalent anion derived from malic acid, which is chemotactically active in certain biological processes."
 }

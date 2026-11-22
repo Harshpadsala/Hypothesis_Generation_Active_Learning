@@ -1,11 +1,17 @@
 {
   "keyword": "aminosalicylic_acid",
-  "definition": "Aminosalicylic acid refers to a compound identified in drug-resistant tuberculosis cases as one of the resistance SNPs.",
+  "search_phrase": "aminosalicylic acid",
+  "search_forms": [
+    "aminosalicylic acid"
+  ],
+  "definition": "Aminosalicylic acid is a compound used in the treatment of ulcerative colitis and Crohn's disease, and as a component in certain antitubercular regimens, with potential side effects including hypersensitivity reactions and interactions with other drugs.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "compound",
-    "SNPs",
-    "tuberculosis"
+    "colitis",
+    "disease",
+    "regimens",
+    "reactions",
+    "interactions"
   ]
 }

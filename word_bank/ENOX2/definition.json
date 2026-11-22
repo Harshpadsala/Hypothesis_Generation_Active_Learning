@@ -1,11 +1,15 @@
 {
   "keyword": "ENOX2",
-  "definition": "ENOX2, also known as tumor-associated NADH oxidase (tNOX), is a growth-related protein expressed in transformed cells, correlating with malignant phenotype, and is a target of certain compounds inducing apoptosis and cytotoxicity.",
+  "search_phrase": "ENOX2",
+  "search_forms": [
+    "ENOX2"
+  ],
+  "definition": "ENOX2 (tNOX), also known as tumor-associated nicotinamide adenine dinucleotide oxidase, is a growth-related protein expressed in transformed cells, essential for cancer cell growth, and serves as a terminal oxidase in plasma membrane electron transport chains.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "oxidase",
-    "apoptosis",
-    "cytotoxicity"
+    "transport",
+    "apoptosis"
   ]
 }

@@ -1,7 +1,115 @@
 {
   "keyword": "glutamic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "(GGT)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "serum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+        },
+        {
+          "keyword": "marker",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A marker is used to denote specific locations, states, or events, such as on a geographical map, in particle tracking, or to identify objects or conditions in various scientific and technical contexts."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "mortality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mortality refers to the state of being subject to death or the risk of death, often used to describe the risk or rate of death in a population or the death rate of a particular condition or treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "GGT is a serum marker that is elevated in various liver diseases and is associated with all-cause, cardiovascular, and liver mortality in older adults."
+    },
+    {
+      "keyword": "motif",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pattern",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pattern refers to a consistent and repeatable arrangement or sequence, such as an A-line or B-line pattern observed in ultrasound diagnostics, a synchronized formation in multi-agent systems, or a specific switching sequence in electronic control systems."
+        },
+        {
+          "keyword": "design",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
+        },
+        {
+          "keyword": "art",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Art is a broad term that encompasses the expression or application of human creative skill and imagination, often for aesthetic or communicative purposes, and is manifested in various forms such as painting, sculpture, music, and literature."
+        },
+        {
+          "keyword": "literature",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'literature' refers to the body of written works, especially academic writings, that are relevant to a particular subject or field of study."
+        },
+        {
+          "keyword": "networks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Motif is a recurring pattern or design, especially in art or literature, or a distinctive feature or characteristic, as exemplified by various contexts such as cellular networks, transcription regulation, protein-protein interaction, conservation measures, System of Systems Analytic Workbench, DNA sequence patterns, and AI-based teaching practices."
+    }
+  ],
+  "definition": "Glutamic acid is an amino acid that plays a role in various biological processes, including as a component in the RNA recognition motif of SRrp86, a part of the splicing factor superfamily, and in the enzyme \u03b3-glutamyl transpeptidase (GGT) that cleaves the \u03b3-glutamyl bond of extracellular glutathione."
 }

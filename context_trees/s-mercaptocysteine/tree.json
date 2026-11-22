@@ -129,6 +129,20 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "Wheat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Wheat is a significant global crop with a wide range of varieties and cultivation practices, influenced by factors such as climate, soil conditions, and pathogens, and subject to various agronomic and biotechnological research for yield improvement and disease resistance."
+        },
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
           "keyword": "profiling",
           "depth": 3,
           "children": [],
@@ -136,73 +150,16 @@
           "definition": "Profiling is the systematic analysis and classification of data, characteristics, or behaviors, often used in various fields such as medicine, finance, and technology for decision-making, optimization, and understanding complex systems."
         },
         {
-          "keyword": "analysis",
+          "keyword": "spectrometry",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
-        },
-        {
-          "keyword": "modification",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
-        },
-        {
-          "keyword": "metabolites",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metabolites are secondary compounds produced by organisms, often with specific biological functions, that are highly species-specific and play a role in the survival of the producing organism within its natural habitat."
+          "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
         }
       ],
       "duplicate": false,
-      "definition": "WYMV-infection refers to the metabolic changes in wheat that are similar between genetically modified (GM) and wheat with WYMV-inoculation (GMV), as well as between wheat with WYMV-inoculation (WTV) and non-inoculated wheat (WT), indicating a consistent alteration in wheat metabolism due to WYMV-infection."
-    },
-    {
-      "keyword": "site",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "processing",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
-        },
-        {
-          "keyword": "apparatus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An instrument or device used for a specific purpose, particularly in scientific, medical, or technical contexts."
-        },
-        {
-          "keyword": "insulation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Insulation refers to materials and methods used to prevent the transfer of heat, sound, or electricity, commonly applied in construction, electronics, and environmental control to enhance energy efficiency and safety."
-        },
-        {
-          "keyword": "network",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
+      "definition": "WYMV-infection refers to the condition where wheat is infected by the Wheat yellow mosaic virus, leading to metabolic profiling changes detectable by gas chromatography-mass spectrometry."
     }
   ],
-  "definition": "s-mercaptocysteine is a metabolite identified as overlapping in wheat metabolism affected by genetic modification or/and WYMV-infection, and is bound to the active site of the protein YcaC."
+  "definition": "s-mercaptocysteine is a metabolite identified as significantly different in wheat metabolism due to genetic modification or/and WYMV-infection."
 }

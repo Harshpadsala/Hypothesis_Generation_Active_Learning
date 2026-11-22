@@ -3,6 +3,35 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "nanoparticles",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
+        },
+        {
+          "keyword": "barriers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Barriers are challenges or obstacles that hinder the practical application, implementation, or understanding of various concepts, technologies, or processes across different fields such as control systems, communication, healthcare, and environmental studies."
+        },
+        {
+          "keyword": "science",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Science is the systematic study of the structure and behavior of the physical and natural world through observation and experimentation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nanoparticles are small particles used in various applications, including drug delivery, diagnostics, and material science, characterized by their ability to cross biological barriers and interact with biological systems."
+    },
+    {
       "keyword": "activity",
       "depth": 2,
       "children": [
@@ -25,92 +54,63 @@
       "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     },
     {
-      "keyword": "growth",
+      "keyword": "bacteria",
       "depth": 2,
       "children": [
         {
-          "keyword": "expansion",
+          "keyword": "single-celled",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
+          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
         },
         {
-          "keyword": "progression",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "solutions",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "algorithms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
         }
       ],
       "duplicate": false,
-      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
     },
     {
-      "keyword": "biosynthesis",
+      "keyword": "dressings",
       "depth": 2,
       "children": [
         {
-          "keyword": "compounds",
+          "keyword": "healing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+          "definition": "Healing refers to the biological and physiological processes involved in the repair and regeneration of tissues and organs, including the restoration of normal function after injury or disease."
         },
         {
-          "keyword": "enzymes",
+          "keyword": "activity",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
-        },
-        {
-          "keyword": "reactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+          "duplicate": true,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         }
       ],
       "duplicate": false,
-      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
-    },
-    {
-      "keyword": "nitrosation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "oxide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
-        },
-        {
-          "keyword": "nitrosamines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Nitrosamines are carcinogenic and teratogenic chemicals that can be formed from nitrates and nitrites, often found in tobacco smoke and certain foods, and are associated with various health risks including cancer."
-        },
-        {
-          "keyword": "nitrosothiols",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "S-nitrosothiols are posttranslational modifications of proteins by nitric oxide, functioning as a general signaling mechanism that alters protein function, and are involved in nitrosation reactions with thiols, peroxynitrite formation, and as vasodilators, particularly in the vasculature where they circulate NO vasodilatory activity."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Nitrosation refers to the chemical reaction involving the addition of a nitroso group (\u2013NO) to a molecule, typically through the reaction of nitric oxide with another compound, often leading to the formation of nitrosothiols or nitrosamines."
+      "definition": "Dressings are applied to wounds to protect from external mechanical trauma, desiccation, and contamination, and to facilitate healing, often requiring various types such as moisture-retentive, silver-coated, or biologic dressings."
     }
   ],
-  "definition": "L-thioproline exhibits strong inhibitory activity on plant growth and chlorophyll biosynthesis, and undergoes bacteria-catalyzed nitrosation with varying yields among different compounds."
+  "definition": "L-thioproline is a compound that, when incorporated into gold nanoparticles (TBT-GNPs), exhibits potent antibacterial activity against multidrug-resistant (MDR) bacteria, and when used in wound dressings, shows excellent antimicrobial performance both in vitro and in vivo."
 }

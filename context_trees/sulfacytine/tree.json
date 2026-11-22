@@ -3,63 +3,84 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "infections",
+      "keyword": "sulfonamide",
       "depth": 2,
       "children": [
         {
-          "keyword": "microorganisms",
+          "keyword": "agents",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
         },
         {
-          "keyword": "disease",
+          "keyword": "synthase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
         },
         {
-          "keyword": "symptoms",
+          "keyword": "pathway",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "trimethoprim",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "trimethoprim is an antibiotic used in combination with sulfamethoxazole for treating various infections"
         }
       ],
       "duplicate": false,
-      "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+      "definition": "Sulfonamide is a class of synthetic antibacterial agents that target the dihydropteroate synthase enzyme in the folate biosynthesis pathway, often used in combination with other drugs like trimethoprim."
     },
     {
-      "keyword": "active",
+      "keyword": "antibacterial",
       "depth": 2,
       "children": [
         {
-          "keyword": "attacks",
+          "keyword": "lipopeptides",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+          "definition": "Cyclic lipopeptides are membrane-anchored compounds with antifungal activity, inhibiting glucan synthase in fungal plasma membranes and recognized by Toll-like receptors, particularly TLR2, involved in the inflammatory response to various microbial components."
         },
         {
-          "keyword": "security",
+          "keyword": "chitosan",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+          "definition": "Chitosan is utilized in various biomedical applications, including as a precursor for nanoparticles, in tissue engineering, as an antimicrobial agent, and in drug delivery systems."
         },
         {
-          "keyword": "authentication",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "photocatalysts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Photocatalysts are materials that can produce chemical reactions by absorption of a quantum of light, primarily semiconductors that use photons to excite an electron from the valence band to the conduction band, facilitating reduction-oxidation reactions similar to electrolysis."
         }
       ],
       "duplicate": false,
-      "definition": "Active refers to protocols and systems that are designed to resist active attacks, where adversaries deviate from the protocol description and engage in hostile actions, such as wiretapping or impersonation."
+      "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
     }
   ],
-  "definition": "Sulfacytine is an effective drug for the treatment of uncomplicated urinary tract infections, as indicated by laboratory abnormalities in patients and its antibacterial activity."
+  "definition": "Sulfacytine is a new sulfonamide antibacterial drug used in the treatment of acute uncomplicated urinary tract infections."
 }

@@ -3,33 +3,69 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "acid",
+      "keyword": "agonists",
       "depth": 2,
       "children": [
         {
-          "keyword": "neutralization",
+          "keyword": "compounds",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
         },
         {
-          "keyword": "pH",
+          "keyword": "receptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
         },
         {
-          "keyword": "rate",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+      "definition": "Agonists are compounds that bind to and activate specific receptors, mimicking the action of naturally occurring substances to produce a biological response."
+    },
+    {
+      "keyword": "inhibitors",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "suppression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
     },
     {
       "keyword": "activity",
@@ -54,107 +90,48 @@
       "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     },
     {
-      "keyword": "peptides",
+      "keyword": "targeting",
       "depth": 2,
       "children": [
         {
-          "keyword": "acids",
+          "keyword": "resources",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+          "definition": "Resources refer to various entities such as energy, materials, and information utilized in processes or systems, including the fabrication of devices, optimization of communication networks, and provision of healthcare services."
         },
         {
-          "keyword": "hormones",
+          "keyword": "algorithms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
         },
         {
-          "keyword": "neurotransmitters",
+          "keyword": "focus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+          "definition": "Focus is the central point or subject matter that is being considered, discussed, or developed."
+        },
+        {
+          "keyword": "goals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Goals are a set of objectives to be achieved within a specific context or project, such as enhancing maternal and child health through socioeconomic development, improving academic research integrity, or advancing technology in architecture."
+        },
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
         }
       ],
       "duplicate": false,
-      "definition": "Peptides are short chains of amino acids that play key roles in biological processes, including acting as hormones, neurotransmitters, and immune system components."
-    },
-    {
-      "keyword": "gp120",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "HIV",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
-        },
-        {
-          "keyword": "networks",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
-        },
-        {
-          "keyword": "(HANDs)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "status": "failed",
-          "definition": null
-        },
-        {
-          "keyword": "HIV-1",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "HIV-1 is a virus that accounts for approximately 60% of viral infections, shortens the generation time of viruses by 0.9 times, and increases viral fitness by 3.9 times."
-        },
-        {
-          "keyword": "Tat",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tat is a viral protein that inhibits HIV transcription and a peptide used in various biomedical applications such as gene delivery systems and bone growth stimulation"
-        }
-      ],
-      "duplicate": false,
-      "definition": "gp120 is a protein associated with HIV that can impact astrocyte networks, involved in HANDs, and has a role in the binding and inhibition of HIV entry into cells."
-    },
-    {
-      "keyword": "integrins",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "receptors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
-        },
-        {
-          "keyword": "(ECM)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "(ECM) is a complex network of proteins and other biomolecules that provide structural and biochemical support to surrounding cells."
-        },
-        {
-          "keyword": "activation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with reference to the reduction of activation voltage and increase of switching speed in electronic components."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Integrins are a family of cell surface receptors that bind to the extracellular matrix (ECM) and function in cell activation."
+      "definition": "Targeting is the process of directing computational resources, algorithms, or design focus towards specific goals, applications, or areas of interest, often to optimize performance, accuracy, or efficiency."
     }
   ],
-  "definition": "Biphenylalanine is a hydrophobic amino acid derivative that plays a key role in the antibacterial activity of ultrashort peptides and is incorporated into various compounds for inhibitory effects on proteins and enzymes, including HIV-1 gp120, \u03b14 integrins, and plasmin."
+  "definition": "Biphenylalanine is a substituted C-terminal amino acid used in peptide synthesis and antagonist development, linked to GLP-1 receptor agonists and \u03b14 integrin inhibitors, and incorporated into peptides for various biological functions including antibacterial activity and cardiac targeting."
 }

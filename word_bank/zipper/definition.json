@@ -1,13 +1,17 @@
 {
   "keyword": "zipper",
-  "definition": "A mechanism used in various contexts, including emergency medicine for penile entrapment, MEMS switch design, and RFID toll collection systems, as well as in clothing fastenings and biological processes such as DNA binding and transcription factor activity.",
+  "search_phrase": "zipper",
+  "search_forms": [
+    "zipper"
+  ],
+  "definition": "Zipper refers to a device used for fastening by interlocking teeth or coils, commonly found in clothing and bags.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "medicine",
-    "entrapment",
-    "switch",
-    "RFID",
-    "fastenings"
-  ]
+    "device",
+    "fastening",
+    "teeth",
+    "coils"
+  ],
+  "fix": "07 few-shot retry"
 }

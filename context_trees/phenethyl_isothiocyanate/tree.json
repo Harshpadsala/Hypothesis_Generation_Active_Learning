@@ -1,7 +1,194 @@
 {
   "keyword": "phenethyl_isothiocyanate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "carcinogenesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "alterations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alterations refer to changes or modifications made to systems, structures, or processes, often to improve performance, adapt to new conditions, or address issues."
+        },
+        {
+          "keyword": "mechanisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
+        },
+        {
+          "keyword": "transformation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transformation refers to the process of change from one state or condition to another, as evidenced by various applications such as laser power transformation efficiency, electronic state dimensionality changes, and the transformation of spectral information to time-domain."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Carcinogenesis is the process by which normal cells are transformed into cancer cells, involving genetic alterations and non-genotoxic mechanisms."
+    },
+    {
+      "keyword": "ROS",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "species",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "species is a category used in biological taxonomy to classify and name groups of organisms sharing common characteristics"
+        },
+        {
+          "keyword": "pathogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathogenesis refers to the biological mechanism that leads to the development of a disease."
+        },
+        {
+          "keyword": "pregnancy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pregnancy is a condition in which a female's uterus supports the development of an embryo and fetus, as evidenced by ultrasound detection of fetal malformations and gestational diabetes mellitus."
+        },
+        {
+          "keyword": "period",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "period is a span of time during which specific events, conditions, or processes are observed or measured, often used in contexts such as interval reverse nearest neighbor queries, fabrication tolerance studies, and recalibration of positioning area models."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reactive oxygen species (ROS) play a critical role in the pathogenesis of various diseases during pregnancy and the perinatal period, and are involved in cell stress, cancer driver mutations, and the modulation of immune responses."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes, systems, or methods that are in the stage of growth, maturation, or progression towards a more advanced or complex state."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to processes or systems that are controlled or maintained within set parameters or limits, often to achieve a desired outcome or maintain stability."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    },
+    {
+      "keyword": "cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electropermeabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+        },
+        {
+          "keyword": "spindle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        },
+        {
+          "keyword": "centrosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    }
+  ],
+  "definition": "A compound isolated from plant extracts, phenethyl isothiocyanate (PEITC) has been shown to have chemopreventive effects against carcinogenesis and modulates intracellular ROS, potentially inducing apoptosis in cancer cells."
 }

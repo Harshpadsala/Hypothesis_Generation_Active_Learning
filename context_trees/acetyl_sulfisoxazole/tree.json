@@ -1,7 +1,93 @@
 {
   "keyword": "acetyl_sulfisoxazole",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "sulfisoxazole",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "antimicrobial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "coli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
+        },
+        {
+          "keyword": "Salmonella",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Salmonella is a Gram-negative bacteria that can cause both enteric and systemic infections, employing multiple types of surface molecules for complement escape and adhesion to host cells, and capable of rapid dissemination after breaching the gut."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfisoxazole is an antibiotic and antimicrobial agent used in veterinary medicine, frequently detected in water sources, and associated with resistance patterns in bacteria such as Escherichia coli and Salmonella."
+    }
+  ],
+  "definition": "Acetyl sulfisoxazole is a dihydropteroate synthase inhibitor that is biotransformed primarily to sulfisoxazole, with potential conversion to N4-acetyl sulfisoxazole and diacetyl sulfisoxazole."
 }

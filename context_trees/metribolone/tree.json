@@ -32,99 +32,77 @@
       "definition": "Androgen is a steroid hormone that plays a crucial role in the development and maintenance of male characteristics, and is involved in various physiological processes including the regulation of spermatogenesis and the growth of prostate cancer."
     },
     {
-      "keyword": "receptor",
+      "keyword": "receptor-binding",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "domain",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "The domain refers to a specific area of study, application, or interest, such as the area of research for a proposed video watermarking algorithm, the geographical region of the Emirate of Cordoba, the field of study for tor modules over commutative rings, or the sector of cloud computing utilizing FPGAs."
         },
         {
-          "keyword": "signals",
+          "keyword": "molecule",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         },
         {
-          "keyword": "binding",
+          "keyword": "virus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+      "definition": "Receptor-binding refers to the specific domain or site on a molecule, such as a virus or hormone, that interacts with and binds to a receptor on the surface of a cell, initiating a biological response."
     },
     {
-      "keyword": "proliferation",
+      "keyword": "growth",
       "depth": 2,
       "children": [
         {
-          "keyword": "generations",
+          "keyword": "expansion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "generations refers to distinct periods or iterations in various contexts such as wireless technology compatibility, species interaction modeling, energy evaluations, and research studies on generations of mobile networks and their privacy concerns."
+          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
         },
         {
-          "keyword": "technologies",
+          "keyword": "progression",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
+          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
         },
         {
-          "keyword": "resources",
+          "keyword": "solutions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resources refer to various entities such as energy, materials, and information utilized in processes or systems, including the fabrication of devices, optimization of communication networks, and provision of healthcare services."
+          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
         }
       ],
       "duplicate": false,
-      "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
-    },
-    {
-      "keyword": "migration",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "movement",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Movement refers to the change in position or posture of an object or entity, often involving the allocation of resources and the calculation of movement costs in response to various metrics, as well as the optimization of processes and the study of physical or abstract changes in position."
-        },
-        {
-          "keyword": "urbanization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Urbanization is characterized by rapid population growth, industrial development, and expansion of towns and cities, often leading to environmental toxicological effects."
-        },
-        {
-          "keyword": "industrialization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "industrialization is the process of developing industries in a country or region on a wide scale, often associated with urbanization, technological advancement, and economic growth, leading to increased demand for construction on challenging soil types and contributing to environmental concerns."
-        },
-        {
-          "keyword": "shifts",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Shifts refer to significant changes or movements in various contexts such as patent performance, implementation of countermeasures, political power, environmental conditions, and technological advancements."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Migration refers to the movement of people from rural to urban areas, often due to factors like urbanization, industrialization, and changes in agricultural labor availability, typically associated with cultural shifts and increased curiosity in different cultures."
+      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
     }
   ],
-  "definition": "Metribolone is a synthetic androgen with glucocorticoid receptor-binding properties that inhibits endothelial cell proliferation and migration."
+  "definition": "Metribolone is a synthetic androgen with glucocorticoid receptor-binding properties that moderately stimulates cell growth."
 }

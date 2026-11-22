@@ -5,10 +5,45 @@
     {
       "keyword": "(CCR4)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "T-cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "T-cells are immune cells that can interact with DNA through groove binding or intercalation, exhibit cytotoxic activity against cancer cells, and are involved in immune responses such as cross-priming of tumor-specific effector T-cells and recognition of antigens presented by the major histocompatibility complex."
+        },
+        {
+          "keyword": "trafficking",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Trafficking refers to the movement and transportation of goods, people, or information, often across borders or through complex networks, and is a critical component in various biological and logistical systems."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "CCR4 is a chemokine receptor expressed by various T-cell subsets and leukocytes, involved in immune cell trafficking, and implicated in various diseases including cancer, asthma, and autoimmune disorders."
     },
     {
       "keyword": "antibody",
@@ -99,7 +134,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "(ADCC) is a mechanism where serum antibodies target cells for destruction by immune cells, as evidenced by reduced ADCC and EMAb levels in the treatment of Graves\u2019 ophthalmopathy and the effects of Yupingfeng Powder on immune function in vitro."
+          "definition": "ADCC is a mechanism of immune response where antibodies facilitate the destruction of target cells through the engagement of Fc receptors on natural killer (NK) cells, leading to the release of cytotoxic granules and subsequent cell lysis."
         }
       ],
       "duplicate": false,

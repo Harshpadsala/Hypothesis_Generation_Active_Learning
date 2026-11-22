@@ -47,41 +47,91 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
       "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
     },
     {
-      "keyword": "P1\u20131",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "definition": null
-    },
-    {
-      "keyword": "platinum-resistant",
+      "keyword": "activated",
       "depth": 2,
       "children": [
         {
-          "keyword": "chemotherapy",
+          "keyword": "grid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+          "definition": "grid is a system used for physical planning and organization, exemplified by the layout of cities like Philadelphia between the Delaware and Schuylkill rivers to accommodate population growth and public spaces."
         },
         {
-          "keyword": "interval",
+          "keyword": "threshold",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interval refers to a span of time or space between two points, as used in various scientific and technical contexts to describe ranges, frequencies, or separations."
+          "definition": "Threshold is a predefined value used to determine the point at which a particular condition is met, such as the onset of a physiological response, the initiation of a control mechanism, or the transition between different states or phases."
+        },
+        {
+          "keyword": "detection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detection is the identification of quasi-periodic oscillations (QPOs) in the gamma-ray light curve of 3C 454.3, with a dominant period of approximately 47 days, and simultaneous marginal detection in optical light curves."
+        },
+        {
+          "keyword": "scheme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Scheme refers to organized plans or proposals, often for a particular purpose or project, as evidenced by various instances of structured approaches in historical events, medical treatment protocols, and industrial processes."
         }
       ],
       "duplicate": false,
-      "definition": "Platinum-resistant refers to ovarian cancer that does not respond to platinum-based chemotherapy, typically managed with alternative drugs like topotecan or characterized by a shorter progression-free interval."
+      "definition": "Activated refers to the process of initiating or starting a system, subsystem, or component, often to achieve a specific function or response, as seen in grid activation based on pressure thresholds, fault detection activation, and control scheme performance."
+    },
+    {
+      "keyword": "P1\u20131",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "transferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transferase is an enzyme that catalyzes the transfer of specific functional groups from one molecule to another."
+        },
+        {
+          "keyword": "glutathione",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+        },
+        {
+          "keyword": "transduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transduction is identified as a key characteristic of technology in the relational process of becoming, described as bringing together disparate things into composites of relations that evolve and propagate a structure throughout a domain, or 'overflow existing modalities of perception and movement on many scales.'"
+        },
+        {
+          "keyword": "AP-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AP-1 is a transcription factor that forms homo- or heterodimers with other AP-1 members or via basic leucine zipper motifs with other factors, and is involved in the regulation of genes through its interaction with other transcription factors and signaling pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "GST P1\u20131 is a detoxication enzyme that, at elevated levels, is noted in many types of human tumors, including melanomas, and is involved in intracellular signal transduction leading to transcriptional activation of AP-1 responsive genes. It exhibits cooperativity in its activity, with the ability to alternate between active and inactive states, and is a target for prodrug activation by compounds such as canfosfamide (C) and Telcyta (TLK286), which are used in cancer treatment due to their synergistic effects with GST P1\u20131."
     }
   ],
-  "definition": "Canfosfamide is a glutathione analog prodrug activated by glutathione S-transferase P1\u20131, with single agent activity in platinum-resistant ovarian cancer and synergistic effects with phospholipase D."
+  "definition": "Canfosfamide is a novel glutathione analog prodrug activated by glutathione S-transferase P1\u20131."
 }

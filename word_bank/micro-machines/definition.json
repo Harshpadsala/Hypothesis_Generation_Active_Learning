@@ -1,13 +1,17 @@
 {
   "keyword": "micro-machines",
-  "definition": "Micro-machines are systems that function mechanically on a microscopic scale, often utilizing principles derived from macro-machines, and are integral to the fabrication and operation of micro-electro-mechanical systems (MEMS) and other miniature devices.",
+  "search_phrase": "micro-machines",
+  "search_forms": [
+    "micro-machines"
+  ],
+  "definition": "Micro-machines are devices that utilize principles of microfabrication and molecular motion, often inspired by biological systems, for applications in micro-electro-mechanical systems (MEMS) and devices, including actuating components like micro-gears and structures like magnetic bearings.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "microfabrication",
+    "motors",
     "(MEMS)",
-    "micro-fabrication",
-    "micro-scale",
-    "silicon",
-    "nano-machines"
+    "micro-gears",
+    "bearings"
   ]
 }

@@ -7,29 +7,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "transactions",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transactions refer to the exchange of goods, services, or financial instruments between parties, often involving the transfer of ownership and the management of expense accountability records."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "management",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "antigens",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
       "keyword": "resistance",
@@ -73,49 +87,6 @@
       ],
       "duplicate": false,
       "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-    },
-    {
-      "keyword": "pumps",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "fluids",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fluids are substances that flow and conform to the shape of their containers, exhibiting dramatic changes in rheological properties such as viscosity or yield stress in the presence of an electric field, as seen in Electro-Rheological Fluids (ERFs)."
-        },
-        {
-          "keyword": "gases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Gases are various substances that can exist in a gaseous state at room temperature and play roles in physiological processes, environmental studies, and industrial applications."
-        },
-        {
-          "keyword": "action",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
-        },
-        {
-          "keyword": "treatments",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pumps are devices used for moving fluids or gases by mechanical action, often essential in medical treatments, industrial processes, and water supply systems."
     },
     {
       "keyword": "P-glycoprotein",
@@ -190,5 +161,5 @@
       "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
     }
   ],
-  "definition": "Biricodar is a chemosensitizing agent developed to restore the effectiveness of chemotherapeutic agents in tumor multidrug resistance by inhibiting drug efflux pumps."
+  "definition": "Biricodar is a chemosensitizing agent developed to restore the effectiveness of chemotherapeutic agents in tumor multidrug resistance by inhibiting P-glycoprotein and multidrug resistance-associated protein."
 }

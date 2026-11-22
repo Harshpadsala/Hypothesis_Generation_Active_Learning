@@ -1,7 +1,18 @@
 {
   "keyword": "lipopeptidic",
-  "definition": null,
+  "search_phrase": "lipopeptidic",
+  "search_forms": [
+    "lipopeptidic"
+  ],
+  "definition": "Lipopeptidic compounds are involved in immune response induction and possess both hydrophilic and hydrophobic properties, often used in biocontrol and possessing antimicrobial activity.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "response",
+    "activity",
+    "hydrophilic",
+    "hydrophobic",
+    "biocontrol"
+  ],
+  "fix": "07 few-shot retry"
 }

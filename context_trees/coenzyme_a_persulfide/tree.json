@@ -1,7 +1,208 @@
 {
   "keyword": "coenzyme_a_persulfide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "persulfide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sulfhydryl",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sulfhydryl groups, characterized by a thiol (sulfhydryl) functional group, are involved in various biological processes such as protein structure stabilization, enzyme activity, and are targets for modification by certain chemicals and environmental factors."
+        },
+        {
+          "keyword": "thiol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thiol refers to a class of organic compounds containing a sulfhydryl (-SH) group, often involved in enzyme catalysis, protein structure stabilization, and as precursors to other biologically active molecules."
+        },
+        {
+          "keyword": "cysteine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cysteine is an amino acid that is incorporated into proteins, often stabilized by disulfide bonds, and used in various biological processes and applications such as protein folding, enzyme function, and as a component in certain mediums."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Persulfide refers to a chemical group formed by the addition of a sulfhydryl to a thiol side chain of cysteine, resulting in a persulfide group (R-S-S-H)."
+    },
+    {
+      "keyword": "oxidation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electrochemical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrochemical refers to processes and phenomena involving the interchange of electrons and ions, typically involving chemical reactions that produce or consume electrical energy."
+        },
+        {
+          "keyword": "ions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ions are charged particles that are fundamental to various biological and chemical processes, such as membrane transport, metabolic enhancement, and the generation of electrical signals."
+        },
+        {
+          "keyword": "hydrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "monoxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monoxide is a colorless, odorless, and tasteless gas produced by the incomplete combustion of carbon-containing fuels, used in various industrial processes and as a byproduct in the production of electricity via Solid Oxide Fuel Cells (SOFCs), and associated with risks such as carbon monoxide poisoning and environmental pollution."
+        },
+        {
+          "keyword": "(SOFCs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solid oxide fuel cells (SOFCs) are electrochemical conversion devices that typically consist of contiguous electrical and ionic conduction solid phases in an interconnected porous structure, with performance and lifetime strongly dependent on electrode microstructure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+    },
+    {
+      "keyword": "sulfite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfite is a chemical compound used in various industrial and medical applications, including as a reducing agent, antioxidant, and in the treatment of peptic ulcer disease, and associated with the reduction of copper in catalytic processes."
+    },
+    {
+      "keyword": "thiosulfate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "chelator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A chelator is a molecule that binds to metal ions, often used to remove radioactive elements from the body or to inhibit the growth of organisms by binding to essential metals."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "nanomaterials",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanomaterials are a diverse set of agents that exhibit hormetic dose-responses across a wide range of organisms, reflecting their generality."
+        },
+        {
+          "keyword": "digestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Digestion is the biological process by which the body breaks down food into smaller components for absorption and energy production."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sodium thiosulfate is involved in receptor-mediated binding inhibition, used as an antioxidant and calcium chelator in the treatment of calcific uremic arteriolopathy, and utilized in the stabilization of chemical reactions and as a precursor in the synthesis of arsenic sulfide nanomaterials."
+    },
+    {
+      "keyword": "glutathione",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "detoxification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+    }
+  ],
+  "definition": "Coenzyme A persulfide is a compound that, in the presence of molecular oxygen, is oxidized by hETHE1 to generate sulfite and reduced glutathione, while CstB oxidizes it directly to generate thiosulfate and reduced thiols."
 }

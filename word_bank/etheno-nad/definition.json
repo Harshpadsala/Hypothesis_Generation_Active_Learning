@@ -1,10 +1,17 @@
 {
   "keyword": "etheno-nad",
-  "definition": "A fluorescent analogue of NAD, etheno-NAD, is utilized in vitro to evaluate the NADase activity of the TIR domain of the TIR-1 protein, where hydrolysis of its nicotinamide moiety leads to an increase in fluorescence.",
+  "search_phrase": "etheno-nad",
+  "search_forms": [
+    "etheno-nad"
+  ],
+  "definition": "Etheno-NAD, a fluorescent analogue of NAD, is taken by synaptosomes and this uptake is attenuated by authentic NAD, but not by the connexin 43 inhibitor Gap 27, indicating its role in NAD+ metabolism and its interaction with enzymes such as CD38 and nicotinamide adenine dinucleotide-glycohydrolase.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "activity",
-    "fluorescence"
+    "NAD+",
+    "glycohydrolase",
+    "analogue",
+    "synaptosomes",
+    "CD38"
   ]
 }

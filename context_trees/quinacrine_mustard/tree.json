@@ -1,7 +1,151 @@
 {
   "keyword": "quinacrine_mustard",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "(FISH)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "architecture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Architecture refers to the structural design of buildings, systems, or objects, often integrating various components as exemplified by the SkipXNet architecture for aortic segmentation and the multi-wavelength Brillouin/Erbium fibre laser architecture."
+        },
+        {
+          "keyword": "topology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Topology refers to the arrangement of points, lines, and surfaces in space, including the properties and relations unaffected by continuous deformations such as stretching or bending, and is used in various contexts such as mathematics, physics, and biology to describe the structure and connectivity of systems."
+        },
+        {
+          "keyword": "fault-tolerance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fault-tolerance is the capability of a system, component, or process to continue operating properly in the event of some failure within itself or its environment."
+        },
+        {
+          "keyword": "diameter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The diameter of a network, which influences the expected stabilization time of self-stabilizing protocols and the running time of gossiping algorithms, as well as the size of structures like trichobezoars and the diameter of uncertainty sets in stochastic systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "FISH is a novel peer-to-peer (P2P) architecture based on the Hyper-deBruijn topology, providing flexibility in connections per node and fault-tolerance with a low diameter, inspired by the coordinated motion patterns of flocking birds and schooling fish."
+    },
+    {
+      "keyword": "banding",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "propagation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Propagation refers to the spread or extension of something, such as the spread of ideas, diseases, or the growth of plants and trees."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+        },
+        {
+          "keyword": "patterns",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Patterns refer to distinct operational or structural arrangements, such as specific PWM switching patterns in electrical converters, characteristic movement or behavioral patterns in wildlife, or identifiable features in medical diagnostics like ECG patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Banding refers to a method used in various contexts such as material properties, wave propagation, and printer identification that involves creating distinct patterns or structures, either physically or digitally."
+    },
+    {
+      "keyword": "compound",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+    },
+    {
+      "keyword": "chromosomes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "genes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genes are represented as binary sequences in computational models, which are converted into decimal variables according to specific constraints for further analysis."
+        },
+        {
+          "keyword": "division",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Division refers to the process of splitting or categorizing into parts, as exemplified by the categorization of wavelengths in wavelength division multiplexing and the subdivision of flux space vector hexagons into smaller sectors for controller optimization."
+        },
+        {
+          "keyword": "heredity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heredity refers to the genetic transmission of characteristics from parent to offspring, involving the laws of genetics and influencing traits such as disease susceptibility, skin texture, and response to environmental factors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+    }
+  ],
+  "definition": "quinacrine mustard is a chemical compound used in fluorescence in situ hybridization (FISH) and chromosome banding techniques for visualizing chromosomes, typically applied in a 0.002% concentration for 30\u201360 seconds prior to FISH, and for staining chromosomes in various biological samples."
 }

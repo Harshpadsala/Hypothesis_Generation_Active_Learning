@@ -1,7 +1,122 @@
 {
   "keyword": "coenzyme_m",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "methanogenesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "methane",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Methane is a hydrocarbon gas that can be produced through anaerobic digestion of organic material, used as a fuel source, and is a significant greenhouse gas with a high global warming potential."
+        },
+        {
+          "keyword": "archaea",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Archaea refers to a domain of single-celled microorganisms distinct from bacteria and eukaryotes, known for their unique biochemical and genetic characteristics, including the use of the acetyl-CoA pathway for carbon fixation and the presence of the nascent polypeptide-associated complex (NAC) as a ribosome-associated molecular chaperone."
+        },
+        {
+          "keyword": "dioxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dioxide refers to a chemical compound consisting of two oxygen atoms bonded to another element, commonly carbon, as seen in carbon dioxide (CO2) and silicon dioxide (SiO2)."
+        },
+        {
+          "keyword": "acetate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetate is used in various applications including educational resources, steroid treatments, pharmaceutical drug testing, and as a component in the synthesis of materials like polyester and Kevlar."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Methanogenesis is the biological process by which methane is produced from substrates such as carbon dioxide and acetate by hydrogen-reducing archaea, including both methanogenic and anaerobic methanotrophic archaea."
+    },
+    {
+      "keyword": "methane",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hydrocarbon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hydrocarbon is a compound consisting entirely of hydrogen and carbon, typically found in fossil fuels and used as a source of energy or chemical feedstock."
+        },
+        {
+          "keyword": "gas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gas is a substance in the gaseous state, which is typically less dense than air and can be ignited or compressed, used as a fuel or for heating, and is found in various applications such as lighting systems and chemical analysis."
+        },
+        {
+          "keyword": "source",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Source refers to the origin or point from which something originates, emanates, or is derived, as well as the starting point of a process or chain of events."
+        },
+        {
+          "keyword": "digestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Digestion is the biological process by which the body breaks down food into smaller components for absorption and energy production."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Methane is a hydrocarbon gas that can be produced through anaerobic digestion of organic material, used as a fuel source, and is a significant greenhouse gas with a high global warming potential."
+    },
+    {
+      "keyword": "coenzyme",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "non-protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "non-protein refers to molecules that are not translated into proteins but may play roles in cellular processes, often acting as regulatory or structural elements."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "catalyze",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyze is to initiate or accelerate a process, development, or change."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "electrons",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrons are subatomic particles with a negative charge that are fundamental components of atoms, involved in chemical bonding, electricity, and various physical processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Coenzyme is a non-protein chemical compound that assists enzymes in catalyzing biochemical reactions, particularly those involving the transfer of electrons or specific functional groups."
+    }
+  ],
+  "definition": "coenzyme m is an essential enzyme involved in the final step of methanogenesis, catalyzing the release of methane, and its activity is influenced by various factors including biochar in composting processes."
 }

@@ -1,6 +1,108 @@
 {
   "keyword": "phosphonopyruvate",
   "depth": 1,
-  "children": [],
-  "definition": null
+  "children": [
+    {
+      "keyword": "pathway",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "route",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
+        },
+        {
+          "keyword": "direction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+    },
+    {
+      "keyword": "mutase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mutase is an enzyme that catalyzes the removal of a carboxylate group from its substrate, transferring it to another molecule, typically as part of a metabolic pathway."
+    },
+    {
+      "keyword": "decarboxylase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "catalyzes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyzes is the process by which a framework or action facilitates or precipitates a personal encounter with the desire for a better world, serving as a precursor to social change."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        }
+      ],
+      "duplicate": false,
+      "definition": "De carboxylase is an enzyme that catalyzes the removal of a carboxyl group from organic molecules, specifically exemplified by glutamic acid decarboxylase and ornithine decarboxylase."
+    }
+  ],
+  "definition": "Phosphonopyruvate is an intermediate in the biosynthetic pathway of phosphonates, catalyzed by enzymes such as phosphoenolpyruvate mutase and phosphonopyruvate decarboxylase."
 }

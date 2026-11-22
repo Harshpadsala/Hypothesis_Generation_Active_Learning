@@ -29,13 +29,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "p-nitrophenyl",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "p-nitrophenyl is a chemical moiety used in enzyme assays, typically liberated as p-nitrophenol upon enzymatic hydrolysis, monitored spectrophotometrically."
-        },
-        {
           "keyword": "alpha-amylase",
           "depth": 3,
           "children": [],
@@ -43,15 +36,29 @@
           "definition": "Alpha-amylase is an enzyme that breaks down dextrin into maltose and maltotriose, and its activity can be measured in vitro using assays for alpha-glucosidase and alpha-amylase inhibitory activities, and it is used in various applications such as the production of high maltose syrup, inhibition studies, and as a stress biomarker."
         },
         {
-          "keyword": "maltosidase",
+          "keyword": "hydrolysis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enzyme with maltosidase activity, which hydrolyzes p-nitrophenyl-alpha-D-maltoside to p-nitrophenol and maltose, and is subject to regulation by components of the maltose regulon, MalT dependent, but not coded for by a known mal gene."
+          "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+        },
+        {
+          "keyword": "alpha-1,4-D-glucoside",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "alpha-1,4-D-glucoside is a substrate for porcine pancreatic alpha-amylase, which hydrolyzes the alpha-1,4-glycosidic bond in starch."
+        },
+        {
+          "keyword": "p-nitrophenyl",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "p-nitrophenyl is a chemical moiety used in enzyme assays, typically liberated as p-nitrophenol upon enzymatic hydrolysis, monitored spectrophotometrically."
         }
       ],
       "duplicate": false,
-      "definition": "Alpha-D-maltoside refers to a class of carbohydrate ligands, including p-nitrophenyl-alpha-D-maltoside, that bind to the porcine pancreatic alpha-amylase enzyme, affecting its amylase and maltosidase activities."
+      "definition": "Alpha-D-maltoside is a substrate for porcine pancreatic alpha-amylase, which is involved in the hydrolysis of alpha-1,4-D-glucoside bonds of starch and the hydrolysis of p-nitrophenyl-alpha-D-maltoside to p-nitrophenol and maltose."
     },
     {
       "keyword": "hRARgamma",
@@ -65,15 +72,15 @@
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "enantiomer",
+          "keyword": "regulator",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
+          "definition": "A regulator is a substance or factor that controls or has a controlling effect on a biological process, such as the transformation of nanosheets into nanorods using water, the inhibition of GRP78 affecting autophagy and bortezomib's anti-myeloma effect, the role of GATA4 in root development and dentin formation, the regulation of adipocyte proliferation and lipid synthesis, the use of a regulator in traffic management systems, the development of a new rock-analogue material for gas\u2013solid coupling model tests, the regulation of food intake by macronutrient signals, the use of a tool in thrombectomy, the detection of NDMA in drugs by a regulator, the role of a setter in volleyball, the identification of a transcriptional regulator in progenitor cells, the design of a two-stream network with a guiding stream, the regulation of signaling pathways by primary cilia, the identification of a small pool screening approach for novel proteins, the control of food intake by RFID sensors and solenoids."
         }
       ],
       "duplicate": false,
-      "definition": "hRARgamma is a human nuclear receptor that can discriminate between enantiomers, as illustrated by high-resolution crystal structures."
+      "definition": "hRARgamma is a ligand-dependent transcription regulator."
     },
     {
       "keyword": "domain",

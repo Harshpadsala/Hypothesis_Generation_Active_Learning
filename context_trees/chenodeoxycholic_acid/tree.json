@@ -1,7 +1,65 @@
 {
   "keyword": "chenodeoxycholic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "conjugated",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer is the act of moving or conveying something from one place to another, as seen in various contexts such as the transfer of power, goods, or knowledge."
+        },
+        {
+          "keyword": "polymers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polymers are large-scale molecules used in various applications, including dynamic light scattering for studying their dynamics, smart polymers for treating airway collapse, and fibre-reinforced polymers for modern construction."
+        },
+        {
+          "keyword": "modes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modes refer to distinct operational or functional states or conditions, such as different operational states of a system, varying modes of communication, or different patterns of behavior or activity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conjugated refers to a mathematical or physical process where two or more elements are linked or paired, often to simplify or solve a problem, as seen in various applications such as conjugated heat transfer, conjugated polymers, and conjugated vibrational modes."
+    }
+  ],
+  "definition": "Chenodeoxycholic acid is a primary bile acid synthesized by the liver and secreted into bile, predominantly conjugated with glycine or taurine, involved in bile acid homeostasis and gallstone dissolution."
 }

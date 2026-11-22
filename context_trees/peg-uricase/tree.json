@@ -3,6 +3,71 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "pegylation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(PEG)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PEG is a self-contained procedure for joining ducts that combines mechanical fastening and sealing, developed by Proctor Engineering Group."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "peptide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pegylation is the modification of a protein, peptide, or non-peptide molecule by the linking of one or more polyethylene glycol (PEG) chains."
+    },
+    {
+      "keyword": "uricase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "allantoin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Allantoin is a metabolite resulting from the oxidation of uric acid, used in medical treatments for its wound healing properties and as an alternative to uric acid in purine metabolism."
+        },
+        {
+          "keyword": "biosensor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A biosensor is a device that utilizes biological molecules to detect specific biological analytes, often involving the immobilization of biomolecules on a surface and the measurement of a physical change upon analyte binding, such as mass loading causing a phase shift in an electric signal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Uricase is an enzyme that catalyzes the oxidation of uric acid to allantoin, and is used in medical applications such as the treatment of hyperuricemia and in biosensor development for uric acid detection."
+    },
+    {
       "keyword": "stability",
       "depth": 2,
       "children": [
@@ -116,86 +181,7 @@
       ],
       "duplicate": false,
       "definition": "half-life refers to the time required for a substance to reduce to half its initial amount, as observed in various contexts such as drug elimination, radioactive decay, and economic adjustments to shocks."
-    },
-    {
-      "keyword": "PEGylation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "glycol",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Glycol is a chemical compound used in various applications, including as a precipitating agent in serum protein analysis, in the synthesis of biohybrid hydrogels, and in the study of its effects on cellular structures and physiological processes."
-        },
-        {
-          "keyword": "modification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
-        },
-        {
-          "keyword": "stability",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
-        },
-        {
-          "keyword": "solubility",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Solubility refers to the ability of a substance to dissolve in a solvent, forming a homogeneous solution, and is a critical factor in processes such as drug delivery, chemical reactions, and material science."
-        },
-        {
-          "keyword": "nanoparticles",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Nanoparticles are small particles used in various applications, including drug delivery, diagnostics, and material science, characterized by their ability to cross biological barriers and interact with biological systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "PEGylation is a chemical modification process that involves attaching polyethylene glycol (PEG) chains to molecules, such as proteins or nanoparticles, to improve their pharmaceutical properties like solubility, stability, and circulation time."
-    },
-    {
-      "keyword": "uricase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        },
-        {
-          "keyword": "acid",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
-        {
-          "keyword": "allantoin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Allantoin is a metabolite resulting from the oxidation of uric acid, used in medical treatments for its wound healing properties and as an alternative to uric acid in purine metabolism."
-        },
-        {
-          "keyword": "biosensor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A biosensor is a device that utilizes biological molecules to detect specific biological analytes, often involving the immobilization of biomolecules on a surface and the measurement of a physical change upon analyte binding, such as mass loading causing a phase shift in an electric signal."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Uricase is an enzyme that catalyzes the oxidation of uric acid to allantoin, and is used in medical applications such as the treatment of hyperuricemia and in biosensor development for uric acid detection."
     }
   ],
-  "definition": "Peg-uricase is a PEGylated form of uricase, which has improved thermal stability, pH stability, resistance to trypsin digestion, and longer half-life in vivo, making it a potential therapeutic agent for the management of treatment-resistant gout and hyperuricemia."
+  "definition": "peg-uricase is a PEGylated enzyme used to treat hyperuricemia, which has improved thermal stability, pH stability, resistance to trypsin digestion, and extended half-life in vivo, while potentially decreasing immunogenicity."
 }

@@ -1,7 +1,152 @@
 {
   "keyword": "glutathione_disulfide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "disulfide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bond",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+        },
+        {
+          "keyword": "atoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Atoms are the fundamental constituents of matter, forming the basic building blocks of molecules and compounds, and are involved in various scientific processes such as nuclear reactions, molecular configurations, and chemical bonding."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Disulfide refers to a chemical bond formed between two sulfur atoms within a molecule, often critical for maintaining protein structure and function."
+    },
+    {
+      "keyword": "glutathione",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "detoxification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+    },
+    {
+      "keyword": "redox",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer is the act of moving or conveying something from one place to another, as seen in various contexts such as the transfer of power, goods, or knowledge."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Redox refers to chemical reactions involving the transfer of electrons, often associated with oxidation and reduction processes, and is a fundamental concept in understanding various biological and chemical systems."
+    },
+    {
+      "keyword": "systemic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "holistic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Holistic refers to an approach that integrates various aspects such as physical, emotional, spiritual, and environmental factors to assess or address a situation or condition."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Systemic refers to approaches, models, or analyses that consider multiple interconnected components or systems holistically rather than in isolation."
+    },
+    {
+      "keyword": "reductase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "glutathione",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reductase is an enzyme that catalyzes the reduction of molecules, as indicated by its involvement in the reduction of glutathione and the inhibition of dihydrofolate reductase, affecting glutathione levels and DNA synthesis."
+    }
+  ],
+  "definition": "Glutathione disulfide, also known as GSSG, is a reduced form of glutathione that participates in redox reactions and is involved in the systemic glutathione-to-glutathione disulfide (2GSH/GSSG) redox couple, which is modulated by oxidative conditions and can be influenced by various biological processes and treatments."
 }

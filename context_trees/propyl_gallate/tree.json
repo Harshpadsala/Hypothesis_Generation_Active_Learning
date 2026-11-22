@@ -1,7 +1,136 @@
 {
   "keyword": "propyl_gallate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "staining",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
+        },
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Staining is a technique used in microscopy to enhance contrast in the microscopic image, often involving the application of colored chemicals to biological tissues or cells."
+    },
+    {
+      "keyword": "permeabilization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "saponin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Saponin is a diverse group of compounds widely distributed in the plant kingdom, characterized by a steroidal or triterpenoid aglycone and one or more sugar chains, considered as anti-nutritional factors."
+        },
+        {
+          "keyword": "X-100",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Triton X-100 is a detergent used in cell fractionation and lysis procedures to solubilize cellular membranes."
+        },
+        {
+          "keyword": "membrane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "membrane induces chattering effects in engineering systems due to excessive large gains of the controller, resulting in unwanted oscillations in control inputs and system outputs"
+        },
+        {
+          "keyword": "cellular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cellular automata are discrete dynamical systems that consist of patterns of symbols on a grid, which change according to a locally determined transition rule."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Permeabilization refers to the process of selectively increasing the permeability of cellular membranes, often using agents like saponin or Triton X-100, to allow substances to enter the cell while maintaining the integrity of other organelles such as mitochondria."
+    },
+    {
+      "keyword": "compound",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+    },
+    {
+      "keyword": "microscopy",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
+    }
+  ],
+  "definition": "Propyl gallate is used in immunohistochemical staining, cell permeabilization, and as an anti-fading compound in microscopy, indicating its role in biological imaging and antioxidant applications."
 }

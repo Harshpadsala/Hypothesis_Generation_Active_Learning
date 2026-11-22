@@ -1,10 +1,16 @@
 {
   "keyword": "implant",
-  "definition": "An object or device that is inserted into the body, typically for medical purposes such as replacing a missing body part, supporting a damaged structure, or delivering medication directly to a specific site.",
+  "search_phrase": "implant",
+  "search_forms": [
+    "implant"
+  ],
+  "definition": "Implant refers to the insertion of an artificial device or tissue into the body to replace a missing biological structure, support a damaged tissue, or enhance an existing function.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "device",
-    "insertion"
-  ]
+    "engineering",
+    "scaffold"
+  ],
+  "fix": "07 few-shot retry"
 }

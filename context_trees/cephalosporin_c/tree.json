@@ -1,7 +1,58 @@
 {
   "keyword": "cephalosporin_c",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ring",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "circular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Circular refers to shapes or arrangements that are round or looped, as seen in various contexts such as platforms, virus structures, heart geometry, and tree characteristics."
+        },
+        {
+          "keyword": "boundary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Boundary delineates geopolitical borders, such as those inherited by the U.S. from the Republic of Texas, disputed between Mexico and Texas, and established for Northern Ireland by Britain's Government of Ireland Act of 1920."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ring is a circular structure or boundary, often used in various contexts such as in theatrical productions, military equipment, and physical phenomena."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    }
+  ],
+  "definition": "Cephalosporin C is a natural antibiotic derived from the fungus Emericellopsis minimum, serving as the parent compound of cephalosporin antibiotics, characterized by a beta-lactam ring and a four-membered lactam ring fused with a six-membered dihydrothiazine ring, forming the basic nucleus, 7-aminocephalosporanic acid."
 }

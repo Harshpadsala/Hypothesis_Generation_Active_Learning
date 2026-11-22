@@ -1,11 +1,16 @@
 {
   "keyword": "amdinocillin",
-  "definition": "Amidinocillin is an antibiotic that specifically inhibits the cell elongation transpeptidase penicillin-binding protein 2 in Escherichia coli, and is used in combination with other beta-lactam antibiotics to demonstrate synergistic bactericidal activity.",
+  "search_phrase": "amdinocillin",
+  "search_forms": [
+    "amdinocillin"
+  ],
+  "definition": "Amdinocillin is a penicillin derivative used in the treatment of urinary tract infections, particularly those caused by Gram-negative bacteria.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "antibiotic",
-    "transpeptidase",
-    "activity"
-  ]
+    "penicillin",
+    "bacteria",
+    "infections"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,11 +1,14 @@
 {
   "keyword": "limb",
-  "definition": "A structural part of the body, such as an arm or leg, used for movement and supporting the body weight.",
+  "search_phrase": "limb",
+  "search_forms": [
+    "limb"
+  ],
+  "definition": "Limb refers to the structural elements of the body such as arms and legs that are essential for movement and support.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "body",
-    "movement",
-    "support"
-  ]
+    "movement"
+  ],
+  "fix": "07 few-shot retry"
 }

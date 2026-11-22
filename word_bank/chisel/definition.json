@@ -1,13 +1,18 @@
 {
   "keyword": "chisel",
-  "definition": "A tool used for cutting or shaping wood, metal, or other materials, and in various applications such as soil tillage, histopathological image segmentation, and endoscopic biopsies.",
+  "search_phrase": "chisel",
+  "search_forms": [
+    "chisel"
+  ],
+  "definition": "Chisel is a tool with sharp edges used for carving or cutting hard materials such as wood, stone, or metal, and in agricultural practices for soil tillage and hive management.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "wood",
-    "metal",
-    "tillage",
-    "segmentation",
-    "biopsies"
-  ]
+    "tool",
+    "edges",
+    "carving",
+    "materials",
+    "practices"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,7 +1,93 @@
 {
   "keyword": "insulin_glulisine",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "insulin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        },
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+        },
+        {
+          "keyword": "diabetes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+    },
+    {
+      "keyword": "analogue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "equivalent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
+    }
+  ],
+  "definition": "Insulin glulisine is a rapid-acting insulin analog used in the treatment of diabetes, particularly in children and adolescents, to closely match varying prandial insulin needs and to improve postprandial glucose control."
 }

@@ -1,13 +1,16 @@
 {
   "keyword": "(ZMP)",
-  "definition": "(ZMP) is a trajectory used in real-time gait change control for humanoid robots to maintain stability without falling.",
+  "search_phrase": "ZMP",
+  "search_forms": [
+    "(ZMP)",
+    "ZMP"
+  ],
+  "definition": "ZMP is a concept used in gait planning and stability measurement for bipedal locomotion, particularly in humanoid robots and legged robots.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "trajectory",
-    "change",
-    "robots",
-    "stability",
-    "falling"
+    "planning",
+    "locomotion",
+    "robots"
   ]
 }

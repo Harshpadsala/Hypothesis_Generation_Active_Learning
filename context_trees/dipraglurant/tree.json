@@ -54,7 +54,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A communicative action or event that conveys information, initiates a process, or indicates a change, often used to trigger responses or actions in various contexts such as communication, biological processes, or mechanical systems."
+          "definition": "Signal refers to a piecewise function or a communicative gesture that conveys information, often used to indicate a change or to initiate an action, as observed in historical events, biological processes, and technological applications."
         },
         {
           "keyword": "telecommunications",
@@ -75,15 +75,22 @@
       "definition": "A modulator is a device or substance that alters the characteristics or behavior of another, such as a signal modulator in telecommunications or a biological modulator in physiological processes."
     },
     {
-      "keyword": "anti-dyskinetic",
+      "keyword": "dyskinesia",
       "depth": 2,
       "children": [
         {
-          "keyword": "dyskinesia",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "Dyskinesia is a movement disorder characterized by involuntary, erratic, or abnormal movements, often associated with medication side effects in conditions like Parkinson's disease and tardive dyskinesia."
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "movements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
         },
         {
           "keyword": "disease",
@@ -93,15 +100,15 @@
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "therapeutic",
+          "keyword": "effects",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
         }
       ],
       "duplicate": false,
-      "definition": "Anti-dyskinetic refers to therapeutic effects or agents that reduce or alleviate dyskinesia, particularly in the context of Parkinson's disease treatment."
+      "definition": "Dyskinesia is a movement disorder characterized by involuntary, erratic, or abnormal movements, often associated with medication side effects in conditions like Parkinson's disease and tardive dyskinesia."
     },
     {
       "keyword": "disease",
@@ -147,41 +154,34 @@
       "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
     },
     {
-      "keyword": "dyskinesia",
+      "keyword": "model",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorder",
+          "keyword": "contraction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+          "definition": "contraction is the process of becoming smaller or tighter, often used to describe muscle contractions, the reduction of economic activity, or the narrowing of a physical space or concept"
         },
         {
-          "keyword": "movements",
+          "keyword": "invariant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+          "definition": "Invariant refers to properties or characteristics that remain unchanged under a set of transformations or conditions."
         },
         {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "effects",
+          "keyword": "operators",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+          "definition": "Operators are individuals who apply computational models to predict fluid, thermal and particle transport in semiconductor process equipment, and are involved in various roles such as equipment designers, process condition optimizers, and paramedics."
         }
       ],
       "duplicate": false,
-      "definition": "Dyskinesia is a movement disorder characterized by involuntary, erratic, or abnormal movements, often associated with medication side effects in conditions like Parkinson's disease and tardive dyskinesia."
+      "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
     }
   ],
-  "definition": "Dipraglurant is a novel mGluR5 negative allosteric modulator (NAM) that has demonstrated safety, tolerability, and anti-dyskinetic efficacy in Parkinson\u2019s disease (PD) patients with levodopa-induced dyskinesia (LID)."
+  "definition": "Dipraglurant is a potent selective mGluR5 receptor negative allosteric modulator assessed for its effect on levodopa-induced dyskinesias (LID) in Parkinson's disease (PD) using the MPTP macaque model."
 }

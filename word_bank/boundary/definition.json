@@ -1,13 +1,16 @@
 {
   "keyword": "boundary",
-  "definition": "A demarcation line separating distinct political or geographical areas, as evidenced by historical border disputes, establishment of political regions like Northern Ireland, and the division of territories in treaties.",
+  "search_phrase": "boundary",
+  "search_forms": [
+    "boundary"
+  ],
+  "definition": "Boundary delineates geopolitical borders, such as those inherited by the U.S. from the Republic of Texas, disputed between Mexico and Texas, and established for Northern Ireland by Britain's Government of Ireland Act of 1920.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "region",
-    "area",
-    "dispute",
-    "Ireland",
-    "division"
-  ]
+    "borders",
+    "line",
+    "1920"
+  ],
+  "fix": "07 few-shot retry"
 }

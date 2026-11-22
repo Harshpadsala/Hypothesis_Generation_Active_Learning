@@ -1,10 +1,17 @@
 {
   "keyword": "sensor",
-  "definition": "A device that detects or measures a property and records, indicates, or otherwise responds to it, typically used for monitoring physical activity, environmental conditions, or biological processes.",
+  "search_phrase": "sensor",
+  "search_forms": [
+    "sensor"
+  ],
+  "definition": "Sensor is a device that detects or measures a physical quantity and records, indicates, or otherwise mechanizes it by generating a signal which its value can be determined or identified by observation and recording.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "activity",
-    "conditions"
-  ]
+    "device",
+    "quantity",
+    "measured",
+    "signal"
+  ],
+  "fix": "07 few-shot retry"
 }

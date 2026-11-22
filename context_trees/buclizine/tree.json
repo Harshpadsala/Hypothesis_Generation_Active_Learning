@@ -3,7 +3,7 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antihistamine",
+      "keyword": "antihistaminic",
       "depth": 2,
       "children": [
         {
@@ -14,22 +14,44 @@
           "definition": "Histamine is a compound that, when released, causes dilation of blood vessels and is involved in immune responses, acting as a mediator in allergic reactions and inflammation."
         },
         {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
           "keyword": "symptoms",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
-        },
-        {
-          "keyword": "medication",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
         }
       ],
       "duplicate": false,
-      "definition": "An antihistamine is a medication that blocks the action of histamine, a substance in the body that causes allergic symptoms, and is used to treat conditions such as eczema, hay fever, and allergic reactions to insect bites."
+      "definition": "An antihistaminic is a drug that counteracts the effects of histamine, typically used to treat allergic reactions and symptoms such as hay fever, hives, and poison oak."
+    },
+    {
+      "keyword": "allergy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "hypersensitivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypersensitivity refers to an exaggerated immune response to a particular antigen or allergen, leading to various allergic reactions and conditions such as hypersensitivity pneumonitis, drug-induced hypersensitivity reactions, and allergic reactions to environmental factors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Allergy is a state of altered reactivity in the immune system, often characterized by hypersensitivity to specific allergens."
     },
     {
       "keyword": "migraine",
@@ -75,113 +97,27 @@
       "definition": "Migraine is a neuro-vascular syndrome characterized by headache attacks associated with photophobia, phonophobia, nausea, and vomiting, often linked to vasomotor instability and susceptibility to triggers such as stress and insomnia."
     },
     {
-      "keyword": "TCTP",
+      "keyword": "therapy",
       "depth": 2,
       "children": [
         {
-          "keyword": "Protein",
+          "keyword": "cryotherapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
         },
         {
-          "keyword": "binding",
+          "keyword": "vasoconstriction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-        },
-        {
-          "keyword": "proliferation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
-        },
-        {
-          "keyword": "apoptosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
-        },
-        {
-          "keyword": "microtubules",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microtubules are involved in various cellular processes, including the formation of lipid droplets, regulation of cell and nuclear shape, and are essential components of cilia and flagella, with specific structural and functional roles in cell division, intracellular transport, and organelle organization."
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
         }
       ],
       "duplicate": false,
-      "definition": "Translationally Controlled Tumor Protein (TCTP) is a highly conserved protein that is widely expressed in all eukaryotes and implicated in various biological processes such as calcium binding, cell proliferation and growth, pluripotency, regulation of apoptosis, microtubules stabilization, and histamine release."
-    },
-    {
-      "keyword": "growth",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "expansion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
-        },
-        {
-          "keyword": "progression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
-        },
-        {
-          "keyword": "solutions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-    },
-    {
-      "keyword": "fattening",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "weight",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "weight is the measure of the heaviness of an object, often quantified in units such as pounds or kilograms."
-        },
-        {
-          "keyword": "gain",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
-        },
-        {
-          "keyword": "feeding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Feed ing is the process of supplying food to individuals or systems, which encompasses direct nourishment, image processing for recognition, or data input for analysis and prediction across various contexts."
-        },
-        {
-          "keyword": "management",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Fattening refers to the process of increasing the body weight or mass of animals, often through controlled feeding and management practices."
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
     }
   ],
-  "definition": "Buclizine is an antihistamine used to treat symptoms of motion sickness and allergic conditions, and has been shown to be effective in reducing the severity of acute migraine attacks, inhibit cancer cell growth by binding to TCTP, and improve growing and fattening performance in pigs at a dose of 0.05 mg/kg/animal/week."
+  "definition": "buclizine is an antihistaminic drug used to treat symptoms such as abdominal pain, dizziness, nausea, vomiting, and headaches, and also employed in allergy and cancer differentiation therapy."
 }

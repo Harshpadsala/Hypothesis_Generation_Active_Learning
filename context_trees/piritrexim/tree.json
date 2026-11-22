@@ -36,13 +36,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -55,53 +48,53 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "(DHFR)",
       "depth": 2,
       "children": [
         {
-          "keyword": "gene",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
-          "keyword": "antiproliferative",
+          "keyword": "biosynthesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antiproliferative refers to the property of substances or mechanisms that inhibit or prevent the proliferation of cells, as evidenced by studies on mycophenolate mofetil, miRNA-regulated gene expression in T cells, and the antiproliferative effects of various compounds and natural extracts."
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
         },
         {
-          "keyword": "folate",
+          "keyword": "methotrexate",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Folate is a water-soluble B vitamin that is crucial for DNA synthesis, cell division, and growth, and is involved in the metabolism of homocysteine."
+          "duplicate": true,
+          "definition": "Methotrexate is a medication used in the treatment of various conditions, including rheumatoid arthritis, psoriasis, and certain types of cancer, often in combination with other drugs or as part of chemotherapy."
         },
         {
-          "keyword": "cells",
+          "keyword": "trimethoprim",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "cytotoxic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
+          "definition": "trimethoprim is an antibiotic used in combination with sulfamethoxazole for treating various infections"
         }
       ],
       "duplicate": false,
-      "definition": "DHFR is a gene that influences the antiproliferative effects of folate on ovarian cancer cells and may increase the cytotoxic effect of chemotherapy drugs."
+      "definition": "DHFR is an enzyme involved in the folate biosynthesis pathway and a target for anticancer and antibiotic therapies such as methotrexate and trimethoprim."
     },
     {
       "keyword": "diffusion",

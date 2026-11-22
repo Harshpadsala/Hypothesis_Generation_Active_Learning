@@ -1,7 +1,159 @@
 {
   "keyword": "porfimer_sodium",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "activation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "voltage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Voltage is a measure of electric potential difference, often expressed in volts, and is a fundamental concept in electrical circuits, used to describe the potential energy per unit charge."
+        },
+        {
+          "keyword": "speed",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with reference to the reduction of activation voltage and increase of switching speed in electronic components."
+    },
+    {
+      "keyword": "microvasculature",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        },
+        {
+          "keyword": "capillaries",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Capillaries are small blood vessels where the exchange of water, oxygen, carbon dioxide, and nutrients occurs between the blood and tissues, playing a crucial role in maintaining homeostasis and protecting the brain."
+        },
+        {
+          "keyword": "arterioles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Arterioles, small blood vessels that are often characterized by hypertrophy of decidual arterioles, play a vital role in microvascular health and are associated with various physiological and pathological conditions."
+        },
+        {
+          "keyword": "venules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Venules are small blood vessels that connect capillaries to larger veins, characterized by their simple or pinnate venation and the presence of venule-specific cells such as perivascular fibroblasts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Microvasculature refers to the network of small blood vessels, including capillaries, arterioles, and venules, that are involved in the exchange of substances between blood and tissues."
+    },
+    {
+      "keyword": "oxygen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "combustion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Combustion is a chemical process that involves the burning of fuels, such as biomass, coal, or gasoline, to produce energy, heat, or power, often resulting in the production of combustion pollutants and secondary compounds."
+        },
+        {
+          "keyword": "respiration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
+        },
+        {
+          "keyword": "resuscitation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resuscitation refers to the medical procedures and life-support measures employed to restore breathing and circulation in individuals experiencing cardiac arrest or severe respiratory distress."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+    }
+  ],
+  "definition": "Porfimer sodium, also known as Photofrin, is a photosensitizing agent used in photodynamic therapy (PDT) for the treatment of various cancers and precancerous conditions, administered intravenously and activated by light."
 }

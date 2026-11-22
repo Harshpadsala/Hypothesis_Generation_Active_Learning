@@ -1,7 +1,144 @@
 {
   "keyword": "ethyl_isocyanide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "P-450",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytochrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cytochrome is involved in the metabolism of drugs, including the activation of prodrugs like clopidogrel and the metabolism of substances such as alcohol and medications like acetaminophen and protease inhibitors, and is also implicated in the generation of cardioprotective metabolites and the response to oxidative stress and hypoxia."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cytochrome P-450, a class of enzymes involved in the metabolism of various substances, including drugs and toxins, with specific roles in liver function and drug metabolism."
+    },
+    {
+      "keyword": "monoxide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gas is a substance in the gaseous state, which is typically less dense than air and can be ignited or compressed, used as a fuel or for heating, and is found in various applications such as lighting systems and chemical analysis."
+        },
+        {
+          "keyword": "combustion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Combustion is a chemical process that involves the burning of fuels, such as biomass, coal, or gasoline, to produce energy, heat, or power, often resulting in the production of combustion pollutants and secondary compounds."
+        },
+        {
+          "keyword": "fuels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fuels are substances that release energy when reacted with oxygen, used for heating, power generation, and as a source of energy in various industrial processes."
+        },
+        {
+          "keyword": "(SOFCs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solid oxide fuel cells (SOFCs) are electrochemical conversion devices that typically consist of contiguous electrical and ionic conduction solid phases in an interconnected porous structure, with performance and lifetime strongly dependent on electrode microstructure."
+        },
+        {
+          "keyword": "poisoning",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Poisoning refers to the harmful effects caused by the ingestion, inhalation, or absorption of toxic substances, leading to adverse health outcomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Monoxide is a colorless, odorless, and tasteless gas produced by the incomplete combustion of carbon-containing fuels, used in various industrial processes and as a byproduct in the production of electricity via Solid Oxide Fuel Cells (SOFCs), and associated with risks such as carbon monoxide poisoning and environmental pollution."
+    },
+    {
+      "keyword": "isocyanide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "precursor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "isocyanide is a chemical compound typically featuring a -N\u2261C group, used in various reactions and as a precursor in the synthesis of other chemicals."
+    },
+    {
+      "keyword": "change",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "modifications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modifications are adjustments or alterations made to improve, correct, or adapt a system, process, or concept."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Change refers to a process involving alterations in state, condition, or magnitude, as observed in various scientific and technical contexts such as fluid dynamics, quantum systems, and structural modifications."
+    }
+  ],
+  "definition": "Ethyl isocyanide induces a spectral change in cytochrome P-450, characterized by a shift in the absorption maximum of the carbon monoxide difference spectrum and an increase in the ratio of the 455 nm:430 nm absorption maxima of the ethyl isocyanide difference spectra."
 }

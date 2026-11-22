@@ -3,71 +3,206 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agonist",
+      "keyword": "thiazolidinedione",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
+        {
+          "keyword": "PPAR\u03b3",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PPAR\u03b3 is a nuclear receptor essential for adipocyte development and the maintenance of the alternatively polarized macrophage phenotype, acting as a ligand-activated transcription factor that controls the expression of genes involved in lipid metabolism."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "muscle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+        },
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thiazolidinedione is a class of antidiabetic drugs that act as selective agonists at Peroxisome Proliferator Activated Receptor Gamma (PPAR\u03b3) in target tissues for insulin action such as adipose tissue, skeletal muscle, and liver."
+    },
+    {
+      "keyword": "PPARgamma",
+      "depth": 2,
+      "children": [
         {
           "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "adipogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Adipogenesis refers to the process of cell differentiation by which preadipocytes become mature adipocytes, characterized by hypertrophy and hyperplasia."
+        },
+        {
+          "keyword": "thiazolidinediones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thiazolidinediones are a class of antidiabetic drugs that act as PPAR-\u03b3 agonists, improving insulin sensitivity and regulating glucose and lipid metabolism, inflammation, cellular proliferation and differentiation, and the coagulation cascade."
+        },
+        {
+          "keyword": "sensitivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensitivity refers to the responsiveness or susceptibility of a system, process, or organism to changes in initial conditions, external stimuli, or perturbations, often characterized by high variability and dependence on initial states."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "PPARgamma is a nuclear hormone receptor that regulates adipogenesis and is a target for thiazolidinediones, medications enhancing sensitivity to insulin."
     },
     {
-      "keyword": "hypoxic-ischemia",
+      "keyword": "adipogenesis",
       "depth": 2,
       "children": [
         {
-          "keyword": "injury",
+          "keyword": "adipocyte",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+          "definition": "An adipocyte is a cell specialized for storing fat, characterized by a large lipid droplet, and plays a role in energy storage, hormone secretion, and metabolic regulation."
         },
         {
-          "keyword": "supply",
+          "keyword": "differentiation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Supply refers to the provision or availability of something needed or required, particularly in the context of resources, goods, or services, often dependent on an external energy source and ceasing when that source is removed."
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
+        },
+        {
+          "keyword": "preadipocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preadipocytes are cells that have the capacity to differentiate into mature adipocytes, characterized by their smaller size, denser structure, and association with capillaries, as well as the presence of small lipid droplets and glycogen granules, and evidence of mitochondrial proliferation and fragmentation."
+        },
+        {
+          "keyword": "hypertrophy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertrophy is the increase in the size of an organ or tissue due to the enlargement of its cells."
+        },
+        {
+          "keyword": "hyperplasia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hyperplasia refers to an increase in the number of cells in tissues or organs, leading to organ enlargement."
         }
       ],
       "duplicate": false,
-      "definition": "Hypoxic-ischemia refers to a condition characterized by reduced blood flow and oxygen supply to tissues, often studied in the context of brain injury and its subsequent effects."
+      "definition": "Adipogenesis refers to the process of cell differentiation by which preadipocytes become mature adipocytes, characterized by hypertrophy and hyperplasia."
     },
     {
-      "keyword": "response",
+      "keyword": "glucose",
       "depth": 2,
       "children": [
         {
-          "keyword": "effectiveness",
+          "keyword": "monosaccharide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Effectiveness is the capacity of a method, treatment, or system to produce a desired or intended result, as demonstrated through experimental results, simulations, or comparative analysis in various contexts such as medical treatments, technological advancements, and educational interventions."
+          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
         },
         {
-          "keyword": "reaction",
+          "keyword": "EPS",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "EPS refers to a contractual agreement in Colombia that includes health-promoting entities, offering various levels of care and covering mostly low-complexity care and catastrophic illness."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
         }
       ],
       "duplicate": false,
-      "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+      "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+    },
+    {
+      "keyword": "secretion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "produced",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "produced refers to the generation or creation of various processes, items, and solutions through specified methods or conditions."
+        },
+        {
+          "keyword": "discharged",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "discharged is the act of officially releasing or authorizing someone to leave a hospital, military service, or other institution after completion of a service or treatment."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "gland",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
     }
   ],
-  "definition": "Darglitazone is a PPAR\u03b3 agonist that reduces infarct size and exacerbates inflammatory response after hypoxic-ischemia in diabetic ob/ob mice, attributed to its anti-inflammatory effects."
+  "definition": "Darglitazone is a thiazolidinedione compound, more potent than ciglitazone, that lowers blood glucose levels without stimulating insulin secretion and has been shown to induce adipogenesis via PPARgamma."
 }

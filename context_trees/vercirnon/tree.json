@@ -3,35 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "CCR9",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "homing",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Homing refers to the process by which cells, such as hematopoietic stem and progenitor cells, migrate and localize to specific tissues or organs, often guided by chemical signals."
-        }
-      ],
-      "duplicate": false,
-      "definition": "CCR9 is a chemokine receptor involved in the recruitment and homing of various immune cells, including T cells, B cells, and myeloid cells, to specific tissues and is associated with various immune responses and diseases."
-    },
-    {
       "keyword": "receptor",
       "depth": 2,
       "children": [
@@ -61,16 +32,38 @@
       "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     },
     {
-      "keyword": "antagonist",
+      "keyword": "CCR9",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "homing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
+          "definition": "Homing refers to the process by which cells, such as hematopoietic stem and progenitor cells, migrate and localize to specific tissues or organs, often guided by chemical signals."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CCR9 is a chemokine receptor involved in the recruitment and homing of various immune cells, including T cells, B cells, and myeloid cells, to specific tissues and is associated with various immune responses and diseases."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
         {
           "keyword": "opposition",
           "depth": 3,
@@ -84,39 +77,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
-    },
-    {
-      "keyword": "administration",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hosting",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
-        },
-        {
-          "keyword": "performance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
-        },
-        {
-          "keyword": "security",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "cells",
@@ -153,7 +124,50 @@
       ],
       "duplicate": false,
       "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    },
+    {
+      "keyword": "intestine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tract",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A tract of land, as referenced in various legal, geographical, and scientific contexts involving land ownership, geographical features, and medical conditions."
+        },
+        {
+          "keyword": "bile",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bile is a digestive fluid produced by the liver, stored in the gallbladder, and released into the small intestine to aid in the digestion of fats."
+        },
+        {
+          "keyword": "differentiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
+        },
+        {
+          "keyword": "proliferation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+        },
+        {
+          "keyword": "enterocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enterocytes are intestinal cells that absorb dietary fats, mediated by saturable organic cation transporters, and clear free choline from the plasma within about 3 hours."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The intestine is a biological organ involved in the digestion and absorption of nutrients, where bile aids in the digestion of dietary fats, and is the site for the laying of eggs by adult flukes, and is also a focus for imaging and capsule endoscopy."
     }
   ],
-  "definition": "CCX282-B, also called vercirnon, is a specific, orally-administered chemokine receptor CCR9 antagonist that regulates migration and activation of inflammatory cells in the intestine."
+  "definition": "Vercirnon, also called CCX282-B, is a specific, orally-administered chemokine receptor CCR9 antagonist that regulates migration and activation of inflammatory cells in the intestine, used in clinical trials for the treatment of Crohn's disease."
 }

@@ -1,13 +1,14 @@
 {
   "keyword": "candoxatril",
-  "definition": "Candoxatril is a potent, orally available inhibitor of neprilysin that mediates an increase in plasma ANP, natriuresis, cGMP, and circulating Ang-II, but has limited effects on blood pressure in hypertensive patients.",
+  "search_phrase": "candoxatril",
+  "search_forms": [
+    "candoxatril"
+  ],
+  "definition": "Candoxatril is an orally available inhibitor of the neutral endopeptidase (E.C.3.4.24.11) which degrades atrial natriuretic factor (ANF), studied for its safety and efficacy in essential hypertension and its effects on natriuresis, diuresis, and vasorelaxation.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "neprilysin",
-    "(ANP)",
-    "natriuresis",
-    "cGMP",
-    "(Ang-II)"
+    "endopeptidase",
+    "hypertension"
   ]
 }

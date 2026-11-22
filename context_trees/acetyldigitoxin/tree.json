@@ -3,36 +3,93 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "cardenolide",
+      "keyword": "glycoside",
       "depth": 2,
       "children": [
         {
-          "keyword": "glycoside",
+          "keyword": "sugar",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A glycoside is a compound consisting of a sugar part bonded to another functional group via a glycosidic bond, typically exhibiting biological activity such as antioxidant properties or serving as a drug precursor."
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
         },
         {
-          "keyword": "K+-ATPase",
+          "keyword": "group",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "K+-ATPase is an enzyme that plays a crucial role in maintaining ion gradients across cell membranes by actively transporting potassium ions into and sodium ions out of cells, and is involved in various physiological processes including blood pressure regulation, nerve impulse transmission, and muscle contraction."
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
         },
         {
-          "keyword": "effect",
+          "keyword": "bond",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
+          "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
         }
       ],
       "duplicate": false,
-      "definition": "A cardenolide is a type of cardiac glycoside found in plants of the genus Digitalis and related species, known for its ability to bind to and inhibit the Na+, K+-ATPase enzyme, leading to increased intracellular calcium concentration and exhibiting positive inotropic effects."
+      "definition": "A glycoside is a compound consisting of a sugar part bonded to another functional group via a glycosidic bond, typically exhibiting biological activity such as antioxidant properties or serving as a drug precursor."
     },
     {
-      "keyword": "digoxin",
+      "keyword": "chromatography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+        },
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+    },
+    {
+      "keyword": "spectrometry",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+    },
+    {
+      "keyword": "acetylation",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Acetylation refers to the chemical process involving the addition of an acetyl group to a molecule, typically a protein or histone, affecting its function and regulation."
+    },
+    {
+      "keyword": "digitoxin",
       "depth": 2,
       "children": [
         {
@@ -55,40 +112,25 @@
           "children": [],
           "duplicate": false,
           "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
-        }
-      ],
-      "duplicate": false,
-      "definition": "digoxin is a cardiac glycoside used in the treatment of heart failure and atrial fibrillation, known for its ability to reduce hospitalizations and provide symptomatic relief but not for prolonging survival."
-    },
-    {
-      "keyword": "depressant",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "sedation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
         },
         {
-          "keyword": "depression",
+          "keyword": "anticancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+          "definition": "Anticancer refers to treatments or agents that inhibit the growth of cancer cells or induce their death."
+        },
+        {
+          "keyword": "antiviral",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antiviral refers to treatments or substances that inhibit the growth or replication of viruses, often used in the context of medications for viral infections."
         }
       ],
       "duplicate": false,
-      "definition": "A depressant is a substance that inhibits certain physiological and psychological functions, often resulting in sedation, reduced central nervous system activity, and impaired reasoning, memory, perception, balance, coordination, and potentially leading to respiratory depression."
-    },
-    {
-      "keyword": "acetylation",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "definition": "Acetylation refers to the chemical process involving the addition of an acetyl group to a molecule, typically a protein or histone, affecting its function and regulation."
+      "definition": "Digitoxin is a cardiac glycoside used in the treatment of heart failure and atrial fibrillation, with established anticancer and suggested antiviral activities, and known to inhibit HCMV at nM concentrations."
     }
   ],
-  "definition": "Acetyldigitoxin is a cardenolide identified as a potential anti-NiV inhibitor and a cardiotonic glycoside with differential respiratory effects compared to digoxin, and is involved in the enzymatic acetylation of cardenolides."
+  "definition": "Acetyldigitoxin is a cardiac glycoside that can be identified and quantified in plasma using high-performance liquid chromatography coupled to ionspray mass spectrometry and is involved in the enzymatic acetylation process of cardenolides, with pharmacological effects distinct from its parent compounds digitoxin and digoxin."
 }

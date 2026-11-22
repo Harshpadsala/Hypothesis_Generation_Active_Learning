@@ -1,11 +1,18 @@
 {
   "keyword": "repellent",
-  "definition": "A substance or agent that deters or prevents organisms, particularly insects, from approaching or settling on a surface or area.",
+  "search_phrase": "repellent",
+  "search_forms": [
+    "repellent"
+  ],
+  "definition": "Repellent refers to substances or mechanisms that deter or prevent undesired organisms, such as insects or other pests, from approaching or settling on a surface or within an environment.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "substances",
+    "mechanisms",
     "insects",
-    "surface",
-    "deterrence"
-  ]
+    "pests",
+    "surface"
+  ],
+  "fix": "07 few-shot retry"
 }

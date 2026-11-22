@@ -1,13 +1,18 @@
 {
   "keyword": "concept",
-  "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations.",
+  "search_phrase": "concept",
+  "search_forms": [
+    "concept"
+  ],
+  "definition": "Concept refers to the foundational idea or theory that underpins various studies and discussions across different domains, including the understanding of asthma, the use of UAVs as a Service, the role of follicle-stimulating hormone in reproductive sciences, the semiotic status of things in traditional cultures, the design of bridge coupler structures, the taxation of capital gains, the simulation hypothesis, and the baby lung concept in ARDS.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "theory",
-    "method",
-    "procedure",
-    "instances",
-    "observations"
-  ]
+    "studies",
+    "UAVs",
+    "hormone",
+    "status",
+    "cultures"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -20,42 +20,20 @@
     {
       "keyword": "(RAR\u03b1)",
       "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "(APL)",
-      "depth": 2,
       "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
         {
           "keyword": "leukemia",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
-        },
-        {
-          "keyword": "APL",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A plasma lens (APL) is used for the capture and transport of laser-driven ion beams, characterized by large focal spot size, reduced divergence, increased ion numbers, and suitability for high shot rate capability with ultra-high instantaneous dose rates."
-        },
-        {
-          "keyword": "translocation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Translocation refers to the movement or migration of organisms, cells, or substances from one location to another, as well as the relocation of genetic material within or between chromosomes."
-        },
-        {
-          "keyword": "acid",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
           "keyword": "trioxide",
@@ -66,7 +44,29 @@
         }
       ],
       "duplicate": false,
-      "definition": "APL is a subtype of acute myeloid leukemia characterized by t(15;17) translocation involving the retinoic acid receptor a locus on chromosome 17, treated effectively with all-trans retinoic acid and arsenic trioxide, resulting in high complete remission rates and long-term survival."
+      "definition": "RAR\u03b1 is a retinoic acid receptor that interacts with ISCA1 and is involved in the pathogenesis of acute promyelocytic leukemia (APL) and is targeted by arsenic trioxide (ATO) for therapeutic effects."
+    },
+    {
+      "keyword": "(APL)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "longus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "longus is a muscle type characterized by variable morphology and connections, often involved in lower limb surgeries and tendon transfers"
+        },
+        {
+          "keyword": "suspensionplasty",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suspensionplasty is a surgical procedure involving the use of a suture button to stabilize the thumb metacarpal after trapeziectomy, with a focus on preventing proximal subsidence of the first metacarpal and minimizing complications and revision surgeries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "APL refers to the abductor pollicis longus muscle and the associated surgical procedure known as abductor pollicis longus suspensionplasty."
     },
     {
       "keyword": "(ATRA)",
@@ -76,7 +76,7 @@
           "keyword": "acid",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
@@ -91,7 +91,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "\u03b2_1 is a subunit of heterotrimeric GTP-binding proteins that regulates G-protein alpha subunits and signal transduction receptors and effectors, isolated from shrimp Litopenaeus vannamei."
+          "definition": "\u03b2 1 represents the change in the dependent variable for a one-unit change in the independent variable in linear regression analysis."
         },
         {
           "keyword": "actin",

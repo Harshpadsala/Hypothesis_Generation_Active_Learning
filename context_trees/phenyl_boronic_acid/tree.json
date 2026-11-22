@@ -1,7 +1,187 @@
 {
   "keyword": "phenyl_boronic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "cascade-activated",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cascade",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cascade refers to a sequential arrangement or series of stages, processes, or operations, often used to describe a methodological approach or a structure where elements are linked in a hierarchical or progressive manner."
+        },
+        {
+          "keyword": "activated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activated refers to the process of initiating or starting a system, subsystem, or component, often to achieve a specific function or response, as seen in grid activation based on pressure thresholds, fault detection activation, and control scheme performance."
+        },
+        {
+          "keyword": "biochemical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biochemical refers to the branch of science that explores the chemical processes and substances within and related to living organisms, as evidenced by studies on the biochemical compositions of gallstones, DNA replication in cancer cells, and the effects of biochemical markers on various diseases."
+        },
+        {
+          "keyword": "signal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signal refers to a piecewise function or a communicative gesture that conveys information, often used to indicate a change or to initiate an action, as observed in historical events, biological processes, and technological applications."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cascade-activated refers to a sequential activation process, often involving multiple biochemical reactions or signaling pathways, that leads to a specific biological effect or therapeutic outcome."
+    },
+    {
+      "keyword": "detection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(QPOs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "QPOs are observed as quasi-periodic oscillations in various astrophysical contexts, often analyzed for their frequency, amplitude, and energy dependence to understand underlying physical processes."
+        },
+        {
+          "keyword": "curve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A curve is a geometric shape that can represent a road's bend, a breast's inward curve, or a river's meandering path, typically characterized by a continuous and smooth line that deviates from a straight path."
+        },
+        {
+          "keyword": "curves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Curves are graphical representations used in various contexts such as depicting growth rates, financial market trends, and physical phenomena, often to analyze changes over time or to compare different conditions."
+        },
+        {
+          "keyword": "period",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "period is a span of time during which specific events, conditions, or processes are observed or measured, often used in contexts such as interval reverse nearest neighbor queries, fabrication tolerance studies, and recalibration of positioning area models."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Detection is the identification of quasi-periodic oscillations (QPOs) in the gamma-ray light curve of 3C 454.3, with a dominant period of approximately 47 days, and simultaneous marginal detection in optical light curves."
+    },
+    {
+      "keyword": "reaction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "classification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Classification of perovskite materials is based on structural developments and thermodynamics engineering to minimize energy barriers for improved photocatalytic H2 production."
+        }
+      ],
+      "duplicate": false,
+      "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+    },
+    {
+      "keyword": "modification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "adjusting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adjusting refers to the process of modifying planning parameters and reoptimization for efficiency in tomotherapy inverse planning, the adaptation of gestures and vocal qualities for character roles in guimen dan, and various modifications in medical procedures, research methodologies, and privacy policies."
+        },
+        {
+          "keyword": "improve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
+        },
+        {
+          "keyword": "engineering",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Engineering is a discipline that involves the application of scientific and mathematical principles for the design, analysis, and construction of complex systems, structures, and processes, often with a focus on practicality and efficiency."
+        },
+        {
+          "keyword": "biology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biology is extensively investigated in many practical processes, including biology, pharmacy, multi-agent systems, network control, and other fields due to the importance and wide application of positive systems."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+    }
+  ],
+  "definition": "Phenyl boronic acid is used as a cascade-activated prowarhead in a prodrug strategy targeting melanoma cells, mitochondria, and for detection of carbapenemase enzymes, and involved in various chemical reactions and surface modifications."
 }

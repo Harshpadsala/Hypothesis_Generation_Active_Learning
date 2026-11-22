@@ -1,7 +1,152 @@
 {
   "keyword": "aluminum_acetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "antimicrobial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
+        },
+        {
+          "keyword": "AcrAB-TolC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AcrAB-TolC is a tripartite multidrug efflux system in Escherichia coli that extrudes various substrates including antibiotics, dyes, and steroids, with AcrB as the inner membrane pump component."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+    },
+    {
+      "keyword": "aqueous",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "solvent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+        },
+        {
+          "keyword": "water-based",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Water-based refers to substances, systems, or processes that utilize water as a primary medium or solvent, often emphasizing environmental friendliness and low-impact waste."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aqueous refers to a solution or mixture in which water is the solvent."
+    },
+    {
+      "keyword": "solution",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
+        },
+        {
+          "keyword": "problem-solving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problem-solving is a cognitive process that involves identifying, analyzing, and resolving problems through a series of steps, often including defining the problem, generating potential solutions, evaluating and selecting the best solution, and implementing and monitoring the chosen solution."
+        },
+        {
+          "keyword": "situation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Situation refers to a set of conditions or circumstances at a particular time, often used to describe a specific context or environment in which an event or action occurs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solution refers to a method or means of solving a problem or dealing with a difficult situation, as demonstrated by various instances of problem-solving in historical, scientific, and social contexts."
+    },
+    {
+      "keyword": "odor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "smell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Smell refers to the sense of perception of odors, which is processed by the olfactory system in the nose and brain."
+        },
+        {
+          "keyword": "perception",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Perception refers to the process of organizing, identifying, and interpreting sensory information to understand the environment, as demonstrated in studies examining community perceptions of environmental impacts, patient attitudes towards deprescribing, and the effectiveness of exercise interventions on low-back pain."
+        },
+        {
+          "keyword": "scale",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "scale is a system or series of fixed points used for quantifying or comparing physical quantities, such as the comparison of the loudness of bird calls or the bandwidth of a band-pass network."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Odor refers to the perception of smell, characterized by a time scale in the order of 12 seconds, and ideally modeled on a comparable time frame."
+    },
+    {
+      "keyword": "taste",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "perception",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Perception refers to the process of organizing, identifying, and interpreting sensory information to understand the environment, as demonstrated in studies examining community perceptions of environmental impacts, patient attitudes towards deprescribing, and the effectiveness of exercise interventions on low-back pain."
+        },
+        {
+          "keyword": "preferences",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preferences are inclinations or choices towards particular actions, beliefs, or items, often influenced by personal tastes, experiences, or values."
+        },
+        {
+          "keyword": "benefits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Benefits encompass the positive outcomes, advantages, or improvements gained from various interventions, practices, or phenomena, such as medical treatments, educational programs, or technological advancements."
+        }
+      ],
+      "duplicate": false,
+      "definition": "taste is the ability to perceive and discern flavors, including preferences for home entertainment or the health benefits of certain foods like olive oil."
+    }
+  ],
+  "definition": "Aluminum acetate, commonly used in medical applications as Burow's solution, is a clear, colorless, weakly acid liquid with a faintly acetous odor and a sweetish, astringent taste, employed for its antimicrobial properties and astringency in various treatments."
 }

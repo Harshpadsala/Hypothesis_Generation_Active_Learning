@@ -1,7 +1,158 @@
 {
   "keyword": "deamido-nad+",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "synthetase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "tRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "tRNA is involved in protein synthesis, acting by competitively inhibiting isoleucyl tRNA synthetase to prevent incorporation of the amino acid isoleucine into growing polypeptide chains, and is essential for the translation process as it carries specific amino acids to the ribosome."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthetase is an enzyme that catalyzes the attachment of an amino acid to a tRNA molecule during protein synthesis."
+    },
+    {
+      "keyword": "NAD+",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transferase is an enzyme that catalyzes the transfer of specific functional groups from one molecule to another."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NAD+ is a critical redox cofactor involved in enzyme activities such as ADP ribosyl transferase activation after chemotherapy in cancer patients and is essential for processes like alcohol oxidation and aldehyde or ketone reduction."
+    },
+    {
+      "keyword": "ammonia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "encephalopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Encephalopathy is a neurological disorder characterized by liver failure and hepatic encephalopathy, often associated with portal hypertension and portocaval shunts."
+        },
+        {
+          "keyword": "life",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
+        },
+        {
+          "keyword": "fertilizer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fertilizer is a substance used to improve plant growth, typically containing essential nutrients."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ammonia is a chemical compound that is involved in various biological and industrial processes, including hepatic encephalopathy metabolism, the primary synthesis of organic life, the creation of synthetic fertilizer, the reduction of NOx in exhaust gases, and the production of amino acids and nucleotides."
+    },
+    {
+      "keyword": "ATP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "triphosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A triphosphate is a molecule containing three phosphate groups, typically involved in energy transfer within cells, as exemplified by adenosine triphosphate (ATP) and its role in cellular energy storage and utilization."
+        },
+        {
+          "keyword": "assay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An assay is a methodical procedure for testing or experimenting, often used in scientific and medical contexts to measure, analyze, or determine the presence, quantity, or quality of a substance or the response of a biological system."
+        },
+        {
+          "keyword": "instruments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Instruments are used for various purposes including curriculum integration, evaluation of integrated curriculum, surgical procedures, data collection, scientific research, and measurement of physical phenomena."
+        },
+        {
+          "keyword": "simulations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Simulations are computational or mathematical models used to study and predict the behavior of complex systems, often to validate theories, explore scenarios, or optimize processes."
+        },
+        {
+          "keyword": "modeling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modeling refers to the process of creating representations of systems, structures, or phenomena using computational techniques to analyze, simulate, and predict behaviors or outcomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+    }
+  ],
+  "definition": "deamido-NAD+ is a substrate for NAD synthetase enzymes, undergoing a two-step reaction with ATP and ammonia to form NAD+."
 }

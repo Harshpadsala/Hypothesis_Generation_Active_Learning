@@ -1,9 +1,14 @@
 {
   "keyword": "neurological",
-  "definition": "relating to or affecting the nervous system",
+  "search_phrase": "neurological",
+  "search_forms": [
+    "neurological"
+  ],
+  "definition": "Neurological pertains to the study and treatment of disorders affecting the nervous system.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "disorders"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,7 +1,151 @@
 {
   "keyword": "triphosphoric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "nucleotides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "base",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Base is a foundational concept used in various mathematical and physical contexts, including the expansion of rational numbers, the construction of symmetric wells in Schr\u00f6dinger equations, and the characterization of function fields."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nucleotides are the basic building blocks of DNA and RNA, consisting of a nitrogenous base, a five-carbon sugar (ribose or deoxyribose), and one or more phosphate groups, which encode genetic information and play a critical role in cellular processes."
+    },
+    {
+      "keyword": "pesticides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "pests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pests are depicted as weeds, apes, mimics, and other forms that can avoid definition and cause harm, such as damaging crops or infesting homes, and are subjects of control measures in various contexts."
+        },
+        {
+          "keyword": "contamination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contamination refers to the undesirable presence of substances, such as pathogens, chemicals, or physical impurities, that can cause harm or interfere with processes, particularly in medical, environmental, and industrial contexts."
+        },
+        {
+          "keyword": "risks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risks refer to potential dangers or adverse outcomes associated with various activities, conditions, or substances, including environmental pollutants, cyberattacks on CAVs, battery safety concerns, and the operation of electrical grids and medical devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pesticides are chemicals used to control pests, including insects, weeds, and diseases, that can contaminate water sources and affect the quality of water, as well as pose health risks to humans and wildlife."
+    },
+    {
+      "keyword": "complexes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(ICAM)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ICAM is a transmembrane glycoprotein of the immunoglobulin (Ig)-like superfamily, involved in cell adhesion processes and expressed on various cell types including endothelial cells and leukocytes."
+        },
+        {
+          "keyword": "series",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series is a sequence of related events, processes, or items, often used to describe a set of experiments, operations, or components arranged in a consecutive order."
+        },
+        {
+          "keyword": "C*-algebras",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C*-algebras are non-commutative algebras that can be completed into C*-algebras isomorphic to standard non-commutative tori and are characterized by their unitary groups."
+        },
+        {
+          "keyword": "CW-complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CW-complexes are a type of topological space that are constructed by gluing cells together in a specific manner, often used in algebraic topology to study the properties of spaces."
+        },
+        {
+          "keyword": "channel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A passage or medium through which something is conveyed or transferred, such as a communication channel, a physical channel like a river or a beam, or a conceptual channel like a semiotic status in ritual context."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
+    }
+  ],
+  "definition": "Triphosphoric acid is a compound that forms complexes with mono-, di-, and polynucleotides, including adenosine triphosphoric acid, and is involved in interactions with pesticides and their metal complexes."
 }

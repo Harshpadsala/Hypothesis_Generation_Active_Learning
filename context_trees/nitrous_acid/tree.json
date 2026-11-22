@@ -1,7 +1,201 @@
 {
   "keyword": "nitrous_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "degradation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "level",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The speed of propagation of level sets in solutions to Fisher-KPP reaction-diffusion equations with fractional diffusion is exponential in time, independent of space direction."
+        },
+        {
+          "keyword": "gain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
+        },
+        {
+          "keyword": "confinement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Confinement refers to the restriction of movement or activity within a defined space, often used in contexts such as livestock operations, automotive systems, and various biological and physical processes."
+        },
+        {
+          "keyword": "parameters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+        },
+        {
+          "keyword": "stabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stabilization refers to the process of making something stable, often involving the use of external fixation systems, mechanical oscillators, or thermal insulation techniques to maintain a desired state or condition."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+    },
+    {
+      "keyword": "disaccharides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "carbohydrates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carbohydrates are organic compounds that provide most calories and are important in helping to maintain normoglycemia, particularly in conditions like chronic liver disease where gluconeogenesis and glycogen storage capacity are reduced."
+        },
+        {
+          "keyword": "monosaccharides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monosaccharides are simple sugars that serve as building blocks for more complex carbohydrates, including disaccharides and polysaccharides, and are involved in various biological processes and interactions."
+        },
+        {
+          "keyword": "bond",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+        },
+        {
+          "keyword": "glycoarray",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A glycoarray is a high-sensitivity and high-throughput platform used for investigating carbohydrate-binding interactions and assaying antibodies against glycolipid antigens and their complexes."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Disaccharides are carbohydrates that consist of two monosaccharide units linked by a glycosidic bond and are used in various biological processes, including as extenders in semen, in glycoarray analyses, and in the study of gastrointestinal disorders."
+    },
+    {
+      "keyword": "hydrazinolysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oligosaccharides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oligosaccharides are complex carbohydrates that serve various functions, including as components of human milk oligosaccharides, in fermented food products, and as part of the structure of glycoproteins and polysaccharides."
+        },
+        {
+          "keyword": "deacetylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deacetylation is a biochemical process involving the removal of acetyl groups from molecules, such as histones, affecting gene expression and cellular functions."
+        },
+        {
+          "keyword": "deamidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deamidation is a post-translational modification involving the conversion of asparagine and glutamine residues into deamidated forms, often resulting in a change in protein charge and function."
+        },
+        {
+          "keyword": "glycoproteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoproteins are organic molecules, mainly obtained from plant sources, that serve as natural polymers and are involved in various biological processes such as immune response, tissue abnormalities, and enzyme activity."
+        },
+        {
+          "keyword": "spectrometry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hydrazinolysis is a chemical process used to release and analyze N-linked oligosaccharides from glycoproteins, involving the deacetylation and deamidation of sugar chains."
+    },
+    {
+      "keyword": "pH",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acidity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acidity refers to the level of hydrogen ion concentration in a solution, affecting processes such as soil chemistry, respiratory function, and food preservation."
+        },
+        {
+          "keyword": "basicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "basicity refers to the chemical property of a substance that measures its ability to accept protons or donate electron pairs, often associated with the pKa value of a molecule and influencing reactions such as acid-base catalysis, enzyme activity, and molecular interactions."
+        },
+        {
+          "keyword": "solution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solution refers to a method or means of solving a problem or dealing with a difficult situation, as demonstrated by various instances of problem-solving in historical, scientific, and social contexts."
+        },
+        {
+          "keyword": "scale",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "scale is a system or series of fixed points used for quantifying or comparing physical quantities, such as the comparison of the loudness of bird calls or the bandwidth of a band-pass network."
+        }
+      ],
+      "duplicate": false,
+      "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+    }
+  ],
+  "definition": "Nitrous acid is involved in the degradation of disaccharides through hydrazinolysis, high pH treatment, and low pH treatment, and is a precursor to nitric acid and peroxynitrite, influencing various biochemical processes and reactions."
 }

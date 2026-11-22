@@ -25,124 +25,52 @@
       "definition": "quinolone is a class of synthetic broad-spectrum antibiotics effective against a wide range of bacteria, often used for treatment of various infections and sometimes included in traveler's first-aid kits"
     },
     {
-      "keyword": "antibacterial",
+      "keyword": "antimicrobial",
       "depth": 2,
       "children": [
         {
-          "keyword": "lipopeptides",
+          "keyword": "antibacterial",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cyclic lipopeptides are membrane-anchored compounds with antifungal activity, inhibiting glucan synthase in fungal plasma membranes and recognized by Toll-like receptors, particularly TLR2, involved in the inflammatory response to various microbial components."
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
         },
         {
-          "keyword": "chitosan",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chitosan is utilized in various biomedical applications, including as a precursor for nanoparticles, in tissue engineering, as an antimicrobial agent, and in drug delivery systems."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "therapy",
+          "keyword": "complexes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+          "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
         },
         {
-          "keyword": "activity",
+          "keyword": "AcrAB-TolC",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        },
-        {
-          "keyword": "photocatalysts",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Photocatalysts are materials that can produce chemical reactions by absorption of a quantum of light, primarily semiconductors that use photons to excite an electron from the valence band to the conduction band, facilitating reduction-oxidation reactions similar to electrolysis."
+          "definition": "AcrAB-TolC is a tripartite multidrug efflux system in Escherichia coli that extrudes various substrates including antibiotics, dyes, and steroids, with AcrB as the inner membrane pump component."
         }
       ],
       "duplicate": false,
-      "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+      "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
     },
     {
-      "keyword": "bacteriostatic",
+      "keyword": "bacteria",
       "depth": 2,
       "children": [
         {
-          "keyword": "substances",
+          "keyword": "single-celled",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
         },
-        {
-          "keyword": "agents",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
-        },
-        {
-          "keyword": "bacteria",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-        },
-        {
-          "keyword": "reproduction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reproduction is the biological process of producing offspring or replicating genetic material."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bacteriostatic refers to substances or agents that inhibit the growth and reproduction of bacteria without necessarily killing them."
-    },
-    {
-      "keyword": "bactericidal",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "(MIC)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "(MIC) is the minimal inhibitory concentration, the lowest concentration of an antimicrobial that will inhibit the visible growth of a microorganism after overnight incubation."
-        },
-        {
-          "keyword": "(MBC)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "(MBC) is a rare tumor with distinct differences in age of onset, disease progression, and metastasis rate, often associated with endocrine abnormalities, characterized by gene mutations such as BRCA1/2, and increased expression of genes including aromatase, survivin, and COX-2, with elevated levels of carbohydrate antigen 15-3."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bactericidal refers to substances or agents that inhibit the growth of or destroy bacteria, as evidenced by minimum inhibitory concentration (MIC) and minimum bactericidal concentration (MBC) assays."
-    },
-    {
-      "keyword": "pathogens",
-      "depth": 2,
-      "children": [
         {
           "keyword": "microorganisms",
           "depth": 3,
@@ -151,16 +79,52 @@
           "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "disease",
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "algorithms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
         }
       ],
       "duplicate": false,
-      "definition": "Pathogens are microorganisms that can cause disease in their host, including bacteria, viruses, fungi, and parasites, often leading to immune system responses and various health complications."
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+    },
+    {
+      "keyword": "impetigo",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "epidermis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The epidermis is a layer of the skin that serves as a barrier and interface with the environment, containing cells such as keratinocytes, and is involved in processes like oxidation reaction rate changes, immune response, and response to UV light."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Impetigo is a common skin infection of the superficial layers of the epidermis, typically caused by gram-positive bacteria, characterized by erythematous plaques with a yellow crust, which may become itchy or painful."
     }
   ],
-  "definition": "Ozenoxacin is a novel non-fluorinated topical quinolone antibacterial effective against Gram-positive pathogens such as S. aureus and Streptococcus pyogenes, with potent bacteriostatic and bactericidal activity, used in the treatment of various uncomplicated skin and skin structure infections."
+  "definition": "Ozenoxacin is a novel non-fluorinated topical quinolone antimicrobial effective against Gram-positive bacteria, including methicillin-resistant Staphylococcus aureus (MRSA) and Streptococcus pyogenes, used for the treatment of superficial bacterial infections such as impetigo."
 }

@@ -1,7 +1,151 @@
 {
   "keyword": "thiosulfuric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "radioprotective",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+        },
+        {
+          "keyword": "radicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radicals are mathematical objects used in radical technology for modeling complex automated systems, with principles of intellectualization including diverse goal setting, necessary information, and system redundancy."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Radioprotective refers to substances or mechanisms that protect against the damaging effects of radiation, often by scavenging free radicals or enhancing DNA repair."
+    },
+    {
+      "keyword": "reduction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mass",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "mass is a measure of the amount of matter in an object, typically expressed in kilograms, and used in various contexts such as tracking green turtle home range, assessing primary production for metazooplankton, and analyzing body mass in patients."
+        },
+        {
+          "keyword": "surfing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surfing is an activity involving riding on waves, typically in water, using a surfboard, and is associated with sports, leisure, and cultural symbolism."
+        },
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+        },
+        {
+          "keyword": "output",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
+        },
+        {
+          "keyword": "load",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "load refers to the act of carrying or supporting something, often with effort, as exemplified by truck drivers wrestling with heavy loads or the burden of debt in corporate acquisitions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+    },
+    {
+      "keyword": "reactivity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "adaptive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adaptive refers to the capability of systems, processes, or materials to adjust or modify their operation or structure in response to changes in external conditions or inputs, such as adaptive control systems, tunable focal liquid lenses, and materials with phase or chemical changes in response to conditions."
+        },
+        {
+          "keyword": "autonomy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Autonomy refers to the capacity of an entity, such as a section within a council, an agent in a multi-agent system, or a person, to operate independently, make decisions, and perform functions without external control, as seen in the selection of presentations by council sections, information sharing among agents, and the ability to perform tasks without external intervention."
+        },
+        {
+          "keyword": "optimization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Optimization refers to the process of making the best or most effective use of a situation, resource, or system, often involving the transformation of the Chinese state into a machinery of economic optimization and capitalization during the reform era, distinct from Maoist state logic."
+        },
+        {
+          "keyword": "autoregulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Autoregulation is the capability of the brain to maintain a relatively constant level of blood flow over a wide range of mean arterial blood pressures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reactivity refers to the ability of systems, such as embedded systems design, to adapt dynamically to changes, ensuring optimal use of resources while maintaining autonomy, and responding to environmental or operational demands."
+    }
+  ],
+  "definition": "Thiosulfuric acid, detected in Majapahit leaf extract and various chemical constituents, is involved in radioprotective effects and has a significant reactivity in reduction processes, as indicated by its role in the reduction of [IrCl62\u2013] and its asymmetrical structure."
 }

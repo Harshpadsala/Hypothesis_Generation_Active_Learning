@@ -3,70 +3,192 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agonist",
+      "keyword": "receptor",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "PPAR-\u03b1",
+      "depth": 2,
+      "children": [
         {
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "homeostasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Homeostasis refers to the maintenance of stable internal physiological and chemical conditions necessary for survival, as demonstrated by its role in cellular processes, organismal health, and response to environmental changes."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "Peroxisome proliferator-activated receptor-\u03b1 (PPAR-\u03b1) is a ligand-activated transcription factor that regulates expression of key genes involved in lipid homeostasis and modulates the inflammatory response both in the vascular wall and the liver."
     },
     {
-      "keyword": "events",
+      "keyword": "PPAR-\u03b3",
       "depth": 2,
       "children": [
         {
-          "keyword": "discrete",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Discrete refers to distinct or separate parts, stages, or elements, often characterized by clear boundaries or divisions, as observed in various scientific and technical contexts."
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "transitions",
+          "keyword": "differentiation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transitions refer to changes or shifts between different states, phases, or conditions, often involving movement or conversion, as observed in various contexts such as millimeter-wave modules, land use changes, cerebral infarctions, and adaptations to microgravity."
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
         },
         {
-          "keyword": "states",
+          "keyword": "remodeling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
+          "definition": "Referring to the process of altering or adjusting structures, systems, or identities to improve performance, address issues, or adapt to new conditions, remodeling often involves iterative control design and the transformation of model uncertainty."
         },
         {
-          "keyword": "systems",
+          "keyword": "hypertension",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "switching",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Switching refers to the act of changing from one state, condition, or activity to another, as exemplified by various contexts such as MILF members changing groups, the alteration of advisor relationships, the transition from full-time to part-time employment affecting wages, the shift from Japanese-style to Western-style toilets in schools due to elderly mobility issues, Minnie Pearl's frequent references to Grinders Switch, and the change from calcitriol to paricalcitol in hemodialyzed patients."
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
         }
       ],
       "duplicate": false,
-      "definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
+      "definition": "PPAR-\u03b3 is a peroxisome proliferator-activated receptor-\u03b3, a ligand-activated transcription factor belonging to the nuclear hormone receptor family, implicated in the regulation of adipocyte differentiation and potentially involved in pulmonary vascular remodeling and advanced pulmonary hypertension."
+    },
+    {
+      "keyword": "diabetes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+    },
+    {
+      "keyword": "dislipidemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "cholesterol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+        },
+        {
+          "keyword": "(LDL)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "LDL is low density lipoprotein, a type of cholesterol often associated with an increased risk of cardiovascular diseases."
+        },
+        {
+          "keyword": "triglycerides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Triglycerides are a type of fat found in the blood, primarily serving as energy reserves and functioning as an endocrine organ that synthesizes and secretes important metabolic regulatory molecules including hormones and adipokines."
+        },
+        {
+          "keyword": "(HDL)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "HDL is a type of high-density lipoprotein that plays a central role in reverse cholesterol transport and has functions such as antiinflammation, antioxidation, antithrombotic, and vasodilator actions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dislipidemia is a metabolic disorder characterized by elevated levels of total cholesterol, low-density lipoprotein (LDL), triglycerides, and decreased high-density lipoprotein (HDL)."
     }
   ],
-  "definition": "Muraglitazar is a dual peroxisome proliferator-activated receptor (PPAR)-\u03b1 and PPAR-\u03b3 agonist that was the first of such compounds to be presented to a Food and Drug Administration Advisory Panel for approval but later showed an increased incidence of adverse cardiovascular events, leading to uncertainty about its future."
+  "definition": "Muraglitazar is a dual peroxisome proliferator-activated receptor (PPAR) agonist with both PPAR-\u03b1 and PPAR-\u03b3 effects, under development for the treatment of type 2 diabetes and dislipidemia, but its future is uncertain due to concerns over cardiovascular safety."
 }

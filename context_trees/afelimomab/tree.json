@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "F(ab')2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fragments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fragments refer to discrete, manageable sections or portions used in various contexts such as computational tests, cloud environment assessment, signal processing, and system modeling."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "cytotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+        },
+        {
+          "keyword": "modulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modulation is the process of varying a system's parameters to control its behavior, as exemplified in taxation incentives, DFIG control, gas valve operation, and urban spatial structure development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "F(ab')2 fragments are antibody fragments used in various biomedical applications, including reducing antibody size for improved pharmacokinetics, inhibiting vascular permeability factors, stimulating NK activity without Fc receptor cross-linking, enhancing cytotoxicity of conjugates, and modulating immune responses."
+    },
+    {
       "keyword": "antibody",
       "depth": 2,
       "children": [
@@ -25,43 +68,36 @@
       "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
-      "keyword": "fragment",
+      "keyword": "patients",
       "depth": 2,
       "children": [
         {
-          "keyword": "sequencing",
+          "keyword": "healthcare",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sequencing refers to the process of arranging items or events in a specific, ordered series, often to optimize efficiency or effectiveness, as seen in the power cycle for a ship's round-trip and the operation of an analogue-to-digital converter."
+          "definition": "Healthcare is a system that encompasses the provision of medical services, including the management of health systems, clinical trials infrastructure, and the integration of technology for monitoring and treatment, as well as addressing social and health inequities exacerbated by crises like COVID-19."
         },
         {
-          "keyword": "momentum",
+          "keyword": "care",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Momentum in fluid dynamics refers to the transport of momentum, which is increased by turbulent flows exhibiting random fluctuations of velocity components, defined by turbulent shear stress as \u03c4 t u r b = \u03c1 u v \u00af."
+          "definition": "Care involves meticulous handling and attention to detail in various contexts such as numerical methods, system stability, and control systems to ensure accuracy, stability, and desired performance outcomes."
         },
         {
-          "keyword": "micro-machines",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Micro-machines are systems that function mechanically on a microscopic scale, often utilizing principles derived from macro-machines, and are integral to the fabrication and operation of micro-electro-mechanical systems (MEMS) and other miniature devices."
-        },
-        {
-          "keyword": "protocols",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protocols are systematic procedures or sets of rules designed to guide actions, particularly in healthcare, drug testing, fabrication, and user networks, ensuring standardized practices and outcomes."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "A segment of a larger entity, often used in the context of DNA sequencing, optical angular momentum in micro-machines, or data transmission protocols."
+      "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
     },
     {
-      "keyword": "interleukin-6",
+      "keyword": "IL-6",
       "depth": 2,
       "children": [
         {
@@ -72,81 +108,37 @@
           "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
         },
         {
-          "keyword": "inflammation",
+          "keyword": "LPS",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+          "definition": "LPS refers to lipopolysaccharide, a bacteria-specific molecule that triggers immune response by binding to TLR4 on innate immune cells."
         },
         {
-          "keyword": "response",
+          "keyword": "factor-\u03b1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "factor-\u03b1 is involved in the covalent linkage of high molecular weight hyaluronic acid (HA) to heavy chains of inter-\u03b1-inhibitor (I\u03b1I) via a NaOH-sensitive bond, likely mediated by tumor necrosis factor-\u03b1 stimulated gene-6 protein (TSG-6)."
+        },
+        {
+          "keyword": "interleukin-1\u03b2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interleukin-1\u03b2 is a cytokine that regulates the transcription of various genes including cytokines and chemokines, and is involved in the inflammatory response, often associated with the activation of inflammasomes and the production of pro-inflammatory cytokines."
+        },
+        {
+          "keyword": "interleukin-6",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interleukin-6 is a cytokine involved in systemic inflammation and immune response, often elevated in conditions such as fever, inflammation, and in response to stress, with implications in various diseases and disorders."
         }
       ],
       "duplicate": false,
-      "definition": "Interleukin-6 is a cytokine involved in systemic inflammation and immune response, often elevated in conditions such as fever, inflammation, and in response to stress, with implications in various diseases and disorders."
-    },
-    {
-      "keyword": "sepsis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "syndrome",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
-        },
-        {
-          "keyword": "dysfunction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
-        },
-        {
-          "keyword": "care",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Care involves meticulous handling and attention to detail in various contexts such as numerical methods, system stability, and control systems to ensure accuracy, stability, and desired performance outcomes."
-        },
-        {
-          "keyword": "protocols",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Protocols are systematic procedures or sets of rules designed to guide actions, particularly in healthcare, drug testing, fabrication, and user networks, ensuring standardized practices and outcomes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Sepsis is a systemic inflammatory response syndrome that can lead to organ dysfunction and is associated with high mortality rates, often requiring intensive care and specific treatment protocols."
-    },
-    {
-      "keyword": "mortality",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "rate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
-        },
-        {
-          "keyword": "risk",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Mortality refers to the state of being subject to death or the risk of death, often used to describe the risk or rate of death in a population or the death rate of a particular condition or treatment."
+      "definition": "IL-6 is a proinflammatory cytokine that is elevated in response to various stimuli, including lipopolysaccharide (LPS) exposure, and is associated with systemic inflammatory responses and is a marker for inflammation in various diseases."
     }
   ],
-  "definition": "afelimomab is a monoclonal antibody fragment that was evaluated in a randomized, placebo-controlled trial for its efficacy in reducing mortality in patients with severe sepsis, particularly those with elevated baseline interleukin-6 levels."
+  "definition": "afelimomab is an anti-tumor necrosis factor F(ab')2 monoclonal antibody fragment evaluated in clinical trials for its potential benefit in reducing mortality in septic patients with elevated serum levels of IL-6."
 }

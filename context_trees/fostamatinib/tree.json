@@ -18,7 +18,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
@@ -36,11 +36,11 @@
           "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
-          "keyword": "inhibitor",
+          "keyword": "SYK",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+          "definition": "SYK is a protein tyrosine kinase that plays a critical role in B cell receptor signaling pathways and is implicated in the phagocytosis of auto-antibody-coated platelets, relevant in conditions such as ITP, and is a potential therapeutic target in various malignancies."
         },
         {
           "keyword": "fostamatinib",
@@ -65,50 +65,50 @@
         }
       ],
       "duplicate": false,
-      "definition": "Tamatinib, the active metabolite of fostamatinib, is a spleen tyrosine kinase (Syk) inhibitor used in the treatment of primary chronic adult immune thrombocytopenia and rheumatoid arthritis."
+      "definition": "Tamatinib is an active metabolite of the SYK inhibitor fostamatinib, used in the treatment of chronic adult immune thrombocytopenia and rheumatoid arthritis, and it inhibits spleen tyrosine kinase (SYK)."
     },
     {
       "keyword": "(Syk)",
       "depth": 2,
       "children": [
         {
-          "keyword": "gene",
+          "keyword": "kinase",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+          "duplicate": true,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
-          "keyword": "methylation",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Methylation is an epigenetic alteration that regulates gene expression without changing the DNA sequence, involving the addition of methyl groups to DNA, affecting its accessibility and chromatin structure."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "cancer",
+          "keyword": "phagocytes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Phagocytes are immune cells that engulf and digest pathogens and cellular debris, playing a crucial role in innate immunity and tissue homeostasis."
         },
         {
-          "keyword": "pathogenesis",
+          "keyword": "signaling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pathogenesis refers to the biological mechanism that leads to the development of a disease."
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
         },
         {
-          "keyword": "recurrence",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Recurrence is the repeated occurrence of a particular event or condition, as seen in various contexts such as disease outbreaks, chemical reactions, and system failures."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "(Syk) is a gene whose methylation status is investigated in colorectal cancer tissues to understand its role in pathogenesis, recurrence, metastasis, and prognosis, with findings indicating that its methylation is not a necessary factor in these aspects."
+      "definition": "Syk kinase is a target of Sts activity in phagocytes and plays a role in the regulation of anti-fungal immune response and is involved in immunoreceptor signaling, particularly in the activation of immune cells such as phagocytes and B cells."
     },
     {
       "keyword": "thrombocytopenia",

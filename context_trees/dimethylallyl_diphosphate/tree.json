@@ -1,7 +1,122 @@
 {
   "keyword": "dimethylallyl_diphosphate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "diphosphate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "CoQ10",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CoQ10 is a component of the electron transport chain, involved in mitochondrial respiration and cellular oxidative phosphorylation, synthesized endogenously and supplemented for its antioxidant properties and benefits in various conditions such as cardiac, neurological disorders, and reproductive health."
+        },
+        {
+          "keyword": "oxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+        },
+        {
+          "keyword": "alloy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An alloy is a material composed of two or more metals or a metal and another element, combined to achieve specific properties such as strength, corrosion resistance, or electrical conductivity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diphosphate is a chemical compound involved in various biological processes, including the biosynthesis of CoQ10 and the formation of mixed oxide coatings on high-silicon aluminum alloys."
+    },
+    {
+      "keyword": "pathway",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "route",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
+        },
+        {
+          "keyword": "direction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+    },
+    {
+      "keyword": "isoprenoids",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diphosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Diphosphate is a chemical compound involved in various biological processes, including the biosynthesis of CoQ10 and the formation of mixed oxide coatings on high-silicon aluminum alloys."
+        },
+        {
+          "keyword": "IPP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isopentenyl pyrophosphate (IPP) is a precursor for protein prenylation and is involved in the immune response, as well as in the fabrication of 3D containers and the modeling of inhomogeneous point processes."
+        },
+        {
+          "keyword": "eukaryotes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Eukaryotes are organisms whose cells have a nucleus enclosed within a nuclear envelope, possessing various organelles such as mitochondria and endoplasmic reticulum, and have complex cellular processes including transcription and translation regulation."
+        },
+        {
+          "keyword": "Archaea",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Archaea refers to a domain of single-celled microorganisms distinct from bacteria and eukaryotes, known for their unique genetic, metabolic, and ecological characteristics."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Isoprenoids are a large family of natural chemicals made from the smaller building block called isopentenyl diphosphate, IPP, which contains five carbon atoms and two phosphate groups, found in all three domains of life: eukaryotes, Archaea, and bacteria."
+    }
+  ],
+  "definition": "Dimethylallyl diphosphate is a five-carbon building block used in the synthesis of higher order isoprenoids and involved in the mevalonate pathway."
 }

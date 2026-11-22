@@ -1,7 +1,145 @@
 {
   "keyword": "deoxycholic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "calcification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Calcium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Calcium is a chemical element that plays a critical role in various biological processes such as bone formation, muscle function, and neural activity, and is involved in the regulation of cardiac function through its interaction with phospholamban."
+        },
+        {
+          "keyword": "Tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, often involving extracellular matrix components."
+        },
+        {
+          "keyword": "Hardening",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hardening is a process where skin becomes more tolerant and improves with continued exposure to a new product, as well as a phenomenon of increasing resistance or rigidity in materials and structures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Calcification refers to the accumulation of calcium salts in body tissue, which can occur in various forms such as tissue hardening or the formation of bone-like structures in soft tissue."
+    },
+    {
+      "keyword": "differentiation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "classes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, 'classes' refer to distinct groups or categories used for analysis, comparison, or experimental purposes, such as groups of students in educational research, different types of filters in electrical engineering, or classes of pollutants in environmental science."
+        },
+        {
+          "keyword": "priorities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Priorities refer to the process of determining the importance or urgency of various tasks, goals, or needs, often leading to the allocation of resources and attention accordingly."
+        },
+        {
+          "keyword": "criteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Criteria are standards or principles used for evaluation or judgment, as seen in the context of nature reserve selection, photocatalyst fabrication, surgical faculty qualifications, and various scientific studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
+    },
+    {
+      "keyword": "stress",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "stimuli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+    },
+    {
+      "keyword": "atherosclerosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "plaque",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plaque is a substance that accumulates on surfaces, such as the arctic scene depicted on a bronze plaque or as a deposit on arterial walls in atherosclerosis, often associated with various diseases or historical commemorations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Atherosclerosis is the deadliest type of heart disease caused by soft or 'vulnerable' plaque formation in the coronary arteries."
+    }
+  ],
+  "definition": "Deoxycholic acid, a metabolite of circulating bile acids, is elevated in chronic kidney disease and induces vascular mineralization and osteogenic differentiation in animal models, and is associated with increased resistance against environmental stresses like heat and deoxycholic acid in Vibrio parahaemolyticus, and is involved in the pathogenesis of atherosclerosis in obesity-induced conditions."
 }

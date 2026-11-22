@@ -1,13 +1,17 @@
 {
   "keyword": "alpha-BuTX",
-  "definition": "alpha-Bungarotoxin (alpha-BuTX) is a high-affinity binding protein for the nicotinic acetylcholine receptor (AChR) of most species, primarily interacting with sequences around the two cysteines at positions 192 and 193 of the alpha-subunit, and also with other sequences of the alpha-subunit and adjacent gamma- or epsilon- and delta-subunits, while retaining antigenic activity even after modification of certain arginine residues.",
+  "search_phrase": "alpha-BuTX",
+  "search_forms": [
+    "alpha-BuTX"
+  ],
+  "definition": "alpha-BuTX is a toxin that binds with high affinity to nicotinic acetylcholine receptors, inhibiting acetylcholine binding and function, and is used in assays to detect blocking-type anti-acetylcholine receptor antibodies, particularly in the context of myasthenia gravis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "alpha-Bungarotoxin",
+    "alpha-bungarotoxin",
     "receptor",
-    "cysteines",
-    "arginine",
-    "affinity"
+    "acetylcholine",
+    "antibodies",
+    "gravis"
   ]
 }

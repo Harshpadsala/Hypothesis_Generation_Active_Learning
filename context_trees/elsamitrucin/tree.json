@@ -46,91 +46,149 @@
       "definition": "Cytostatic drugs are a broad group of chemotherapy compounds mainly applied for tumor, skin diseases and infections treatments, exhibiting carcinogenic, mutagenic and teratogenic activity, and having an effect on cell growth by inhibiting it without causing cell death."
     },
     {
-      "keyword": "antitumor",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "activity",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "proliferation",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "signaling",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
         },
         {
-          "keyword": "pathway",
+          "keyword": "business",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
         },
         {
-          "keyword": "inhibitors",
+          "keyword": "government",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "Antitumor refers to agents or mechanisms that inhibit tumor growth or induce tumor cell death."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
-      "keyword": "trial",
+      "keyword": "DNA",
       "depth": 2,
       "children": [
         {
-          "keyword": "testing",
+          "keyword": "molecule",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Testing refers to the systematic procedure of evaluating, measuring, and assessing various aspects such as functionality, performance, or quality to ensure compliance with standards or to gain insights."
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         },
         {
-          "keyword": "experimentation",
+          "keyword": "genetic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Experimentation is the process of conducting controlled tests or investigations to establish facts, principles, or hypotheses."
+          "definition": "Genetic refers to the study and manipulation of genes and their functions, often using techniques such as genetic programming, genetic algorithms, and genetic sequencing to derive models, optimize designs, and analyze genetic variations."
         },
         {
-          "keyword": "efficacy",
+          "keyword": "chromosomes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Efficacy is the ability to produce a desired or intended result, often demonstrated through simulation or experimental results in various contexts such as control systems, medical treatments, and technological applications."
-        },
-        {
-          "keyword": "safety",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
-        },
-        {
-          "keyword": "functionality",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Functionality refers to the capacity of a system, component, or process to perform its intended purpose or function, often emphasized in the context of software packages, medical treatments, or biological systems."
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
         }
       ],
       "duplicate": false,
-      "definition": "A trial is a methodological approach involving testing, experimentation, or evaluation to determine the efficacy, safety, or functionality of a concept, product, or process in various contexts such as medical research, engineering, or legal proceedings."
+      "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+    },
+    {
+      "keyword": "break",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "velocity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Velocity refers to the speed of change or the rate at which something happens, often highlighted in contexts of business growth, technological advancement, and strategic decision-making in high-velocity environments."
+        },
+        {
+          "keyword": "X-axis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, the x-axis represents time, position, or a variable of measurement such as protein concentration or signal intensity."
+        },
+        {
+          "keyword": "Y-axis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The Y-axis is used to represent variables such as pitch in musical graphing, total L1 downstream tag FPKM count in scatter plots, Pearson Correlation coefficient R in correlation studies, log2-fold change in gene expression, cell counts versus DNA content, fraction of mice reaching a criterion, median time to progression of diseases, cumulative risk of clinically relevant endpoints, presence of cardiac amyloidosis, player positions in soccer games, technical replicates of differential peptides, percent-bound vs. hormone dose, and elevated ALP levels post-cholecystectomy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Break refers to the act of separating or interrupting continuity, as exemplified by the decomposition of angular and linear velocities of a robot's wheel into their components on the X and Y axes."
+    },
+    {
+      "keyword": "topoisomerase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "catalyze",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyze is to initiate or accelerate a process, development, or change."
+        },
+        {
+          "keyword": "cleavage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleavage refers to the process of cutting or splitting something, particularly in the context of materials science, biology, and medicine, where it denotes the separation of a substance into parts or the breaking of bonds within a molecule."
+        },
+        {
+          "keyword": "ATP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Topoisomerase is an enzyme that modulates the topological structure of DNA by catalyzing transient cleavage of a DNA duplex, regulated by ATP binding, hydrolysis, and release of ADP and inorganic phosphate, and is a target for anticancer agents and antibiotics."
     }
   ],
-  "definition": "Elsamitrucin is a cytostatic agent used in clinical trials for its antitumor activity in various cancer models."
+  "definition": "Elsamitrucin is a cytostatic agent identified for its DNA single-strand break induction and topoisomerase I and II inhibition, used in clinical trials for its antitumor activity."
 }

@@ -1,7 +1,151 @@
 {
   "keyword": "cerliponase_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "peptidase-1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "peptidase-1 is a lysosomal enzyme involved in protein degradation whose deficiency leads to neurodegenerative disorders such as CLN2 disease."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "deficiency",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "operators",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operators are individuals who apply computational models to predict fluid, thermal and particle transport in semiconductor process equipment, and are involved in various roles such as equipment designers, process condition optimizers, and paramedics."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "self-sensing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Self-sensing refers to the ability of materials, devices, or systems to monitor and respond to changes in their environment or condition without external sensors, typically through intrinsic electrical, mechanical, or other property changes."
+        },
+        {
+          "keyword": "detection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detection is the identification of quasi-periodic oscillations (QPOs) in the gamma-ray light curve of 3C 454.3, with a dominant period of approximately 47 days, and simultaneous marginal detection in optical light curves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+    },
+    {
+      "keyword": "decline",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        },
+        {
+          "keyword": "decrease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "decrease refers to a reduction in quantity, intensity, or magnitude in various contexts such as blood cell counts, fillet quality, computational complexity, and physical properties."
+        },
+        {
+          "keyword": "deterioration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
+        },
+        {
+          "keyword": "inductance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inductance is a property of an electrical conductor by which a change in current flowing through it induces an electromotive force (voltage) in itself, as described by the mutual inductance and force between two coaxial helical wires, and is relevant in AC due to electrical inductance."
+        },
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The keyword 'decline' generally refers to a reduction, decrease, or deterioration in various contexts such as X-ray fluxes, system performance, processing performance, power quality, and fault current levels."
+    }
+  ],
+  "definition": "cerliponase alfa is a recombinant human tripeptidyl peptidase 1 enzyme replacement therapy administered intracerebroventricularly for the treatment of neuronal ceroid lipofuscinosis type 2 (CLN2), a pediatric neurodegenerative lysosomal storage disorder caused by TPP1 deficiency."
 }

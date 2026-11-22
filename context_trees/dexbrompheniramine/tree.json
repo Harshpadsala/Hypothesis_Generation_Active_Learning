@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,76 +19,112 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "TRPV1",
+      "keyword": "receptor",
       "depth": 2,
       "children": [
         {
-          "keyword": "channel",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A passage or medium through which something is conveyed or transferred, such as a communication channel, a physical channel like a river or a beam, or a conceptual channel like a semiotic status in ritual context."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "stimuli",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         },
         {
-          "keyword": "heat-sensitive",
+          "keyword": "binding",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Heat-sensitive refers to entities or materials that exhibit altered properties, functionality, or stability when exposed to elevated temperatures."
-        },
-        {
-          "keyword": "ligand-gated",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ligand-gated ion channels are a major class of ion channels that open in response to the binding of a chemical messenger, or ligand, allowing ions to pass through the membrane and initiate a cellular response."
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
         }
       ],
       "duplicate": false,
-      "definition": "TRPV1 is a heat-sensitive, ligand-gated, nonselective cation channel that integrates nociceptive stimuli in sensory neurons and is involved in various physiological processes, including inflammation, pain, and thermal sensation."
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     },
     {
-      "keyword": "reflex",
+      "keyword": "histamine",
       "depth": 2,
       "children": [
         {
-          "keyword": "stimulus",
+          "keyword": "responses",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "stimulus is a factor that prompts a response or change, such as a sensory input, environmental change, or a specific event, leading to a reaction or adaptation in biological systems, technological processes, or social contexts."
+          "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
         },
         {
-          "keyword": "response",
+          "keyword": "reactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
         },
         {
-          "keyword": "mechanism",
+          "keyword": "inflammation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "vasodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
         }
       ],
       "duplicate": false,
-      "definition": "A spontaneous, involuntary response to a stimulus, often as a defensive or protective mechanism"
+      "definition": "Histamine is a compound that, when released, causes dilation of blood vessels and is involved in immune responses, acting as a mediator in allergic reactions and inflammation."
+    },
+    {
+      "keyword": "antihistamine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "histamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Histamine is a compound that, when released, causes dilation of blood vessels and is involved in immune responses, acting as a mediator in allergic reactions and inflammation."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antihistamine is a medication that blocks the action of histamine, a substance in the body that causes allergic symptoms, and is used to treat conditions such as eczema, hay fever, and allergic reactions to insect bites."
     }
   ],
-  "definition": "Dexbrompheniramine is a potent antagonist of the TRPV1 capsaicin receptor, implicated in the pharmacologic modulation of the cough reflex."
+  "definition": "dexbrompheniramine is an H1 histamine receptor antagonist that inhibits drinking elicited by exogenous histamine and food intake in rats, and is a potent antagonist of the TRPV1 capsaicin receptor, potentially affecting cough reflex."
 }

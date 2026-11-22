@@ -3,69 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "derivative",
+      "keyword": "acid",
       "depth": 2,
       "children": [
         {
-          "keyword": "product",
+          "keyword": "neutralization",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
         },
         {
-          "keyword": "concept",
+          "keyword": "pH",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations."
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
         },
         {
-          "keyword": "originates",
+          "keyword": "rate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Originates is the point or place where something begins, arises, or is derived from."
-        },
-        {
-          "keyword": "on",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "On refers to the contact between a flag and a surface, typically air or wind, causing it to flutter."
-        },
-        {
-          "keyword": "modification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
         }
       ],
       "duplicate": false,
-      "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
-    },
-    {
-      "keyword": "agonist",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "glutamate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
-        },
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
     },
     {
       "keyword": "receptors",
@@ -97,70 +61,48 @@
       "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
     },
     {
-      "keyword": "plasticity",
+      "keyword": "antiproliferative",
       "depth": 2,
       "children": [
         {
-          "keyword": "materials",
+          "keyword": "mofetil",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "materials are studied in the context of parabolic distributed parameter systems with space-dependent thermal conductivity, focusing on the problems of state feedback and observer-based output feedback for fixed-time stabilisation, inspired by the heat conduction process of rods with nonhomogenous materials and irregularly shaped domains"
+          "definition": "Mycophenolate mofetil, a prodrug of mycophenolic acid, is widely used as an immunosuppressant in kidney, heart, and liver transplantation and as a medication to treat other ailments."
         },
         {
-          "keyword": "adaptation",
+          "keyword": "miRNA-182",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Adaptation is the process of modifying or adjusting to new conditions or requirements, as demonstrated in various scientific and engineering contexts such as the integration of metallic structures into glass substrates, the development of computational and experimental methods for observing liquid film flows, the generalization of algebraic classes, the extension of microwave holographic imaging for IMP assessment, and the design of fiber-compatible optical devices."
+          "definition": "miRNA-182, which is induced after activation of na\u00efve T cells and regulated by IL-2/Stat5, downregulates the antiproliferative transcription factor Foxo1, resulting in chronic T-cell proliferation, and is specifically induced in chronically activated effector/memory Th1 cells, controlling survival of these cells by targeting Bim and Pten."
         },
         {
-          "keyword": "deformation",
+          "keyword": "Foxo1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Deformation refers to the alteration of an object's shape or position due to applied forces or changes in environmental conditions, as observed in piezoelectric buckled bridges, seismic structural analysis, and various material and biological systems."
+          "definition": "Foxo1 is a transcription factor that regulates the expression of IL-7R and is involved in the competition for survival cytokines among non-T cell lymphocytes and T cells, and is implicated in various signaling pathways and diseases."
         },
         {
-          "keyword": "environment",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The environment encompasses various scientific and technological contexts including molecular information processing, supramolecular structures in cell nuclei, electromagnetic wave diffraction in slot-coupled systems, magnetic field considerations in astrophysics, and the design of SQUID systems in different settings."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "conditions",
+          "keyword": "Bim",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+          "definition": "BIM refers to a method of bonding roll-to-roll extruded films onto polymer parts, involving pre-patterned microstructured V-shaped grooves."
         }
       ],
       "duplicate": false,
-      "definition": "Plasticity refers to the ability of materials, systems, or organisms to undergo deformation or adaptation without breaking, and to recover or adapt their structure or function in response to changes in their environment or conditions."
-    },
-    {
-      "keyword": "desensitization",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "internalization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Internalization is the process by which substances, such as proteins, particles, or molecules, are brought into the cellular interior through various pathways, including endocytosis, receptor-mediated mechanisms, and direct uptake."
-        },
-        {
-          "keyword": "degradation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Desensitization refers to the process of reducing or eliminating sensitivity to a particular stimulus, often through repeated exposure, and can involve mechanisms such as receptor desensitization, internalization, and degradation."
+      "definition": "Antiproliferative refers to the property of substances or mechanisms that inhibit or prevent the proliferation of cells, as evidenced by studies on mycophenolate mofetil, miRNA-regulated gene expression in T cells, and the antiproliferative effects of various compounds and natural extracts."
     }
   ],
-  "definition": "Willardiine is a pyrimidine derivative that acts as an agonist for AMPA/kainate receptors, exhibiting varying degrees of efficacy and dynamics when bound to different willardiine derivatives, and is involved in the modulation of synaptic plasticity and desensitization of AMPA receptors."
+  "definition": "Willardiine is a naturally occurring \u03b2-(uracil-1-yl)-\u03b1-aminopropionic acid amino acid that acts as an agonist for the activation of AMPA/kainate receptors and exhibits antiproliferative activity against certain cancer cell lines."
 }

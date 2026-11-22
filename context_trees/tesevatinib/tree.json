@@ -46,42 +46,177 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "(ARPKD)",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "ectasia",
+      "keyword": "(ADPKD)",
       "depth": 2,
       "children": [
         {
-          "keyword": "dilation",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dilation refers to the enlargement or expansion of an organ, vessel, or body part, often due to increased pressure or volume, as observed in the dilation of blood vessels, veins, and ducts."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
-          "keyword": "vessel",
+          "keyword": "formation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A vessel is a structure that can be used as a substitute for arteries, tolerating arterial pressure without aneurysm formation, as demonstrated by Carrel and Guthrie."
+          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
         },
         {
-          "keyword": "duct",
+          "keyword": "enlargement",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A conduit or channel, typically used for transporting fluids or gases, as referenced in various contexts such as bile duct, pancreatic duct, and duct tape for sealing or repairing leaks"
+          "definition": "Enlargement refers to the process of increasing the size, dimensions, or capacity of an object, system, or space, often to improve functionality, performance, or to accommodate additional elements."
+        },
+        {
+          "keyword": "PKD1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PKD1 is a gene mutation responsible for approximately 80% of cases of Autosomal Dominant Polycystic Kidney Disease (ADPKD), associated with the development of kidney cysts and renal failure."
+        },
+        {
+          "keyword": "PKD2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PKD2 encodes polycystin-2 (TRPP2), a homologue of transient receptor potential (TRP) cation channel proteins implicated in autosomal dominant polycystic kidney disease (ADPKD)."
         }
       ],
       "duplicate": false,
-      "definition": "Ectasia refers to the dilation or distention of a tubular structure, such as a blood vessel or duct, often associated with various pathological conditions."
+      "definition": "ADPKD is the most common inherited kidney disorder, characterized by bilateral renal cyst formation and progressive renal enlargement, caused by mutations in the PKD1 or PKD2 genes."
+    },
+    {
+      "keyword": "(ARPKD)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "recessive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Recessive refers to a genetic trait that manifests when an individual inherits two copies of a gene variant, one from each parent, leading to a reduced or impaired function, often associated with increased homozygosity in populations with consanguineous marriages."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "Kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance."
+        },
+        {
+          "keyword": "tract",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A tract of land, as referenced in various legal, geographical, and scientific contexts involving land ownership, geographical features, and medical conditions."
+        },
+        {
+          "keyword": "Nephron",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The nephron is a functional unit of the kidney that includes segments such as the proximal tubule, loop of Henle, and distal convoluted tubule, where critical processes like sodium reabsorption, potassium excretion, and urinary concentration occur."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Autosomal recessive polycystic kidney disease (ARPKD) is a severe, typically early-onset form of cystic disease that primarily involves the kidneys and biliary tract, often leading to neonatal death, chronic kidney disease during childhood, and liver disease in older survivors."
+    },
+    {
+      "keyword": "(CTCs)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "bloodstream",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The bloodstream is the system of blood vessels through which blood circulates, delivering oxygen and nutrients to tissues and removing waste products."
+        },
+        {
+          "keyword": "metastasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
+        },
+        {
+          "keyword": "diagnosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnosis is the process of identifying the nature of an illness or other problem by examination of the symptoms."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Circulating tumor cells (CTCs) are cancerous cells that shed from the primary tumor or metastases into the bloodstream, holding a crucial role in cancer metastasis and potentially useful for early diagnosis, evaluation of cancer development, and drug development."
+    },
+    {
+      "keyword": "(ctDNA)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "genotyping",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genotyping is the process of determining the genetic constitution of an organism by examining its DNA sequence using various molecular techniques."
+        },
+        {
+          "keyword": "biopsies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biopsies refer to procedures involving the extraction of tissue samples for diagnostic examination from organs or lesions in various parts of the body."
+        },
+        {
+          "keyword": "non-invasive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Non-invasive refers to medical procedures or tests that do not require entering the body or breaking the skin, typically involving external devices or minimal penetration."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Circulating tumor DNA (ctDNA) is utilized in blood-based (liquid) biopsies for genomic analysis and is a promising tool for non-invasive tumor genotyping and monitoring treatment response in cancer patients."
     }
   ],
-  "definition": "Tesevatinib is a novel multikinase inhibitor currently under clinical investigation for the treatment of autosomal recessive polycystic kidney disease (ARPKD), showing a decrease in liver ectasia in rodent models."
+  "definition": "Tesevatinib, a unique multi-kinase inhibitor, is currently in Phase II clinical trials for autosomal dominant polycystic kidney disease (ADPKD), investigated for its therapeutic potential in rodent models of autosomal recessive polycystic kidney disease (ARPKD) and for evaluating circulating tumor cells (CTCs) and circulating tumor DNA (ctDNA) in the CSF of NSCLC patients with LM."
 }

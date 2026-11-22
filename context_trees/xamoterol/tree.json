@@ -7,6 +7,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "vasodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+        },
+        {
           "keyword": "inotropy",
           "depth": 3,
           "children": [],
@@ -14,36 +21,22 @@
           "definition": "Inotropy refers to the force and energy of muscular contractions, particularly in the heart, and is influenced by factors such as preload, afterload, and specific pharmacological agents."
         },
         {
-          "keyword": "tone",
+          "keyword": "G-proteins",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tone refers to the modulation of sympathetic nervous system activity, which can influence physiological and pathological conditions, and is characterized by its impact on heart rate variability and the response to interventions such as exercise."
+          "definition": "G-proteins are polyphyletic groups of worms that couple with seven transmembrane domain proteins to transduce extracellular stimuli into downstream intracellular signaling cascades."
         },
         {
-          "keyword": "release",
+          "keyword": "cyclase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "medications",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+          "definition": "Adenylyl cyclase is an enzyme that converts adenosine triphosphate (ATP) to cyclic adenosine monophosphate (cAMP), a second messenger mediating a range of cellular activities."
         }
       ],
       "duplicate": false,
-      "definition": "A receptor subtype that mediates various physiological responses, including cardiac inotropy, vascular tone, and glycerol release from fat cells, and is targeted by certain antihypertensive and antiasthma medications."
+      "definition": "beta-adrenoceptor mediates vasodilation and cardiac inotropy through its interaction with G-proteins and adenylate cyclase."
     },
     {
       "keyword": "agonist",
@@ -83,7 +76,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": null
+          "definition": "Malfunction refers to a failure or improper operation of a system, device, or process, often requiring investigation or intervention to restore functionality."
         }
       ],
       "duplicate": false,

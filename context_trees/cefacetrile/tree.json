@@ -3,49 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "beta-lactam",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antibiotics",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "beta-lactamases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "beta-lactamases are enzymes that confer resistance to extended-spectrum cephalosporins and monobactams, primarily produced by Klebsiella pneumoniae and Escherichia coli, and associated with multidrug resistance."
-        },
-        {
-          "keyword": "SCCmec",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "SCCmec is a mobile genetic element encoding methicillin resistance found in Staphylococcus aureus strains, associated with multidrug resistance and various SCCmec types identified through molecular typing methods."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Beta-lactam antibiotics are associated with resistance mechanisms in bacteria, such as the production of beta-lactamases and alterations in penicillin-binding proteins, leading to methicillin resistance in Staphylococcus aureus and reduced efficacy against a range of Gram-negative organisms."
-    },
-    {
       "keyword": "antibiotic",
       "depth": 2,
       "children": [
@@ -53,7 +10,7 @@
           "keyword": "resistance",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
@@ -75,84 +32,156 @@
       "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
-      "keyword": "cephalosporin",
+      "keyword": "bacteria",
       "depth": 2,
       "children": [
         {
-          "keyword": "antibiotic",
+          "keyword": "single-celled",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "broad-spectrum",
+          "keyword": "algorithms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Broad-spectrum refers to a wide range of applications or phenomena, such as treatments effective against a variety of conditions, or methods applicable to a wide range of situations or substances."
-        },
-        {
-          "keyword": "infections",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
-        },
-        {
-          "keyword": "administration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
-        },
-        {
-          "keyword": "prophylaxis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Prophylaxis refers to preventive treatment or measures taken to prevent disease, particularly in the context of various medical conditions and procedures such as HIV progression, graft-versus-host disease, cytokine expression post-spinal cord injury, and the use of antibiotics and anticoagulants in surgical settings."
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
         }
       ],
       "duplicate": false,
-      "definition": "Cephalosporin is a class of antibiotics characterized by their broad-spectrum activity against various bacterial infections, typically administered orally or intravenously, and used for prophylaxis during surgeries."
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
     },
     {
-      "keyword": "isolates",
+      "keyword": "analysis",
       "depth": 2,
       "children": [
         {
-          "keyword": "separation",
+          "keyword": "security",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
         },
         {
-          "keyword": "distinction",
+          "keyword": "theoretical",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The concept of distinction refers to the differentiation between various types, behaviors, or characteristics, such as between quasi-perpendicular and quasi-parallel shocks, short-range and long-range nonlinearity in hyperbolic space, or between different forms of instability based on frequency and amplitude of oscillation."
+          "definition": "The separation between church and state in the Americas before independence was theoretical, reflecting the church's ability to harness state power."
         },
         {
-          "keyword": "protection",
+          "keyword": "experimental",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protection refers to the paracrine signaling mechanism in cell therapy that involves transplanted cells releasing trophic factors to contribute to myocardial protection, promote the recruitment of endogenous CPCs, stimulate endogenous myocyte proliferation, and induce arteriogenesis/neovascularization after ischemic injury."
+          "definition": "Experimental refers to investigations and demonstrations conducted under controlled conditions to test hypotheses, validate theories, or explore new concepts."
+        },
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        },
+        {
+          "keyword": "computing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "computing refers to the use of digital technology to process, store, and communicate information, as demonstrated by its application in analyzing pulmonary gas exchange, enhancing judicial efficiency through AI, optimizing TMS coil design, and facilitating interlibrary lending via teletypewriter exchange service."
         }
       ],
       "duplicate": false,
-      "definition": "Isolates separates or sets apart for the purpose of distinction or protection"
+      "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
     },
     {
-      "keyword": "protocols",
+      "keyword": "sensitivity",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "perturbations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Perturbations refer to significant alterations in microbiota composition and diversity in the intestines, increased frequency and propagation speed of colonic contractions due to vancomycin treatment, changes in kinase domain structure due to mutations, gene perturbations in cancer modeling, mechanical and thermal perturbations affecting sorption isotherms, and alterations in gas kinetics and tissue metabolism."
+        },
+        {
+          "keyword": "variability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variability refers to the inconsistency or fluctuation in measurements, responses, or characteristics across different instances or conditions."
+        }
+      ],
       "duplicate": false,
-      "definition": "Protocols are systematic procedures or sets of rules designed to guide actions, particularly in healthcare, drug testing, fabrication, and user networks, ensuring standardized practices and outcomes."
+      "definition": "Sensitivity refers to the responsiveness or susceptibility of a system, process, or organism to changes in initial conditions, external stimuli, or perturbations, often characterized by high variability and dependence on initial states."
+    },
+    {
+      "keyword": "medicine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "diagnosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnosis is the process of identifying the nature of an illness or other problem by examination of the symptoms."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        },
+        {
+          "keyword": "prevention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevention refers to strategies and measures implemented to avoid, reduce, or mitigate the occurrence, spread, or impact of diseases, accidents, or other adverse events."
+        },
+        {
+          "keyword": "knowledge",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Knowledge encompasses understanding of various scientific phenomena, design principles, and material properties across multiple disciplines such as photonics, semiconductors, and materials science."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Medicine is a field that encompasses the application of scientific knowledge, including biology, chemistry, and physics, for the diagnosis, treatment, and prevention of disease."
     }
   ],
-  "definition": "Cefacetrile is a beta-lactam antibiotic with efficacy against certain bacterial isolates, including S. xylosus, and is used in combination with other antibiotics for therapeutic protocols in veterinary medicine."
+  "definition": "cefacetrile is an antibiotic demonstrated to inhibit the growth of certain bacteria, as shown by its sensitivity in laboratory analysis and its efficacy against bacterial isolates, particularly in the context of veterinary medicine."
 }

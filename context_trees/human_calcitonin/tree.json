@@ -1,7 +1,187 @@
 {
   "keyword": "human_calcitonin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "hormone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "circulates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "circulates refers to the movement or flow of substances, such as blood, plasma, or information, within a system or across a space"
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "regulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulate is the process of controlling or maintaining the rate or speed of a process, activity, or mechanism, often through the use of rules, standards, or mechanisms."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+    },
+    {
+      "keyword": "gland",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
+    },
+    {
+      "keyword": "cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electropermeabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+        },
+        {
+          "keyword": "spindle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        },
+        {
+          "keyword": "centrosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    },
+    {
+      "keyword": "calcium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "formation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "signaling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Calcium is a chemical element that plays a critical role in bone formation, muscle function, and various cellular processes, including the regulation of intracellular signaling pathways and ion channel activity."
+    },
+    {
+      "keyword": "integrity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "honesty",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Honesty is a fundamental ethical principle that involves truthfulness, integrity, and openness, particularly in professional and personal interactions, and is essential for trust and effective communication."
+        },
+        {
+          "keyword": "principles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Principles refer to fundamental truths or propositions that serve as the foundation for a system of belief or behavior, as applied in various contexts such as scientific reporting, operating procedures, mathematical theorems, and educational methodologies."
+        },
+        {
+          "keyword": "differentiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Integrity refers to the quality of being honest and having strong moral principles, as well as the maintenance of system integrity in various technical and biological contexts."
+    }
+  ],
+  "definition": "Human calcitonin is a peptide hormone comprising 32 amino acids, synthesized and secreted by thyroid gland parafollicular cells, playing a vital role in regulating blood calcium levels and upholding bone integrity."
 }

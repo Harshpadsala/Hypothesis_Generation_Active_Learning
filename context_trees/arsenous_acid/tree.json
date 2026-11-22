@@ -1,7 +1,166 @@
 {
   "keyword": "arsenous_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "compound",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+    },
+    {
+      "keyword": "leukemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "marrow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Marrow is the central substance of bones, where hematopoiesis occurs, and is a focus in studies of bone marrow transplantation and its effects on diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+    },
+    {
+      "keyword": "treatment",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "improve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+    },
+    {
+      "keyword": "trioxide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "oxygen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+        },
+        {
+          "keyword": "mineral",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mineral is a naturally occurring, soluble, and essential component for biological processes, often utilized in industrial applications and medical treatments, and can be present in various forms such as oil, water, and solutions."
+        },
+        {
+          "keyword": "application",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Application refers to the use of Fourier transform for efficient regeneration of multilevel multidimensional signals in designing regenerative transmission systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Trioxide is a chemical compound containing oxygen and another element in a 1:3 ratio, typically found in minerals and used in various industrial applications."
+    }
+  ],
+  "definition": "Arsenous acid, also known as arsenic trioxide, is a chemical compound used in the treatment of certain types of leukemia and has been historically used for parasitic and sexually transmitted illnesses."
 }

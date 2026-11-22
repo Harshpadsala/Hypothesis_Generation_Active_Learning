@@ -1,11 +1,15 @@
 {
   "keyword": "peripherally-acting",
-  "definition": "A drug that acts primarily outside the central nervous system, targeting specific peripheral tissues or functions without significant central nervous system effects.",
+  "search_phrase": "peripherally-acting",
+  "search_forms": [
+    "peripherally-acting"
+  ],
+  "definition": "Peripherally-acting refers to drugs that target receptors or mechanisms outside the central nervous system to exert their effects.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "peripheral",
-    "tissues",
-    "functions"
-  ]
+    "drugs",
+    "receptors"
+  ],
+  "fix": "07 few-shot retry"
 }

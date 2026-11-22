@@ -1,13 +1,17 @@
 {
   "keyword": "\u03b2-amylase",
-  "definition": "\u03b2-amylase is an enzyme that catalyzes the hydrolysis of starch into maltose, as indicated by its increased activity in maize seed germination treatments involving exogenous glucose, fructose, and nitric oxide donors.",
+  "search_phrase": "\u03b2-amylase",
+  "search_forms": [
+    "\u03b2-amylase"
+  ],
+  "definition": "\u03b2-amylase is an exo-acting amylase, cleaving \u03b1-1, 4 linkages sequentially from the non-reducing end of starch, producing \u03b2-maltose and \u03b2-limit dextrins as end products, and is widely distributed in higher plants and some bacteria.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "enzyme",
+    "amylase",
+    "linkages",
     "starch",
-    "maltose",
-    "germination",
-    "oxide"
+    "\u03b2-maltose",
+    "dextrins"
   ]
 }

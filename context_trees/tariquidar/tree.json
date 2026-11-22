@@ -7,43 +7,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "transporters",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Transporters are proteins that facilitate the movement of substances across cell membranes, including drug transporters, ion channels, and organic anion transporters."
         },
         {
-          "keyword": "membranes",
+          "keyword": "P-glycoprotein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+          "definition": "P-glycoprotein is a protein that plays a significant role in drug resistance, particularly in the context of cancer chemotherapy, by acting as a drug efflux transporter and is associated with multidrug resistance."
         },
         {
-          "keyword": "transport",
+          "keyword": "MDR1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
-        },
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        },
-        {
-          "keyword": "agents",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+          "definition": "MDR1 is a gene encoding P-glycoprotein, which functions as an efflux pump that prevents the accumulation of drugs and alters their cytotoxicity, often associated with multidrug resistance in cancer cells."
         }
       ],
       "duplicate": false,
-      "definition": "(ABCB1) is a protein that transports various molecules across extra and intracellular membranes, including drugs, chemotherapeutic agents, lipids, steroids, xenobiotics, peptides, and bilirubin."
+      "definition": "ABCB1, also known as P-glycoprotein or MDR1, is a member of the ATP-binding cassette transporter family that functions as an ATP-dependent exporter of intracellular xenobiotics and is involved in multidrug resistance in cancer cells."
     },
     {
       "keyword": "inhibitor",

@@ -32,7 +32,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sidones are a class of aromatic polyketides, specifically dep- sidones, derived biosynthetically from two acetyl-polymalonyl chains, found in lichen-forming fungi and characterized by their secondary metabolites."
+          "definition": "Sidones are a class of secondary metabolites, specifically depsides and dep-sidones, derived biosynthetically from two acetyl-polymalonyl chains, found in lichen-forming fungi with ecological significance."
         },
         {
           "keyword": "dibenzofurans",
@@ -46,107 +46,92 @@
       "definition": "Polyketide is a class of secondary metabolites, particularly well-represented in aromatic polyketides such as depsides, dep- sidones, and dibenzofurans, derived from two acetyl-polymalonyl chains and involved in various biological functions including antibiotic production and plant defense."
     },
     {
-      "keyword": "anti-bacterial",
+      "keyword": "product",
       "depth": 2,
       "children": [
         {
-          "keyword": "substances",
+          "keyword": "transformer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "Transformer is a device that converts electrical energy from one form to another, typically used in applications such as powering washing machines or facilitating communication in AI chatbots like ChatGPT."
         },
         {
-          "keyword": "bacteria",
+          "keyword": "waveguides",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+          "definition": "Waveguides are structures used to guide electromagnetic waves, optical fibers, or acoustic waves, with applications in telecommunications, sensing, and integrated circuits."
         },
         {
-          "keyword": "inhibit",
+          "keyword": "technologies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'inhibit' refers to actions or mechanisms that restrict, delay, or prevent certain processes or behaviors, such as the use of detailed models in optimisation due to capacity limitations and computational time, the prevention of premature convergence in algorithms through chaos mechanism, the reduction of air leakage in suction technology, the restraint of corporate investment due to high development costs, the suppression of electromagnetic wave propagation in structures, the adjustment of state variables to minimize errors, and the control of vibration in engineering."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-        },
-        {
-          "keyword": "kill",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "kill refers to the act of causing the end of life or the destruction of something, often used in contexts such as terminating harmful processes, eliminating pathogens, or overcoming adversaries."
+          "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
         }
       ],
       "duplicate": false,
-      "definition": "anti-bacterial refers to substances or materials that exhibit properties to inhibit the growth or kill bacteria, often used in various applications such as medical treatments, food preservation, and surface coatings."
+      "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
     },
     {
-      "keyword": "anti-virulence",
+      "keyword": "goldiniensis",
       "depth": 2,
       "children": [
         {
-          "keyword": "pathogenicity",
+          "keyword": "Streptomyces",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pathogenicity refers to the probability of transmission per contact and the conditional probability of becoming symptomatic given transmission, under placebo and vaccine conditions."
+          "definition": "Streptomyces is a genus of bacteria well-known for producing pharmaceutically important chemical compounds, including antibiotics and physiologically active compounds, such as tacrolimus."
         },
         {
-          "keyword": "inhibit",
+          "keyword": "aurodox",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "The term 'inhibit' refers to actions or mechanisms that restrict, delay, or prevent certain processes or behaviors, such as the use of detailed models in optimisation due to capacity limitations and computational time, the prevention of premature convergence in algorithms through chaos mechanism, the reduction of air leakage in suction technology, the restraint of corporate investment due to high development costs, the suppression of electromagnetic wave propagation in structures, the adjustment of state variables to minimize errors, and the control of vibration in engineering."
+          "definition": "Aurodox is a linear polyketide natural product that is produced by Streptomyces goldiniensis, known as a specific inhibitor of the bacterial type III secretion system (T3SS)."
         },
         {
-          "keyword": "resistance",
+          "keyword": "polyketide",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+          "duplicate": true,
+          "definition": "Polyketide is a class of secondary metabolites, particularly well-represented in aromatic polyketides such as depsides, dep- sidones, and dibenzofurans, derived from two acetyl-polymalonyl chains and involved in various biological functions including antibiotic production and plant defense."
         }
       ],
       "duplicate": false,
-      "definition": "anti-virulence strategies target bacterial pathogenicity factors to inhibit virulence without killing the pathogen, potentially reducing antibiotic resistance."
+      "definition": "Goldiniensis is a strain of Streptomyces that produces the anti-bacterial and anti-virulence polyketide, aurodox."
     },
     {
       "keyword": "(T3SS)",
       "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "hemolysis",
-      "depth": 2,
       "children": [
         {
-          "keyword": "cells",
+          "keyword": "export",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+          "definition": "Export is the act of sending goods or services to another country for sale."
         },
         {
-          "keyword": "oxygen",
+          "keyword": "cytoplasm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+          "definition": "Cytoplasm is the part of a cell enclosed by the cell membrane, consisting of cytosol, organelles, and inclusions, where various cellular processes occur."
+        },
+        {
+          "keyword": "membrane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "membrane induces chattering effects in engineering systems due to excessive large gains of the controller, resulting in unwanted oscillations in control inputs and system outputs"
         }
       ],
       "duplicate": false,
-      "definition": "Hemolysis refers to the destruction of red blood cells, leading to a deficiency of red blood cells and preventing oxygen from reaching tissues to help produce energy."
+      "definition": "Type III secretion system (T3SS) exports proteins from the cytoplasm, through both the inner and outer membranes, to the external environment, and is involved in the delivery of bacterial virulence factors into host cells."
     }
   ],
-  "definition": "Aurodox is a linear polyketide natural product produced by Streptomyces goldiniensis, known for its anti-bacterial and anti-virulence properties, including inhibition of type three secretion system (T3SS)-mediated hemolysis and virulence in EPEC."
+  "definition": "Aurodox is a linear polyketide natural product that is produced by Streptomyces goldiniensis, known as a specific inhibitor of the bacterial type III secretion system (T3SS)."
 }

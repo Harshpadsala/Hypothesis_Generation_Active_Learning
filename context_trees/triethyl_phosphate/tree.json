@@ -1,7 +1,151 @@
 {
   "keyword": "triethyl_phosphate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "staining",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
+        },
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Staining is a technique used in microscopy to enhance contrast in the microscopic image, often involving the application of colored chemicals to biological tissues or cells."
+    },
+    {
+      "keyword": "electrolytes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ions are charged particles that are fundamental to various biological and chemical processes, such as membrane transport, metabolic enhancement, and the generation of electrical signals."
+        },
+        {
+          "keyword": "dissolved",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dissolved refers to substances that have been broken down into very small particles and dispersed throughout a solvent, forming a solution."
+        },
+        {
+          "keyword": "impulses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrical impulses in biological systems and semiconductor devices, characterized by their frequency-based signal transmission rather than voltage, influencing muscle contraction and neural activity."
+        },
+        {
+          "keyword": "contraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "contraction is the process of becoming smaller or tighter, often used to describe muscle contractions, the reduction of economic activity, or the narrowing of a physical space or concept"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Electrolytes are substances that dissociate into ions when dissolved in water, playing a critical role in various bodily functions such as maintaining fluid balance, transmitting nerve impulses, and muscle contraction."
+    },
+    {
+      "keyword": "glasses",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "correction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Correction refers to the process of identifying and rectifying errors, inaccuracies, or inappropriate actions, as well as improving or amending a situation, often in the context of education, medical procedures, or scientific research."
+        },
+        {
+          "keyword": "errors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Errors refer to the recognition and correction of mistakes or inaccuracies in various contexts, including medical practice, data analysis, and historical documentation."
+        },
+        {
+          "keyword": "eyewear",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Eyewear refers to protective and corrective devices worn on the face to improve vision or protect the eyes, including spectacles, goggles, and surgical loupes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glasses are primarily used for vision correction, as evidenced by their use in patients with refractive errors and the provision of glasses to individuals with impaired vision."
+    },
+    {
+      "keyword": "batteries",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "storage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Storage refers to the preservation of items, such as blood samples in biobanks, culled duck meatballs, eggs, and historical artifacts, in controlled conditions to maintain their integrity over time."
+        },
+        {
+          "keyword": "electronics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electronics refers to the branch of physics and electrical engineering dealing with the design of circuits and devices for use in everyday appliances."
+        },
+        {
+          "keyword": "vehicles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vehicles are integral components used in various applications such as unmanned aerial vehicles (UAVs) for rescue, environmental monitoring, and target search, as well as connected and automated vehicles (CAVs) for improving traffic operation efficiency and forming CAV platoons to enhance energy efficiency and reduce travel time."
+        },
+        {
+          "keyword": "charge",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The act of taking charge, especially in leadership or responsibility, or the amount of electric charge carried by a body, particle, or system."
+        },
+        {
+          "keyword": "power",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Power is the ability to influence or control the course of events, as demonstrated by the strategic decisions and actions of historical figures, the effectiveness of medical treatments, and the operational capabilities of technological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Batteries are energy storage devices, typically used in portable electronics and electric vehicles, that require maintenance of state of charge and have limitations on charging and discharging power."
+    }
+  ],
+  "definition": "Triethyl phosphate is a solvent used in Oil Red O staining of cells, a component in non-flammable electrolytes for batteries, and a precursor in the synthesis of bioactive glasses."
 }

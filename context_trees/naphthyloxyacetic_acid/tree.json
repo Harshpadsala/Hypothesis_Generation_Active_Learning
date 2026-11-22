@@ -1,7 +1,93 @@
 {
   "keyword": "naphthyloxyacetic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "pesticide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "pests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pests are depicted as weeds, apes, mimics, and other forms that can avoid definition and cause harm, such as damaging crops or infesting homes, and are subjects of control measures in various contexts."
+        },
+        {
+          "keyword": "agriculture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agriculture is the practice of cultivating the soil, growing crops, and raising livestock for food, fiber, medicinal plants, and other products used to sustain and enhance human life."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A pesticide is a chemical substance used to kill pests, particularly in agriculture, which can lead to resistance and necessitate alternative pest management strategies."
+    },
+    {
+      "keyword": "substance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "chemical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemical refers to substances with a definite composition and properties that can participate in chemical reactions, often used in various contexts such as environmental monitoring, medical treatments, and industrial processes."
+        },
+        {
+          "keyword": "phytoplankton",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phytoplankton are marine microorganisms that propel by shape deformation, consisting of rotational forward movement or cyclic beating with distinct spatiotemporal patterns, achieving actuation through rotary motors like in Escherichia coli, dynein motors that produce bending waves like in sperms and in ciliated protozoa, and whole body deformations as observed for marine phytoplankton Eutreptiella gymnastica, with directional swimming regarded as a forward motion by shape deformation at very small Reynolds numbers."
+        },
+        {
+          "keyword": "schemes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Schemes refer to various structured plans or methods implemented in different contexts such as legal nominations, medical treatments, research methodologies, and governmental policies."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+    }
+  ],
+  "definition": "Naphthyloxyacetic acid is a pesticide active substance whose risk assessment has been reviewed by the European Food Safety Authority, and is no longer authorized within the European Union."
 }

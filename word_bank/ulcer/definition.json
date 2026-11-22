@@ -1,13 +1,18 @@
 {
   "keyword": "ulcer",
-  "definition": "An open sore on the body, specifically characterized by its potential to result from infection, chronic diseases, or trauma.",
+  "search_phrase": "ulcer",
+  "search_forms": [
+    "ulcer"
+  ],
+  "definition": "Ulcer is a break in the continuity of a body surface, such as the skin or mucous membrane, often associated with inflammation and sometimes leading to complications like infection or bleeding.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "sore",
-    "body",
-    "infection",
-    "diseases",
-    "trauma"
-  ]
+    "break",
+    "continuity",
+    "surface",
+    "inflammation",
+    "complications"
+  ],
+  "fix": "07 few-shot retry"
 }

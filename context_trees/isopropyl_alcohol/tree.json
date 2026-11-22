@@ -1,7 +1,180 @@
 {
   "keyword": "isopropyl_alcohol",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "solvent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "extraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+        },
+        {
+          "keyword": "dielectric",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dielectric is a material characterized by its ability to be polarized by an electric field, often used in the context of its dielectric constant, which is related to its water content and affects navigability, safety in navigation tasks, and various other applications such as in microfluidic platforms, photovoltaic properties, and electrical insulation."
+        },
+        {
+          "keyword": "hydroponics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydroponics is a method of growing plants in water, not soil, using mineral nutrient solutions, often discussed in the context of plant culture techniques and nutrient mixes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+    },
+    {
+      "keyword": "extraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "roots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "roots refer to the fundamental basis or origin of various entities, such as baseball clubs, computer systems, and biological processes."
+        },
+        {
+          "keyword": "paresthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paresthesia refers to abnormal sensations such as tingling, prickling, or numbness experienced in various parts of the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+    },
+    {
+      "keyword": "precipitation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condensation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Condensation refers to the process of converting a substance from a gaseous to a liquid state through cooling or compression, as well as the aggregation of particles or ideas, and the application of algorithms to simplify complex systems or data sets."
+        },
+        {
+          "keyword": "atmosphere",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'atmosphere' refers to the envelope of gases surrounding the Earth, including various weather phenomena and the conditions affecting it, as well as the cultural and social environment."
+        },
+        {
+          "keyword": "rain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "rain is the primary mechanism of depolarization in certain experiments, not limiting statistical significance of ice depolarization"
+        },
+        {
+          "keyword": "snow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Snow is a form of precipitation in the form of ice crystals that falls from clouds and accumulates on the ground, often covering landscapes and affecting activities such as transportation and construction."
+        },
+        {
+          "keyword": "moisture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Moisture is a factor influencing the production rate in wood processing, soil moisture content in agricultural studies, and is a critical component in various physiological and environmental processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Precipitation is the process of water condensation in the atmosphere, falling to the ground as rain, snow, or other forms of moisture."
+    },
+    {
+      "keyword": "purification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "impurities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impurities are substances that contaminate or pollute a system, often leading to degradation or adverse effects."
+        },
+        {
+          "keyword": "contaminants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
+        },
+        {
+          "keyword": "cleanliness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleanliness refers to the state of being clean, free from dirt, impurities, or contamination, and is essential in various contexts such as environmental maintenance, hygiene, and the preservation of objects and spaces."
+        },
+        {
+          "keyword": "purity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purity refers to the degree to which a substance or system is free from contaminants or impurities, often quantified in terms of concentration or purity levels in various contexts such as pharmaceuticals, genetics, and signal processing."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
+    },
+    {
+      "keyword": "preparation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "advanced",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advanced refers to concepts, technologies, or phenomena that represent a higher stage of development, complexity, or sophistication in various fields."
+        },
+        {
+          "keyword": "purpose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'purpose' refers to the specific objective or goal that a study, experiment, or project aims to achieve or investigate."
+        },
+        {
+          "keyword": "event",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Event refers to significant occurrences that have historical, social, or cultural impacts, often documented and analyzed for their consequences and significance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+    }
+  ],
+  "definition": "isopropyl alcohol is a solvent used in various biological and chemical extraction, precipitation, and purification processes, as well as in the preparation of samples for analysis."
 }

@@ -25,38 +25,31 @@
       "definition": "A phytocannabinoid, synthetic cannabinoid, or endocannabinoid that interacts with cannabinoid receptors in the endocannabinoid system, influencing various physiological processes."
     },
     {
-      "keyword": "CB2",
+      "keyword": "non-psychotropic",
       "depth": 2,
       "children": [
         {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "anti-inflammatory",
+          "keyword": "cannabidiol",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+          "definition": "Cannabidiol is a non-psychoactive cannabinoid molecule found in Cannabis sativa, that can also cause programmed cell death in various cancer cells, including human breast carcinoma, human prostate cancer, lymphocytic and monocytic leukemia etc."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
         }
       ],
       "duplicate": false,
-      "definition": "CB2 is a cannabinoid receptor primarily expressed on immune cells and plays a crucial role in immune system regulation, particularly through its anti-inflammatory effects."
+      "definition": "A non-psychotropic compound from the cannabis plant that has received much attention for its potential use in treating a variety of disorders and activates TRPV2 channels with higher apparent affinity than 2-APB."
     },
     {
       "keyword": "antagonist",
       "depth": 2,
       "children": [
-        {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
         {
           "keyword": "opposition",
           "depth": 3,
@@ -70,58 +63,36 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "TNF-alpha",
+      "keyword": "neuroprotectant",
       "depth": 2,
       "children": [
         {
-          "keyword": "cytokine",
+          "keyword": "tissue",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
         },
         {
-          "keyword": "IL-1beta",
+          "keyword": "damage",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "IL-1beta is a proinflammatory cytokine involved in various inflammatory responses and is associated with the regulation of immune cells, cytokine production, and tissue remodeling."
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
         },
-        {
-          "keyword": "quality",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "quality refers to the standard or level of excellence associated with a particular process, product, or service, often evaluated through feedback, measurements, or comparisons."
-        },
-        {
-          "keyword": "circuits",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Circuits refer to the pathways or channels through which electrical signals are transmitted in various systems, including semiconductor manufacturing, neural networks, and fluid dynamics."
-        },
-        {
-          "keyword": "synergy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Synergy refers to the interaction or cooperation of multiple elements in a system that results in outcomes greater than the sum of their individual effects, often observed in various biological, chemical, physical, and social systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "TNF-alpha is a proinflammatory cytokine that, when increased, significantly affects semen quality parameters and is involved in various inflammatory pathogenic circuits, acting synergistically with other cytokines like IL-1beta."
-    },
-    {
-      "keyword": "antioxidant",
-      "depth": 2,
-      "children": [
         {
           "keyword": "radicals",
           "depth": 3,
@@ -130,23 +101,16 @@
           "definition": "Radicals are mathematical objects used in radical technology for modeling complex automated systems, with principles of intellectualization including diverse goal setting, necessary information, and system redundancy."
         },
         {
-          "keyword": "stress",
+          "keyword": "apoptosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "donation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Donation is the transfer of assets or property without receiving goods, services, or other consideration in return."
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
         }
       ],
       "duplicate": false,
-      "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+      "definition": "A neuroprotectant is a substance that acts to preserve or protect neural tissue from damage, often by scavenging free radicals or modulating cellular pathways to prevent apoptosis."
     }
   ],
-  "definition": "Dexanabinol is a synthetic cannabinoid with limited affinity to cannabinoid receptors CB1 and CB2, acting as an NMDA receptor antagonist and exhibiting antioxidant and anti-TNFalpha properties."
+  "definition": "Dexanabinol is a synthetic non-psychotropic cannabinoid and a non-competitive NMDA-receptor antagonist with neuroprotective properties."
 }

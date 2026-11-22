@@ -1,7 +1,115 @@
 {
   "keyword": "calcium_carbimide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "dehydrogenase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "hydrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+    },
+    {
+      "keyword": "intolerance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "ideas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ideas are concepts, proposals, and theoretical models that stimulate innovation, problem-solving, and advancement in various fields, as evidenced by discussions on novel materials for photonic devices, Josephson voltage standards, and applications in diverse areas such as superconductivity, solar cells, and photonic gaps."
+        },
+        {
+          "keyword": "discomfort",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Discomfort is a sensation that arises from various sources such as high torque ripples in electric vehicle motors leading to unease during vehicle operation, physical pain or burning sensation from medical treatments, psychological stress from healthcare workers during pandemics, and physical discomfort from crowded public transport or standing in high-speed trains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intolerance refers to an adverse reaction or inability to endure certain substances, conditions, or ideas, often leading to physical discomfort, psychological distress, or social conflict."
+    },
+    {
+      "keyword": "treatment",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "improve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+    }
+  ],
+  "definition": "calcium carbimide acts selectively on acetaldehyde dehydrogenase to produce alcohol intolerance, used in the treatment of alcoholism."
 }

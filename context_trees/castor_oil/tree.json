@@ -1,7 +1,187 @@
 {
   "keyword": "castor_oil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "oil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        },
+        {
+          "keyword": "lubrication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lubrication refers to the process of reducing friction between surfaces, in biological contexts it often involves substances like mucus or oils that facilitate smooth movement or function, as seen in vaginal lubrication during sexual activity and the use of saliva as a lubricant in dental procedures."
+        },
+        {
+          "keyword": "experiments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+        },
+        {
+          "keyword": "experiment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An experiment is a procedure carried out to support, refute, or validate a hypothesis by testing and analyzing the outcomes."
+        },
+        {
+          "keyword": "food",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oil is a substance used in various contexts such as energy production, lubrication, and as a medium in scientific experiments like the Millikan oil-drop experiment, and also referenced in the context of food and traditional practices."
+    },
+    {
+      "keyword": "crop",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agriculture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agriculture is the practice of cultivating the soil, growing crops, and raising livestock for food, fiber, medicinal plants, and other products used to sustain and enhance human life."
+        },
+        {
+          "keyword": "farming",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Farming is the practice of cultivating plants or livestock for food, fiber, or other products, often involving the use of advanced technologies such as precision agriculture, robotics, and autonomous systems to enhance productivity and sustainability."
+        },
+        {
+          "keyword": "grasslands",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Grasslands are ecosystems predominantly consisting of grasses and are characterized by their response to anthropogenic disturbances, such as overgrazing leading to desertification, and their role in carbon sequestration and biodiversity, as well as their use in agriculture, cultural significance, and impact on climate change."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Crop farming is generally hindered in fenceless grasslands and is often not adopted by seminomadic indigenous people, but agricultural development progresses over time."
+    },
+    {
+      "keyword": "laxative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "movements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+        },
+        {
+          "keyword": "constipation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constipation is a common gastrointestinal tract disorder characterized by infrequent bowel movements or difficult passage of stool, often accompanied by symptoms such as abdominal pain, bloating, and straining during bowel movements."
+        },
+        {
+          "keyword": "purgative",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Purgative is a substance used to induce bowel movements and cleanse the intestines, often used medicinally for conditions like constipation or to prepare for medical procedures like colonoscopy."
+        },
+        {
+          "keyword": "stimulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "stimulate is to encourage or prompt an action, development, or occurrence in various contexts such as scientific research, system optimization, or behavioral responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A laxative is a substance used to stimulate bowel movements or as a purgative, often used to treat constipation."
+    },
+    {
+      "keyword": "purgative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "movements",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+        },
+        {
+          "keyword": "cleansing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleansing is the process of removing dirt, impurities, or unwanted substances, often involving the use of water, detergents, or other agents, to make something clean or purify it."
+        },
+        {
+          "keyword": "medicinal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medicinal refers to substances or practices used for treating or preventing disease, especially those derived from natural sources or used in traditional medicine."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Purgative is a substance used to induce bowel movements and cleanse the intestines, often used medicinally for conditions like constipation or to prepare for medical procedures like colonoscopy."
+    },
+    {
+      "keyword": "medicine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "diagnosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnosis is the process of identifying the nature of an illness or other problem by examination of the symptoms."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        },
+        {
+          "keyword": "prevention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevention refers to strategies and measures implemented to avoid, reduce, or mitigate the occurrence, spread, or impact of diseases, accidents, or other adverse events."
+        },
+        {
+          "keyword": "knowledge",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Knowledge encompasses understanding of various scientific phenomena, design principles, and material properties across multiple disciplines such as photonics, semiconductors, and materials science."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Medicine is a field that encompasses the application of scientific knowledge, including biology, chemistry, and physics, for the diagnosis, treatment, and prevention of disease."
+    }
+  ],
+  "definition": "Castor oil is a non-food industrial crop used in the production of medicines, lubricants, and other products, and is also used as a laxative, purgative, and in traditional medicine for various ailments."
 }

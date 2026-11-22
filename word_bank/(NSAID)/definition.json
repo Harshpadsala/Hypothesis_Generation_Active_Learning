@@ -1,13 +1,15 @@
 {
   "keyword": "(NSAID)",
-  "definition": "NSAID refers to non-steroidal anti-inflammatory drugs, which are commonly used medications that can cause various forms of gastric mucosal injury, including peptic ulcers, especially when used in combination with other risk factors such as Helicobacter pylori infection.",
+  "search_phrase": "NSAID",
+  "search_forms": [
+    "(NSAID)",
+    "NSAID"
+  ],
+  "definition": "NSAIDs are a class of medications used for their analgesic, antipyretic, and anti-inflammatory properties, often involving the use of proton pump inhibitors for gastroprotection and COX-2 selective inhibitors for reduced gastrointestinal toxicity.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "non-steroidal",
-    "anti-inflammatory",
-    "drugs",
-    "injury",
-    "ulcers"
+    "drug",
+    "inhibitor"
   ]
 }

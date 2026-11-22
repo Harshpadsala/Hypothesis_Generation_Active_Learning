@@ -54,7 +54,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
         }
       ],
       "duplicate": false,
@@ -101,43 +101,22 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "non-steroidal",
+          "keyword": "drug",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "non-steroidal refers to drugs that reduce inflammation without containing steroids"
+          "duplicate": true,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
         },
         {
-          "keyword": "anti-inflammatory",
+          "keyword": "inhibitor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        },
-        {
-          "keyword": "injury",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
-        },
-        {
-          "keyword": "ulcers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ulcers are open sores or lesions that develop when the skin or mucous membranes are eroded away, often due to prolonged pressure or underlying disease, and can be found in various locations such as the stomach, intestines, and extremities."
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         }
       ],
       "duplicate": false,
-      "definition": "NSAID refers to non-steroidal anti-inflammatory drugs, which are commonly used medications that can cause various forms of gastric mucosal injury, including peptic ulcers, especially when used in combination with other risk factors such as Helicobacter pylori infection."
+      "definition": "NSAIDs are a class of medications used for their analgesic, antipyretic, and anti-inflammatory properties, often involving the use of proton pump inhibitors for gastroprotection and COX-2 selective inhibitors for reduced gastrointestinal toxicity."
     },
     {
       "keyword": "4-methylaminoantipyrine",
@@ -149,20 +128,6 @@
           "children": [],
           "duplicate": false,
           "definition": "Dipyrone, also known as metamizole, is a non-opioid analgesic and antipyretic drug that is a prodrug not detectable in serum or urine after oral ingestion, primarily metabolized into 4-methylaminoantipyrine, and associated with a risk of agranulocytosis."
-        },
-        {
-          "keyword": "analgesic",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
-        },
-        {
-          "keyword": "anti-inflammatory",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
         },
         {
           "keyword": "metabolite",
@@ -177,10 +142,24 @@
           "children": [],
           "duplicate": false,
           "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
         }
       ],
       "duplicate": false,
-      "definition": "4-methylaminoantipyrine is a primary active metabolite of dipyrone, rapidly hydrolyzed from dipyrone and further metabolized, used in analgesic, antipyretic, and anti-inflammatory applications, and involved in the modulation of pain and inflammation."
+      "definition": "4-methylaminoantipyrine is the primary active metabolite of dipyrone, rapidly hydrolyzed from it and further metabolized to other compounds, involved in the drug's analgesic and anti-inflammatory effects."
     }
   ],
   "definition": "Metamizole, also known as dipyrone, is an analgesic and antipyretic drug used for pain relief and fever reduction, with applications in various medical procedures and conditions, including dental implantation, postoperative care, and as part of multimodal analgesia."

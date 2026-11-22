@@ -1,11 +1,18 @@
 {
   "keyword": "event",
-  "definition": "An occurrence of particular significance, often marked by notable actions, reactions, or consequences, such as historical, social, or political happenings.",
+  "search_phrase": "event",
+  "search_forms": [
+    "event"
+  ],
+  "definition": "Event refers to significant occurrences that have historical, social, or cultural impacts, often documented and analyzed for their consequences and significance.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "historical",
     "social",
-    "political"
-  ]
+    "cultural",
+    "significant",
+    "occurrences"
+  ],
+  "fix": "07 few-shot retry"
 }

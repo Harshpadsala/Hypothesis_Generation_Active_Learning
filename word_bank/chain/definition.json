@@ -1,10 +1,15 @@
 {
   "keyword": "chain",
-  "definition": "A series of connected objects or entities in a linear sequence, often used to describe physical links or a succession of events or actions.",
+  "search_phrase": "chain",
+  "search_forms": [
+    "chain"
+  ],
+  "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "sequence",
-    "connected"
-  ]
+    "link",
+    "loop"
+  ],
+  "fix": "07 few-shot retry"
 }

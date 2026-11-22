@@ -1,7 +1,194 @@
 {
   "keyword": "tetanus_immune_globulin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "globulin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "serum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+        },
+        {
+          "keyword": "plasma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Globulin is a protein component of blood, specifically the fraction of blood serum or plasma that comprises globulins, including antibodies and other immune proteins."
+    },
+    {
+      "keyword": "wounds",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+        },
+        {
+          "keyword": "integrity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Integrity refers to the quality of being honest and having strong moral principles, as well as the maintenance of system integrity in various technical and biological contexts."
+        },
+        {
+          "keyword": "intervention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intervention is a process or action taken to prevent, manage, or ameliorate a particular situation or condition, typically without direct human involvement."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Wounds are injuries that disrupt the integrity of the skin or mucous membranes, often requiring medical intervention to heal and prevent infection."
+    },
+    {
+      "keyword": "status",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "state",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
+        },
+        {
+          "keyword": "relationship",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relationship is a connection or association between entities, concepts, or variables, often characterized by a specific functional, spatial, or causal interaction."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "operational",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operational refers to the practical implementation and functioning of systems, procedures, or activities, often emphasizing efficiency, effectiveness, and adherence to established guidelines or protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The concept of 'status' refers to the current condition or state of various systems, structures, or elements, including their relationships, roles, and the effects of their interactions, as well as their performance or operational metrics."
+    },
+    {
+      "keyword": "HIV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "Virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "measures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measures refer to the evaluation of various performance indicators such as gain values, phase shifts, conversion efficiencies, and thermal measures in different systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+    },
+    {
+      "keyword": "contamination",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pathogens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathogens are microorganisms that can cause disease in their host, including bacteria, viruses, fungi, and parasites, often leading to immune system responses and various health complications."
+        },
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "impurities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impurities are substances that contaminate or pollute a system, often leading to degradation or adverse effects."
+        },
+        {
+          "keyword": "context",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'context' refers to the circumstances or setting in which an event, idea, or action occurs, often considered in relation to its surrounding conditions or background information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Contamination refers to the undesirable presence of substances, such as pathogens, chemicals, or physical impurities, that can cause harm or interfere with processes, particularly in medical, environmental, and industrial contexts."
+    }
+  ],
+  "definition": "Tetanus immune globulin is indicated only in isolated circumstances such as massive or contaminated wounds in patients with unknown immunization status or fewer than three doses of tetanus-containing vaccine, persons with HIV or other severe immunocompromise, and potential umbilical cord contamination in an infant born to an unimmunized mother outside of a hospital."
 }

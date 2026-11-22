@@ -1,13 +1,15 @@
 {
   "keyword": "(QALY)",
-  "definition": "(QALY) is the quality-adjusted life year, a measure used to evaluate the cost-effectiveness of medical treatments by combining life expectancy with the quality of life during those years.",
+  "search_phrase": "QALY",
+  "search_forms": [
+    "(QALY)",
+    "QALY"
+  ],
+  "definition": "QALY is a measure that accounts for both the quantity and quality of life gained from healthcare interventions, calculated by multiplying the number of life years gained by a utility score rating the quality of those years on a scale from 0 to 1.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "year",
-    "cost-effectiveness",
-    "treatments",
-    "expectancy",
-    "life"
+    "years",
+    "score"
   ]
 }

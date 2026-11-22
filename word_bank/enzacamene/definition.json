@@ -1,11 +1,16 @@
 {
   "keyword": "enzacamene",
-  "definition": "Enzacamene is a sunscreen ingredient that, when applied daily, can be detected in blood plasma at levels exceeding 0.5 ng/mL.",
+  "search_phrase": "enzacamene",
+  "search_forms": [
+    "enzacamene"
+  ],
+  "definition": "Enzacamene is a sunscreen ingredient that can enter systemic circulation and be detected in plasma and urine.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "ingredient",
+    "circulation",
     "plasma",
-    "penetration"
+    "urine"
   ]
 }

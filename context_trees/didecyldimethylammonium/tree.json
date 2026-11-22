@@ -50,18 +50,11 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "bacteria",
+          "keyword": "agent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
-        },
-        {
-          "keyword": "viruses",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Viruses are infectious agents that can cause a variety of diseases, including respiratory, hepatic, and neurological disorders, and are known to be transmitted through various means such as blood transfusions, sexual contact, and contaminated food or water."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "microorganisms",
@@ -71,22 +64,22 @@
           "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
+          "keyword": "objects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Objects are entities that can be identified, catalogued, and analyzed for their characteristics, usage, and impact in various contexts such as injury patterns in films, medical diagnoses, and mechanical systems."
+        },
+        {
           "keyword": "surfaces",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "In the context of various studies, surfaces refer to metal components of anesthesia machines, chip surfaces in quantum processors, and the surfaces of immobilized pellets in wastewater treatment, as well as the surfaces of THz systems and intelligent reflecting surfaces."
-        },
-        {
-          "keyword": "equipment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Equipment refers to tools, machinery, and other durable goods utilized in various processes, including medical procedures, industrial operations, and scientific research."
         }
       ],
       "duplicate": false,
-      "definition": "A substance used to kill bacteria, viruses, and other microorganisms on surfaces, equipment, and materials to prevent infection and maintain hygiene."
+      "definition": "Disinfectant is a chemical or physical agent used to eliminate or reduce harmful microorganisms on inanimate objects and surfaces to a level that is not harmful to health."
     },
     {
       "keyword": "biocide",
@@ -104,14 +97,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A substance used to prevent decay, spoilage, or decomposition, often applied in various contexts such as food preservation, blood processing, and material treatment to maintain stability and prevent microbial growth."
+          "definition": "Preservative is a substance used to prevent the spoilage of perishable items by inhibiting the growth of microorganisms or by slowing down chemical decomposition."
         },
         {
           "keyword": "disinfectant",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "A substance used to kill bacteria, viruses, and other microorganisms on surfaces, equipment, and materials to prevent infection and maintain hygiene."
+          "definition": "Disinfectant is a chemical or physical agent used to eliminate or reduce harmful microorganisms on inanimate objects and surfaces to a level that is not harmful to health."
         }
       ],
       "duplicate": false,

@@ -1,7 +1,116 @@
 {
   "keyword": "(s)-warfarin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "enantiomer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stereoisomer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A stereoisomer is a molecule that has the same molecular formula and sequence of bonded atoms as another molecule but a different three-dimensional orientation of the atoms in space."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
+    },
+    {
+      "keyword": "CYP2C9",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "P450",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+        },
+        {
+          "keyword": "phenytoin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenytoin is a medication used for its anti-epileptic properties to treat and prevent seizures, and is commercially available in various dosage forms."
+        },
+        {
+          "keyword": "hydroxylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydroxylation is a chemical process involving the addition of a hydroxyl group to an organic compound, typically catalyzed by enzymes such as peptidylglycine \u03b1-hydroxylating monooxygenase (PHM) and peptidyl-\u03b1-hydroxyglycine \u03b1-amidating lyase (PAL), and is integral to various biological pathways including drug metabolism and collagen modification."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CYP2C9 is a major cytochrome P450 enzyme that is involved in the metabolism of phenytoin and mutation of CYP2C9*2 and CYP2C9*3 alleles leads to decreased hydroxylation of phenytoin and hence the mean dose required to achieve therapeutic serum concentration is 30-40% lower than in those without the mutation."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "requirements",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "parameters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+        },
+        {
+          "keyword": "constraints",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constraints are limitations or restrictions that affect processes, decisions, or outcomes in various contexts, such as differential equations, photocatalysis, legal proceedings, thromboembolism prevention, environmental settlements, and systemic research."
+        },
+        {
+          "keyword": "standards",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Standards are defined as the set of criteria or reference points used to ensure accuracy, consistency, and quality in various fields such as quantum metrology, mass calibration, and medical device fabrication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "requirements are a set of conditions or criteria that must be met or adhered to, often used to specify the necessary parameters, constraints, or standards for a process, system, or project."
+    }
+  ],
+  "definition": "(s)-warfarin is the more potent enantiomer of warfarin, primarily metabolized by CYP2C9, with genetic variants of this enzyme affecting its metabolism and dosage requirements."
 }

@@ -48,10 +48,24 @@
     {
       "keyword": "\u03b2-1-receptor",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "infarction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
+        },
+        {
+          "keyword": "events",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "\u03b2-1-receptor is a target for therapeutic intervention in acute myocardial infarction, with variable effects on infarct size, survival, and cardiovascular events depending on the treatment era."
     },
     {
       "keyword": "blocker",

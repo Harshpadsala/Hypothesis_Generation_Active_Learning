@@ -3,83 +3,90 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "docking",
+      "keyword": "ligand",
       "depth": 2,
       "children": [
         {
-          "keyword": "signals",
+          "keyword": "molecule",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         },
         {
-          "keyword": "things",
+          "keyword": "binds",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "In various contexts, 'things' refer to objects, events, or concepts that are significant within a particular domain, such as the reputation and expectations associated with Dallas, the role of things in traditional culture and rituals, the function of things in scientific research, and the components and processes in technological systems like the Internet of Things."
+          "definition": "The concept of 'binds' encompasses the linking or connecting of entities, processes, or ideas, ranging from social connections within art collectives, dynamic web service compositions, ecological relationships between a city and its watershed, to the integration of theory and practice in humanities, the influence of social reality on individual behavior, the combination of data and ownership in data-centric architectures, the unification of various industries through tourism, the cohesion of thematic digital collections, the synchronization of Ca2+ and cAMP oscillations in pancreatic \u03b2-cells, the regulation of cAMP dynamics by Ca2+ and G protein-coupled receptors, the attachment of a monoclonal antibody to CD45 protein in cancer treatment, the interplay between cooperation and competition in industrial districts, the spiritual development in education, the formation of identity and social dominance, the critique of neoclassical theory by institutional economists, the creation of a shared sense of 'home', the chemical binding in the production of charcoal briquettes, and the binding of cisplatin to DNA in cancer treatment."
         },
         {
-          "keyword": "program",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "technology",
+          "keyword": "complex",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "Docking refers to the process of connecting or interacting with real signals of living things to achieve interaction with a living body, optimization of the body\u2019s main program, and transfer of the body\u2019s main program, serving as an upgrade substitute for brain\u2013computer interface technology."
+      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
     },
     {
-      "keyword": "dynamic",
+      "keyword": "SARS-CoV-2",
       "depth": 2,
       "children": [
         {
-          "keyword": "control",
+          "keyword": "COVID-19",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+          "definition": "COVID-19 is a global pandemic caused by the SARS-CoV-2 virus, impacting human health, socio-economic conditions, and leading to widespread implementation of lockdowns and health measures."
         },
         {
-          "keyword": "simulation",
+          "keyword": "droplets",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Simulation refers to the use of models to replicate and study complex systems, processes, or phenomena, often for the purpose of analysis, prediction, or training."
+          "definition": "Droplets are small liquid particles that can be formed by condensation, vaporization, or as a result of bodily functions, and are significant in various contexts such as respiratory transmission of diseases, medical imaging, and material science."
         },
         {
-          "keyword": "penalty",
+          "keyword": "aerosols",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Penalty refers to a punitive measure imposed for violations, including legal, financial, or procedural infractions, as well as in various contexts such as sports, games, and system control."
+          "definition": "Aerosols are small particles or droplets suspended in the air, which can be generated by various natural and human activities, and can carry pathogens, chemicals, or other substances, potentially affecting human health and the environment."
         },
         {
-          "keyword": "antenna",
+          "keyword": "syndrome",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An antenna is a device used for transmitting or receiving radio waves, employed in various applications such as filtering, detection, estimation, beamforming, and image processing, often characterized by its spatial function optimization."
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
         },
         {
-          "keyword": "SQUID",
+          "keyword": "neuroinvasion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A superconducting quantum interference device (SQUID) microscope is used to obtain cytometric data of the magnetic field strengths of magnetotactic bacteria as they flow through the device, laying the foundation for future work in cell sorting and single cell analysis."
+          "definition": "Neuroinvasion refers to the process by which infectious agents, such as prions, viruses, or bacteria, cross the blood-brain barrier to enter and infect the central nervous system."
         }
       ],
       "duplicate": false,
-      "definition": "Dynamic refers to processes or phenomena that are characterized by constant change, activity, or progress, often involving adaptability and responsiveness to changing conditions."
+      "definition": "SARS-CoV-2 is responsible for COVID-19, a disease with varying severity, and is transmitted through infectious droplets and aerosols."
     },
     {
       "keyword": "inhibitor",
@@ -125,34 +132,63 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "molecule",
+      "keyword": "docking",
       "depth": 2,
       "children": [
         {
-          "keyword": "substance",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         },
         {
-          "keyword": "composition",
+          "keyword": "things",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+          "definition": "In various contexts, 'things' refer to objects, events, or concepts that are significant within a particular domain, such as the reputation and expectations associated with Dallas, the role of things in traditional culture and rituals, the function of things in scientific research, and the components and processes in technological systems like the Internet of Things."
         },
         {
-          "keyword": "reactions",
+          "keyword": "program",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        },
+        {
+          "keyword": "technology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
         }
       ],
       "duplicate": false,
-      "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+      "definition": "Docking refers to the process of connecting or interacting with real signals of living things to achieve interaction with a living body, optimization of the body\u2019s main program, and transfer of the body\u2019s main program, serving as an upgrade substitute for brain\u2013computer interface technology."
+    },
+    {
+      "keyword": "similarity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "identity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of identity encompasses cultural and gender aspects, reflecting an individual's sense of self within societal norms, values, and personal characteristics."
+        },
+        {
+          "keyword": "equivalence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalence is the condition of being equal in value, function, or meaning within a specified context or criteria."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Similarity refers to the degree of resemblance or correspondence between two or more objects, sequences, or conditions, often quantified in terms of sequence identity, structural similarity, or functional equivalence."
     }
   ],
-  "definition": "Edoxudine is a ligand used as a SARS-CoV-2 virus inhibitor, identified through molecular docking and molecular dynamic studies as a potential lead molecule for COVID-19 treatment."
+  "definition": "Edoxudine is a ligand used as a SARS-CoV-2 virus inhibitor evaluated for potential COVID-19 treatment."
 }

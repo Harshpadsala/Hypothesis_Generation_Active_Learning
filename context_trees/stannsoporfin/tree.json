@@ -89,47 +89,47 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "HDT",
+      "keyword": "drug",
       "depth": 2,
       "children": [
         {
-          "keyword": "therapy",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
         },
         {
-          "keyword": "transplantation",
+          "keyword": "diagnose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         },
         {
-          "keyword": "reflex",
+          "keyword": "treat",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A spontaneous, involuntary response to a stimulus, often as a defensive or protective mechanism"
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
         },
         {
-          "keyword": "vasodilatation",
+          "keyword": "cure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vasodilatation refers to the widening of blood vessels, resulting in increased blood flow, often induced by pharmacological agents or physiological mechanisms."
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
         },
         {
-          "keyword": "simulation",
+          "keyword": "prevent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Simulation refers to the use of models to replicate and study complex systems, processes, or phenomena, often for the purpose of analysis, prediction, or training."
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
         }
       ],
       "duplicate": false,
-      "definition": "High-dose therapy (HDT) is a treatment approach used in various medical contexts, including autologous stem cell transplantation for certain cancers, evaluation of nerve-axon reflex-related vasodilatation in diabetic neuropathy, and as a component of bed rest studies simulating spaceflight conditions."
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
     },
     {
       "keyword": "MDR-TB",
@@ -168,15 +168,29 @@
       "definition": "MDR-TB refers to tuberculosis caused by Mycobacterium tuberculosis strains that are resistant to at least isoniazid and rifampicin, the two most potent first-line anti-TB drugs."
     },
     {
-      "keyword": "mice",
+      "keyword": "burden",
       "depth": 2,
       "children": [
         {
-          "keyword": "research",
+          "keyword": "costs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Research is the systematic investigation into and study of materials, sources, problems, or theories to establish facts, principles, and discover new knowledge."
+          "definition": "Costs associated with healthcare, particularly in relation to the economic impact of treatments, technologies, and resource management in medical settings."
+        },
+        {
+          "keyword": "utilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Utilization refers to the strategic application and efficient use of resources, techniques, or methods across various contexts such as diagnostic processes, energy application in physical systems, algorithmic strategies, material fabrication, software programming, resource management in data transmission, and mathematical modeling in physics."
+        },
+        {
+          "keyword": "expenditures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Expenditures refer to the amount of money spent on various activities, particularly in healthcare, where they encompass direct medical costs, indirect medical costs, and the financial impact of diseases such as asthma and diabetes."
         },
         {
           "keyword": "disorders",
@@ -184,25 +198,11 @@
           "children": [],
           "duplicate": false,
           "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
-        },
-        {
-          "keyword": "treatments",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
-        },
-        {
-          "keyword": "dystrophy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dystrophy is a condition characterized by degeneration and wasting, often associated with muscular and neuronal disorders, and can also refer to a state of poor nutrition or environmental degradation leading to ecosystem imbalance."
         }
       ],
       "duplicate": false,
-      "definition": "Mice are used in research as models for studying various biological processes, genetic disorders, and the effects of treatments, including cardiac metabolism, diabetes, and urinary tract infections."
+      "definition": "The term 'burden' refers to the health care, economic, and/or societal impact associated with certain conditions, including sleep disorders, leading to increased health care utilization and expenditures."
     }
   ],
-  "definition": "Stannsoporfin is a novel HO-1 inhibitor evaluated for adjunctive HDT activity in combination with a novel MDR-TB regimen in Mtb-infected BALB/c mice."
+  "definition": "stannsoporfin is a novel HO-1 inhibitor evaluated for its adjunctive hematopoietic drug (HDT) activity in combination with a novel MDR-TB regimen."
 }

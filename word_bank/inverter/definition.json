@@ -1,13 +1,18 @@
 {
   "keyword": "inverter",
-  "definition": "An electronic device that converts direct current (DC) to alternating current (AC) or vice versa, specifically utilized in applications including power supplies, motor drives, and grid-connected systems.",
+  "search_phrase": "inverter",
+  "search_forms": [
+    "inverter"
+  ],
+  "definition": "Inverter refers to a device that converts direct current (DC) to alternating current (AC), and vice versa, and is used in various applications such as photovoltaic systems, grid-connected inverters, and motor drives.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "(DC)",
     "(AC)",
-    "supplies",
-    "drives",
-    "systems"
-  ]
+    "systems",
+    "inverters",
+    "drives"
+  ],
+  "fix": "07 few-shot retry"
 }

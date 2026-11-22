@@ -1,7 +1,129 @@
 {
   "keyword": "n-valeric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "EEG",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electroencephalography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electroencephalography is a technique that measures electrical activity in the brain."
+        },
+        {
+          "keyword": "brain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "electrodes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrodes are devices used to conduct electricity in various applications, including medical diagnostics, energy harvesting, and material characterization."
+        },
+        {
+          "keyword": "scalp",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The scalp is a region of the head where hair grows, traditionally used in treatments for infections like ringworm, and is a site for medical procedures such as electroencephalography (EEG) electrode placement."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EEG is a method to record electrical activity of the brain via electrodes placed on the scalp, often used to analyze brain function and diagnose neurological disorders."
+    },
+    {
+      "keyword": "signs",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
+    },
+    {
+      "keyword": "OBA",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "designs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Designs refer to the specific arrangements or plans for creating or making something, often with a focus on functionality, aesthetics, or both, as seen in various contexts such as beadwork patterns, microcredit program structures, and truck platoon communication systems."
+        },
+        {
+          "keyword": "power",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Power is the ability to influence or control the course of events, as demonstrated by the strategic decisions and actions of historical figures, the effectiveness of medical treatments, and the operational capabilities of technological systems."
+        },
+        {
+          "keyword": "p-values",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "p-values are statistical measures used to determine the significance of results, with thresholds of 0.05, 0.01, and 0.001 indicating different levels of significance; they are calculated using various tests such as t-tests, Mann-Whitney U tests, and ANOVA, and are used to compare groups or conditions in clinical studies, experiments, and statistical analyses."
+        },
+        {
+          "keyword": "programming",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Programming refers to the process of designing, implementing, and optimizing software systems, often involving the use of specific programming languages, algorithms, and methodologies to achieve desired functionalities and performance."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "OBA refers to a method that compares frequentist designs with Bayesian adaptive designs based on criteria such as power and computes frequentist p-values, specifically considering the dynamic programming solution of the optimization of a utility function defined by the number of successes in a patient horizon."
+    }
+  ],
+  "definition": "n-valeric acid is a short-chain fatty acid that, when administered rapidly, tends to show a marked inhibitory effect on EEG and vital signs, with the most marked effect observed with N-caproic acid followed by N-valeric acid, OBA, and N-butyric acid."
 }

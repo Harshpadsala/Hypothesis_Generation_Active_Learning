@@ -1,13 +1,15 @@
 {
   "keyword": "regimen",
-  "definition": "A structured plan or routine prescribed for achieving a specific goal or set of goals, often involving a series of steps or rules, as seen in various contexts such as medical treatment, dietary habits, or educational strategies.",
+  "search_phrase": "regimen",
+  "search_forms": [
+    "regimen"
+  ],
+  "definition": "regimen refers to a structured plan or schedule of medical treatment or exercise routines",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "steps",
-    "rules",
     "treatment",
-    "habits",
-    "strategies"
-  ]
+    "routines"
+  ],
+  "fix": "07 few-shot retry"
 }

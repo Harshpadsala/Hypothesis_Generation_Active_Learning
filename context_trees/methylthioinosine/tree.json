@@ -3,33 +3,98 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antimetabolites",
+      "keyword": "nucleoside",
       "depth": 2,
       "children": [
         {
-          "keyword": "chemotherapy",
+          "keyword": "sugar",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
         },
         {
-          "keyword": "synthesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
-        },
-        {
-          "keyword": "tumors",
+          "keyword": "group",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tumors are characterized by uncontrolled cell division and the potential to metastasize, often causing pressure on surrounding tissues such as the stomach."
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
         }
       ],
       "duplicate": false,
-      "definition": "Antimetabolites are compounds used in cancer chemotherapy that interfere with DNA and RNA synthesis, affecting the growth of malignant tumors."
+      "definition": "A nucleoside is a base sugar linked by a phosphate group, serving as a building block for nucleotides."
+    },
+    {
+      "keyword": "phosphorylase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glucose-1-phosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose-1-phosphate is a metabolite involved in glycolysis and the tricarboxylic acid (TCA) cycle, and is produced from glucose-6-phosphate by the enzyme phosphoglucose isomerase."
+        },
+        {
+          "keyword": "glycogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycogen is a polysaccharide that serves as a secondary long-term energy storage source in animal and fungal cells, primarily found in the liver and muscle tissues, and is involved in glucose metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphorylase is an enzyme that catalyzes the phosphorolytic cleavage of glycogen into glucose-1-phosphate, typically involved in glycogen metabolism."
+    },
+    {
+      "keyword": "pathway",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "route",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
+        },
+        {
+          "keyword": "direction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
     },
     {
       "keyword": "methyltransferase",
@@ -46,7 +111,7 @@
           "keyword": "group",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
         },
         {
@@ -66,35 +131,6 @@
       ],
       "duplicate": false,
       "definition": "Methyltransferase is an enzyme that catalyzes the transfer of a methyl group to specific substrates, affecting gene expression and cellular processes."
-    },
-    {
-      "keyword": "synthesis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "compounds",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
-        },
-        {
-          "keyword": "methods",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
     },
     {
       "keyword": "monophosphate",
@@ -126,5 +162,5 @@
       "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate is involved in the suppression of interleukin 1-induced synthesis of matrix metalloproteinases in human uterine cervical fibroblasts and shows strong binding affinity in molecular docking studies on H. pylori inosine 5\u2032-monophosphate dehydrogenase."
     }
   ],
-  "definition": "Methylthioinosine is a purine nucleoside that is a metabolite of thiopurine antimetabolites, specifically 6-mercaptopurine (6-MP), and is involved in the inhibition of de novo purine synthesis (DNPS) with cytotoxic effects, and is a substrate for thiopurine methyltransferase (TPMT) leading to its conversion to methylthioinosine monophosphate (meTIMP)."
+  "definition": "Methylthioinosine is a purine nucleoside that acts as an inhibitor of human and malarial purine nucleoside phosphorylase and is involved in purine salvage pathways, with potential roles in immunosuppression and antitumor activity."
 }

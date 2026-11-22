@@ -50,18 +50,11 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "cholesterol",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "intestinal",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The intestinal system is involved in the production of prebiotics that promote the growth of probiotic microorganisms, improving the immune system, and is targeted for therapeutic interventions such as the delivery of genetically engineered lactobacilli for treating Diabetes II and chronic anemia."
+          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
         },
         {
           "keyword": "absorption",
@@ -69,24 +62,10 @@
           "children": [],
           "duplicate": true,
           "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
-        },
-        {
-          "keyword": "target",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Target refers to a specific entity, location, or condition that is aimed at or directed towards, often in the context of attacks, criticism, or effects."
-        },
-        {
-          "keyword": "ezetimibe",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Ezetimibe is a cholesterol absorption inhibitor that reduces plasma lipid levels by blocking the Niemann-Pick C1-like 1 (NPC1L1) protein, which is involved in intestinal cholesterol absorption."
         }
       ],
       "duplicate": false,
-      "definition": "(NPC1L1) is an essential protein in the intestinal cholesterol absorption process and a molecular target of ezetimibe, a cholesterol absorption inhibitor."
+      "definition": "NPC1L1 is a protein that mediates cholesterol transport from the cell surface, playing a critical role in intestinal cholesterol absorption."
     },
     {
       "keyword": "absorption",

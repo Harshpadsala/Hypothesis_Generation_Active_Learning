@@ -1,13 +1,17 @@
 {
   "keyword": "trifluoromethionine",
-  "definition": "Trifluoromethionine is a fluorinated derivative of methionine that is potentially exploitable for development of drugs against amoebiasis and trichomoniasis, and is effective against T. vaginalis and E. histolytica parasites in vitro and in vivo, potentially representing a good lead compound for antiamoebic drugs.",
+  "search_phrase": "trifluoromethionine",
+  "search_forms": [
+    "trifluoromethionine"
+  ],
+  "definition": "Trifluoromethionine is a fluorinated derivative of methionine that acts as a prodrug, highly toxic to anaerobic protozoan parasites and bacteria, and is involved in the inhibition of germination and protein synthesis in certain bacteria.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "derivative",
     "methionine",
+    "prodrug",
     "parasites",
-    "vitro",
-    "vivo",
-    "antiamoebic"
+    "bacteria"
   ]
 }

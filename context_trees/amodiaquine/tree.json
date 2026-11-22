@@ -3,88 +3,45 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "4-aminoquinoline",
+      "keyword": "antimalarial",
       "depth": 2,
       "children": [
         {
-          "keyword": "antimalarial",
+          "keyword": "malaria",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Antimalarial refers to drugs used to prevent or treat malaria, a disease caused by Plasmodium parasites transmitted through the bite of infected Anopheles mosquitoes."
+          "duplicate": true,
+          "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
         },
         {
-          "keyword": "rheumatological",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Rheumatological pertains to rheumatic diseases, which are autoimmune and inflammatory conditions affecting the musculoskeletal system and internal organs, often characterized by pain, swelling, and stiffness."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "neuroprotectant",
+          "keyword": "Plasmodium",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A neuroprotectant is a substance that acts to preserve or protect neural tissue from damage, often by scavenging free radicals or modulating cellular pathways to prevent apoptosis."
+          "definition": "Plasmodium is a genus of protozoan parasites that causes malaria in humans, infecting nearly one-third of the world's population."
+        },
+        {
+          "keyword": "mosquitoes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mosquitoes are insects that transmit diseases such as dengue, Zika, chikungunya, and West Nile virus, and are targeted for control through methods like Wolbachia introduction and insecticide resistance management."
         }
       ],
       "duplicate": false,
-      "definition": "A 4-aminoquinoline is a derivative used primarily as an antimalarial drug, also employed in the treatment of rheumatological disorders, and has potential as a neuroprotectant."
+      "definition": "Antimalarial refers to drugs used to prevent or treat malaria, a disease caused by Plasmodium parasites transmitted through the bite of infected Anopheles mosquitoes."
     },
     {
-      "keyword": "drug",
+      "keyword": "malaria",
       "depth": 2,
       "children": [
-        {
-          "keyword": "diagnose",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
-        },
-        {
-          "keyword": "cure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
-        },
-        {
-          "keyword": "mitigate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mitigate refers to the action of reducing the severity, seriousness, or painfulness of something; to make less severe or less problematic."
-        },
-        {
-          "keyword": "treat",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
-        },
-        {
-          "keyword": "prevent",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
-    },
-    {
-      "keyword": "treatment",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "condition",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
-        },
         {
           "keyword": "disease",
           "depth": 3,
@@ -93,45 +50,37 @@
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "improve",
+          "keyword": "falciparum",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
+          "definition": "Plasmodium falciparum is a protozoan parasite that infects nearly one-third of the world's population and causes malaria."
+        },
+        {
+          "keyword": "fever",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
+        },
+        {
+          "keyword": "headache",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Headache is a symptom that can be caused by various factors including excessive noradrenaline release, certain foods like tyramine, mental depression treatment with MAOI drugs, and historical anecdotes such as Zeus swallowing Metis, leading to a headache."
+        },
+        {
+          "keyword": "vomiting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
         }
       ],
       "duplicate": false,
-      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
-    },
-    {
-      "keyword": "side-effects",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "reactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
-        },
-        {
-          "keyword": "treatments",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
-        },
-        {
-          "keyword": "interventions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interventions refer to actions taken to manage, alter, or improve a health condition or system function, often involving medical, technological, or behavioral strategies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Side-effects refer to the adverse reactions or complications that arise from medical treatments, procedures, or interventions, which can range from mild to severe and may affect various aspects of health."
+      "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
     }
   ],
-  "definition": "Amoiaquine is a 4-aminoquinoline compound used as a partner drug with artemisinins for malaria treatment, often associated with unpleasant side-effects leading to non-compliance."
+  "definition": "Amodiaquine is an antimalarial drug used in combination with other medications for the treatment of malaria."
 }

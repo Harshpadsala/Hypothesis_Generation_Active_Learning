@@ -1,7 +1,16 @@
 {
   "keyword": "malfunction",
-  "definition": null,
+  "search_phrase": "malfunction",
+  "search_forms": [
+    "malfunction"
+  ],
+  "definition": "Malfunction refers to a failure or improper operation of a system, device, or process, often requiring investigation or intervention to restore functionality.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "failure",
+    "operation",
+    "investigation",
+    "intervention"
+  ]
 }

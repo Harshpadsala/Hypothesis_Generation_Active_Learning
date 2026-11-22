@@ -3,6 +3,35 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
       "keyword": "ester",
       "depth": 2,
       "children": [
@@ -17,7 +46,7 @@
           "keyword": "acid",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
@@ -30,42 +59,6 @@
       ],
       "duplicate": false,
       "definition": "An ester is a chemical compound derived from an acid by replacing the hydrogen of the carboxyl group with an alkyl or aryl group."
-    },
-    {
-      "keyword": "glucose",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "monosaccharide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
-        },
-        {
-          "keyword": "EPS",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "EPS refers to a contractual agreement in Colombia that includes health-promoting entities, offering various levels of care and covering mostly low-complexity care and catastrophic illness."
-        },
-        {
-          "keyword": "monitoring",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
-        },
-        {
-          "keyword": "regulation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
     },
     {
       "keyword": "hydrolysis",
@@ -148,8 +141,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "H+ is a hydrogen ion, also referred to as a proton in the context of a hydrogen atom stripped of its electron, denoting a hydrogen ion or H+."
         },
         {
           "keyword": "pair",
@@ -169,7 +161,7 @@
           "keyword": "pH",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
         },
         {
@@ -184,5 +176,5 @@
       "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
     }
   ],
-  "definition": "Sinapinate is a hydroxycinnamoyl ester of glucose that can be hydrolyzed by specific enzymes to release hydroxycinnamic acids."
+  "definition": "Sinapinate is a methyl ester of sinapic acid that can be hydrolyzed by specific enzymes to release hydroxycinnamic acids."
 }

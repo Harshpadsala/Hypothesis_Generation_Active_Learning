@@ -1,7 +1,166 @@
 {
   "keyword": "magnesium_lactate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "lactate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycolysis is a metabolic pathway that involves the breakdown of glucose to produce energy, ATP, and metabolic intermediates, and is linked to various physiological processes and conditions such as neuronal function, cancer metabolism, and energy production in red blood cells."
+        },
+        {
+          "keyword": "biomarker",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A biomarker is a biological molecule found in blood, other body fluids, or tissues that is a sign of a normal or abnormal process, or of a condition or disease."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lactate is a metabolic byproduct involved in energy production, particularly during anaerobic glycolysis, and is monitored as a biomarker in various physiological and pathological conditions."
+    },
+    {
+      "keyword": "bioavailability",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "circulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Circulation refers to the movement and flow of substances, such as blood or charge, within biological systems or electronic converters."
+        },
+        {
+          "keyword": "effect",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bioavailability refers to the proportion of a drug or substance that enters the systemic circulation when introduced into the body and is thus available for therapeutic effect, as evidenced by studies on drug delivery methods, metabolism, and systemic absorption."
+    },
+    {
+      "keyword": "hyperexcitability",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neuronal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuronal pertains to neurons, the basic working units of the brain and nervous system, specialized in transmitting information throughout the body via electrical and chemical signals."
+        },
+        {
+          "keyword": "convulsions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Convulsions are involuntary, violent, and sudden contractions of muscles in one or more parts of the body, often occurring in clusters or sequences, and can be symptomatic of various conditions such as epilepsy, febrile seizures, or reactions to certain substances."
+        },
+        {
+          "keyword": "sensitivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensitivity refers to the responsiveness or susceptibility of a system, process, or organism to changes in initial conditions, external stimuli, or perturbations, often characterized by high variability and dependence on initial states."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hyperexcitability refers to a state of increased neural or muscular responsiveness, often associated with symptoms such as muscle stiffness, convulsions, and heightened sensitivity to stimuli."
+    },
+    {
+      "keyword": "osteoporosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deterioration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
+        },
+        {
+          "keyword": "fractures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fractures are breaks or cracks in bones or other rigid structures such as teeth or ceramics, often resulting from trauma, disease, or repetitive stress."
+        },
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "model",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
+        },
+        {
+          "keyword": "pattern",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pattern refers to a consistent and repeatable arrangement or sequence, such as an A-line or B-line pattern observed in ultrasound diagnostics, a synchronized formation in multi-agent systems, or a specific switching sequence in electronic control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
+    },
+    {
+      "keyword": "women",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "osteoporosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Women refers to the demographic group primarily affected by conditions such as breast cancer, osteoporosis, and severe eosinophilic asthma, and is involved in various societal roles and events."
+    }
+  ],
+  "definition": "magnesium lactate is a magnesium salt used in various supplements and medications, with a bioavailability higher than magnesium oxide, and utilized in treatments for conditions such as neuromuscular hyperexcitability, osteoporosis, and as part of therapy for pregnant women with leg cramps."
 }

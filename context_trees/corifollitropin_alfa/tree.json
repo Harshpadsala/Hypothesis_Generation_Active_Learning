@@ -1,7 +1,144 @@
 {
   "keyword": "corifollitropin_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "hormone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "circulates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "circulates refers to the movement or flow of substances, such as blood, plasma, or information, within a system or across a space"
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "regulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulate is the process of controlling or maintaining the rate or speed of a process, activity, or mechanism, often through the use of rules, standards, or mechanisms."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+    },
+    {
+      "keyword": "subunit",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A subunit is a distinct functional or structural component of a larger complex, often essential for the complex's viability or function, as exemplified by the pol-is subunit in DNA replication and the Elongator complex in yeast."
+    },
+    {
+      "keyword": "half-life",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        },
+        {
+          "keyword": "decay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Decay refers to the gradual deterioration or decomposition of materials, systems, or structures over time, often necessitating interventions such as refactoring in software or medical treatments to restore functionality or health."
+        },
+        {
+          "keyword": "adjustments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adjustments are made in various contexts such as tuning the speed of motorized stages, modifying the geometry of WGP for electric field optimization, altering buffer gas ratios for particle size control, and modifying the structure of bandpass filters without welding or assembly."
+        },
+        {
+          "keyword": "shocks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "shocks are sudden, adverse events that can cause significant impact or disruption, often used in the context of physical, mechanical, or emotional disturbances."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "half-life refers to the time required for a substance to reduce to half its initial amount, as observed in various contexts such as drug elimination, radioactive decay, and economic adjustments to shocks."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+    }
+  ],
+  "definition": "Corifollitropin alfa is a synthetic recombinant follicle-stimulating hormone (rFSH) molecule containing a hybrid beta subunit, providing a plasma half-life of approximately 65 hours while maintaining its pharmacodynamic activity, allowing a single injection to replace daily FSH injections for the first week of ovarian stimulation for in vitro fertilization."
 }

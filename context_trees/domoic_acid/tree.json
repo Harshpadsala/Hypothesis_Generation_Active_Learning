@@ -1,7 +1,130 @@
 {
   "keyword": "domoic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "biotoxin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "algae",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algae are microscopic, photosynthetic organisms that can be found in a variety of aquatic environments and are used in various biotechnological applications, including the production of biofuels, biodiesel, and pharmaceuticals."
+        },
+        {
+          "keyword": "neurotoxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotoxin is a substance that is poisonous or damaging to nerve tissue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A biotoxin is a toxic substance produced by living organisms, often associated with harmful algal blooms and marine life, which can cause illness or death in humans and other animals upon exposure."
+    },
+    {
+      "keyword": "glutamate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "bioemulsifier",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A bioemulsifier is a polymeric substance produced by microorganisms that emulsifies hydrophobic substrates to facilitate their consumption, often involved in bioremediation and industrial applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+    },
+    {
+      "keyword": "(ASP)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "strategy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strategy is a planned series of actions designed to achieve a particular goal, as demonstrated in various contexts such as numerical solutions, acoustic bandgap formation, Hardy\u2013Rellich inequality proof, treatment strategy for appendicitis, waveguide fabrication, metacognition analysis, and others."
+        },
+        {
+          "keyword": "speed",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        },
+        {
+          "keyword": "converter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "converter is a device that transforms one form of energy or physical quantity into another."
+        },
+        {
+          "keyword": "controller",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Controller refers to an entity or mechanism that exercises authority, regulates processes, or influences outcomes in various contexts, including governance, technology, and biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Advanced Sampling Predictive (ASP) control strategy is designed to reduce hardware processing speed requirements and eliminate noise influences in power switch commutations."
+    },
+    {
+      "keyword": "neurotoxic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurodegeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurodegeneration refers to the progressive loss of structure or function of neurons, including death of neurons, which is a hallmark of various neurodegenerative diseases such as Alzheimer's disease, Parkinson's disease, and multiple sclerosis."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "neurotransmission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmission refers to the process of signal transmission between neurons through the release and reception of neurotransmitters, which can involve various neurotransmitters such as serotonin, dopamine, and glutamate, and is influenced by factors like exercise, stress, and pharmacological interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neurotoxic refers to substances or conditions that cause damage to nerve tissues, leading to impaired nervous system function, which can manifest as neurodegeneration, inflammation, or disruption of neurotransmission."
+    }
+  ],
+  "definition": "Domoic acid is a marine biotoxin structurally related to glutamate, causing amnesic shellfish poisoning (ASP) and neurotoxic effects in humans upon ingestion, produced by certain species of the diatom genus Pseudo-nitzschia."
 }

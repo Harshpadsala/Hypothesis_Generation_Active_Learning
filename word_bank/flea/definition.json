@@ -1,11 +1,15 @@
 {
   "keyword": "flea",
-  "definition": "A small crustacean that wears an external shell as an exoskeleton and is investigated for bio-micromachine applications.",
+  "search_phrase": "flea",
+  "search_forms": [
+    "flea"
+  ],
+  "definition": "flea is a small crustacean known for wearing an external shell as an exoskeleton",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "crustacean",
-    "shell",
-    "bio-micromachine"
-  ]
+    "exoskeleton"
+  ],
+  "fix": "07 few-shot retry"
 }

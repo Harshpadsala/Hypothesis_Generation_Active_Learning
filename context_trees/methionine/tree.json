@@ -65,43 +65,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "respiration",
+          "keyword": "metaplasia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
+          "definition": "Metaplasia is a process where one differentiated cell type is replaced by another differentiated cell type, often as an adaptive response to stress or injury, and is associated with conditions such as Barrett\u2019s esophagus and chronic inflammation."
         },
         {
-          "keyword": "urease",
+          "keyword": "replacement",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Urease is an enzyme that catalyzes the hydrolysis of urea into carbon dioxide and ammonia, and is produced by various microorganisms, including bacteria and fungi."
+          "definition": "replacement is the act of substituting one element, component, or method with another, often to improve functionality, performance, or to address specific issues or limitations."
         },
         {
-          "keyword": "catalase",
+          "keyword": "endometriosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "catalase is an enzyme that decomposes hydrogen peroxide into water and oxygen, playing a role in protecting cells from oxidative damage"
-        },
-        {
-          "keyword": "activities",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Activities encompass research and development efforts aimed at creating, improving, and innovating various technologies, devices, and systems across multiple fields such as optoelectronics, photonic platforms, semiconductor fabrication, antenna design, computational electromagnetism, and aeroacoustics."
-        },
-        {
-          "keyword": "markers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Markers are used as reference points or indicators in various scientific and technological contexts, such as in genetic marker testing, microfluidic particle sorting, liquid biopsy analysis, and vehicle navigation systems."
+          "definition": "Endometriosis is a common inflammatory estrogen-dependent gynecological disorder, associated with pelvic pain and reduced fertility in women."
         }
       ],
       "duplicate": false,
-      "definition": "Sulfamonomethoxine (SMM) significantly inhibits soil respiration and affects urease activity in soil, with differential effects in rhizospheric versus non-rhizospheric conditions, and also influences myocardial enzyme activities and cardiac injury markers in heat-stressed mice."
+      "definition": "SMM refers to smooth muscle metaplasia, a process where smooth muscle cells replace other types of tissue, often observed in ovarian endometriosis and characterized by progressive replacement of tissue with smooth muscle cells."
     },
     {
       "keyword": "precursor",
@@ -126,15 +112,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
           "keyword": "TD(\u03bb)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
         },
         {
           "keyword": "filter",

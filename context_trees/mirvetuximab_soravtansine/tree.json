@@ -1,7 +1,187 @@
 {
   "keyword": "mirvetuximab_soravtansine",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "(ADC)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coefficient",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coefficient refers to a numerical value representing the ratio of change in one quantity caused by a one-unit change of another quantity, often used in statistical analysis, mathematical models, and scientific experiments."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "quality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "quality refers to the standard or level of excellence associated with a particular process, product, or service, often evaluated through feedback, measurements, or comparisons."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ADC refers to the apparent diffusion coefficient derived from diffusion-weighted imaging to monitor tumor growth and differentiate tumor quality."
+    },
+    {
+      "keyword": "(FR\u03b1)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "GPI-anchored",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "GPI-anchored proteins are attached to the cell membrane via a glycosylphosphatidylinositol anchor and localized in discrete domains of the cytoplasmic membrane known as rafts, which are rich in cholesterol."
+        },
+        {
+          "keyword": "glycoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "conjugates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conjugates are used in various biomedical applications, including the formation of antibody-drug conjugates, the conjugation of enzymes and proteins, and the linking of complex biological molecules for therapeutic purposes."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "FR\u03b1 is a GPI-anchored membrane glycoprotein that transports folate-targeted small-molecule drug conjugates into cells and is overexpressed in several types of cancer, serving as a target for cancer therapies."
+    },
+    {
+      "keyword": "linker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "services",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Services refer to the various functionalities and support provided to end-users, including energy provision through microgrids (MGs), enhanced traffic efficiency through connected and automated vehicles (CAVs), and data-driven market trend predictions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Linker functions are integrated to evaluate ecosystem services from simulated forest characteristics."
+    },
+    {
+      "keyword": "DM4",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "maytansinoid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Maytansinoid is a potent tubulin-targeting agent used in antibody-drug conjugates (ADCs) for cancer treatment, often linked to monoclonal antibodies through non-cleavable or cleavable linkers, and activated in targeted cancer cells by lysosomal degradation."
+        },
+        {
+          "keyword": "conjugate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
+        },
+        {
+          "keyword": "mesothelin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mesothelin is a glycosylphosphatidylinositol-linked cell surface molecule expressed in the mesothelial lining of the body cavities and in many tumor cells, serving as a potential target for immunotherapy in various cancers."
+        },
+        {
+          "keyword": "blocker",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "DM4 is a cytotoxic maytansinoid used in antibody-drug conjugates targeting mesothelin and a highly potent tubulin blocker conjugated to an antibody for treating certain cancers."
+    },
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    }
+  ],
+  "definition": "mirvetuximab soravtansine is an antibody drug conjugate comprising a folate receptor \u03b1 (FR\u03b1)-binding antibody, a cleavable linker, and the maytansinoid DM4, a potent tubulin-targeting agent, approved for use in platinum-resistant epithelial ovarian cancer with high FR\u03b1 expression."
 }

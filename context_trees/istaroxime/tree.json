@@ -46,27 +46,91 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "activity",
+      "keyword": "(SERCA2a)",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "ATPase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "ATPase refers to enzymes that catalyze the hydrolysis of ATP into ADP and a free phosphate ion, which is a fundamental process in energy transfer within cells."
         },
         {
-          "keyword": "goal",
+          "keyword": "phospholamban",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Phospholamban is a small integral membrane protein involved in the contractility of cardiac muscle by regulating intracellular calcium concentration of cardiac myocytes, binding and inhibiting the sarco/endoplasmic reticulum Ca2+-ATPase."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        },
+        {
+          "keyword": "contractility",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contractility refers to the ability of cardiac muscle to contract and generate force, which is essential for cardiac output and is influenced by factors such as calcium ion concentration and phospholamban phosphorylation."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "SERCA2a is a cardiac sarcoplasmic reticulum calcium ATPase that regulates calcium transport in cardiac muscle cells, with its activity reduced under resting conditions through an inhibitory interaction with phospholamban, affecting cardiac contractility and calcium homeostasis."
+    },
+    {
+      "keyword": "(PLB)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bilayer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid bilayer membrane of cell origin containing transmembrane proteins and a corona of nucleic acids and proteins"
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "lines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various technologies and biological structures, 'lines' refer to specific configurations such as transmission lines, coplanar waveguides, and microstrip lines, which are integral components in microwave engineering and medical imaging techniques."
+        },
+        {
+          "keyword": "differentiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PLB is a lipid bilayer used in experimental setups for recording electrical activity and in the development of cell lines, such as PLB-985, which can differentiate into neutrophil-like cells."
     }
   ],
-  "definition": "Istaroxime is a novel Na+/K+-transporting ATPase inhibitor designed to improve left ventricular performance by increasing SERCA2 activity and inhibiting the Na+-K+ ATPase, potentially avoiding arrhythmogenesis."
+  "definition": "Istaroxime is a novel Na+/K+-transporting ATPase inhibitor with the property of accelerating Ca2+ re-uptake into sarcoplasmic reticulum (SR) through the SR Ca2+ pump (SERCA) stimulation by displacing the interaction between SERCA and its inhibitor, phospholamban (PLB), acting as both an inotrope and lusitrope with a favorable safety profile."
 }

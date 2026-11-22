@@ -46,6 +46,49 @@
       "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
     },
     {
+      "keyword": "elution",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chromatography",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+        },
+        {
+          "keyword": "machining",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Machining refers to the process of shaping or finishing a material using various cutting, grinding, or abrasive techniques."
+        },
+        {
+          "keyword": "characterization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Characterization is the process of determining the distinctive attributes, properties, or features of an entity, system, or phenomenon, often through systematic analysis or detailed description."
+        },
+        {
+          "keyword": "detector",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detector is a device used to identify, analyze, and respond to various signals, often non-verbal, for the purpose of truth detection or environmental monitoring."
+        },
+        {
+          "keyword": "solvents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solvents are used in various biomedical applications, including the extraction of phytochemicals, the study of periplasmic conditions, the analysis of ink aging, antimicrobial activity screening, and the characterization of biological samples."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Elution is a process used in various scientific techniques to separate and analyze components, such as in chromatography, where substances are dissolved and passed through a medium to achieve separation based on differential affinities, or in electrochemical machining, where material is removed by controlled electrochemical reactions."
+    },
+    {
       "keyword": "chromatography",
       "depth": 2,
       "children": [
@@ -68,40 +111,54 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A distinct period or stage in a process, series, or sequence of events, often marked by specific characteristics or developments."
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
         }
       ],
       "duplicate": false,
       "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
     },
     {
-      "keyword": "buffer",
+      "keyword": "purification",
       "depth": 2,
       "children": [
         {
-          "keyword": "mitigation",
+          "keyword": "impurities",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mitigation refers to strategies and actions implemented to reduce the severity, impact, or consequences of various issues, such as climate change, health risks, and environmental hazards."
+          "definition": "Impurities are substances that contaminate or pollute a system, often leading to degradation or adverse effects."
         },
         {
-          "keyword": "absorption",
+          "keyword": "contaminants",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
         },
         {
-          "keyword": "maintenance",
+          "keyword": "cleanliness",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "maintenance is the process of preserving and maintaining an operational state or condition, often involving regular checks, repairs, and updates to prevent deterioration or failure."
+          "definition": "Cleanliness refers to the state of being clean, free from dirt, impurities, or contamination, and is essential in various contexts such as environmental maintenance, hygiene, and the preservation of objects and spaces."
+        },
+        {
+          "keyword": "purity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purity refers to the degree to which a substance or system is free from contaminants or impurities, often quantified in terms of concentration or purity levels in various contexts such as pharmaceuticals, genetics, and signal processing."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "A buffer is a zone or mechanism providing a protective separation or intermediary layer, often used to mitigate risks, absorb shocks, or maintain stability between different entities or systems."
+      "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
     }
   ],
   "definition": "d-dethiobiotin is a compound used as an elution buffer in protein purification via size-exclusion chromatography."

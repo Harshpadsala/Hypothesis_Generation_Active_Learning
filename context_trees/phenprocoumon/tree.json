@@ -86,29 +86,36 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "Ratio",
+          "keyword": "ratio",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ratio refers to the quantitative relationship between two numbers showing how many times the first number contains the second, used in various contexts such as teacher-to-student ratio, ideas-to-examples ratio, and risk factors ratio."
+          "definition": "A numerical measure of the relationship between two or more values, often used to compare quantities, sizes, or amounts, such as the ratio of ideas to examples in a book, the teacher-to-student ratio in universities, or the ratio of pitch to circumference in a helix affecting the behavior of a quantum spring."
         },
         {
-          "keyword": "anticoagulation",
+          "keyword": "coagulation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anticoagulation refers to the use of medications to prevent blood clot formation, typically prescribed for conditions such as atrial fibrillation and deep vein thrombosis."
+          "definition": "Coagulation is a biological process involving the transformation of blood from a liquid to a gel, forming a blood clot, which is crucial in stopping bleeding after vascular injury."
         },
         {
-          "keyword": "events",
+          "keyword": "anticoagulants",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anticoagulants are medications used to prevent or treat blood clots, with specific considerations for their use in patients with contraindications such as high INR levels, large wounds, or peripheral arterial disease."
+        },
+        {
+          "keyword": "warfarin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
+          "definition": "Warfarin is an anticoagulant medication used to prevent and treat thrombosis and is also an effective rat poison, with its mechanism involving the inhibition of vitamin K-dependent coagulation factors."
         }
       ],
       "duplicate": false,
-      "definition": "International Normalized Ratio (INR) values ranging from 1.7 to 3.0 are associated with reduced destination events and no rise in bleeding events in Chinese patients with paroxysmal non-valvular atrial fibrillation, indicating safe and effective anticoagulation intensities for this condition."
+      "definition": "INR is an international normalized ratio used to monitor the effects of warfarin and other oral anticoagulants, reflecting coagulation factor deficiencies or inhibitors."
     }
   ],
   "definition": "Phenprocoumon is an oral anticoagulant medication, commonly known as Marcumar, used for long-term prevention of thromboembolic events, with its blood thinness monitored by the international normalized ratio (INR)."

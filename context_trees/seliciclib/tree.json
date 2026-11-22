@@ -93,13 +93,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "video-enhanced",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Video-enhanced refers to the application of video technology to microscopy, resulting in improved visualization of specimens that are invisible to the naked eye due to lack of contrast or spectral characteristics."
-        },
-        {
           "keyword": "contrast",
           "depth": 3,
           "children": [],
@@ -114,15 +107,22 @@
           "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
         },
         {
-          "keyword": "actin",
+          "keyword": "fibrinogen",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "actin is a protein that forms microfilaments and is involved in cell structure and motility, as evidenced by its detection in various cellular assays and its role in cell signaling and cytoskeletal dynamics"
+          "definition": "Fibrinogen is a blood plasma protein that's converted into fibrin during blood clot formation."
+        },
+        {
+          "keyword": "platelets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
         }
       ],
       "duplicate": false,
-      "definition": "VDIC is a technique used in light microscopy to enhance the visualization of cellular structures, particularly actin microfilaments, in conjunction with electron microscopy."
+      "definition": "VDIC is a microscopy technique used to identify fibrinogen binding sites on platelets by visualizing colloidal gold-labeled fibrinogen."
     },
     {
       "keyword": "systems",

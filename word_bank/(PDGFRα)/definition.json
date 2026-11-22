@@ -1,13 +1,18 @@
 {
   "keyword": "(PDGFR\u03b1)",
-  "definition": "(PDGFR\u03b1) is a protein significantly expressed in colorectal cancer and correlates with lymph node metastasis and Duke stage, playing a role in the development, invasion, and metastasis of colorectal cancer.",
+  "search_phrase": "PDGFR\u03b1",
+  "search_forms": [
+    "(PDGFR\u03b1)",
+    "PDGFR\u03b1"
+  ],
+  "definition": "PDGFR\u03b1 is a receptor that is targeted by lenvatinib, a tyrosine kinase inhibitor, and is implicated in tumor angiogenesis, midface development, and is amplified in glioblastoma multiforme.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "protein",
-    "cancer",
-    "metastasis",
-    "stage",
-    "development"
+    "inhibitor",
+    "angiogenesis",
+    "development",
+    "multiforme",
+    "receptor"
   ]
 }

@@ -7,61 +7,40 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "mechanism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
+        },
+        {
           "keyword": "contraction",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "contraction is the process of becoming smaller or tighter, often used to describe muscle contractions, the reduction of economic activity, or the narrowing of a physical space or concept"
-        },
-        {
-          "keyword": "narrowing",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Narrowing refers to the process of reducing the size, scope, or range of something, often to improve efficiency, focus, or accuracy, as seen in various applications such as reducing the scan pulse width in electronic systems, optimizing control strategies, or minimizing the input options in control protocols."
-        },
-        {
-          "keyword": "vessels",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
-        },
-        {
-          "keyword": "muscles",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Muscles are structures in the human body that contract to produce force and motion, as evidenced by their role in supporting physical activities, storing energy, and enabling movement, including the contraction and relaxation observed in electromyography studies."
-        },
-        {
-          "keyword": "arteries",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Arteries are major conduits for blood circulation, playing crucial roles in urban infrastructure, industrial development, and medical procedures such as cardiovascular surgeries and the transportation of nutrients and oxygen in the body."
         }
       ],
       "duplicate": false,
-      "definition": "A substance or mechanism that induces contraction or narrowing, such as in blood vessels, smooth muscles, or arteries."
+      "definition": "Constrictor refers to a mechanism or substance that causes narrowing or contraction, as observed in physiological responses or mechanical devices."
     },
     {
       "keyword": "inflammasome",
       "depth": 2,
       "children": [
         {
-          "keyword": "caspase-1",
+          "keyword": "intracellular",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Caspase-1 is an enzyme that, when activated by the inflammasome, cleaves pro-interleukin-1\u03b2 and pro-IL-18 into their mature, pro-inflammatory forms."
+          "definition": "Intracellular refers to processes, substances, or activities occurring within the cells."
         },
         {
-          "keyword": "IL-1\u03b2",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "IL-1\u03b2 is a pro-inflammatory cytokine that can be suppressed by RNA interference and is associated with various inflammatory responses and conditions."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         },
         {
           "keyword": "pyroptosis",
@@ -76,10 +55,17 @@
           "children": [],
           "duplicate": false,
           "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+        },
+        {
+          "keyword": "caspase-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Caspase-1 is an enzyme that, when activated by the inflammasome, cleaves pro-interleukin-1\u03b2 and pro-IL-18 into their mature, pro-inflammatory forms."
         }
       ],
       "duplicate": false,
-      "definition": "An intracellular multiprotein signaling platform that activates caspase-1 and IL-1\u03b2 release, initiating pyroptosis and pro-inflammatory cytokine secretion in response to danger or pathogen signals."
+      "definition": "Inflammasome is a conserved structure for the intracellular detection of danger or pathogen signals, activating downstream effectors that initiate pyroptosis and the secretion of pro-inflammatory cytokines."
     },
     {
       "keyword": "activation",

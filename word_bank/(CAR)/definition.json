@@ -1,11 +1,17 @@
 {
   "keyword": "(CAR)",
-  "definition": "CAR refers to carbon monoxide-confirmed continuous abstinence rates, a measure of smoking cessation efficacy.",
+  "search_phrase": "CAR",
+  "search_forms": [
+    "(CAR)",
+    "CAR"
+  ],
+  "definition": "Chimeric Antigen Receptor (CAR) T cell therapy is an adoptive immunotherapy employing genetically modified T cells, specifically targeting CD19 on B cells, to treat certain types of blood cancers.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "monoxide",
-    "abstinence",
-    "cessation"
+    "(CAR)",
+    "cells",
+    "immunotherapy",
+    "modified"
   ]
 }

@@ -1,7 +1,122 @@
 {
   "keyword": "ferrous_fumarate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "additive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "harm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+        },
+        {
+          "keyword": "exposures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exposures refer to the process of subjecting materials, systems, or organisms to various conditions or stimuli to observe effects, such as light exposures affecting hormone levels or metal exposures in packaging materials."
+        },
+        {
+          "keyword": "modalities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modalities refer to different methods, approaches, or systems used in various contexts such as medical imaging, treatment protocols, and diagnostic techniques."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Additive refers to the combination of effects, such as the additive harm from both industrial pollution exposures and drug-related exposures, or the additive benefits of combining different treatment modalities like hypnosis and cognitive-behavioral therapy."
+    },
+    {
+      "keyword": "deficiency",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "operators",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operators are individuals who apply computational models to predict fluid, thermal and particle transport in semiconductor process equipment, and are involved in various roles such as equipment designers, process condition optimizers, and paramedics."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "self-sensing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Self-sensing refers to the ability of materials, devices, or systems to monitor and respond to changes in their environment or condition without external sensors, typically through intrinsic electrical, mechanical, or other property changes."
+        },
+        {
+          "keyword": "detection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detection is the identification of quasi-periodic oscillations (QPOs) in the gamma-ray light curve of 3C 454.3, with a dominant period of approximately 47 days, and simultaneous marginal detection in optical light curves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+    },
+    {
+      "keyword": "formulations",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mechanism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
+        },
+        {
+          "keyword": "nanoparticles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanoparticles are small particles used in various applications, including drug delivery, diagnostics, and material science, characterized by their ability to cross biological barriers and interact with biological systems."
+        },
+        {
+          "keyword": "siRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "siRNA refers to small interfering RNA, a class of double-stranded RNA molecules that interfere with the expression of specific genes"
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Formulations refer to different methodologies and structures applied in various biomedical and pharmaceutical contexts, such as embedding pixel-wise contextual attention mechanisms in neural networks, creating lipid nanoparticle formulations for siRNA delivery, establishing methods for tracking performance, and developing cosmetic formulations for hair growth."
+    }
+  ],
+  "definition": "ferrous fumarate is a compound of trace elements authorized in the EU as a nutritional additive, used in the treatment of iron deficiency and in various iron supplement formulations."
 }

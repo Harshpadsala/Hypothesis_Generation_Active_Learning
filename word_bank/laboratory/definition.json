@@ -1,12 +1,16 @@
 {
   "keyword": "laboratory",
-  "definition": "A facility equipped for scientific research and experiments, often involving complex setups and specialized equipment.",
+  "search_phrase": "laboratory",
+  "search_forms": [
+    "laboratory"
+  ],
+  "definition": "laboratory is a controlled environment used for scientific research and experimentation",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "environment",
     "research",
-    "experiments",
-    "setups",
-    "equipment"
-  ]
+    "experimentation"
+  ],
+  "fix": "07 few-shot retry"
 }

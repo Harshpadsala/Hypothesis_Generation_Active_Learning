@@ -25,33 +25,90 @@
       "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
     },
     {
-      "keyword": "sarcomas",
+      "keyword": "melphalan",
       "depth": 2,
       "children": [
         {
-          "keyword": "cancer",
+          "keyword": "agent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
-          "keyword": "femur",
+          "keyword": "regimens",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The femur refers to the long bone in the thigh, which is the strongest and longest bone in the human body, extending from the hip to the knee."
+          "definition": "Regimens are structured plans or programs designed to achieve specific health or treatment outcomes, often involving controlled dosages, timing, and application methods of medications or therapies."
         },
         {
-          "keyword": "surgery",
+          "keyword": "transplantation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
+          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+        },
+        {
+          "keyword": "myeloma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Multiple myeloma is a type of blood cancer characterized by excessive proliferation of plasma cells, associated with elevated levels of circulating proteasomes and specific cytogenetic abnormalities."
+        },
+        {
+          "keyword": "cytarabine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cytarabine is a chemotherapeutic agent used in the treatment of various hematologic malignancies, including acute myeloid leukemia and non-Hodgkin's lymphoma, often in combination with other drugs, and is associated with specific hematological and biochemical parameters changes."
         }
       ],
       "duplicate": false,
-      "definition": "Sarcomas are a rare type of cancer, about 0.2% of all cancers, with the most frequent location being the femur, and often require substantial anatomical sacrifices during surgery."
+      "definition": "Melphalan is a chemotherapeutic agent used in conditioning regimens for allogeneic stem cell transplantation and in the treatment of multiple myeloma and other cancers, often in combination with other drugs such as cyclophosphamide, prednisone, and busulfan."
+    },
+    {
+      "keyword": "hyperthermia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "temperature",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Temperature is a measure of the thermal state of a system, often associated with heat and environmental conditions affecting biological processes and human comfort."
+        },
+        {
+          "keyword": "thermoregulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thermoregulation is the process involving the maintenance of optimal body temperature through physiological and behavioral adjustments, as exemplified by the evolution of cooking and clothing in humans, and the thermoregulatory behaviors observed in rodents and crocodiles."
+        },
+        {
+          "keyword": "stroke",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
+        },
+        {
+          "keyword": "heat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heat is a form of energy related to the motion of particles and can be measured in terms of temperature, used in various contexts such as in heat maps for pedestrian dispersion, in sensors for measuring electrical resistance changes, in climatic conditions affecting crop productivity, and in medical conditions like heat stroke."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hyperthermia refers to elevated body temperature due to failed thermoregulation, often associated with poor outcomes in conditions like stroke, and can be induced by factors such as environmental heat, hyperthermia in medical treatments, or pharmacological agents."
     },
     {
       "keyword": "perfusion",
@@ -95,7 +152,36 @@
       ],
       "duplicate": false,
       "definition": "Perfusion is the process of delivering blood or other fluid to tissues and organs, often utilized in medical contexts such as organ perfusion, tissue preservation, and drug delivery systems."
+    },
+    {
+      "keyword": "sarcomas",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "femur",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The femur refers to the long bone in the thigh, which is the strongest and longest bone in the human body, extending from the hip to the knee."
+        },
+        {
+          "keyword": "surgery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sarcomas are a rare type of cancer, about 0.2% of all cancers, with the most frequent location being the femur, and often require substantial anatomical sacrifices during surgery."
     }
   ],
-  "definition": "Tasonermin is a recombinant cytokine used in the therapeutical treatment of extremity sarcomas, often as part of a multimodal approach including hyperthermic isolated limb perfusion."
+  "definition": "Tasonermin is a cytokine used in combination with melphalan for hyperthermic isolated limb perfusion in the treatment of limb soft tissue sarcomas."
 }

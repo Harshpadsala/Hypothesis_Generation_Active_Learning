@@ -1,10 +1,18 @@
 {
   "keyword": "coenzyme",
-  "definition": "A catalytic substance involved in the cellular conversion of food into energy and essential for intermediary metabolism.",
+  "search_phrase": "coenzyme",
+  "search_forms": [
+    "coenzyme"
+  ],
+  "definition": "Coenzyme is a non-protein chemical compound that assists enzymes in catalyzing biochemical reactions, particularly those involving the transfer of electrons or specific functional groups.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "metabolism",
-    "conversion"
-  ]
+    "non-protein",
+    "compound",
+    "catalyze",
+    "reactions",
+    "electrons"
+  ],
+  "fix": "07 few-shot retry"
 }

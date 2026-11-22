@@ -17,7 +17,7 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
@@ -68,120 +68,41 @@
       "definition": "Risk-taking is a strategy or behavior involving exposure to danger or uncertainty, often leading to potential negative outcomes but sometimes pursued for potential rewards or growth."
     },
     {
-      "keyword": "sociability",
+      "keyword": "PPI",
       "depth": 2,
       "children": [
         {
-          "keyword": "interactions",
+          "keyword": "chip",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+          "definition": "chip is a component used in various applications for storing and processing data"
         },
         {
-          "keyword": "anxiety",
+          "keyword": "microprocessors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+          "definition": "Microprocessors are integral components embedded in agents for multiagent systems to enhance intelligence, commonly used in embedded systems architecture, and integral to various control strategies and applications across industries."
         },
         {
-          "keyword": "aggression",
+          "keyword": "communication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Aggression is expressed through outward behavior towards a neutral object or internalized, and is associated with frustration, as well as being a factor in various contexts such as driver behavior, light exposure effects, and social interactions."
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
         },
         {
-          "keyword": "memory",
+          "keyword": "devices",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Memory, particularly in the context of concussions and mathematical problem-solving skills, can exhibit lasting impairments such as persistent memory loss and difficulties with attention and delayed memory, which may persist for months or affect performance."
-        },
-        {
-          "keyword": "aftertreatment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Aftertreatment is a process applied to exhaust gases in vehicles and industrial applications to reduce emissions and comply with environmental regulations, often involving catalytic converters and selective catalytic reduction systems."
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
         }
       ],
       "duplicate": false,
-      "definition": "Sociability refers to the propensity of individuals or groups to engage in social interactions, which can be influenced by factors such as anxiety, aggression, and environmental conditions, and is associated with various aspects of human and animal behavior, including the impact of isolation, the role of sociability in mental health, and the effects of sociability on learning and memory."
-    },
-    {
-      "keyword": "movements",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "sonography",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sonography is a diagnostic imaging technique using ultrasound to visualize internal organs, muscles, and assess wound pathology, commonly used in obstetric examinations and for evaluating fetal viability."
-        },
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "coils",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Coils are used in various medical and technological applications, including embolization of aneurysms, magnetic resonance imaging, wireless power transfer systems, and as components in inductive heating coils for PCBs."
-        },
-        {
-          "keyword": "prestress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Prestress refers to the application of stress to a structure or system to improve its performance, stability, or to maintain a baseline state, such as in the reinforcement of concrete aqueducts, monitoring of large structures, or the regulation of physiological responses."
-        },
-        {
-          "keyword": "shims",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Shims are adjustable components used in various applications to correct for inhomogeneities, improve image quality, or enhance mechanical stability."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
-    },
-    {
-      "keyword": "receptor",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "signals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
-        },
-        {
-          "keyword": "binding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+      "definition": "PPI is a support chip used in microprocessors for communication with outside peripheral devices."
     }
   ],
-  "definition": "Sumanirole is a selective D2 receptor agonist used in research to modulate behaviors such as risk-taking, sociability, and involuntary movements, and its effects are influenced by interactions with other receptors like D3R and A2AR."
+  "definition": "Sumanirole is a selective D2 receptor agonist used in research to study its effects on various behaviors and physiological processes."
 }

@@ -1,11 +1,15 @@
 {
   "keyword": "neonate",
-  "definition": "A newborn infant, particularly one that is very low birthweight or premature.",
+  "search_phrase": "neonate",
+  "search_forms": [
+    "neonate"
+  ],
+  "definition": "neonate is a newborn infant, specifically within the first 28 days after birth",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "infant",
-    "birthweight",
-    "premature"
-  ]
+    "newborn",
+    "infant"
+  ],
+  "fix": "07 few-shot retry"
 }

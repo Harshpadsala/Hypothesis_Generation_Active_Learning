@@ -3,6 +3,35 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "oxidase-A",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        },
+        {
+          "keyword": "norepinephrine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norepinephrine is a neurotransmitter and hormone associated with the body's stress response, involved in emotional reactions to stress, and can lead to depression when chronically released."
+        },
+        {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Monoamine oxidase-A is an enzyme that regulates biliary proliferation and liver fibrosis during cholestasis and is involved in the metabolism of neurotransmitters such as serotonin, norepinephrine, and dopamine."
+    },
+    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -46,106 +75,34 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "MAOI",
+      "keyword": "antidepressant",
       "depth": 2,
       "children": [
         {
-          "keyword": "inhibitors",
+          "keyword": "depression",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
         },
         {
-          "keyword": "modulators",
+          "keyword": "medication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Modulators are entities that influence or control various biological, chemical, physical, or mechanical processes, systems, or responses, such as enzyme activity, signal transduction, or system control in machinery."
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
         },
         {
-          "keyword": "crises",
+          "keyword": "neurotransmitters",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Crises refer to periods of intense difficulty, trouble, or danger, often requiring immediate attention or intervention, as evidenced by various instances ranging from health emergencies, environmental challenges, to socio-political upheavals."
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
         }
       ],
       "duplicate": false,
-      "definition": "MAOI is a class of monoamine oxidase inhibitors used in the treatment of depression, which can interact with other serotonergic modulators and increase the risk of hypertensive crises."
-    },
-    {
-      "keyword": "selective",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "methods",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
-        },
-        {
-          "keyword": "parameters",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
-        },
-        {
-          "keyword": "efficiency",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
-        },
-        {
-          "keyword": "accuracy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
-        },
-        {
-          "keyword": "performance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Selective refers to methods or processes that are designed to target or focus on specific elements, conditions, or parameters, often to improve efficiency, accuracy, or performance, while excluding others."
-    },
-    {
-      "keyword": "reversible",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "states",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
-        },
-        {
-          "keyword": "conditions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
-        },
-        {
-          "keyword": "mechanisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Reversible refers to processes or states that can return to their original condition after undergoing changes, often through specific mechanisms or conditions."
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
     }
   ],
-  "definition": "Toloxatone is a reversible and selective monoamine oxidase inhibitor (MAOI) of the isoenzyme A, used in the treatment of depression."
+  "definition": "Toloxatone is a reversible monoamine oxidase-A inhibitor used in the treatment of depression."
 }

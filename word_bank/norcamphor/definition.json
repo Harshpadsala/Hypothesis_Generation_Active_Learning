@@ -1,13 +1,16 @@
 {
   "keyword": "norcamphor",
-  "definition": "Norcamphor is a terpene that, along with camphor and fenchone, has been identified as a ligand for Olfr57 without inducing its activation, suggesting a potentially narrow binding pocket, and is involved in various chemical syntheses and enzyme interactions.",
+  "search_phrase": "norcamphor",
+  "search_forms": [
+    "norcamphor"
+  ],
+  "definition": "Norcamphor is a compound that undergoes specific hydroxylation reactions catalyzed by cytochrome P450cam, yielding different regioselective hydroxylation products compared to its structural analog camphor.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "terpene",
-    "ligand",
-    "Olfr57",
+    "P450cam",
     "hydroxylation",
-    "P450cam"
+    "regioselectivity",
+    "camphor"
   ]
 }

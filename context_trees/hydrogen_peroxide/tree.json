@@ -1,7 +1,123 @@
 {
   "keyword": "hydrogen_peroxide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "(EDHF)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "muscle",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+        },
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EDHF is an endothelium-derived hyperpolarizing factor that relaxes vascular smooth muscle through the activation of potassium channels, particularly significant in smaller resistance vessels."
+    },
+    {
+      "keyword": "muscle",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "contract",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contract refers to a legally binding agreement between parties that outlines the terms and conditions of their relationship or transaction."
+        },
+        {
+          "keyword": "fibers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibers are structures that appear in various contexts such as twistor lines in complex projective space, nerve fibers in the compound action potential, hollow fibers in cell retention systems, and components of optical communication systems and artificial turf fill materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+    },
+    {
+      "keyword": "channels",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "channel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A passage or medium through which something is conveyed or transferred, such as a communication channel, a physical channel like a river or a beam, or a conceptual channel like a semiotic status in ritual context."
+        },
+        {
+          "keyword": "predistorter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
+        },
+        {
+          "keyword": "spectroscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+        },
+        {
+          "keyword": "microarrays",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microarrays are a technology used to measure, simultaneously, the level of gene expression for every gene in a genome."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+    },
+    {
+      "keyword": "decomposition",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "consequences",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'consequences' refers to the outcomes or effects that result from specific actions, decisions, or events, often with a focus on the negative or undesirable impacts in various contexts such as technology, health, environmental issues, or social interactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Decomposition refers to the process of organic matter breakdown, particularly in harsh climatic conditions that challenge biological processes and organic waste decomposition, often in regions reliant on natural resources and labor, and bearing environmental consequences of legacy wastes."
+    }
+  ],
+  "definition": "Hydrogen peroxide acts as an endothelium-derived hyperpolarizing factor (EDHF), relaxing underlying vascular smooth muscle by opening potassium channels, and is involved in the catalytic decomposition in monopropellant-powered pneumatic systems."
 }

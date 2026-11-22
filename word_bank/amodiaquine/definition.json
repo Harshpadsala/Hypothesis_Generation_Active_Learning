@@ -1,12 +1,15 @@
 {
   "keyword": "amodiaquine",
-  "definition": "Amoiaquine is a 4-aminoquinoline compound used as a partner drug with artemisinins for malaria treatment, often associated with unpleasant side-effects leading to non-compliance.",
+  "search_phrase": "amodiaquine",
+  "search_forms": [
+    "amodiaquine"
+  ],
+  "definition": "Amodiaquine is an antimalarial drug used in combination with other medications for the treatment of malaria.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "4-aminoquinoline",
-    "drug",
-    "treatment",
-    "side-effects"
-  ]
+    "antimalarial",
+    "malaria"
+  ],
+  "fix": "07 few-shot retry"
 }

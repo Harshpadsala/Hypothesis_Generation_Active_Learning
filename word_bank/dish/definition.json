@@ -1,12 +1,15 @@
 {
   "keyword": "dish",
-  "definition": "A large, expensive apparatus used for viewing sporting events, specifically mentioned as a $100,000 device for watching games at the Rand Institute in Santa Monica.",
+  "search_phrase": "dish",
+  "search_forms": [
+    "dish"
+  ],
+  "definition": "Dish is a flat container used for serving or holding food, as depicted in various cultural and culinary contexts.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "events",
-    "viewing",
-    "apparatus",
-    "Monica"
-  ]
+    "food",
+    "container"
+  ],
+  "fix": "07 few-shot retry"
 }

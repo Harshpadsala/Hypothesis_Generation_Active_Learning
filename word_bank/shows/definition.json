@@ -1,11 +1,18 @@
 {
   "keyword": "shows",
-  "definition": "demonstrates the existence of Hawking radiation and its thermal appearance to an outside observer, despite the non-static nature of the problem indicated by time-dependent physical quantities.",
+  "search_phrase": "shows",
+  "search_forms": [
+    "shows"
+  ],
+  "definition": "shows the derivation of Hawking radiation based on canonical quantization of a massless scalar field in the background of a Schwarzschild black hole using Lemaitre coordinates.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "radiation",
-    "quantities",
-    "appearance"
-  ]
+    "quantization",
+    "field",
+    "hole",
+    "coordinates"
+  ],
+  "fix": "07 few-shot retry"
 }

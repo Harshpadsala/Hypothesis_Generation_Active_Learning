@@ -3,65 +3,123 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "fluorophore",
+      "keyword": "probe",
       "depth": 2,
       "children": [
         {
-          "keyword": "fluorescence",
+          "keyword": "measurements",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
+          "definition": "Measurements refer to the quantitative assessment of physical quantities, properties, or dimensions, typically using instruments or standardized procedures, to obtain objective data for analysis or comparison."
         },
         {
-          "keyword": "emission",
+          "keyword": "observations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Emission is the release or discharge of energy, particles, or waves, especially as a product of a particular process or activity."
+          "definition": "Observations confirm that the isolation obtained when a signal is transmitted only on the in-phase channel is higher than on the quadrature channel."
         },
         {
-          "keyword": "wavelength",
+          "keyword": "data",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Wavelength is a physical property of light or other electromagnetic radiation related to the distance between successive peaks or troughs, used in various contexts such as laser treatment, flagella identification, vacuum spectrometry, and HPLC analysis."
-        },
-        {
-          "keyword": "excitation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Excitation refers to the process of stimulating a system or substance to a higher energy state, often involving the spread of excitation over physiological systems such as the heart, or the use of computers to simulate and visualize system responses."
-        },
-        {
-          "keyword": "lines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "In the context of various technologies and biological structures, 'lines' refer to specific configurations such as transmission lines, coplanar waveguides, and microstrip lines, which are integral components in microwave engineering and medical imaging techniques."
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
         }
       ],
       "duplicate": false,
-      "definition": "A fluorophore is a fluorescent chemical compound that can re-emit light when excited by a specific wavelength, used in various biomedical applications such as tagging proteins for imaging, measuring glucose levels, and detecting biomarkers."
+      "definition": "A probe is a method or device used to investigate, examine, or test by taking measurements or observations, often to gather specific data or information"
     },
     {
-      "keyword": "binding",
+      "keyword": "albumin",
       "depth": 2,
       "children": [
         {
-          "keyword": "connection",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "contiguous",
+          "keyword": "patients",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
+        },
+        {
+          "keyword": "food",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+        },
+        {
+          "keyword": "tests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Albumin is a protein used in medical treatments for critically ill patients with shock, sepsis, and respiratory failure, and is also a component of vegan and vegetarian food alternatives, as well as a key substance in various diagnostic tests and research studies."
+    },
+    {
+      "keyword": "assays",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "studies",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "presence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Presence refers to the existence or occurrence of a particular condition, factor, or entity in a specified context or environment."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Assays are experimental procedures carried out in scientific studies to test a hypothesis, measure the presence, amount, or activity of a substance, or evaluate the effects of treatments."
+    },
+    {
+      "keyword": "spectroscopy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
         },
         {
           "keyword": "interaction",
@@ -69,47 +127,75 @@
           "children": [],
           "duplicate": false,
           "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+        },
+        {
+          "keyword": "quantification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantification is the process of measuring and analyzing numerical values to determine the quantity, extent, or volume of a variable or phenomenon."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
         }
       ],
       "duplicate": false,
-      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+      "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
     },
     {
-      "keyword": "rOv20",
+      "keyword": "studies",
       "depth": 2,
       "children": [
         {
-          "keyword": "DAUDA",
+          "keyword": "examination",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "DAUDA is a fluorescent fatty acid analogue that is released upon binding of liver fatty acid-binding protein (FABP) to anionic phospholipid vesicles, resulting in a loss of fluorescence intensity."
+          "definition": "Examination is a systematic review or analysis of data, phenomena, or systems, often to assess characteristics, effects, or outcomes."
         },
         {
-          "keyword": "emission",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Emission is the release or discharge of energy, particles, or waves, especially as a product of a particular process or activity."
-        },
-        {
-          "keyword": "peak",
+          "keyword": "investigation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Peak refers to the highest point or maximum level reached by a wave, quantity, or value, often used to describe the maximum gain or performance in various contexts such as antenna design, security vulnerabilities, and biological studies."
+          "definition": "Investigation is the process of examining, researching, or inquiring into various subjects or phenomena in a systematic and detailed manner."
         },
         {
-          "keyword": "nano-meters",
+          "keyword": "subject",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": null
+          "definition": "The subject of this research is novel \u2018Bridge to Terabithia\u2019 by Katherine Paterson and the object of this research is relative clause in novel \u2018Bridge to Terabithia\u2019 by Katherine Paterson."
+        },
+        {
+          "keyword": "information",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Information is data or details that can be used to gain knowledge or make decisions."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
         }
       ],
       "duplicate": false,
-      "definition": "rOv20 shifts the peak emission of DAUDA from 541 nm to 485 nm, increasing emission intensity."
+      "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
     }
   ],
-  "definition": "Dansylamide exhibits minimal binding to rOv20, indicating that its fluorophore group does not contribute to the binding of dansylated fatty acids."
+  "definition": "Dansylamide is a typical ICT probe with favorable serum albumin sensitivity, used in fluorescent probe design and protein binding studies, and has specific interactions with human serum albumin and other compounds."
 }

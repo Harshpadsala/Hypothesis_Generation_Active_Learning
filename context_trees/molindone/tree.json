@@ -50,6 +50,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
           "keyword": "neuroleptic",
           "depth": 3,
           "children": [],
@@ -57,22 +64,15 @@
           "definition": "Neuroleptic refers to a class of medication used to treat psychiatric and other disorders, which can induce parkinsonism and is associated with neuroleptic malignant syndrome, characterized by high fever, muscle rigidity, and autonomic dysfunction."
         },
         {
-          "keyword": "dopamine",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
-        },
-        {
-          "keyword": "antagonist",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "Dihydroindolone is a dihydroindolone neuroleptic with dopamine D 2 and D 5 receptor antagonist activity."
+      "definition": "Dihydroindolone is a core structure found in potent and selective MEK kinase inhibitors and a neuroleptic compound with dopamine D2 and D5 receptor antagonist activity."
     },
     {
       "keyword": "schizophrenia",

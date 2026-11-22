@@ -1,6 +1,187 @@
 {
   "keyword": "dexverapamil",
   "depth": 1,
-  "children": [],
-  "definition": null
+  "children": [
+    {
+      "keyword": "modulator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "signal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signal refers to a piecewise function or a communicative gesture that conveys information, often used to indicate a change or to initiate an action, as observed in historical events, biological processes, and technological applications."
+        },
+        {
+          "keyword": "telecommunications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Telecommunications refers to the use of telecommunications technologies to provide medical information and services, including live videoconferencing, store-and-forward videoconferencing, remote patient monitoring, and mobile health, which involves the use of electronic information and telecommunications technologies to support long-distance clinical healthcare."
+        },
+        {
+          "keyword": "biological",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biological refers to processes, mechanisms, or phenomena that are characteristic of living organisms, such as cellular functions, DNA repair, or circadian rhythms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A modulator is a device or substance that alters the characteristics or behavior of another, such as a signal modulator in telecommunications or a biological modulator in physiological processes."
+    },
+    {
+      "keyword": "P-glycoprotein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "transporter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P-glycoprotein is a protein that plays a significant role in drug resistance, particularly in the context of cancer chemotherapy, by acting as a drug efflux transporter and is associated with multidrug resistance."
+    },
+    {
+      "keyword": "P-170",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+        },
+        {
+          "keyword": "pump",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pump is a mechanical device used to move fluids or gases by mechanical action, often involving a reciprocating or rotary mechanism to create flow."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P-170 is a glycoprotein that functions as an efflux pump, contributing to multidrug resistance in cancer cells by lowering intracellular accumulation of various antineoplastic agents."
+    },
+    {
+      "keyword": "assays",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "studies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "presence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Presence refers to the existence or occurrence of a particular condition, factor, or entity in a specified context or environment."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Assays are experimental procedures carried out in scientific studies to test a hypothesis, measure the presence, amount, or activity of a substance, or evaluate the effects of treatments."
+    },
+    {
+      "keyword": "escalation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intensity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intensity refers to the degree or magnitude of a particular phenomenon, often measured in terms of concentration, strength, or vigor, and can be applied across various contexts such as medical conditions, environmental factors, or performance metrics."
+        },
+        {
+          "keyword": "magnitude",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Magnitude refers to a measure of size, extent, quantity, or importance, often used to describe the scale or impact of an event, object, or concept."
+        },
+        {
+          "keyword": "severity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Severity refers to the intensity or seriousness of a condition, event, or phenomenon, often used to describe the impact or consequences on health, economic, or environmental aspects."
+        },
+        {
+          "keyword": "manufacturing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Manufacturing is the process of converting raw materials into finished goods through various industrial processes, often involving the use of machinery and labor."
+        },
+        {
+          "keyword": "quality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "quality refers to the standard or level of excellence associated with a particular process, product, or service, often evaluated through feedback, measurements, or comparisons."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Escalation is the process of increasing intensity, magnitude, or severity, often observed in drug manufacturing yield and quality, regulatory enforcement, communication demands, and various scientific and medical procedures."
+    }
+  ],
+  "definition": "Dexverapamil is a multidrug resistance modulator that effectively blocks the function of P-glycoprotein (P-170) with reduced cardiovascular side effects, allowing for dose escalations that modulate multidrug resistance (MDR) in vitro assays."
 }

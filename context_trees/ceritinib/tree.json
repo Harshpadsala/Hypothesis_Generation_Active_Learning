@@ -79,29 +79,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "gain",
+          "keyword": "kinase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
-          "keyword": "carcinoma",
+          "keyword": "neuroblastoma",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+          "definition": "Neuroblastoma is a malignant tumor commonly occurring in children, categorized into undifferentiated, poorly-differentiated, and differentiating types based on pathological differentiation, and is the most malignant of all neuroblastic tumors."
         },
         {
-          "keyword": "prognosis",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Prognosis refers to the anticipated outcome or course of a disease, including the chances of recovery, recurrence, and survival."
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         }
       ],
       "duplicate": false,
-      "definition": "(ALK) refers to the gene copy number gain in hepatocellular carcinoma patients, which is associated with a poorer prognosis."
+      "definition": "ALK refers to anaplastic lymphoma kinase, a transmembrane receptor kinase involved in cell proliferation, migration, and invasion, particularly in neuroblastoma and anaplastic lymphoma, and is a target for novel treatments in these cancers."
     },
     {
       "keyword": "mutation",

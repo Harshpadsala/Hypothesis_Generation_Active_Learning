@@ -68,15 +68,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
           "keyword": "TD(\u03bb)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
         },
         {
           "keyword": "filter",
@@ -137,18 +136,11 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "bacteria",
+          "keyword": "agent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
-        },
-        {
-          "keyword": "viruses",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Viruses are infectious agents that can cause a variety of diseases, including respiratory, hepatic, and neurological disorders, and are known to be transmitted through various means such as blood transfusions, sexual contact, and contaminated food or water."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "microorganisms",
@@ -158,22 +150,22 @@
           "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
+          "keyword": "objects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Objects are entities that can be identified, catalogued, and analyzed for their characteristics, usage, and impact in various contexts such as injury patterns in films, medical diagnoses, and mechanical systems."
+        },
+        {
           "keyword": "surfaces",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "In the context of various studies, surfaces refer to metal components of anesthesia machines, chip surfaces in quantum processors, and the surfaces of immobilized pellets in wastewater treatment, as well as the surfaces of THz systems and intelligent reflecting surfaces."
-        },
-        {
-          "keyword": "equipment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Equipment refers to tools, machinery, and other durable goods utilized in various processes, including medical procedures, industrial operations, and scientific research."
         }
       ],
       "duplicate": false,
-      "definition": "A substance used to kill bacteria, viruses, and other microorganisms on surfaces, equipment, and materials to prevent infection and maintain hygiene."
+      "definition": "Disinfectant is a chemical or physical agent used to eliminate or reduce harmful microorganisms on inanimate objects and surfaces to a level that is not harmful to health."
     },
     {
       "keyword": "extraction",
@@ -184,7 +176,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A methodical process or series of actions conducted to achieve a specific end, often utilized in medical and technical contexts such as surgical operations, data processing, or experimental setups."
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
         },
         {
           "keyword": "roots",

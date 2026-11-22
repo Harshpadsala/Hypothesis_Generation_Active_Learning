@@ -39,6 +39,78 @@
       "definition": "Heparin is a medication used for anticoagulation, often administered to prevent blood clots in patients with conditions such as deep vein thrombosis or pulmonary embolism."
     },
     {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "thromboembolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "clot",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A blood clot is a collection of blood that has changed from a liquid to a gel, forming a semi-solid mass that can obstruct blood vessels and lead to conditions such as deep vein thrombosis, pulmonary embolism, stroke, and myocardial infarction."
+        },
+        {
+          "keyword": "vessel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A vessel is a structure that can be used as a substitute for arteries, tolerating arterial pressure without aneurysm formation, as demonstrated by Carrel and Guthrie."
+        },
+        {
+          "keyword": "embolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Embolism refers to the obstruction of a blood vessel by a blood clot or other foreign matter circulating in the bloodstream, leading to complications such as pulmonary embolism, deep vein thrombosis, and arterial embolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thromboembolism refers to the formation of a blood clot within a blood vessel that subsequently dislodges and obstructs blood flow, potentially causing life-threatening complications such as pulmonary embolism."
+    },
+    {
       "keyword": "prophylaxis",
       "depth": 2,
       "children": [
@@ -90,7 +162,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A methodical process or series of actions conducted to achieve a specific end, often utilized in medical and technical contexts such as surgical operations, data processing, or experimental setups."
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
         },
         {
           "keyword": "manipulation",
@@ -125,5 +197,5 @@
       "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
     }
   ],
-  "definition": "Ardeparin is a low molecular weight heparin (LMWH) used for prophylaxis after lower extremity joint replacement surgery and is expected to be marketed for the same indication, with a unique characteristic of dose adjustment not based on weight unlike other LMWHs."
+  "definition": "Ardeparin is a low molecular weight heparin currently being evaluated as an antithrombotic agent, used for prophylaxis against venous thromboembolism, particularly after orthopedic surgeries, without the need for routine laboratory monitoring."
 }

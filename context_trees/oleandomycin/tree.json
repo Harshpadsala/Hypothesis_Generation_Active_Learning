@@ -72,29 +72,36 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "fluid",
+          "keyword": "device",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A fluid-based model is used to describe the evolution of roles of mobile nodes in relation to user behaviors and the optimization of delivery latency versus energy consumption in ICN-based 5G D2D caching strategies."
+          "definition": "A tool or instrument used for a specific purpose, such as a glass perfusion device for maintaining sterility or a respiratory signal capture device for monitoring abdomen respiratory signals."
         },
         {
-          "keyword": "mechanical",
+          "keyword": "fluids",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mechanical pertains to machinery or the application of machinery, often involving the use of power for movement or the transformation of energy."
+          "definition": "Fluids are substances that flow and conform to the shape of their containers, exhibiting dramatic changes in rheological properties such as viscosity or yield stress in the presence of an electric field, as seen in Electro-Rheological Fluids (ERFs)."
         },
         {
-          "keyword": "transfer",
+          "keyword": "gases",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transfer is the act of moving or conveying something from one place to another, as seen in various contexts such as the transfer of power, goods, or knowledge."
+          "definition": "Gases are various substances that can exist in a gaseous state at room temperature and play roles in physiological processes, environmental studies, and industrial applications."
+        },
+        {
+          "keyword": "mechanism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
         }
       ],
       "duplicate": false,
-      "definition": "A device that mechanically moves fluids or gases, typically used to transfer liquids or circulate fluids within a system"
+      "definition": "Pump is a mechanical device used to move fluids or gases by mechanical action, often involving a reciprocating or rotary mechanism to create flow."
     },
     {
       "keyword": "modification",

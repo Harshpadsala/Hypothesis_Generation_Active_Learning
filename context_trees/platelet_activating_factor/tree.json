@@ -1,7 +1,130 @@
 {
   "keyword": "platelet_activating_factor",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "mediator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "intercessor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An intercessor is a person who mediates or acts as a mediator, especially in a religious context, to facilitate communication or negotiation between others, often seen as a mediator for souls or a mediator in social and political matters."
+        },
+        {
+          "keyword": "facilitator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Facilitator is an individual or entity that aids, supports, or makes possible a process, activity, or communication, often playing a crucial role in enabling or enhancing outcomes in various contexts such as education, healthcare, technology, and social interactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A mediator acts as an intermediary or intercessor, facilitating interactions, transactions, or communications between two or more entities, often to resolve conflicts, manage processes, or enable functionality."
+    },
+    {
+      "keyword": "factor-BB",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "angiogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
+        },
+        {
+          "keyword": "inhibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+        }
+      ],
+      "duplicate": false,
+      "definition": "factor-BB is a cytokine that supports the proliferation and migration of vascular smooth muscle cells and is involved in wound healing and angiogenesis, with its effects modulated by pharmacological inhibition and its expression influenced by various stimuli."
+    },
+    {
+      "keyword": "damage",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "congestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+    },
+    {
+      "keyword": "neovascularization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "angiogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
+        },
+        {
+          "keyword": "(VEGF)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "VEGF expression can be detected in regenerated nerves, with increased positive expression peaking at 4 weeks post-surgery, especially enhanced in the ultrashortwave therapy group compared to BMSC and DMEM groups, indicating its role in promoting Schwann cell differentiation and proliferation, and providing increased blood supply for nerve regeneration."
+        },
+        {
+          "keyword": "disc",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A disc is used in various biomedical and technological applications, including prosthetic devices, energy generation, and data storage systems, as well as in the context of fault-tolerant control systems and magnetic resonance imaging."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neovascularization refers to the formation of new blood vessels, typically in the context of pathological angiogenesis associated with diseases such as retinopathy, intervertebral disc degeneration, and choroidal neovascularization."
+    }
+  ],
+  "definition": "Platelet activating factor is a lipid mediator that, when released by human granulocytes, induces platelet-derived growth factor-BB release and contributes to tissue damage and neovascularization."
 }

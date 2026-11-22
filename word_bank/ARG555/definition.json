@@ -1,12 +1,17 @@
 {
   "keyword": "ARG555",
-  "definition": "Arg555 is an essential arginine residue within the SH2 domain of SH2-B, crucial for its interaction with IRS proteins, as demonstrated by the replacement of Arg555 with glutamate (SH2-B(R555E)) affecting the binding affinity.",
+  "search_phrase": "ARG555",
+  "search_forms": [
+    "ARG555"
+  ],
+  "definition": "Arg555Trp substitution causes Trp555 to be buried in an otherwise empty hydrophobic cavity of the FAS1-4 domain, leading to proteolytic resistance due to reduced flexibility at the cleavage site.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "Trp555",
+    "cavity",
     "domain",
-    "proteins",
-    "interaction",
-    "mutagenesis"
+    "resistance",
+    "flexibility"
   ]
 }

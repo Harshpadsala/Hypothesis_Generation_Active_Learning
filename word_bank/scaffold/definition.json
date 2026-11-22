@@ -1,10 +1,15 @@
 {
   "keyword": "scaffold",
-  "definition": "A structure or framework used to support or shape the development of various biological, physical, or computational systems",
+  "search_phrase": "scaffold",
+  "search_forms": [
+    "scaffold"
+  ],
+  "definition": "Scaffold is a structure used to support or guide the growth of tissue or cells, often employed in tissue engineering and regenerative medicine.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "systems",
-    "framework"
-  ]
+    "engineering",
+    "medicine"
+  ],
+  "fix": "07 few-shot retry"
 }

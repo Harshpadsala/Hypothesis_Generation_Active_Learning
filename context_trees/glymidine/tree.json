@@ -3,9 +3,23 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "sulfonamide",
+      "keyword": "sulfonamide-derived",
       "depth": 2,
       "children": [
+        {
+          "keyword": "diuretics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diuretics are medications used to increase the production of urine, typically to remove excess fluid from the body, and are commonly prescribed for conditions such as hypertension and heart failure."
+        },
+        {
+          "keyword": "antihypertensives",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antihypertensives are medications used to lower blood pressure, often associated with a range of adverse effects that may influence treatment choice and patient adherence."
+        },
         {
           "keyword": "agents",
           "depth": 3,
@@ -14,29 +28,15 @@
           "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
         },
         {
-          "keyword": "synthase",
+          "keyword": "applications",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
-        },
-        {
-          "keyword": "pathway",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
-        },
-        {
-          "keyword": "trimethoprim",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "trimethoprim is an antibiotic used in combination with sulfamethoxazole for treating various infections"
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
         }
       ],
       "duplicate": false,
-      "definition": "Sulfonamide is a class of synthetic antibacterial agents that target the dihydropteroate synthase enzyme in the folate biosynthesis pathway, often used in combination with other drugs like trimethoprim."
+      "definition": "Sulfonamide-derived refers to a class of drugs synthesized starting from sulfonamide precursors, used in various therapeutic applications such as the treatment of hypertension, rheumatoid arthritis, and diabetes."
     },
     {
       "keyword": "antidiabetic",
@@ -104,41 +104,77 @@
       "definition": "Phototoxicity refers to the damage caused to cells or tissues by exposure to light, particularly in the context of photodynamic therapy or fluorescence microscopy, where it is a concern due to potential harm from light exposure."
     },
     {
-      "keyword": "glucose-lowering",
+      "keyword": "GABA",
       "depth": 2,
       "children": [
         {
-          "keyword": "glucose",
+          "keyword": "neurotransmitter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
         },
         {
-          "keyword": "diabetes",
+          "keyword": "spectroscopy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
         },
         {
-          "keyword": "insulin",
+          "keyword": "levels",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
         },
         {
-          "keyword": "inhibitors",
+          "keyword": "depressant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+          "definition": "A depressant is a substance that inhibits certain physiological and psychological functions, often resulting in sedation, reduced central nervous system activity, and impaired reasoning, memory, perception, balance, coordination, and potentially leading to respiratory depression."
+        },
+        {
+          "keyword": "relaxant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaxant refers to agents that induce relaxation, often used in medical procedures to reduce muscle tension or as a means to alleviate anxiety before surgery."
         }
       ],
       "duplicate": false,
-      "definition": "Glucose-lowering refers to the therapeutic strategies and agents used to reduce blood glucose levels in conditions such as diabetes mellitus."
+      "definition": "GABA is the principal inhibitory neurotransmitter in the human brain, measurable with magnetic resonance spectroscopy, and has varying effects on cortical levels across the lifespan, with structural analogs tested for CNS depressant and muscle relaxant activities."
+    },
+    {
+      "keyword": "diuretic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diuresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diuresis refers to the increased production of urine by the kidneys, often induced by medications such as furosemide or as a physiological response to conditions like hypervolemia."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
     }
   ],
-  "definition": "Glymidine is a sulphonamide-derived oral antidiabetic agent that exhibits phototoxicity in vitro and has an effect on glucose-lowering in diabetic patients."
+  "definition": "Glymidine is a sulfonamide-derived oral antidiabetic agent and diuretic that has been investigated for potential phototoxicity in vitro and in vivo, and its effects on GABA content in the cerebral hemispheres of mice."
 }

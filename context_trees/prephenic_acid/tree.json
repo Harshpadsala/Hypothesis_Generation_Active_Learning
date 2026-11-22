@@ -1,7 +1,173 @@
 {
   "keyword": "prephenic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "phenylalanine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "code",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Code is a systematic method of arranging written language, numbers, or symbols according to a set of agreed-upon rules for communication, particularly in computing and data processing."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phenylalanine is an essential amino acid that is incorporated into peptide chains during protein synthesis, and its genetic code was deciphered by Nirenberg."
+    },
+    {
+      "keyword": "tyrosine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tyrosine is a key amino acid involved in various biological processes, including as a component of proteins, a precursor for neurotransmitters, and a target for tyrosine kinase inhibitors in cancer treatment."
+    },
+    {
+      "keyword": "berberine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "extraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+        },
+        {
+          "keyword": "technique",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technique is a method or procedure applied to accomplish a specific task or achieve a particular goal in various contexts such as surgery, research, or analysis."
+        },
+        {
+          "keyword": "design",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Berberine is a compound used in the optimization of ethanol extraction processes for quantified fingerprint techniques and detected in various biological samples and substances, including honey, pollen, and marine wastewater treatment."
+    },
+    {
+      "keyword": "alkaloids",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "anatoxins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anatoxins are a family of alkaloids produced by cyanobacteria that bind to the mammalian nicotinic acetylcholine receptor, causing paralysis."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Alkaloids are a diverse group of naturally occurring compounds, some of which are protease inhibitors and include a family called anatoxins, which bind to mammalian nicotinic acetylcholine receptors causing paralysis."
+    }
+  ],
+  "definition": "Prephenic acid is a metabolite involved in the biosynthetic pathway of amino acids, specifically in the conversion of phenylalanine to tyrosine, and is a precursor in the formation of berberine and other alkaloids."
 }

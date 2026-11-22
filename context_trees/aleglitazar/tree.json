@@ -3,6 +3,35 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
       "keyword": "agonist",
       "depth": 2,
       "children": [
@@ -17,12 +46,55 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "reduction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mass",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "mass is a measure of the amount of matter in an object, typically expressed in kilograms, and used in various contexts such as tracking green turtle home range, assessing primary production for metazooplankton, and analyzing body mass in patients."
+        },
+        {
+          "keyword": "surfing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surfing is an activity involving riding on waves, typically in water, using a surfboard, and is associated with sports, leisure, and cultural symbolism."
+        },
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+        },
+        {
+          "keyword": "output",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
+        },
+        {
+          "keyword": "load",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "load refers to the act of carrying or supporting something, often with effort, as exemplified by truck drivers wrestling with heavy loads or the burden of debt in corporate acquisitions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
     },
     {
       "keyword": "syndrome",
@@ -66,94 +138,7 @@
       ],
       "duplicate": false,
       "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
-    },
-    {
-      "keyword": "diabetes",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disorder",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
-        },
-        {
-          "keyword": "levels",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
-        },
-        {
-          "keyword": "insulin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
-        },
-        {
-          "keyword": "retinopathy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
-        },
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
-    },
-    {
-      "keyword": "failure",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "inefficiency",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inefficiency refers to a general lack of effectiveness or productivity, often due to wastefulness or poor management, as observed in various contexts such as algorithm optimization, whistleblowing discouragement, sound-field threshold testing, guanosine sensitivity, and resource material use in sericulture."
-        },
-        {
-          "keyword": "malfunction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": null
-        }
-      ],
-      "duplicate": false,
-      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
-    },
-    {
-      "keyword": "HDL",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cholesterol",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
-        },
-        {
-          "keyword": "lipoprotein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A lipoprotein is a biochemical assembly that consists of a lipid core and one or more proteins, called apolipoproteins, that enable fats to be transported within the water-based solution of the bloodstream."
-        }
-      ],
-      "duplicate": false,
-      "definition": "HDL refers to high-density lipoprotein, a type of cholesterol often associated with positive cardiovascular health outcomes."
     }
   ],
-  "definition": "Aleglitazar is a dual PPAR\u03b1/\u03b3 agonist under study for its potential to raise HDL, lower triglycerides, and improve insulin sensitivity in patients with acute coronary syndrome and type 2 diabetes, while being associated with an increased risk of heart failure compared to sulfonylureas."
+  "definition": "Aleglitazar is a balanced dual peroxisome proliferator-activated receptor (PPAR)-\u03b1/\u03b3 agonist in Phase III development for cardiovascular risk reduction following acute coronary syndrome in patients with type 2 diabetes."
 }

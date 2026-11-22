@@ -1,0 +1,16 @@
+{
+  "keyword": "byproduct",
+  "search_phrase": "byproduct",
+  "search_forms": [
+    "byproduct"
+  ],
+  "definition": "Byproduct is an additional or secondary product derived from a manufacturing or chemical process, often with potential use or value.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "product",
+    "derived",
+    "manufacturing"
+  ],
+  "fix": "07 few-shot retry"
+}

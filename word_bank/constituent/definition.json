@@ -1,9 +1,12 @@
 {
   "keyword": "constituent",
-  "definition": "A component or part of a larger whole, especially in the context of systems, structures, or compositions such as agroforestry systems, DNA, or pharmaceutical formulations.",
+  "search_phrase": "constituent",
+  "search_forms": [
+    "constituent"
+  ],
+  "definition": "Constituent refers to the individual components or elements that make up a complex structure or system, often analyzed in various scientific and technical contexts.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": [
-    "composition"
-  ]
+  "keyword_verified": true,
+  "children": [],
+  "fix": "07 few-shot retry"
 }

@@ -1,13 +1,14 @@
 {
   "keyword": "circumstance",
-  "definition": "A situation or condition that influences outcomes, decisions, or behaviors, often unpredictable and subject to external factors.",
+  "search_phrase": "circumstance",
+  "search_forms": [
+    "circumstance"
+  ],
+  "definition": "Circumstance refers to the specific conditions or factors that influence an event, situation, or decision.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "situation",
-    "condition",
-    "outcomes",
-    "decisions",
-    "behaviors"
-  ]
+    "conditions"
+  ],
+  "fix": "07 few-shot retry"
 }

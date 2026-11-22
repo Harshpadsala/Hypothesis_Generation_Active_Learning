@@ -1,7 +1,72 @@
 {
   "keyword": "sphinxolide_b",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "macrolides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "rings",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rings are circular formations or series, often used in various contexts such as jewelry, road infrastructure, biological structures, and system components."
+        },
+        {
+          "keyword": "moiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "moiety refers to a section of the same tribe that is considered profane and is responsible for base tasks, contrasting with the sacred section within the same tribe."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Macrolides are a class of antibiotics characterized by large lactone rings with conjugated double bonds and an aminosugar moiety, often exhibiting antifungal activity and used in severe cases of infection, with resistance and therapeutic failure noted."
+    },
+    {
+      "keyword": "cytotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "viability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
+        },
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+    }
+  ],
+  "definition": "Sphinxolide B is a macrolide isolated from an unknown nudibranch and the sponge Neosiphonia superstes, exhibiting potent cytotoxicity against various human carcinoma cells."
 }

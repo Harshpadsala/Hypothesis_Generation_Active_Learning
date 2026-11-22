@@ -3,51 +3,123 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agonist",
+      "keyword": "prodrug",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "metabolized",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
         },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "R-baclofen",
+      "depth": 2,
+      "children": [
         {
           "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "agonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+        },
+        {
+          "keyword": "neurotransmission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmission refers to the process of signal transmission between neurons through the release and reception of neurotransmitters, which can involve various neurotransmitters such as serotonin, dopamine, and glutamate, and is influenced by factors like exercise, stress, and pharmacological interventions."
+        },
+        {
+          "keyword": "intake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intake is the process of consuming food or liquid, as well as the measurement of energy intake in biological systems or the intake of substances in industrial processes."
+        },
+        {
+          "keyword": "tremors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tremors are involuntary, rhythmic muscle movements that can occur at rest or during voluntary movements, often associated with conditions such as Parkinson's disease, essential tremor, and as a symptom of various neurological disorders."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "R-baclofen is a GABAB receptor agonist that modulates neurotransmission, affecting behaviors such as alcohol intake, tremors, and seizures, and has therapeutic potential in conditions like narcolepsy, Fragile X syndrome, and gastroesophageal reflux disease."
     },
     {
-      "keyword": "inhibitor",
+      "keyword": "disease",
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "hypertension",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
         },
         {
-          "keyword": "microorganisms",
+          "keyword": "tuberculosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
         },
         {
-          "keyword": "etching",
+          "keyword": "2019",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+    },
+    {
+      "keyword": "spasticity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reflex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reflex refers to an involuntary and nearly instantaneous movement in response to a stimulus, which is mediated by the nervous system."
         },
         {
           "keyword": "resistance",
@@ -57,95 +129,59 @@
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "pharmaceuticals",
+          "keyword": "speed",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
         }
       ],
       "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+      "definition": "Spasticity is a stretch reflex disorder characterized by an abnormal increase in muscle resistance that is dependent on passive stretch speed, potentially interfering with daily activities, movement, speech, and associated with muscle pain and discomfort."
     },
     {
-      "keyword": "inhibitors",
+      "keyword": "sclerosis",
       "depth": 2,
       "children": [
         {
-          "keyword": "enzymes",
+          "keyword": "condition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
         },
         {
-          "keyword": "function",
+          "keyword": "hardening",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "Hardening is the process where skin becomes more tolerant and improves with continued exposure to a new product, known as skin hardening in dermatology, and the process of increasing resistance or rigidity in materials and structures, such as the hardening of concrete or the hardening of polymer chains in materials science."
         },
         {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "suppression",
+          "keyword": "elasticity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+          "definition": "Elasticity refers to the ability of an object or material to resume its normal shape after being stretched or compressed, as well as the measure of this ability, which is quantified by the modulus of elasticity."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "myelin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Myelin refers to the protective sheath formed by oligodendrocytes in the central nervous system, essential for the propagation of action potentials."
         }
       ],
       "duplicate": false,
-      "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
-    },
-    {
-      "keyword": "trials",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "experiments",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
-        },
-        {
-          "keyword": "data",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
-        },
-        {
-          "keyword": "analysis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
-        },
-        {
-          "keyword": "hypothesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A proposed explanation or supposition set forth for testing or investigation, as observed in various scientific studies and experiments."
-        },
-        {
-          "keyword": "method",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
-        }
-      ],
-      "duplicate": false,
-      "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
+      "definition": "Sclerosis is a pathological condition characterized by the hardening and loss of elasticity of tissue, often affecting the brain and spinal cord in multiple sclerosis, and the joints in osteoarthritis."
     }
   ],
-  "definition": "Arbaclofen is a GABA-B receptor agonist that reduces reflux episodes and symptoms when added to PPI treatment for GERD, and is being tested as an adjunctive therapy in clinical trials."
+  "definition": "Arbaclofen placarbil is a novel transported prodrug of the reflux inhibitor R-baclofen, investigated for the treatment of symptomatic gastroesophageal reflux disease (GERD) and spasticity in patients with multiple sclerosis (MS)."
 }

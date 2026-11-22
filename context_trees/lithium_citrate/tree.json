@@ -1,7 +1,109 @@
 {
   "keyword": "lithium_citrate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "lithium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "niobate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Niobate is a chemical compound that is utilized in various applications such as photonics, piezoelectric energy harvesters, and as a ferroelectric material in electro-optics."
+        },
+        {
+          "keyword": "battery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Battery refers to a collection of methods, tests, and systems used for various purposes such as powering devices, storing energy, or conducting specific procedures like electrode separator inspection in rechargeable battery cells, or providing security measures like surface-to-air missile batteries."
+        },
+        {
+          "keyword": "modulators",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modulators are entities that influence or control various biological, chemical, physical, or mechanical processes, systems, or responses, such as enzyme activity, signal transduction, or system control in machinery."
+        },
+        {
+          "keyword": "batteries",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Batteries are energy storage devices, typically used in portable electronics and electric vehicles, that require maintenance of state of charge and have limitations on charging and discharging power."
+        },
+        {
+          "keyword": "nanofluids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanofluids are nanotechnology-based colloidal suspensions fabricated by suspending nanoparticles in a base liquid, showing potential to improve the heat transfer properties of conventional heat transfer fluids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lithium is utilized in thin films for acoustic delay lines, in batteries for energy storage and power supply, in electro-optic Mach-Zehnder modulators, in the synthesis of dovtinib lactic acid salt, in the fabrication of lithium polymer batteries for prosthetics, in photonic beam combining chips, in the control systems of UAVs, in the preparation of lithium soap-based soy greases, and in the modeling of nanofluids."
+    },
+    {
+      "keyword": "cation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ion is the quintessential mechanism for dealing with complexity in design and control systems, particularly in automated planning and large search spaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cation is a positively charged ion, which is crucial in various biological and chemical processes."
+    },
+    {
+      "keyword": "anion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "ion is the quintessential mechanism for dealing with complexity in design and control systems, particularly in automated planning and large search spaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An anion is a negatively charged ion, typically involved in physiological processes such as redox regulation in cerebral oxygen sensing and anion transport in various biological systems."
+    },
+    {
+      "keyword": "administration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hosting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+    }
+  ],
+  "definition": "Lithium citrate is a salt used in pharmacological applications, typically administered orally as a liquid or capsule, and is a univalent cation that must be paired with an anion for administration."
 }

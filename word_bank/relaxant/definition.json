@@ -1,10 +1,15 @@
 {
   "keyword": "relaxant",
-  "definition": "A substance that induces relaxation, particularly of muscles, often used in medical settings to facilitate procedures or alleviate discomfort.",
+  "search_phrase": "relaxant",
+  "search_forms": [
+    "relaxant"
+  ],
+  "definition": "Relaxant refers to agents that induce relaxation, often used in medical procedures to reduce muscle tension or as a means to alleviate anxiety before surgery.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "relaxation",
-    "use"
-  ]
+    "anxiety",
+    "sedation"
+  ],
+  "fix": "07 few-shot retry"
 }

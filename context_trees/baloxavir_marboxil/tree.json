@@ -1,7 +1,165 @@
 {
   "keyword": "baloxavir_marboxil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "virus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "infect",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infect is the process by which disease-causing agents, such as viruses, bacteria, or parasites, enter and multiply within a host organism, potentially causing harm."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "replicate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "To replicate is to duplicate or reproduce an experiment, process, or system, often to verify results or to understand underlying mechanisms."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+    },
+    {
+      "keyword": "models",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "superintegrable",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A superintegrable system has more integrals of motion than degrees of freedom, with quasi-periodic motions around tori of dimension less than the degrees of freedom."
+        },
+        {
+          "keyword": "problem",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problem is a significant issue or challenge that requires attention, solution, or adjustment."
+        },
+        {
+          "keyword": "oscillator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An oscillator is a system that exhibits periodic motion or fluctuations, often characterized by a regular repetition of a cycle, which can be described by mathematical models such as the simple harmonic oscillator or more complex systems like coupled oscillators."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Models are mathematical or computational representations used to simulate and analyze systems, such as the Kepler problem, harmonic oscillator with rational frequencies, and the rational Calogero-Moser system, which are examples of maximally superintegrable systems."
+    },
+    {
+      "keyword": "agents",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+    }
+  ],
+  "definition": "Baloxavir marboxil is a selective inhibitor of influenza virus cap-dependent endonuclease, with therapeutic activity in preclinical models of influenza A and B virus infections, including strains resistant to current antiviral agents, and is administered as a single oral dose."
 }

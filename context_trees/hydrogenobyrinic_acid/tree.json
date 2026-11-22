@@ -1,7 +1,173 @@
 {
   "keyword": "hydrogenobyrinic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "intermediate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intermediate refers to a state or level that is between two extremes or stages, often used to describe a transitional phase or a point between two distinct conditions."
+    },
+    {
+      "keyword": "biosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+    },
+    {
+      "keyword": "pathway",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "route",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
+        },
+        {
+          "keyword": "direction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+    },
+    {
+      "keyword": "enzyme-mediated",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "catalyze",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyze is to initiate or accelerate a process, development, or change."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "bioremediation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bioremediation is the use of microorganism populations to eliminate hydrocarbon contaminations from the environment, often involving the degradation or transformation of contaminants into nonhazardous or less harmful substances."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Enzyme-mediated refers to a process involving enzymes to catalyze biochemical reactions, often utilized in bioremediation, glycopeptide synthesis, and cellular signaling pathways."
+    },
+    {
+      "keyword": "cobalamin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "B12",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "B12 is a vitamin that is essential for the production of red blood cells and neurological function, and is involved in the metabolism of every cell of the body, affecting DNA synthesis and regulation, fatty acid synthesis, and energy production."
+        },
+        {
+          "keyword": "cofactor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cofactor is a substance that is necessary for the activity of an enzyme, as represented by its role in the kth diagonal element of the Laplacian matrix in a weighted digraph of spanning unicyclic graphs."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cobalamin, also known as vitamin B12, is an essential cofactor found in animal-based foods and synthesized by bacteria, involved in DNA synthesis and metabolic processes."
+    }
+  ],
+  "definition": "Hydrogenobyrinic acid is a key intermediate of the de-novo aerobic biosynthesis pathway of vitamin B12, constructed along a complex biosynthetic pathway involving around 30 enzyme-mediated steps, and is converted to cobyric acid in the cobalamin biosynthesis pathway."
 }

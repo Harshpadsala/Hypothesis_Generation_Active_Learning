@@ -1,7 +1,115 @@
 {
   "keyword": "glycyrrhizic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "triterpenoid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "saponins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Saponins are bioactive compounds belonging to the secondary metabolism of plants widely used for their beneficial actions to human health, including anti-viral, anti-bacterial and anti-fungal properties, and are rich in various taxa."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "anticancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticancer refers to treatments or agents that inhibit the growth of cancer cells or induce their death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A class of naturally occurring compounds, including triterpenoid saponins and glycyrrhizic acid, found in various plants with potential pharmaceutical and nutraceutical applications, particularly as anti-inflammatory, antioxidant, and anticancer agents."
+    },
+    {
+      "keyword": "compound",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+    },
+    {
+      "keyword": "hepatoprotective",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "anti-inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "regeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regeneration refers to the process of renewal, restoration, or growth in biological organisms, including the regeneration of liver tissue, blood components, and neural pathways, as well as the restoration of function in damaged organs such as the heart and the liver."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hepatoprotective refers to substances or interventions that prevent damage to the liver, often by acting as antioxidants, anti-inflammatory agents, or by enhancing liver regeneration and function."
+    }
+  ],
+  "definition": "Glycyrrhizic acid is a triterpenoid compound isolated from Glycyrrhiza uralensis, used as a marker component for the medicinal quality of the herb, with applications in treating various conditions including asthma, liver diseases, and as a hepatoprotective agent."
 }

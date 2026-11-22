@@ -1,11 +1,17 @@
 {
   "keyword": "t-copula",
-  "definition": "A t-copula function is used to describe the joint cumulative distribution function (JCDF) for high-dimensional joint distributions, capturing the fat tail of the error distribution better than the multivariate normal copula.",
+  "search_phrase": "t-copula",
+  "search_forms": [
+    "t-copula"
+  ],
+  "definition": "t-copula is a statistical model used to establish the joint cumulative distribution function for high-dimensional data, capturing non-normal error distributions and dynamic dependencies, often applied in financial analysis for risk hedge and portfolio optimization.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "function",
-    "distribution",
-    "tail"
+    "distributions",
+    "dependencies",
+    "analysis",
+    "hedge"
   ]
 }

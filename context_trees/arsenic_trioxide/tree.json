@@ -1,7 +1,101 @@
 {
   "keyword": "arsenic_trioxide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "arsenical",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "arsenicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Arsenicals are toxic compounds, including organic arsenicals and inorganic arsenicals, used historically for treating venereal diseases and as pesticides, associated with various health effects and resistance mechanisms."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Arsenical refers to organic arsenical compounds used historically in medicine and agriculture, known for their toxicological effects and resistance mechanisms."
+    },
+    {
+      "keyword": "leukaemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "proliferation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+        }
+      ],
+      "duplicate": false,
+      "definition": "leukaemia is a type of blood cancer characterized by the uncontrolled proliferation of abnormal white blood cells, often resulting in the suppression of normal blood cell production and various systemic symptoms."
+    },
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    }
+  ],
+  "definition": "Arsenic trioxide is a trivalent arsenical that selectively kills acute promyelocytic leukaemia (APL) cells and shows promise for the treatment of myelodysplastic syndrome."
 }

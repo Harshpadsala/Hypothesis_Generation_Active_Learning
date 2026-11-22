@@ -1,12 +1,16 @@
 {
   "keyword": "bidentate",
-  "definition": "A ligand that forms two coordinate bonds with a central metal ion simultaneously, often through two donor atoms.",
+  "search_phrase": "bidentate",
+  "search_forms": [
+    "bidentate"
+  ],
+  "definition": "Bidentate refers to a ligand that forms two bonds with a central metal ion, typically through two donor atoms.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "ligand",
-    "bonds",
     "ion",
-    "atoms"
-  ]
+    "bonds"
+  ],
+  "fix": "07 few-shot retry"
 }

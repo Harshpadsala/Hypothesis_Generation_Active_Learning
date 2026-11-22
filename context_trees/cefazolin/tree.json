@@ -14,6 +14,13 @@
           "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
         },
         {
+          "keyword": "cephalosporin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cephalosporin is a class of antibiotics characterized by their broad-spectrum activity against various bacterial infections, typically administered orally or intravenously, and used for prophylaxis during surgeries."
+        },
+        {
           "keyword": "beta-lactamase",
           "depth": 3,
           "children": [],
@@ -21,29 +28,15 @@
           "definition": "Beta-lactamase refers to enzymes produced by some bacteria that hydrolyze beta-lactam antibiotics such as penicillins, cephalosporins, cephamycins, and carbapenems, causing bacterial resistance to these antibiotics."
         },
         {
-          "keyword": "coli",
+          "keyword": "bacteria",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
-        },
-        {
-          "keyword": "pneumonia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
-        },
-        {
-          "keyword": "baumannii",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "baumannii is a bacterium frequently associated with hospital-acquired infections and known for its multidrug resistance, particularly in the context of Acinetobacter baumannii strains isolated from various clinical settings and their resistance profiles."
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
         }
       ],
       "duplicate": false,
-      "definition": "Cefalosporin is a class of antibiotics to which certain bacterial strains, including extended-spectrum beta-lactamase producing Escherichia coli, Klebsiella pneumonia, and multi-drug resistant Acinetobacter baumannii, are highly sensitive, particularly when combined with beta-lactamase inhibitors, but resistant to ampicillin and Gentamicin."
+      "definition": "Cefalosporin is a class of beta-lactam antibiotics that includes compounds such as cefazolin and ceftriaxone, which are resistant to beta-lactamase enzymes produced by certain bacteria, and are used to treat a variety of infections including those caused by anaerobic bacteria."
     },
     {
       "keyword": "antibiotic",

@@ -1,7 +1,93 @@
 {
   "keyword": "glembatumumab_vedotin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "conjugate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biology is extensively investigated in many practical processes, including biology, pharmacy, multi-agent systems, network control, and other fields due to the importance and wide application of positive systems."
+        },
+        {
+          "keyword": "immunization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunization is a strategy to identify influential nodes in a complex network for disease spreading, virus infection, and rumor containment, and involves centrality measures to raise the epidemic threshold."
+        },
+        {
+          "keyword": "vaccines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccines are substances used to stimulate the production of antibodies and provide immunity to specific diseases."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "dye",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dye is a substance used to change the color of fabric, ink, or other materials, often used in printing, textile dyeing, and scientific experiments for visualization purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
+    },
+    {
+      "keyword": "(GPNMB)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "osteogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteogenesis refers to the process of new bone formation by osteoblasts, which is essential for bone growth, healing, and regeneration."
+        },
+        {
+          "keyword": "remodeling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Referring to the process of altering or adjusting structures, systems, or identities to improve performance, address issues, or adapt to new conditions, remodeling often involves iterative control design and the transformation of model uncertainty."
+        },
+        {
+          "keyword": "target",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Target refers to a specific entity, location, or condition that is aimed at or directed towards, often in the context of attacks, criticism, or effects."
+        },
+        {
+          "keyword": "glycoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+        }
+      ],
+      "duplicate": false,
+      "definition": "GPNMB, also known as glycoprotein nonmetastatic melanoma protein B, is a type-I transmembrane protein involved in osteogenesis, bone remodeling, and is a potential therapeutic target for various cancers, including ATC and osteosarcoma."
+    }
+  ],
+  "definition": "Glembatumumab vedotin is an antibody-drug conjugate that targets the glycoprotein non-metastatic B (GPNMB), a protein overexpressed in triple-negative breast cancer (TNBC) and associated with poor prognosis, delivering the cytotoxin monomethyl auristatin E to induce tumor cell death."
 }

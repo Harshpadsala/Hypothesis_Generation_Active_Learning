@@ -7,36 +7,36 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "LFA-1",
+          "keyword": "integrin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "LFA-1, also known as leukocyte function-associated antigen-1, is a molecule expressed by B cells that functions as an integrin, interacting with adhesion molecules ICAM-1 and VCAM-1 on endothelial cells to mediate cell adhesion, rolling, and extravasation."
+          "definition": "Integrin is a cell surface receptor that mediates adhesion and signaling between cells and the extracellular matrix, playing a crucial role in processes such as cell migration, proliferation, and survival."
         },
         {
-          "keyword": "expression",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "transplantation",
+          "keyword": "neutrophils",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+          "definition": "Neutrophils are immune cells recruited to sites of inflammation in response to cytokines, playing a key role in the body's defense against pathogens."
         },
         {
-          "keyword": "rejection",
+          "keyword": "ICAM-1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Rejection is the act of refusing or the state of being refused, particularly in the context of transplantation, immune response, or acceptance in various fields such as medicine, law, and social interactions."
+          "definition": "ICAM-1 is a cell surface adhesion molecule typically expressed in the absence of hematopoietic markers and is involved in immune modulation, particularly in mesenchymal stem cell characterization and function."
         }
       ],
       "duplicate": false,
-      "definition": "(LFA-1) expression is significantly decreased and maintained at a low level after renal transplantation, then ascends during graft rejection, and its expression is higher during rejection than non-rejection."
+      "definition": "LFA-1, also known as leukocyte function-associated antigen-1, is an integrin expressed on T cells and neutrophils that interacts with ICAM-1 to mediate cell adhesion, migration, and activation, playing a critical role in immune responses and inflammatory processes."
     },
     {
       "keyword": "inflammation",
@@ -86,36 +86,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "desorption",
+          "keyword": "manufacturing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Desorption refers to the process where molecules, atoms, or ions move from a surface to the surrounding phase, often detected and analyzed using techniques such as Surface Plasmon Resonance (SPR) and matrix-assisted laser desorption/ionization time-of-flight mass spectrometry (MALDI-TOF MS)."
+          "definition": "Manufacturing is the process of converting raw materials into finished goods through various industrial processes, often involving the use of machinery and labor."
         },
         {
-          "keyword": "hydrophobic",
+          "keyword": "layers",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hydrophobic refers to a property of molecules or surfaces that repel water or are not wetted by water, often associated with nonpolar substances and interfaces that exclude water."
+          "definition": "Layers refer to distinct strata or levels within a structure, material, or system, often characterized by differences in composition, function, or age."
         },
         {
-          "keyword": "contaminants",
+          "keyword": "pool",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
+          "definition": "Pool is a body of water intended for recreational activities or a part of a building structure, exemplified by the construction of a new pool within a residence."
         },
         {
-          "keyword": "soil",
+          "keyword": "source",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Soil is a mixture of organic matter, minerals, gases, liquids, and myriad organisms that supports plant life and is the medium in which plants grow."
+          "definition": "Source refers to the origin or point from which something originates, emanates, or is derived, as well as the starting point of a process or chain of events."
+        },
+        {
+          "keyword": "injection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injection is the act of introducing a substance into the body through a needle puncture, typically for therapeutic or diagnostic purposes."
         }
       ],
       "duplicate": false,
-      "definition": "(DED) is the dual equilibrium desorption model, which predicts the desorption behaviors of hydrophobic organic contaminants in soil, accounting for significant hysteresis."
+      "definition": "Directed Energy Deposition (DED) is a metal additive manufacturing process that fabricates parts in layers by injecting metal powder into a melt pool created by a heat source, offering advantages such as reduced mold and tool usage, complex feature design, and repair capabilities."
     }
   ],
   "definition": "Lifitegrast is a lymphocyte function-associated antigen-1 (LFA-1) antagonist that inhibits T-cell\u2013mediated inflammation and is approved in the US for the treatment of signs and symptoms of dry eye disease (DED)."

@@ -1,7 +1,151 @@
 {
   "keyword": "iopodic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "permeability",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tunneling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tunneling refers to the process of creating a passageway through or within a material, often used in various contexts such as endoscopic procedures, material science, and electronics."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        },
+        {
+          "keyword": "diffusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diffusion refers to the process by which substances, such as riboflavin in corneal cross-linking, spread from areas of higher concentration to areas of lower concentration, both before and during UVA treatment."
+        },
+        {
+          "keyword": "conductivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conductivity in various contexts includes thermal, hydraulic, and electrical forms, with applications in telework limitations, material properties, and medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+    },
+    {
+      "keyword": "hepatocytes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "collagenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Collagenase is an enzyme used to isolate hepatocytes intact by digesting liver tissue, with historical significance marked by its commercial availability and use in cell isolation."
+        },
+        {
+          "keyword": "investigation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Investigation is the process of examining, researching, or inquiring into various subjects or phenomena in a systematic and detailed manner."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hepatocytes are liver cells that have been isolated for biochemical investigation, often using techniques such as collagenase perfusion, and are used in studies of liver metabolism, transport, bile formation, and intrahepatic circulation."
+    },
+    {
+      "keyword": "excretion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "urine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
+        },
+        {
+          "keyword": "products",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+    }
+  ],
+  "definition": "Iopodic acid shows the highest permeability into and accumulation in hepatocytes with little biliary excretion."
 }

@@ -1,7 +1,158 @@
 {
   "keyword": "ethylene_dichloride",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "(TLC)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        },
+        {
+          "keyword": "algorithms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
+        },
+        {
+          "keyword": "selection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "selection is the process of choosing a particular option or path from a set of possibilities, often based on specific criteria or characteristics, in various contexts such as signal selection, data processing, or decision-making."
+        },
+        {
+          "keyword": "crossing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Crossing refers to the act of intersecting or connecting paths, as observed in echocardiogram tracings, server data access protocols, geographical travel routes, and genetic recombination in breeding programs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "TLC is a method for optimizing traffic flow using adaptive line-of-sight algorithms and phase selection, with a focus on minimizing time to line crossing for onboard indicators."
+    },
+    {
+      "keyword": "autooxidation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "species",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "species is a category used in biological taxonomy to classify and name groups of organisms sharing common characteristics"
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Autooxidation is a chemical process involving the reaction of oxygen with organic compounds, often leading to the formation of reactive oxygen species (ROS) and subsequent oxidative stress, inflammation, and cellular damage."
+    },
+    {
+      "keyword": "risks",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pollutants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pollutants are substances that can cause harm to the environment, human health, and various materials, often characterized by their presence in air, water, or soil and their potential to induce adverse effects such as toxicity, eutrophication, and contribution to climate change."
+        },
+        {
+          "keyword": "cyberattacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyberattacks are security threats that target various industries and systems, including finance, healthcare, IoT devices, wireless communication networks, and critical infrastructure, often aiming to compromise sensitive data or disrupt operations."
+        },
+        {
+          "keyword": "operation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operation refers to an action performed to achieve a specific purpose, particularly in a medical context, which may involve surgical intervention or a series of procedural steps."
+        },
+        {
+          "keyword": "safety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+        },
+        {
+          "keyword": "grids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Grids are utilized in various contexts, including power distribution systems, experimental setups, and data analysis, to manage, control, or analyze different parameters such as voltage, biological samples, or data points."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Risks refer to potential dangers or adverse outcomes associated with various activities, conditions, or substances, including environmental pollutants, cyberattacks on CAVs, battery safety concerns, and the operation of electrical grids and medical devices."
+    },
+    {
+      "keyword": "contamination",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pathogens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathogens are microorganisms that can cause disease in their host, including bacteria, viruses, fungi, and parasites, often leading to immune system responses and various health complications."
+        },
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "impurities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impurities are substances that contaminate or pollute a system, often leading to degradation or adverse effects."
+        },
+        {
+          "keyword": "context",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'context' refers to the circumstances or setting in which an event, idea, or action occurs, often considered in relation to its surrounding conditions or background information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Contamination refers to the undesirable presence of substances, such as pathogens, chemicals, or physical impurities, that can cause harm or interfere with processes, particularly in medical, environmental, and industrial contexts."
+    }
+  ],
+  "definition": "Ethylene dichloride is a chemical compound used in two-dimensional thin-layer chromatography (TLC) analysis, studied for its autooxidation products, potential health risks, and involvement in various industrial processes and environmental contamination."
 }

@@ -1,7 +1,180 @@
 {
   "keyword": "insulin_detemir",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "analogue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "equivalent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
+    },
+    {
+      "keyword": "HbA1c",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hemoglobin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hemoglobin is a protein in red blood cells that carries oxygen from the lungs to the body's tissues and returns carbon dioxide from the tissues to the lungs."
+        },
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HbA1c refers to glycated hemoglobin, a form of hemoglobin that is chemically linked to glucose, used as a biomarker to assess the average plasma glucose concentration over prolonged periods."
+    },
+    {
+      "keyword": "gain",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "benefits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Benefits encompass the positive outcomes, advantages, or improvements gained from various interventions, practices, or phenomena, such as medical treatments, educational programs, or technological advancements."
+        },
+        {
+          "keyword": "advantages",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'advantages' refers to beneficial aspects or positive features that enhance the value, effectiveness, or desirability of a method, process, or entity in various contexts such as historical events, technological developments, medical treatments, and socio-political situations."
+        },
+        {
+          "keyword": "profits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Profits refer to the financial gain, particularly the net income that a company or individual retains after all expenses and taxes have been deducted from revenue, which is used to reinvest in the business, pay shareholders, save for future use, or pay off debt."
+        },
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "developments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developments refer to the politically enforced introduction of primitive art from the Third World into the Louvre, sparking debates and paradigmatic shifts in ethnology, anthropology, national representation, and public taste."
+        }
+      ],
+      "duplicate": false,
+      "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
+    },
+    {
+      "keyword": "risk",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "saturation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Saturation refers to a state in which a market, economy, or system reaches its maximum capacity or limit, often leading to increased competition and potential for growth or expansion."
+        },
+        {
+          "keyword": "zero",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Zero represents the absence of quantity or value, often used in contexts such as zero CAC score, zero major league championship games, or zero-anaphora in legislation language."
+        },
+        {
+          "keyword": "fault",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fault is a defect or imperfection that hinders performance or causes a problem, as seen in various contexts such as employment rate issues in higher vocational education, model misspecification in economic models, policy rule robustness, seismic activity triggers, mechanical component failures, and teaching staff stability in private colleges."
+        },
+        {
+          "keyword": "runaway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Runaway refers to an uncontrolled and excessive growth or reaction, often leading to system instability or failure, as observed in phenomena such as battery thermal runaway, runaway growth in angiogenesis, and unchecked inflammatory responses."
+        },
+        {
+          "keyword": "oscillation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oscillation refers to the repetitive variation, fluctuation, or movement of a system or parameter, often characterized by a regular pattern, which can lead to instability or imbalance in various contexts such as network interactions, chemical processes, or biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+    },
+    {
+      "keyword": "aspart",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "analog",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aspart is a rapid-acting insulin analog used in insulin therapy for diabetes management."
+    }
+  ],
+  "definition": "Insulin detemir is a long-acting insulin analogue used in combination with mealtime insulin aspart, associated with less weight gain and comparable reductions in HbA1c and hypoglycemic risk compared to other basal insulins."
 }

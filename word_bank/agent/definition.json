@@ -1,11 +1,18 @@
 {
   "keyword": "agent",
-  "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens.",
+  "search_phrase": "agent",
+  "search_forms": [
+    "agent"
+  ],
+  "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "transactions",
-    "management",
-    "antigens"
-  ]
+    "intermediary",
+    "representative",
+    "legal",
+    "business",
+    "government"
+  ],
+  "fix": "07 few-shot retry"
 }

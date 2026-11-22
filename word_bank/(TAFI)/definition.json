@@ -1,13 +1,18 @@
 {
   "keyword": "(TAFI)",
-  "definition": "TAFI is a thrombin activatable fibrinolysis inhibitor involved in coagulation and fibrinolysis processes, associated with myocardial infarction risk, type 2 diabetes mellitus susceptibility, and elevated expression in pelvic lymph node metastasis of cervical squamous cell cancer.",
+  "search_phrase": "TAFI",
+  "search_forms": [
+    "(TAFI)",
+    "TAFI"
+  ],
+  "definition": "TAFI is a glycoprotein that, upon activation by the thrombin/thrombomodulin complex, cleaves C-terminal basic residues of fibrin, playing a role in the regulation of fibrinolysis.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "inhibitor",
-    "coagulation",
-    "fibrinolysis",
-    "infarction",
-    "mellitus"
+    "glycoprotein",
+    "fibrin",
+    "thrombin",
+    "thrombomodulin",
+    "fibrinolysis"
   ]
 }

@@ -32,6 +32,42 @@
       "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
     },
     {
+      "keyword": "formoterol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "\u03b22-agonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A \u03b22-agonist is a medication class used in the treatment of asthma and COPD, characterized by bronchodilation effects and often combined with inhaled corticosteroids or long-acting muscarinic antagonists for enhanced control of respiratory symptoms."
+        },
+        {
+          "keyword": "bronchodilator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Formoterol is a long-acting \u03b22-agonist bronchodilator used in the treatment of asthma and chronic obstructive pulmonary disease, often combined with corticosteroids."
+    },
+    {
       "keyword": "agonist",
       "depth": 2,
       "children": [
@@ -54,84 +90,91 @@
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
     },
     {
-      "keyword": "bronchodilator",
+      "keyword": "nebulized",
       "depth": 2,
       "children": [
         {
-          "keyword": "airway",
+          "keyword": "medications",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The airway is a critical anatomical structure involved in respiration, where air is directed into and out of the lungs, and is also a focus for medical interventions such as airway management and advanced airway management scenarios."
-        },
-        {
-          "keyword": "muscle",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
-        },
-        {
-          "keyword": "relaxation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Relaxation refers to the process or state of being free from tension or anxiety, often sought through various activities or environments."
-        },
-        {
-          "keyword": "lungs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
         },
         {
           "keyword": "asthma",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        },
+        {
+          "keyword": "exacerbations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exacerbations refer to acute episodes that worsen the symptoms of chronic diseases such as COPD, asthma, and cystic fibrosis, often triggered by factors like viral infections."
+        },
+        {
+          "keyword": "bronchodilators",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bronchodilators are medications used to relax and open the airways in conditions such as asthma and COPD, often administered via inhalation or nebulization."
+        },
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
         }
       ],
       "duplicate": false,
-      "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
+      "definition": "Nebulized medications are administered in both acute and chronic conditions, such as the management of acute asthma and COPD exacerbations, home maintenance treatment for chronic respiratory diseases, and are also used in studies involving lung injury and drug delivery."
     },
     {
-      "keyword": "COPD",
+      "keyword": "(COPD)",
       "depth": 2,
       "children": [
+        {
+          "keyword": "TNF\u03b1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TNF\u03b1 is a cytokine that, upon stimulation, triggers the recruitment of signaling molecules leading to NF-\u03baB activation, and is associated with increased expression of pro-inflammatory cytokines and vascular remodeling."
+        },
+        {
+          "keyword": "genotype",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "genotype is a specific genetic makeup of an organism, as evidenced by the analysis of genetic variations and their association with disease susceptibility, drug response, and other phenotypic traits across multiple studies and populations"
+        },
+        {
+          "keyword": "allele",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An allele is a variant form of a gene, located at a specific position on a specific chromosome, that can result in different traits."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
         {
           "keyword": "disease",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "failure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
-        },
-        {
-          "keyword": "obstruction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Obstruction refers to a blockage or hindrance that impedes progress or function, as exemplified by airflow obstruction in COPD, signal obstruction in communication systems, or physical blockage in medical procedures such as laryngeal stenosis or coronary artery obstruction."
-        },
-        {
-          "keyword": "hypercapnic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hypercapnic refers to a condition characterized by an elevated level of carbon dioxide (CO2) in the blood, often leading to respiratory acidosis and requiring medical intervention such as mechanical ventilation or extracorporeal CO2 removal."
         }
       ],
       "duplicate": false,
-      "definition": "Chronic obstructive pulmonary disease (COPD) is a preventable and curable condition that is a leading cause of chronic morbidity and mortality worldwide, characterized by difficulty in breathing and airflow obstruction, often resulting in increased CO2 concentration and hypercapnic respiratory failure."
+      "definition": "COPD is associated with an increased frequency of TNF\u03b1 GA genotype and TNF\u03b1 A allele, suggesting a genetic susceptibility linked to the TNF\u03b1-308 A allele in patients with tuberculosis."
     }
   ],
-  "definition": "Arformoterol is the (R,R) enantiomer of formoterol, a long-acting beta agonist bronchodilator used for the treatment of Chronic obstructive pulmonary disease (COPD) and delivered via nebulized solution."
+  "definition": "Arformoterol is the (R,R)-enantiomer of racemic formoterol, approved for use in patients with chronic obstructive pulmonary disease (COPD) as a nebulized long-acting beta agonist for the long-term maintenance treatment of bronchoconstriction."
 }

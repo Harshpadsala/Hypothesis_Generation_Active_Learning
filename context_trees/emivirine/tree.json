@@ -31,7 +31,7 @@
           "keyword": "resistance",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
@@ -44,6 +44,35 @@
       ],
       "duplicate": false,
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "uracil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Uracil is a nucleotide that is incorporated into RNA and is involved in the coding of amino acids, as demonstrated by experiments where poly-uracil (UUU) in cell-free mixtures produces a long chain of a single amino acid."
     },
     {
       "keyword": "HIV-1",
@@ -75,106 +104,70 @@
       "definition": "HIV-1 is a virus that accounts for approximately 60% of viral infections, shortens the generation time of viruses by 0.9 times, and increases viral fitness by 3.9 times."
     },
     {
-      "keyword": "toxicity",
+      "keyword": "activity",
       "depth": 2,
       "children": [
         {
-          "keyword": "substances",
+          "keyword": "actions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
         },
         {
-          "keyword": "harm",
+          "keyword": "goal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
-        },
-        {
-          "keyword": "effects",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
-        },
-        {
-          "keyword": "organisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
         }
       ],
       "duplicate": false,
-      "definition": "Toxicity refers to the degree to which a chemical substance or a particular form of energy can cause harm to an organism, including the adverse effects of chemicals, drugs, and other potentially harmful substances on living organisms."
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     },
     {
-      "keyword": "mitochondria",
+      "keyword": "resistance",
       "depth": 2,
       "children": [
         {
-          "keyword": "ATP",
+          "keyword": "blur",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+          "definition": "Blur refers to a visual or auditory phenomenon where details become indistinct or unclear, often due to factors such as image blocking, speech rate, or environmental conditions."
         },
         {
-          "keyword": "uptake",
+          "keyword": "changes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
         },
         {
-          "keyword": "apoptosis",
+          "keyword": "distortion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+          "definition": "Distortion refers to the alteration or deformation of an object or image, as seen in various contexts such as image processing, explosive effects on glass, protein conformation, customer experience, and physical systems in nature."
+        },
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "overhead",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Overhead refers to the additional burden or cost associated with certain activities or processes, such as the noise from jets affecting survey responses at an airport testing site, the additional computational and communication overhead in IKEv2 protocols, the cost of running an anodizing process with an overhead conveyor, and the overhead in ESD protection for ICs."
         }
       ],
       "duplicate": false,
-      "definition": "Mitochondria are organelles responsible for energy generation in the form of ATP, with roles in cellular respiration, calcium uptake, and regulation of apoptosis."
-    },
-    {
-      "keyword": "cells",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "electropermeabilization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
-        },
-        {
-          "keyword": "spindle",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
-        },
-        {
-          "keyword": "chromosomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
-        },
-        {
-          "keyword": "centrosomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+      "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
     }
   ],
-  "definition": "Emivirine is a novel nonnucleoside reverse transcriptase inhibitor that displays potent and selective anti-HIV-1 activity in vivo with little or no toxicity towards human mitochondria or bone marrow progenitor cells."
+  "definition": "Emivirine (EMV), formerly known as MKC-442, is a non-nucleoside reverse transcriptase inhibitor that displays potent and selective anti-HIV-1 activity in vivo, with little or no toxicity towards human mitochondria or human bone marrow progenitor cells. It is a novel compound with a structure of 6-benzyl-1-(ethoxymethyl)-5-isopropyl-uracil, synthesized for its antiviral properties against HIV-1, including activity against resistant strains."
 }

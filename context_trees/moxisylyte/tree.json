@@ -3,27 +3,133 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "alpha-1-blocking",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "vasodilator",
+      "keyword": "alpha-blocker",
       "depth": 2,
       "children": [
         {
-          "keyword": "pressure",
+          "keyword": "symptoms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "hyperplasia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hyperplasia refers to an increase in the number of cells in tissues or organs, leading to organ enlargement."
+        },
+        {
+          "keyword": "urgency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urgency refers to the pressing need or importance for prompt action or attention."
+        },
+        {
+          "keyword": "frequency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of approximation problems, frequency refers to the necessity of validating the transition from physical problems to finding the minimum of maximum deviation, involving equations that compare experimental curves with functions of specific forms over segments of the x-axis under defined physical conditions."
+        },
+        {
+          "keyword": "nocturia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nocturia is defined as waking at night \u2265 1 time to void, a condition traditionally viewed as medically insignificant but now recognized by evidence as impacting patients' quality of life significantly."
         }
       ],
       "duplicate": false,
-      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+      "definition": "An alpha-blocker is a medication used to treat lower urinary tract symptoms (LUTS) in men with benign prostatic hyperplasia (BPH) and urinary urgency, frequency, and nocturia, often in combination with behavioral approaches and other treatments."
+    },
+    {
+      "keyword": "1-adrenoreceptors",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "\u03b11-adrenoreceptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "\u03b11-adrenoreceptors are involved in vasoconstriction, modulate sensitivity to cardiopulmonary reflexes, and are targeted by certain antagonists for the treatment of hypertension."
+        },
+        {
+          "keyword": "tone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tone refers to the modulation of sympathetic nervous system activity, which can influence physiological and pathological conditions, and is characterized by its impact on heart rate variability and the response to interventions such as exercise."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "atenolol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Atenolol is a beta-blocker medication used to treat hypertension, angina, and heart failure, and has been studied for its effects on various physiological parameters and conditions."
+        },
+        {
+          "keyword": "prazosin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "prazosin is an \u03b1-1 adrenergic antagonist used in the treatment of hypertension, PTSD, and urinary retention, and has effects on vascular resistance, blood pressure, and endothelial function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "1-adrenoreceptors are critically involved in circulatory homeostasis and are the primary target for several \u03b11-adrenoreceptor antagonists used in the treatment of hypertension."
+    },
+    {
+      "keyword": "pressure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "congestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
+        },
+        {
+          "keyword": "infrastructure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
     },
     {
       "keyword": "erection",
@@ -55,77 +161,48 @@
       "definition": "Erection is the process of engorgement with blood and consequent penile erection, typically resulting from sexual stimulation."
     },
     {
-      "keyword": "phenomenon",
+      "keyword": "substances",
       "depth": 2,
       "children": [
         {
-          "keyword": "sprawl",
+          "keyword": "calculus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sprawl refers to the uncontrolled and often unplanned expansion of urban areas, typically characterized by low-density residential and commercial development, increased reliance on automobiles, and a lack of centralized planning."
+          "definition": "calculus is a mathematical framework used for modeling and solving problems involving change and motion"
         },
         {
-          "keyword": "technology",
+          "keyword": "memory",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
+          "definition": "Memory, particularly in the context of concussions and mathematical problem-solving skills, can exhibit lasting impairments such as persistent memory loss and difficulties with attention and delayed memory, which may persist for months or affect performance."
         },
         {
-          "keyword": "pattern",
+          "keyword": "effects",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pattern refers to a consistent and repeatable arrangement or sequence, such as an A-line or B-line pattern observed in ultrasound diagnostics, a synchronized formation in multi-agent systems, or a specific switching sequence in electronic control systems."
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+        },
+        {
+          "keyword": "problems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problems refer to challenges or difficulties encountered in various fields such as environmental pollution, healthcare, technology, and social issues."
+        },
+        {
+          "keyword": "models",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Models are mathematical or computational representations used to simulate and analyze systems, such as the Kepler problem, harmonic oscillator with rational frequencies, and the rational Calogero-Moser system, which are examples of maximally superintegrable systems."
         }
       ],
       "duplicate": false,
-      "definition": "Phenomenon is a recurring event or situation, especially one that is notable or significant, such as urban sprawl, the emergence of a new technology, or a pattern observed in data or behavior."
-    },
-    {
-      "keyword": "events",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "discrete",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Discrete refers to distinct or separate parts, stages, or elements, often characterized by clear boundaries or divisions, as observed in various scientific and technical contexts."
-        },
-        {
-          "keyword": "transitions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Transitions refer to changes or shifts between different states, phases, or conditions, often involving movement or conversion, as observed in various contexts such as millimeter-wave modules, land use changes, cerebral infarctions, and adaptations to microgravity."
-        },
-        {
-          "keyword": "states",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "switching",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Switching refers to the act of changing from one state, condition, or activity to another, as exemplified by various contexts such as MILF members changing groups, the alteration of advisor relationships, the transition from full-time to part-time employment affecting wages, the shift from Japanese-style to Western-style toilets in schools due to elderly mobility issues, Minnie Pearl's frequent references to Grinders Switch, and the change from calcitriol to paricalcitol in hemodialyzed patients."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
+      "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
     }
   ],
-  "definition": "Moxisylyte is a selective alpha-1-blocking vasodilator used to induce erection and reduce the frequency and severity of attacks in conditions like Raynaud's phenomenon."
+  "definition": "Moxisylyte is a selective alpha-blocker of the post-synaptic alpha 1-adrenoreceptors, used to induce erection and modulate urethral pressure."
 }

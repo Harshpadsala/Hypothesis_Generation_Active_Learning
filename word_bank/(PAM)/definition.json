@@ -1,13 +1,18 @@
 {
   "keyword": "(PAM)",
-  "definition": "PAM refers to polyacrylamide, a substance utilized in biomedical applications such as soil conditioning, electrochemistry in glucose sensors, and bacterial degradation studies.",
+  "search_phrase": "PAM",
+  "search_forms": [
+    "(PAM)",
+    "PAM"
+  ],
+  "definition": "PAM refers to the protospacer adjacent motif, a DNA sequence essential for Cas9 activity, and is also associated with various biomedical applications such as photoacoustic microscopy, pulse-amplitude modulation fluorescence in photosynthesis, and as a coagulant aid in wastewater treatment.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "polyacrylamide",
-    "conditioning",
-    "electrochemistry",
-    "sensors",
-    "degradation"
+    "motif",
+    "Cas9",
+    "microscopy",
+    "fluorescence",
+    "aid"
   ]
 }

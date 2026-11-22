@@ -1,11 +1,15 @@
 {
   "keyword": "procedure",
-  "definition": "A methodical process or series of actions conducted to achieve a specific end, often utilized in medical and technical contexts such as surgical operations, data processing, or experimental setups.",
+  "search_phrase": "procedure",
+  "search_forms": [
+    "procedure"
+  ],
+  "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "operations",
-    "processing",
-    "setups"
-  ]
+    "protocol",
+    "method"
+  ],
+  "fix": "07 few-shot retry"
 }

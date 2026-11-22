@@ -1,7 +1,151 @@
 {
   "keyword": "concanamycin_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "V-ATPase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "endosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "endosomes are subcellular organelles involved in the recycling of proteins to the cell surface and the maturation of MHC class II molecules"
+        },
+        {
+          "keyword": "lysosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lysosomes are cellular organelles involved in the breakdown of lysosomes by botulinum toxin, release of substance P affecting pain progression, and are implicated in various cellular processes such as autophagy, metabolic reprogramming, and immune responses."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "V-ATPase is a large multisubunit enzyme present in intracellular membrane compartments such as endosomes, lysosomes, clathrin-coated vesicles, and the Golgi complex, where it plays a vital role in the maintenance of endocytic and exocytic pathways."
+    },
+    {
+      "keyword": "acidification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acidification refers to the process of lowering the pH level, often resulting in increased hydrogen ion concentration, in various biological and environmental systems."
+    },
+    {
+      "keyword": "autophagy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "breakdown",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Breakdown refers to a general process characterized by the sudden failure or cessation of function, often due to structural failure or critical stress, observed in various contexts such as vascular events, neural systems, liver function, hydraulic fracturing, chaotic synchronization, magnetic photonic composites, gastrointestinal transport, brain edema, cancer therapy, and judicial systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "aging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Aging refers to the process of becoming older, which is generally associated with a decline in physical and cognitive functions, and can influence various aspects such as employment, health, and societal roles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Autophagy is a cellular degradation process involving the lysosomal breakdown of cellular components, regulated by a signaling system and playing roles in cell growth, aging, stress resistance, and disease processes."
+    },
+    {
+      "keyword": "pH",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acidity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acidity refers to the level of hydrogen ion concentration in a solution, affecting processes such as soil chemistry, respiratory function, and food preservation."
+        },
+        {
+          "keyword": "basicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "basicity refers to the chemical property of a substance that measures its ability to accept protons or donate electron pairs, often associated with the pKa value of a molecule and influencing reactions such as acid-base catalysis, enzyme activity, and molecular interactions."
+        },
+        {
+          "keyword": "solution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solution refers to a method or means of solving a problem or dealing with a difficult situation, as demonstrated by various instances of problem-solving in historical, scientific, and social contexts."
+        },
+        {
+          "keyword": "scale",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "scale is a system or series of fixed points used for quantifying or comparing physical quantities, such as the comparison of the loudness of bird calls or the bandwidth of a band-pass network."
+        }
+      ],
+      "duplicate": false,
+      "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+    }
+  ],
+  "definition": "concanamycin a is a specific inhibitor of the V-ATPase enzyme system, affecting processes such as endosomal acidification, autophagy, and cellular pH regulation."
 }

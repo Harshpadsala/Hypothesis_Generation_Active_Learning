@@ -1,12 +1,16 @@
 {
   "keyword": "vesicant",
-  "definition": "A substance that causes blistering or skin damage upon contact, often used in the context of chemical warfare agents or medical treatments.",
+  "search_phrase": "vesicant",
+  "search_forms": [
+    "vesicant"
+  ],
+  "definition": "Vesicant is a substance that causes blistering or burning on contact with skin or mucous membranes.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "blistering",
-    "damage",
-    "agents",
-    "treatments"
-  ]
+    "cutaneous",
+    "membranes"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -3,6 +3,78 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "transpeptidase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "biosynthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+        },
+        {
+          "keyword": "penicillin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Penicillin is a compound used in the treatment of bacterial infections, characterized by its use in capturing biological samples and its significant role in the history of antibiotic development."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Transpeptidase is an enzyme involved in cell wall biosynthesis in bacteria, sensitive to penicillin, and used as a marker for liver function and muscle damage."
+    },
+    {
+      "keyword": "synthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+    },
+    {
       "keyword": "glutathione",
       "depth": 2,
       "children": [
@@ -37,123 +109,7 @@
       ],
       "duplicate": false,
       "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
-    },
-    {
-      "keyword": "form",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "packaging",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Packaging refers to the process of enclosing or protecting products, particularly in the context of industrial devices, food products, and pharmaceuticals, often involving methods such as sterilization, containment, and transportation."
-        },
-        {
-          "keyword": "architecture",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Architecture refers to the structural design of buildings, systems, or objects, often integrating various components as exemplified by the SkipXNet architecture for aortic segmentation and the multi-wavelength Brillouin/Erbium fibre laser architecture."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Form refers to the arrangement or structure of an object or system, particularly in the context of packaging, architecture, or biological structures."
-    },
-    {
-      "keyword": "activity",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "actions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
-        },
-        {
-          "keyword": "goal",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
-        }
-      ],
-      "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-    },
-    {
-      "keyword": "quinine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "malaria",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
-        },
-        {
-          "keyword": "treatment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Quinine is primarily utilized to manage various autoimmune diseases and has been historically used as a treatment for severe malaria."
-    },
-    {
-      "keyword": "formation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "grids",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Grids are utilized in various contexts, including power distribution systems, experimental setups, and data analysis, to manage, control, or analyze different parameters such as voltage, biological samples, or data points."
-        },
-        {
-          "keyword": "sets",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sets are collections of distinct entities grouped for a specific purpose, such as testing mechanical properties of composites, fabricating transistors, or analyzing genetic variability."
-        },
-        {
-          "keyword": "words",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The maximum and minimum Half Power Beam Widths (HPBWs) are extracted regardless of pattern rotation, indicating that the maximum HPBW may occur in the H-plane and the minimum in the E-plane."
-        },
-        {
-          "keyword": "particles",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Particles are small localized objects of matter that are often involved in physical processes, such as being visible in a thundercloud as projectiles, forming ice particles around mud, being used in scientific experiments to visualize flow patterns, and being components of chemical compounds and structures."
-        },
-        {
-          "keyword": "currents",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Currents refer to the flow of charged particles, typically electrons, through a conductor or medium, often characterized by their direction, velocity, and magnitude."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
     }
   ],
-  "definition": "S-methyl-glutathione (GSM) is a reduced form of glutathione that, when present, exhibits a markedly lower suppressive activity on quinine-induced tentacle ball formation (TBF) in hydra compared to control CSF, indicating its role in modulating aversive taste stimuli."
+  "definition": "S-methyl-glutathione is a compound that undergoes degradation in the brush-border membrane-bound renal gamma-glutamyl transpeptidase, involved in mercapturic acid synthesis and splitting of extracellular glutathione."
 }

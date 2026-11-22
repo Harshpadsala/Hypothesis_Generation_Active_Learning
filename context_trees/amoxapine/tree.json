@@ -36,13 +36,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "transporter",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
-        },
-        {
           "keyword": "neuronal",
           "depth": 3,
           "children": [],
@@ -50,29 +43,29 @@
           "definition": "Neuronal pertains to neurons, the basic working units of the brain and nervous system, specialized in transmitting information throughout the body via electrical and chemical signals."
         },
         {
-          "keyword": "selectivity",
+          "keyword": "transporter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Selectivity refers to the ability of a system, such as distance protection in transmission line protection, to discriminate between fault conditions and non-fault conditions, ensuring accurate fault isolation and coordination."
+          "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
         },
         {
-          "keyword": "uptake",
+          "keyword": "stoichiometry",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+          "definition": "Stoichiometry is the quantitative relationship between reactants and products in a chemical reaction, often expressed as a ratio."
         },
         {
-          "keyword": "tyrosine",
+          "keyword": "kinetics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tyrosine is a key amino acid involved in various biological processes, including as a component of proteins, a precursor for neurotransmitters, and a target for tyrosine kinase inhibitors in cancer treatment."
+          "definition": "Kinetics refers to the study of rates of chemical processes, including the rates of reaction and the mechanisms by which reactions occur, as well as the motion and behavior of particles."
         }
       ],
       "duplicate": false,
-      "definition": "GlyT2a is a neuronal glycine transporter that is not inhibited by N-arachidonoyl-glycine, unlike its counterpart GlyT1b, and is essential for glycine uptake and sodium selectivity, with tyrosine at position 289 being crucial for its function."
+      "definition": "GlyT2a is a neuronal glycine transporter that differs from GlyT1b in stoichiometries, reverse uptake capabilities, and pre-steady-state kinetics, with a 3 Na+/1 Cl\u2212/gly stoichiometry and a five amino acids longer protein structure."
     },
     {
       "keyword": "ileus",

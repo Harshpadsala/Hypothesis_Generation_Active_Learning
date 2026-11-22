@@ -39,7 +39,7 @@
       "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
     },
     {
-      "keyword": "vitiligo",
+      "keyword": "psoriasis",
       "depth": 2,
       "children": [
         {
@@ -47,6 +47,28 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+    },
+    {
+      "keyword": "vitiligo",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
           "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
@@ -68,5 +90,5 @@
       "definition": "Vitiligo is an acquired pigmentary disorder characterized by the development of depigmented lesions in a variable distribution, owing to the loss or destruction of functioning melanocytes."
     }
   ],
-  "definition": "Ulobetasol is a topical corticosteroid used in the treatment of localized vitiligo."
+  "definition": "Ulobetasol is a potent topical corticosteroid used in the treatment of severe localized psoriasis and vitiligo."
 }

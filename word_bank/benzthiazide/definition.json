@@ -1,13 +1,17 @@
 {
   "keyword": "benzthiazide",
-  "definition": "Benzthiazide is a diuretic chemically related to chlorothiazide, with similar action but causing a loss of chloride disproportionate to sodium and without increasing bicarbonate excretion, and with a similar tendency to cause hypokalaemia.",
+  "search_phrase": "benzthiazide",
+  "search_forms": [
+    "benzthiazide"
+  ],
+  "definition": "Benzthiazide is a diuretic chemically related to chlorothiazide, with a similar mode of action that causes increased urinary excretion of sodium and chloride, and a smaller increase in potassium, often used in the treatment of oedema and with a risk of causing hypokalaemia.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "diuretic",
-    "chloride",
-    "sodium",
-    "bicarbonate",
-    "potassium"
+    "related",
+    "chlorothiazide",
+    "excretion",
+    "sodium"
   ]
 }

@@ -1,7 +1,166 @@
 {
   "keyword": "botulinum_toxin_type_b",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "endoprotease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "membrane-associated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Membrane-associated refers to proteins or other molecules that are localized to or interact with cellular membranes."
+        },
+        {
+          "keyword": "(ER)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estrogen receptor(ER) is associated with the proliferation and differentiation of breast cancer cells, and its expression is correlated with clinicopathological features and prognosis."
+        },
+        {
+          "keyword": "(A\u03b2)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A\u03b2 is a peptide that accumulates in the brains of individuals with Alzheimer\u2019s disease (AD), characterized by its role in the formation of amyloid plaques and neurofibrillary tangles, and is implicated in the pathogenesis of AD through mechanisms such as synaptic disruption and neuroinflammation."
+        },
+        {
+          "keyword": "presenilins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Presenilins are obligatory components of the \u03b3-secretase complex required for the regulated intramembrane proteolysis of amyloid precursor protein (APP) and Notch receptors, with mutations linked to familial Alzheimer's disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An endoprotease is a membrane-associated enzyme that catalyzes the final step in the processing of Alzheimer's \u03b2-amyloid precursor protein (APP), resulting in the release of amyloid \u03b2-peptide (A\u03b2), with its molecular identity remaining uncertain but implicated in presenilins localized in the endoplasmic reticulum."
+    },
+    {
+      "keyword": "dystonia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "contractions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contractions are processes involving the shortening or tightening of muscles or materials, often observed in various physiological, material, and mechanical contexts."
+        },
+        {
+          "keyword": "movements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dystonia is a movement disorder characterized by sustained or intermittent muscle contractions causing abnormal, often repetitive, movements, postures, or both."
+    },
+    {
+      "keyword": "sialorrhea",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "saliva",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Saliva is a bodily fluid used in various medical and scientific applications, including as a medium for collecting biological samples, analyzing drug presence, and assessing sleep quality, and is also involved in oral health and disease processes."
+        },
+        {
+          "keyword": "spillage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spillage refers to the accidental release or escape of substances, such as bodily fluids, surgical materials, or chemicals, often leading to contamination, infection, or environmental pollution."
+        },
+        {
+          "keyword": "secretions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Secretions refer to bodily fluids or substances expelled from various organs or glands, often playing a role in disease transmission, physiological processes, or as indicators of health conditions."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sialorrhea is the involuntary, passive spillage of saliva from the mouth due to inability to handle oral secretions, commonly seen in patients with neurodegenerative diseases."
+    },
+    {
+      "keyword": "Myobloc",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dystonia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Dystonia is a movement disorder characterized by sustained or intermittent muscle contractions causing abnormal, often repetitive, movements, postures, or both."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Myobloc, a botulinum toxin type B (BTX-B) product manufactured by Elan Pharmaceuticals, is FDA-approved for the treatment of cervical dystonia and has different dosing units, with 1 U of Botox equivalent to 50 to 100 U of Myobloc."
+    },
+    {
+      "keyword": "Botox",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurotoxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotoxin is a substance that is poisonous or damaging to nerve tissue."
+        },
+        {
+          "keyword": "botulinum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "botulinum toxin is used in clinical settings as a powerful muscle relaxant, with applications including treatment for spasticity, dystonia, and hyperhidrosis, and is also utilized in neuromodulation and surgical interventions."
+        },
+        {
+          "keyword": "toxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Toxin is a harmful or poisonous substance, typically one produced within living cells or organisms."
+        },
+        {
+          "keyword": "spasticity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spasticity is a stretch reflex disorder characterized by an abnormal increase in muscle resistance that is dependent on passive stretch speed, potentially interfering with daily activities, movement, speech, and associated with muscle pain and discomfort."
+        },
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Botulinum toxin (Botox) is a neurotoxin produced by the bacterium Clostridium botulinum, used medically to reduce pain and/or muscle activity in various conditions, and for cosmetic applications to treat wrinkles and muscle spasticity."
+    }
+  ],
+  "definition": "Botulinum toxin type B is a zinc-dependent endoprotease, approved for the treatment of cervical dystonia and sialorrhea, with dosing units equivalent to 50 to 100 U of Myobloc per 1 U of Botox, and transcytosed efficiently in T-84 cells."
 }

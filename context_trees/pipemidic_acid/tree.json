@@ -1,7 +1,130 @@
 {
   "keyword": "pipemidic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "quinolone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "broad-spectrum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Broad-spectrum refers to a wide range of applications or phenomena, such as treatments effective against a variety of conditions, or methods applicable to a wide range of situations or substances."
+        }
+      ],
+      "duplicate": false,
+      "definition": "quinolone is a class of synthetic broad-spectrum antibiotics effective against a wide range of bacteria, often used for treatment of various infections and sometimes included in traveler's first-aid kits"
+    },
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "infections",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+    },
+    {
+      "keyword": "solubility",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dissolution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dissolution refers to the process of a living cell undergoing growth and dissolution as a free boundary problem for reaction-diffusion equations, the dissolution of thrombus in stroke treatment, the dissolution of mineral structures in various contexts, and the dissolution of urinary catheter encrustation."
+        },
+        {
+          "keyword": "limit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Limit refers to the maximum extent, quantity, or number that something can reach or possess; a boundary or constraint that restricts the extent or amount of something."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solubility refers to the ability of a substance to dissolve in a solvent, forming a homogeneous solution, and is a critical factor in processes such as drug delivery, chemical reactions, and material science."
+    }
+  ],
+  "definition": "Pipemidic acid is a nonfluorinated quinolone antibacterial agent used primarily to treat gram-negative urinary tract infections, with its therapeutic use limited due to low solubility."
 }

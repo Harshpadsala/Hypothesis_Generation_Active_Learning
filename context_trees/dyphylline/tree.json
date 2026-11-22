@@ -3,47 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "derivative",
+      "keyword": "analog",
       "depth": 2,
       "children": [
         {
-          "keyword": "product",
+          "keyword": "representation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
         },
         {
-          "keyword": "concept",
+          "keyword": "similar",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations."
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
         },
         {
-          "keyword": "originates",
+          "keyword": "choices",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Originates is the point or place where something begins, arises, or is derived from."
-        },
-        {
-          "keyword": "on",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "On refers to the contact between a flag and a surface, typically air or wind, causing it to flutter."
-        },
-        {
-          "keyword": "modification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
         }
       ],
       "duplicate": false,
-      "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
+      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
     },
     {
       "keyword": "theophylline",
@@ -53,7 +39,7 @@
           "keyword": "bronchodilator",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
         },
         {
@@ -81,7 +67,7 @@
           "keyword": "AMP",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "AMP refers to a low-power processing unit (System-on-Chip) optimized for mobile or handheld devices, particularly within the ARM big.LITTLE architecture, used in applications such as HEVC decoding."
         }
       ],
@@ -89,84 +75,120 @@
       "definition": "Theophylline is a bronchodilator used in the treatment of respiratory diseases such as asthma and COPD, and has been studied for its effects on various biological processes including DNA replication, cyclic AMP levels, and as a potential disruptor of irisin dimerization."
     },
     {
-      "keyword": "bronchodilator",
+      "keyword": "AMP",
       "depth": 2,
       "children": [
         {
-          "keyword": "airway",
+          "keyword": "System-on-Chip",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The airway is a critical anatomical structure involved in respiration, where air is directed into and out of the lungs, and is also a focus for medical interventions such as airway management and advanced airway management scenarios."
+          "definition": "A System-on-Chip integrates various components, such as neural recording front-ends, feature extraction units, neural stimulators, and controllers, onto a single chip, often programmable and capable of wireless communication, optimized for specific applications like autonomous vehicles or neural interfaces."
         },
         {
-          "keyword": "muscle",
+          "keyword": "architecture",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+          "definition": "Architecture refers to the structural design of buildings, systems, or objects, often integrating various components as exemplified by the SkipXNet architecture for aortic segmentation and the multi-wavelength Brillouin/Erbium fibre laser architecture."
         },
         {
-          "keyword": "relaxation",
+          "keyword": "decoding",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Relaxation refers to the process or state of being free from tension or anxiety, often sought through various activities or environments."
-        },
-        {
-          "keyword": "lungs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
-        },
-        {
-          "keyword": "asthma",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+          "definition": "Decoding is the process of translating complex chemical profiles, genetic information, or various forms of data into understandable or actionable information."
         }
       ],
       "duplicate": false,
-      "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
+      "definition": "AMP refers to a low-power processing unit (System-on-Chip) optimized for mobile or handheld devices, particularly within the ARM big.LITTLE architecture, used in applications such as HEVC decoding."
     },
     {
-      "keyword": "pharmacokinetics",
+      "keyword": "phosphodiesterase",
       "depth": 2,
       "children": [
         {
-          "keyword": "absorption",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
-          "keyword": "distribution",
+          "keyword": "nucleotide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
         },
         {
-          "keyword": "metabolism",
+          "keyword": "hydrolysis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
         },
         {
-          "keyword": "excretion",
+          "keyword": "cAMP",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+          "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate (cAMP) is the first identified second messenger, playing a fundamental role in the cellular response to hormones and neurotransmitters."
+        },
+        {
+          "keyword": "cGMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+      "definition": "Phosphodiesterase is an enzyme that catalyzes the hydrolysis of cyclic nucleotides, such as cAMP and cGMP, thereby regulating intracellular levels of these messengers."
+    },
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     }
   ],
-  "definition": "Dyphylline is a xanthine derivative, structurally related to theophylline, used in pharmaceutical preparations for the treatment of asthma and bronchial conditions, characterized by its bronchodilator properties and pharmacokinetic profile distinct from theophylline."
+  "definition": "Dyphylline is a synthetic analog of theophylline that increases levels of cyclic AMP by inhibiting phosphodiesterase, less potent and shorter-acting than theophylline."
 }

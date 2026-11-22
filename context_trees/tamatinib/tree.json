@@ -32,47 +32,47 @@
       "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
     },
     {
-      "keyword": "inhibitor",
+      "keyword": "SYK",
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "kinase",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "duplicate": true,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
-          "keyword": "microorganisms",
+          "keyword": "signaling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
         },
         {
-          "keyword": "etching",
+          "keyword": "phagocytosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+          "definition": "Phagocytosis is a cellular process involving the engulfment and digestion of particles, including bacteria and cellular debris, by specialized cells such as macrophages and neutrophils."
         },
         {
-          "keyword": "resistance",
+          "keyword": "platelets",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+          "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
         },
         {
-          "keyword": "pharmaceuticals",
+          "keyword": "differentiation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
         }
       ],
       "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+      "definition": "SYK is a protein tyrosine kinase that plays a critical role in B cell receptor signaling pathways and is implicated in the phagocytosis of auto-antibody-coated platelets, relevant in conditions such as ITP, and is a potential therapeutic target in various malignancies."
     },
     {
       "keyword": "fostamatinib",
@@ -90,14 +90,14 @@
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Tamatinib, the active metabolite of fostamatinib, is a spleen tyrosine kinase (Syk) inhibitor used in the treatment of primary chronic adult immune thrombocytopenia and rheumatoid arthritis."
+          "definition": "Tamatinib is an active metabolite of the SYK inhibitor fostamatinib, used in the treatment of chronic adult immune thrombocytopenia and rheumatoid arthritis, and it inhibits spleen tyrosine kinase (SYK)."
         },
         {
           "keyword": "(Syk)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "(Syk) is a gene whose methylation status is investigated in colorectal cancer tissues to understand its role in pathogenesis, recurrence, metastasis, and prognosis, with findings indicating that its methylation is not a necessary factor in these aspects."
+          "definition": "Syk kinase is a target of Sts activity in phagocytes and plays a role in the regulation of anti-fungal immune response and is involved in immunoreceptor signaling, particularly in the activation of immune cells such as phagocytes and B cells."
         },
         {
           "keyword": "thrombocytopenia",
@@ -125,7 +125,7 @@
           "keyword": "platelets",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
         },
         {
@@ -176,5 +176,5 @@
       "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
     }
   ],
-  "definition": "Tamatinib, the active metabolite of fostamatinib, is a spleen tyrosine kinase (Syk) inhibitor used in the treatment of primary chronic adult immune thrombocytopenia and rheumatoid arthritis."
+  "definition": "Tamatinib is an active metabolite of the SYK inhibitor fostamatinib, used in the treatment of chronic adult immune thrombocytopenia and rheumatoid arthritis, and it inhibits spleen tyrosine kinase (SYK)."
 }

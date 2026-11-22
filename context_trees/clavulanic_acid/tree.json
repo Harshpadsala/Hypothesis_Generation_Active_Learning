@@ -1,7 +1,122 @@
 {
   "keyword": "clavulanic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "beta-lactam",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "beta-lactamases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "beta-lactamases are enzymes that confer resistance to extended-spectrum cephalosporins and monobactams, primarily produced by Klebsiella pneumoniae and Escherichia coli, and associated with multidrug resistance."
+        },
+        {
+          "keyword": "SCCmec",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SCCmec is a mobile genetic element encoding methicillin resistance found in Staphylococcus aureus strains, associated with multidrug resistance and various SCCmec types identified through molecular typing methods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Beta-lactam antibiotics are associated with resistance mechanisms in bacteria, such as the production of beta-lactamases and alterations in penicillin-binding proteins, leading to methicillin resistance in Staphylococcus aureus and reduced efficacy against a range of Gram-negative organisms."
+    },
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "strains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+    },
+    {
+      "keyword": "resistance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blur",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blur refers to a visual or auditory phenomenon where details become indistinct or unclear, often due to factors such as image blocking, speech rate, or environmental conditions."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+        },
+        {
+          "keyword": "distortion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Distortion refers to the alteration or deformation of an object or image, as seen in various contexts such as image processing, explosive effects on glass, protein conformation, customer experience, and physical systems in nature."
+        },
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "overhead",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Overhead refers to the additional burden or cost associated with certain activities or processes, such as the noise from jets affecting survey responses at an airport testing site, the additional computational and communication overhead in IKEv2 protocols, the cost of running an anodizing process with an overhead conveyor, and the overhead in ESD protection for ICs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+    }
+  ],
+  "definition": "Clavulanic acid is a beta-lactam antagonist used in combination with other antibiotics such as amoxicillin and is associated with resistance in various bacterial species."
 }

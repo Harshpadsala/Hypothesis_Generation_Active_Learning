@@ -1,7 +1,165 @@
 {
   "keyword": "glucaric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "non-toxic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "harmful",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Harmful refers to conditions, effects, or phenomena that cause damage, adverse health effects, or undesirable outcomes in various contexts such as electronic systems, human health, and industrial processes."
+        },
+        {
+          "keyword": "poisonous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Poisonous refers to substances or organisms that can cause harm or death when introduced into a living organism."
+        },
+        {
+          "keyword": "materials",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "materials are studied in the context of parabolic distributed parameter systems with space-dependent thermal conductivity, focusing on the problems of state feedback and observer-based output feedback for fixed-time stabilisation, inspired by the heat conduction process of rods with nonhomogenous materials and irregularly shaped domains"
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Non-toxic refers to substances or processes that are not harmful or poisonous, often used in the context of materials, drugs, or environmental factors."
+    },
+    {
+      "keyword": "compound",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+    },
+    {
+      "keyword": "fruits",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "value",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Value refers to the recognized significance and impact of the internet of things (IoT) and its applications in various domains, as well as the potential of blockchain technology in enhancing IoT security."
+        },
+        {
+          "keyword": "vitamins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vitamins are essential nutrients that are often obtained through diet or supplements, necessary for various body functions."
+        },
+        {
+          "keyword": "minerals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Minerals are naturally occurring, inorganic, solid substances with a specific chemical composition and distinct physical properties, found in geological formations and used in various applications such as in the production of goods, energy, and as nutritional elements."
+        },
+        {
+          "keyword": "fibers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibers are structures that appear in various contexts such as twistor lines in complex projective space, nerve fibers in the compound action potential, hollow fibers in cell retention systems, and components of optical communication systems and artificial turf fill materials."
+        },
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fruits are consumed for their nutritional value, often containing essential vitamins, minerals, and dietary fibers, and are used in various culinary applications, including as ingredients in beverages, desserts, and savory dishes."
+    },
+    {
+      "keyword": "vegetables",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "edible",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Edible refers to substances or items that are safe and suitable for consumption by humans."
+        },
+        {
+          "keyword": "plants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plants are utilized by the Mambruk bird for nesting material, with 32 species from 25 families identified, predominantly woody plants, climb plants, herbs, shrubs, and various parts like leaves, twigs, and branches."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vegetables are edible plants that are consumed as food, often forming a significant part of diets worldwide, and are known for their health benefits due to the presence of bioactive compounds."
+    }
+  ],
+  "definition": "glucaric acid is a non-toxic natural compound found in many fruits and vegetables"
 }

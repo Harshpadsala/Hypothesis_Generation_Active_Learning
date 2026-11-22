@@ -113,10 +113,38 @@
     {
       "keyword": "(MPL)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "c-Mpl",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The thrombopoietin receptor, c-Mpl, is involved in megakaryocyte development and platelet production, and is expressed in hematopoietic stem cells, playing a role in maintaining their quiescence."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "MPL is a thrombopoietin receptor, also known as c-Mpl, which is constitutively expressed on endothelial cells and may modulate the permeability of the endothelium."
     }
   ],
   "definition": "Thrombopoietin (TPO) is a glycoprotein growth factor that supports hematopoietic stem cell survival and expansion and is the principal regulator of megakaryocyte growth and differentiation."

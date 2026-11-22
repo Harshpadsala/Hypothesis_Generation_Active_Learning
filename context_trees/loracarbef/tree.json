@@ -75,7 +75,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "d-alanyl4-d-alanine5 is a structural component of bacterial cell wall precursors targeted by \u03b2-lactam antibiotics as suicide substrates for the dd-transpeptidases involved in cell wall assembly."
+          "definition": "d-alanyl4-d-alanine5 is a structural component of bacterial cell wall precursors that acts as a substrate for dd-transpeptidases, targeted by \u03b2-lactam antibiotics."
         }
       ],
       "duplicate": false,
@@ -86,18 +86,11 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "\u03b2-lactam",
+          "keyword": "antibiotics",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "\u03b2-lactam antibiotics are the most commonly used to treat severe infections and act as suicide substrates of the dd-transpeptidases that catalyze the last cross-linking step of bacterial cell wall assembly due to their structural similarity to the d-alanyl4-d-alanine5 extremity of bacterial cell wall precursors."
-        },
-        {
-          "keyword": "cephalosporins",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cephalosporins are a class of \u03b2-lactam antibiotics used to treat a variety of infections, characterized by their broad antimicrobial spectrum against Gram-positive and Gram-negative bacteria, and their resistance to \u03b2-lactamases through the use of novel \u03b2-lactam moieties."
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
         },
         {
           "keyword": "loracarbef",
@@ -105,10 +98,31 @@
           "children": [],
           "duplicate": true,
           "definition": "Loracarbef is a second-generation cephalosporin and a synthetic \u03b2-lactam agent of the carbacephem class for oral administration, with favorable pharmacokinetic, pharmacodynamic, and microbiological properties, used for the treatment of community-acquired pneumonia and other infections."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "ring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A ring is a circular structure or boundary, often used in various contexts such as in theatrical productions, military equipment, and physical phenomena."
+        },
+        {
+          "keyword": "beta-lactamase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Beta-lactamase refers to enzymes produced by some bacteria that hydrolyze beta-lactam antibiotics such as penicillins, cephalosporins, cephamycins, and carbapenems, causing bacterial resistance to these antibiotics."
         }
       ],
       "duplicate": false,
-      "definition": "Carbacephem is a class of oral \u03b2-lactam antibiotics, structurally related to cephalosporins, characterized by a methylene group replacing a sulfur atom in the dihydrothiazone ring, and includes loracarbef as the first extensively reviewed agent, approved for pediatric use."
+      "definition": "Carbacephem is a class of \u03b2-lactam antibiotics characterized by a methylene group replacing the sulfur atom in the tetrahydropyridine ring of the carbacephem nucleus, exemplified by loracarbef, and known for its oral administration, stability, and activity against a range of bacterial pathogens including those producing beta-lactamase."
     },
     {
       "keyword": "administration",

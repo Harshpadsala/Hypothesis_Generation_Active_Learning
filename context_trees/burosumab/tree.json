@@ -29,37 +29,72 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "phosphaturic",
+          "keyword": "23",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Phosphaturic refers to the action of substances, particularly hormones like fibroblast growth factor 23 (FGF23), that reduce renal reabsorption of phosphate, leading to increased excretion in urine and lower serum phosphate levels."
+          "definition": "23 GHz refers to a specific frequency band mentioned in various studies and technologies, ranging from 1.75 GHz to 40 GHz."
         },
         {
-          "keyword": "hormone",
+          "keyword": "phosphate",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+          "duplicate": true,
+          "definition": "Phosphate is a chemical compound that is used in various applications, including as an anticoagulant in medical settings, as a food additive, and in the context of environmental and ecological studies."
         },
         {
-          "keyword": "diseases",
+          "keyword": "\u03b1Klotho",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+          "definition": "\u03b1Klotho is a membrane-bound protein that functions as a co-receptor for fibroblast growth factor 23 (FGF23), playing a critical role in phosphate homeostasis and is implicated in the pathophysiology of chronic kidney disease-mineral and bone disorder (CKD-MBD)."
         }
       ],
       "duplicate": false,
-      "definition": "Fibroblast growth factor 23(FGF23)is a phosphaturic hormone, and its excess causes several kinds of congenital and acquired hypophosphatemic diseases."
+      "definition": "FGF23 is a bone-derived hormone that suppresses phosphate reabsorption and vitamin D hormone synthesis in the kidney, acting through the \u03b1Klotho co-receptor, and is involved in phosphate homeostasis."
     },
     {
       "keyword": "(XLH)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "rickets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rickets is a condition characterized by defective calcification of bone, leading to deformities and softening, often associated with hypophosphatemia and resistance to phosphorus and vitamin D therapy."
+        },
+        {
+          "keyword": "PHEX",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PHEX is a gene encoding a phosphate-regulating enzyme that, when mutated, causes X-linked hypophosphatemic rickets characterized by elevated FGF23 levels and impaired phosphate reabsorption."
+        },
+        {
+          "keyword": "FGF23",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "FGF23 is a hormone that promotes renal phosphate excretion by decreasing phosphate reabsorption in the proximal tubules while concurrently reducing the plasma 1,25(OH)2D3 concentration by both decreasing its biosynthesis and increasing its metabolism, requiring an additional cofactor, \u03b1-klotho, to bind with high affinity and signal efficiently through its cognate FGF receptors."
+        },
+        {
+          "keyword": "hypophosphatemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypophosphatemia is a metabolic condition characterized by an abnormally low level of phosphate in the blood, often following vitamin D deficiency, leading to biochemical rickets or osteomalacia."
+        },
+        {
+          "keyword": "reabsorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The process of tubular reabsorption of essential elements, such as calcium, iron, copper, zinc, magnesium, manganese, and potassium, particularly associated with the development of hypermature cataracts in dogs and the reabsorption of glutamate in the kidney."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "XLH is a genetic disease characterized by loss-of-function mutations in the PHEX gene on the X chromosome, leading to elevated FGF23 levels, hypophosphatemia, and impaired renal phosphate reabsorption and 1,25-dihydroxyvitamin D synthesis."
     },
     {
       "keyword": "phosphate",
@@ -84,7 +119,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A scholarly or investigative examination of a subject, phenomenon, or theory, often involving data collection, analysis, and interpretation."
+          "definition": "Study involves examining various aspects such as anomalies in B-meson decays, homogenization of nonlinear elliptic equations, security issues of cloud-based image detectors, topological invariants in string theory, weakly associative algebras, metamaterials with magnetic cores, radiation generation by quantum medium, existence of exceptional points in metamaterials, higher-spin gravity, Bloch-Zener oscillation in frustrated sawtooth lattices, low-frequency noise in SQUIDs, beam steering in antenna arrays, properties of limit space of inverse sequence, and solutions to Schr\u00f6dinger equations with Landau operators."
         }
       ],
       "duplicate": false,

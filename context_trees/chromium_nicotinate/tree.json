@@ -1,7 +1,109 @@
 {
   "keyword": "chromium_nicotinate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "chromium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metal refers to a solid material that is typically hard, shiny, malleable, fusible, ductile, and opaque, with good electrical and thermal conductivity, used in various applications such as construction, manufacturing, and jewelry."
+        }
+      ],
+      "duplicate": false,
+      "definition": "chromium is a metal utilized in medical applications such as in lumbar fusion cages and in the study of its cytotoxicity in lymphokine-activated killer cells, as well as its presence in various biological samples and environmental contexts"
+    },
+    {
+      "keyword": "homeostasis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "survival",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Survival refers to the ability to continue existing or recovering from adverse conditions, often following a biological, ecological, or mechanical challenge."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Homeostasis refers to the maintenance of stable internal physiological and chemical conditions necessary for survival, as demonstrated by its role in cellular processes, organismal health, and response to environmental changes."
+    },
+    {
+      "keyword": "composition",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "arrangement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Arrangement refers to the strategic spatial organization of elements, such as the deployment of \u03bbP protomers in a spiral pattern, the structuring of a photonic crystal lattice for guiding light, or the strategic placement of transparencies in an exhibition."
+        },
+        {
+          "keyword": "makeup",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Makeup refers to the composition or characteristics of substances or systems, particularly in the context of cosmetics applied to the face or body."
+        },
+        {
+          "keyword": "design",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+    },
+    {
+      "keyword": "responses",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "output",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
+        },
+        {
+          "keyword": "stimuli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+    }
+  ],
+  "definition": "Chromium nicotinate is a form of trivalent chromium supplementation used in animal and human studies to influence glucose homeostasis, body composition, and anti-inflammatory responses."
 }

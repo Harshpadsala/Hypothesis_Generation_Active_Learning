@@ -1,7 +1,201 @@
 {
   "keyword": "polatuzumab_vedotin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "conjugate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biology is extensively investigated in many practical processes, including biology, pharmacy, multi-agent systems, network control, and other fields due to the importance and wide application of positive systems."
+        },
+        {
+          "keyword": "immunization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunization is a strategy to identify influential nodes in a complex network for disease spreading, virus infection, and rumor containment, and involves centrality measures to raise the epidemic threshold."
+        },
+        {
+          "keyword": "vaccines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccines are substances used to stimulate the production of antibodies and provide immunity to specific diseases."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "dye",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dye is a substance used to change the color of fabric, ink, or other materials, often used in printing, textile dyeing, and scientific experiments for visualization purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
+    },
+    {
+      "keyword": "CD79b",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "CD79a",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CD79a is a marker expressed in B cells, used in the diagnosis and differentiation of various lymphomas and plasma cell disorders."
+        },
+        {
+          "keyword": "immunoglobulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunoglobulin is a protein used in various diagnostic and therapeutic applications, including detection of specific antigens, measurement of immunoglobulin levels, and as a component of therapeutic agents like intravenous immunoglobulin."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "signaling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD79b is a B-cell surface molecule that non-covalently associates with CD79a and surface immunoglobulin (sIg), forming the B-cell receptor complex (BCR) and involved in B-cell signaling."
+    },
+    {
+      "keyword": "lymphoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "lymphocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+    },
+    {
+      "keyword": "bendamustine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "leukemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+        },
+        {
+          "keyword": "lymphoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+        },
+        {
+          "keyword": "rituximab",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "rituximab is a chimeric human anti-CD20 monoclonal antibody used in cancer therapy, particularly for B-cell non-Hodgkin lymphoma and autoimmune diseases."
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bendamustine is a DNA-alkylating agent approved for the treatment of chronic lymphocytic leukemia, used in combination with monoclonal antibodies like rituximab for relapsed/refractory indolent B-cell non-Hodgkin lymphoma and mantle cell lymphoma, and also in combination with other agents for various hematologic malignancies."
+    },
+    {
+      "keyword": "rituximab",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "lymphoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "rituximab is a chimeric human anti-CD20 monoclonal antibody used in cancer therapy, particularly for B-cell non-Hodgkin lymphoma and autoimmune diseases."
+    }
+  ],
+  "definition": "Polatuzumab vedotin is an anti-CD79b antibody-drug conjugate approved for patients with relapsed or refractory diffuse large B-cell lymphoma (DLBCL) in combination with bendamustine and rituximab after at least two prior lines of therapy."
 }

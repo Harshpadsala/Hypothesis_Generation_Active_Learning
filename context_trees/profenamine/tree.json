@@ -3,35 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "sedative",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Haldol",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Haldol is an antipsychotic medication, specifically a typical antipsychotic, used in the treatment of schizophrenia and other psychotic disorders, known for its potential to lower the seizure threshold and induce seizures, hyperthermia, and neuroleptic malignant syndrome."
-        },
-        {
-          "keyword": "Lorazepam",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lorazepam is a medication used for its anxiolytic, sedative, and anticonvulsant properties, often administered intravenously or intramuscularly for conditions such as anxiety, insomnia, and seizures."
-        },
-        {
-          "keyword": "hydrate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hydrate refers to the process of adding water or the state of being saturated with water, as used in various contexts such as materials science and biological systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
-    },
-    {
       "keyword": "threshold",
       "depth": 2,
       "children": [
@@ -95,7 +66,50 @@
       ],
       "duplicate": false,
       "definition": "Lethality refers to the capacity of certain conditions, treatments, or substances to cause death, as observed in various biological and medical contexts."
+    },
+    {
+      "keyword": "phenothiazines",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        },
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        },
+        {
+          "keyword": "acetylcholine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
+        },
+        {
+          "keyword": "receptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phenothiazines are a class of antipsychotic drugs that block dopamine type-2 receptors in the chemoreceptor trigger zone and have applications in psychopharmacology, acting as dopamine, histamine, serotonin, acetylcholine, and \u03b1-adrenergic receptor inhibitors, with diverse effects and side-effect profiles."
     }
   ],
-  "definition": "profenamine has sedative properties and raises the convulsive threshold, decreasing lethality."
+  "definition": "Profenamine is a compound that raised the convulsive threshold and decreased lethality, similar to other phenothiazines."
 }

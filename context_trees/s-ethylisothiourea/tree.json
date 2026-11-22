@@ -46,23 +46,9 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "(iNOS)",
+      "keyword": "synthase",
       "depth": 2,
       "children": [
-        {
-          "keyword": "inducable",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inducable refers to a characteristic where a biological response or activity can be initiated or triggered under specific conditions or by certain stimuli."
-        },
-        {
-          "keyword": "synthase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
-        },
         {
           "keyword": "enzyme",
           "depth": 3,
@@ -71,69 +57,76 @@
           "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
-          "keyword": "activity",
+          "keyword": "synthesis",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        },
-        {
-          "keyword": "conditions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+          "duplicate": true,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
         }
       ],
       "duplicate": false,
-      "definition": "iNOS is inducible nitric oxide synthase, an enzyme whose activity increases in various pathological conditions and is associated with the production of nitric oxide."
+      "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
     },
     {
-      "keyword": "(NO)",
+      "keyword": "NOS",
       "depth": 2,
       "children": [
         {
-          "keyword": "disease",
+          "keyword": "Sequences",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Sequences refer to ordered lists of elements, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
         },
         {
-          "keyword": "impairment",
+          "keyword": "alignment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Impairment is a condition or action that limits, reduces, or hinders the normal function, performance, or quality of a system, process, or individual, often leading to a decrease in efficiency or effectiveness."
+          "definition": "Alignment refers to the process of adjusting the positioning of elements to correspond with each other, as observed in quantum key distribution protocols, molecular alignment in biological systems, and the alignment of reference frames in quantum key distribution to avoid experimental imperfections."
         },
         {
-          "keyword": "syndrome",
+          "keyword": "sequences",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+          "definition": "Sequences refer to ordered lists of elements or events, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
         },
         {
-          "keyword": "oxide",
+          "keyword": "cameras",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+          "definition": "Cameras are integral devices used for capturing images in various applications such as social interventions for the elderly, medical imaging, process monitoring, and wildlife observation."
+        },
+        {
+          "keyword": "views",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'views' refers to different perspectives and analyses presented in various scientific and technical contexts, including the examination of transmission techniques for 5G networks, security in VLC systems, controller design for pneumatic actuators, and optimization of layouts using ADS software."
         }
       ],
       "duplicate": false,
-      "definition": "(NO) is involved in the pathological progress of coronary heart disease and plays a role in cognitive impairment in patients with obstructive sleep apnea-hypopnea syndrome."
+      "definition": "Nonoverlapping Sequences (NOS) are captured by multiple freely panning handheld cameras whose field of views (FOV) might have no direct spatial overlap, presenting a challenge in spatio-temporal alignment of video sequences."
     },
     {
-      "keyword": "culture",
+      "keyword": "synthesis",
       "depth": 2,
       "children": [
         {
-          "keyword": "knowledge",
+          "keyword": "compounds",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Knowledge encompasses understanding of various scientific phenomena, design principles, and material properties across multiple disciplines such as photonics, semiconductors, and materials science."
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
         },
         {
           "keyword": "systems",
@@ -141,61 +134,54 @@
           "children": [],
           "duplicate": false,
           "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "classification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Classification of perovskite materials is based on structural developments and thermodynamics engineering to minimize energy barriers for improved photocatalytic H2 production."
-        },
-        {
-          "keyword": "intervention",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Intervention is a process or action taken to prevent, manage, or ameliorate a particular situation or condition, typically without direct human involvement."
-        },
-        {
-          "keyword": "progenitors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progenitors are cells that give rise to differentiated cell types, playing a crucial role in processes such as hematopoiesis, tissue repair, and the development of various cell lineages."
         }
       ],
       "duplicate": false,
-      "definition": "Culture encompasses traditional knowledge, particularly in the context of indigenous medical systems, and is integral to the classification and intervention strategies within these systems."
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
     },
     {
-      "keyword": "concentrations",
+      "keyword": "noradrenaline",
       "depth": 2,
       "children": [
         {
-          "keyword": "Francisco",
+          "keyword": "neurotransmitter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Francisco is associated with various research and professional activities, including voice conversion challenges, tumor immunology, superconducting materials, and ultra-thin chip technology."
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
         },
         {
-          "keyword": "ladies",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ladies refers to a group of women, often associated with specific social, cultural, or professional contexts."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "Square",
+          "keyword": "catecholamines",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Square is a geometric shape with four equal straight sides and four right angles."
+          "definition": "Catecholamines are biochemical compounds involved in various physiological processes, including the modulation of blood pressure, metabolic rate, and stress responses, as well as being implicated in the pathogenesis of certain diseases."
+        },
+        {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        },
+        {
+          "keyword": "biosynthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
         }
       ],
       "duplicate": false,
-      "definition": "The specific area in San Francisco known as the 'painted ladies' houses' has one of the greatest concentrations of these houses, particularly visible from Alamo Square."
+      "definition": "Noradrenaline is a neurotransmitter that diminishes the CL intensity of a Si-CD-HCO3\u2212-H2O2-CTAB system and is involved in the modulation of vasopressor response, sympathetic nervous system activity, and the biosynthesis of catecholamines."
     }
   ],
-  "definition": "s-ethylisothiourea is a selective inhibitor of inducible nitric oxide synthase (iNOS) used in cell culture systems and in vivo studies, demonstrating potent inhibition of NO production with varying EC50 values."
+  "definition": "s-ethylisothiourea is a potent and selective inhibitor of inducible nitric oxide synthase (NOS), particularly type II NOS, with Ki values indicating high affinity, used in research to modulate NO production and associated pathways."
 }

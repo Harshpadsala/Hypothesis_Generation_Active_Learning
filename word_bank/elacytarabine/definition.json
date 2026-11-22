@@ -1,13 +1,16 @@
 {
   "keyword": "elacytarabine",
-  "definition": "Elacytarabine is a fatty acid derivative of cytarabine, administered as a liposomal formulation, that is being developed to treat hematologic malignancies and enters cells independently of transporters, has a longer half-life compared with cytarabine, and is not subject to deactivation by cytidine deaminase.",
+  "search_phrase": "elacytarabine",
+  "search_forms": [
+    "elacytarabine"
+  ],
+  "definition": "Elacytarabine is a fatty acid derivative of cytarabine, designed to enter cells independently of nucleoside transporters.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "derivative",
-    "formulation",
     "cytarabine",
-    "arabinoside",
-    "deaminase"
-  ]
+    "transporters"
+  ],
+  "fix": "07 few-shot retry"
 }

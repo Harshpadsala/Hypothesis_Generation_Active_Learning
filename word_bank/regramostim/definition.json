@@ -1,13 +1,16 @@
 {
   "keyword": "regramostim",
-  "definition": "Rearchostim is a glycosylated form of granulocyte-macrophage colony-stimulating factor (GM-CSF) derived from Chinese hamster ovary cells, used to mobilize granulocyte-macrophage colony-forming units into peripheral blood.",
+  "search_phrase": "regramostim",
+  "search_forms": [
+    "regramostim"
+  ],
+  "definition": "regramostim is a glycosylated biologic response modifier derived from Chinese hamster ovary cells, used in clinical settings for hematopoietic stimulation.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "modifier",
     "glycosylated",
-    "GM-CSF",
-    "cells",
-    "mobilize",
-    "blood"
-  ]
+    "stimulation"
+  ],
+  "fix": "07 few-shot retry"
 }

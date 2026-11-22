@@ -1,13 +1,17 @@
 {
   "keyword": "ortho-images",
-  "definition": "Ortho-images are corrected aerial photographs used for accurate mapping and analysis in various environmental and urban studies.",
+  "search_phrase": "ortho-images",
+  "search_forms": [
+    "ortho-images"
+  ],
+  "definition": "Ortho-images are used for various applications including crop emergence estimation, land use mapping, glacier monitoring, and vegetation analysis, often processed from UAV or LiDAR data.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "photographs",
-    "corrected",
-    "mapping",
-    "analysis",
-    "studies"
+    "UAV",
+    "RGB",
+    "LiDAR",
+    "Model",
+    "Photogrammetry"
   ]
 }

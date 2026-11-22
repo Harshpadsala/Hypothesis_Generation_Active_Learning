@@ -1,7 +1,86 @@
 {
   "keyword": "andexanet_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "Xa",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "ring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A ring is a circular structure or boundary, often used in various contexts such as in theatrical productions, military equipment, and physical phenomena."
+        },
+        {
+          "keyword": "subgroup",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Subgroup analysis is employed in various studies to identify specific characteristics, trends, and patterns within a larger dataset or population."
+        },
+        {
+          "keyword": "groups",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, 'groups' refer to collections of entities that share common characteristics or are organized for a specific purpose, such as constituent groups of a publication, numerical flux functions, research groups, sensor node coalitions, and user groups in communication networks."
+        },
+        {
+          "keyword": "Zassenhaus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Zassenhaus refers to a set of mathematical and biological concepts and conjectures named after the mathematician H.P. Zassenhaus, including the Zassenhaus lemma, conjectures on torsion units in integral group rings, and work on the Margulis lemma in Riemannian geometry."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Xa refers to a cyclic normal subgroup of a finite group G in the context of integral group rings, where any torsion unit is rationally conjugate to an element of \u00b1G, confirming a conjecture of Zassenhaus for metacyclic groups."
+    },
+    {
+      "keyword": "antidote",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "counteracts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Counteracts refers to the action of offsetting or neutralizing an effect, influence, or force"
+        },
+        {
+          "keyword": "poison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Poison is a substance or agent that can cause harm or death, used in various contexts such as network security vulnerabilities, medical conditions, and chemical reactions."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antidote is a substance that counteracts the effects of a poison or disease."
+    }
+  ],
+  "definition": "Andexanet alfa is a modified, recombinant human factor Xa molecule developed as a specific antidote to reverse the anticoagulant activity of factor Xa inhibitors during episodes of serious bleeding or before urgent surgery."
 }

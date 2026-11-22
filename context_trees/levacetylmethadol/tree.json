@@ -3,47 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "derivative",
+      "keyword": "interval",
       "depth": 2,
       "children": [
         {
-          "keyword": "product",
+          "keyword": "time",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
         },
         {
-          "keyword": "concept",
+          "keyword": "space",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations."
+          "definition": "Space refers to the vast, seemingly boundless three-dimensional extent in which objects and events have relative position and direction, encompassing everything from celestial bodies to the concept of outer limits beyond Earth's atmosphere."
         },
         {
-          "keyword": "originates",
+          "keyword": "range",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Originates is the point or place where something begins, arises, or is derived from."
+          "definition": "Range refers to a span of values extending from a minimum to a maximum, as used in various contexts such as the range of flagella conformations affecting cell movement, the range of microwave frequencies for antenna design, the range of video resolutions influencing QoE, the range of expression frequencies in blood cells, the range of factors affecting dividend policy, the range of ages for new organization members, the range of continuous ups or downs impacting stock earnings, and the range of temperatures affecting anaerobic reactor performance."
         },
         {
-          "keyword": "on",
+          "keyword": "frequency",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "On refers to the contact between a flag and a surface, typically air or wind, causing it to flutter."
+          "definition": "In the context of approximation problems, frequency refers to the necessity of validating the transition from physical problems to finding the minimum of maximum deviation, involving equations that compare experimental curves with functions of specific forms over segments of the x-axis under defined physical conditions."
         },
         {
-          "keyword": "modification",
+          "keyword": "separation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
         }
       ],
       "duplicate": false,
-      "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
+      "definition": "Interval refers to a span of time or space between two points, as used in various scientific and technical contexts to describe ranges, frequencies, or separations."
     },
     {
       "keyword": "pointes",
@@ -89,34 +89,48 @@
       "definition": "Pointes are specific locations or data points used for analysis or testing, such as strain or deflection key points in structural testing or specific clinical indications for monitoring in patients."
     },
     {
-      "keyword": "arrhythmia",
+      "keyword": "methadone",
       "depth": 2,
       "children": [
         {
-          "keyword": "heartbeat",
+          "keyword": "opioid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "heartbeat is a rhythmic contraction and relaxation of the heart muscle that propels blood throughout the body, detectable via electrocardiogram (ECG) and associated with various physiological and pathological conditions."
+          "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
         },
         {
-          "keyword": "fibrillation",
+          "keyword": "substitute",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+          "definition": "Substitute serves as an alternative or replacement for something else in various contexts."
         },
         {
-          "keyword": "bradycardia",
+          "keyword": "gynecomastia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bradycardia is a condition characterized by an abnormally slow heart rate, often leading to complications such as postextubation bradycardia, atrioventricular block, and concern for flash pulmonary edema."
+          "definition": "Gynecomastia refers to the benign enlargement of breast tissue in males, often associated with hormonal imbalances, liver disease, certain medications, and genetic conditions."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
         }
       ],
       "duplicate": false,
-      "definition": "arrhythmia refers to an irregular heartbeat, which can manifest as a variety of conditions including ventricular fibrillation and bradycardia, often associated with complications such as cardiac arrest and sudden death."
+      "definition": "Methadone is used as a substitute of heroin and has been associated with various medications, including those causing gynecomastia, and is involved in studies related to opioid maintenance treatment, adverse effects, and interactions with other substances."
     }
   ],
-  "definition": "levacetylmethadol is a methadone derivative that was withdrawn from the European market due to its association with torsade de pointes arrhythmia."
+  "definition": "A derivative of methadone, levacetylmethadol is associated with QT interval prolongation and torsade de pointes, leading to its withdrawal from the United States market."
 }

@@ -1,12 +1,16 @@
 {
   "keyword": "endoribonuclease",
-  "definition": "An enzyme that specifically cleaves RNA, playing a role in the processing of intron-encoded small nucleolar RNAs and involved in cellular pathways including the unfolded protein response and RNA interference.",
+  "search_phrase": "endoribonuclease",
+  "search_forms": [
+    "endoribonuclease"
+  ],
+  "definition": "Endoribonuclease is an enzyme that cleaves RNA molecules at specific sites, often involved in RNA processing and degradation pathways.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "RNA",
-    "RNAs",
-    "response",
-    "interference"
-  ]
+    "enzyme",
+    "cleaves"
+  ],
+  "fix": "07 few-shot retry"
 }

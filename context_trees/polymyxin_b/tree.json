@@ -1,7 +1,180 @@
 {
   "keyword": "polymyxin_b",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "peptidolipid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
+        },
+        {
+          "keyword": "peptide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "wall",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wall is a physical structure that defines boundaries, supports functions, or is used as a reference point in various contexts including navigation, construction, and technology."
+        },
+        {
+          "keyword": "calcium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Calcium is a chemical element that plays a critical role in bone formation, muscle function, and various cellular processes, including the regulation of intracellular signaling pathways and ion channel activity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Peptidolipid is a lipid molecule that contains a peptide moiety, involved in various biological processes including immune response modulation, cell wall structure in bacteria, and interaction with cellular calcium."
+    },
+    {
+      "keyword": "sites",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "construction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Construction is the process of building structures, such as bridges, using specific methods like biophysical larval dispersal models, waveguide construction, and the development of economic enterprise budgets for converting waste biomass into biochar."
+        },
+        {
+          "keyword": "deployment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deployment refers to the strategic implementation and execution of projects, skills, or technologies, often in response to specific needs or crises, with an emphasis on achieving objectives such as improved efficiency, innovation, or adaptation to new challenges."
+        },
+        {
+          "keyword": "collection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A collection is an aggregate of items, such as data points, particles, or elements, often organized for analysis or reference."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sites are locations where specific activities, such as construction, robot deployment, or data collection, are carried out."
+    },
+    {
+      "keyword": "cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electropermeabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+        },
+        {
+          "keyword": "spindle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        },
+        {
+          "keyword": "centrosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    },
+    {
+      "keyword": "sarcolemma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "cytoskeleton",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The cytoskeleton is a complex network of interlinked filaments and tubules that extends throughout the cytoplasm, providing structural support, facilitating cellular movement, and playing a role in intracellular transport and cell division."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The sarcolemma is a specialized region of the sarcolemma for attachment to components of the extracellular matrix, consisting of the ECM\u2014Receptor\u2014Cytoskeleton complex."
+    },
+    {
+      "keyword": "uncoupler",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mitochondria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mitochondria are organelles responsible for energy generation in the form of ATP, with roles in cellular respiration, calcium uptake, and regulation of apoptosis."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "Rab5",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rab5 is a small GTPase essential for early endosome fusion and a regulator of endosomal trafficking, involved in processes such as receptor internalization and signaling modulation."
+        },
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "potential refers to the capacity or possibility for something to happen or be developed in the future, as demonstrated in various applications and studies across different fields."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An uncoupler, such as FCCP, induces clearance of damaged mitochondria via the endosomal-lysosomal pathway in cells, including both wild type and autophagy-deficient Atg5 knockout mouse embryonic fibroblasts (MEFs), and causes an increase in Rab5-positive endosomes with subsequent sequestration of mitochondria inside the endosomes."
+    }
+  ],
+  "definition": "Polymyxin B is a highly charged cationic amphiphilic peptidolipid that competes for calcium-binding sites on anionic and zwitterionic phospholipid, acting as a potent displacer of calcium from myocardial cells and purified sarcolemma, and a potent uncoupler."
 }

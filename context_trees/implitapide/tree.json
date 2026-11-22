@@ -3,47 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "inhibitor",
+      "keyword": "(MTP)",
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "plateau",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "Plateau refers to a state of little or no change over time, often describing a period during which a variable or process remains stable or constant."
         },
         {
-          "keyword": "microorganisms",
+          "keyword": "cartilage",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "Cartilage is a resilient and smooth elastic tissue, serving as a cushion between the bones at a joint, and is a structural component of the rib cage, ear, nose, bronchial tubes, intervertebral discs, and many other body components."
         },
         {
-          "keyword": "etching",
+          "keyword": "(WORMS)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "pharmaceuticals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+          "definition": "WORMS are multicellular organisms that exhibit a range of behaviors and physiological responses, including reorientation during escape behaviors and survival in various hosts and environments."
         }
       ],
       "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+      "definition": "MTP refers to the medial tibial plateau, a region assessed for cartilage thickness and volumes using Whole Organ Magnetic Resonance Imaging."
     },
     {
       "keyword": "cholesterol",
@@ -89,6 +75,42 @@
       "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
     },
     {
+      "keyword": "triglycerides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fat refers to a property of distributions, systems, or structures that exhibit heavy tails or large values, often associated with higher variability and risk, and is used in various contexts such as statistical distributions, biological structures, and network topologies."
+        },
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "reserves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reserves refer to stored energy or materials that can be utilized when needed, as evidenced by their role in various biological processes, energy production, and material conservation."
+        },
+        {
+          "keyword": "adipokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adipokines are polypeptides secreted by fat cells that play a vital role in the control of energy metabolism and insulin sensitivity, and are implicated in the pathophysiology of various diseases, including obesity-related conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Triglycerides are a type of fat found in the blood, primarily serving as energy reserves and functioning as an endocrine organ that synthesizes and secretes important metabolic regulatory molecules including hormones and adipokines."
+    },
+    {
       "keyword": "atherosclerosis",
       "depth": 2,
       "children": [
@@ -109,86 +131,7 @@
       ],
       "duplicate": false,
       "definition": "Atherosclerosis is the deadliest type of heart disease caused by soft or 'vulnerable' plaque formation in the coronary arteries."
-    },
-    {
-      "keyword": "hypercholesterolemic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cholesterol",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
-        },
-        {
-          "keyword": "mutations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
-        },
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "APOB",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "APOB is a major protein component of LDL (low-density lipoproteins) and is associated with lipid metabolism, dyslipidemia, and familial hypobetalipoproteinemia."
-        },
-        {
-          "keyword": "PCSK9",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "PCSK9 is an enzyme expressed and secreted into the bloodstream predominantly by the liver, playing a crucial role in cholesterol metabolism and modulating hypertension, with loss-of-function mutations associated with low circulating low-density lipoprotein cholesterol levels and reduced cardiovascular risk."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Hypercholesterolemic refers to a condition characterized by high plasma LDL cholesterol levels, often associated with genetic mutations affecting LDL receptor, APOB, or PCSK9, and not solely explained by these mutations."
-    },
-    {
-      "keyword": "apoE-deficient",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "atherosclerosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Atherosclerosis is the deadliest type of heart disease caused by soft or 'vulnerable' plaque formation in the coronary arteries."
-        },
-        {
-          "keyword": "mice",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mice are used in research as models for studying various biological processes, genetic disorders, and the effects of treatments, including cardiac metabolism, diabetes, and urinary tract infections."
-        },
-        {
-          "keyword": "lesions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
-        },
-        {
-          "keyword": "tree",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A botanical structure with a trunk and branches, typically used for support, transportation of water and nutrients, and photosynthesis in plants."
-        }
-      ],
-      "duplicate": false,
-      "definition": "ApoE-deficient mice develop lesions of all phases of atherosclerosis throughout the arterial tree."
     }
   ],
-  "definition": "implitapide is another MTP inhibitor that reduced plasma cholesterol and inhibited progression of atherosclerosis in hypercholesterolemic apoE-deficient mice."
+  "definition": "Implitapide is a microsomal triglyceride transfer protein (MTP) inhibitor that reduces plasma cholesterol and triglycerides and inhibits progression of atherosclerosis in hypercholesterolemic models."
 }

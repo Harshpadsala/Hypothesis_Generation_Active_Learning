@@ -1,7 +1,151 @@
 {
   "keyword": "cibacron_blue",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "chromatography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+        },
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+    },
+    {
+      "keyword": "purification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "impurities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impurities are substances that contaminate or pollute a system, often leading to degradation or adverse effects."
+        },
+        {
+          "keyword": "contaminants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
+        },
+        {
+          "keyword": "cleanliness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleanliness refers to the state of being clean, free from dirt, impurities, or contamination, and is essential in various contexts such as environmental maintenance, hygiene, and the preservation of objects and spaces."
+        },
+        {
+          "keyword": "purity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purity refers to the degree to which a substance or system is free from contaminants or impurities, often quantified in terms of concentration or purity levels in various contexts such as pharmaceuticals, genetics, and signal processing."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
+    },
+    {
+      "keyword": "binding",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "contiguous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+    },
+    {
+      "keyword": "elution",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chromatography",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+        },
+        {
+          "keyword": "machining",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Machining refers to the process of shaping or finishing a material using various cutting, grinding, or abrasive techniques."
+        },
+        {
+          "keyword": "characterization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Characterization is the process of determining the distinctive attributes, properties, or features of an entity, system, or phenomenon, often through systematic analysis or detailed description."
+        },
+        {
+          "keyword": "detector",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detector is a device used to identify, analyze, and respond to various signals, often non-verbal, for the purpose of truth detection or environmental monitoring."
+        },
+        {
+          "keyword": "solvents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solvents are used in various biomedical applications, including the extraction of phytochemicals, the study of periplasmic conditions, the analysis of ink aging, antimicrobial activity screening, and the characterization of biological samples."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Elution is a process used in various scientific techniques to separate and analyze components, such as in chromatography, where substances are dissolved and passed through a medium to achieve separation based on differential affinities, or in electrochemical machining, where material is removed by controlled electrochemical reactions."
+    }
+  ],
+  "definition": "Cibacron blue is a chromatography medium used for protein purification and separation, often associated with albumin binding and specific inhibitor elution."
 }

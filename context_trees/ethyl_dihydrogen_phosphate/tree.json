@@ -1,7 +1,151 @@
 {
   "keyword": "ethyl_dihydrogen_phosphate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "metabolite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+    },
+    {
+      "keyword": "imaging",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fields",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fields are areas of land used for agricultural purposes, including the cultivation of crops and the rearing of livestock."
+        },
+        {
+          "keyword": "reversal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reversal refers to the process or action of turning something back or in the opposite direction, often used in the context of changing direction, flow, or state."
+        },
+        {
+          "keyword": "electromagnetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electromagnetics is the study of electromagnetic fields and their interactions with matter, encompassing phenomena such as level sets in various scientific applications, reconstruction of vector fields with nonzero divergence in laser-induced underwater shock waves, and the application of array scanning methods in periodic structures."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "coupling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coupling refers to the process of connecting or joining two or more entities, systems, or concepts, often to enhance performance, functionality, or security."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+    },
+    {
+      "keyword": "radiotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Radiotherapy is a crucial component of comprehensive cancer care, involving the use of high-energy radiation to kill cancer cells, often used in conjunction with surgery, chemotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    }
+  ],
+  "definition": "Ethyl dihydrogen phosphate is a metabolite identified in the transformation process of insects and used in hypoxia imaging for radiotherapy efficacy evaluation in non-small-cell lung cancer patients."
 }

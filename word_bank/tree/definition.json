@@ -1,13 +1,17 @@
 {
   "keyword": "tree",
-  "definition": "A botanical structure with a trunk and branches, typically used for support, transportation of water and nutrients, and photosynthesis in plants.",
+  "search_phrase": "tree",
+  "search_forms": [
+    "tree"
+  ],
+  "definition": "Tree structures, such as dendrites and hierarchical mesostructures, are frequently observed in various natural and synthetic contexts, characterized by branching patterns and high aspect ratios.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "trunk",
-    "branches",
-    "support",
-    "transportation",
-    "water"
-  ]
+    "dendrites",
+    "mesostructures",
+    "patterns",
+    "ratios"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -3,35 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "benzamide",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "precursor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
-        },
-        {
-          "keyword": "inhibitor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-        },
-        {
-          "keyword": "pharmaceutical",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The pharmaceutical sector involves the development, production, and distribution of drugs and medications for therapeutic, preventive, and diagnostic use in healthcare."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Benzamide is a compound used in various biomedical applications, including as a precursor in the synthesis of other chemicals, an inhibitor of enzymes like PARP and HDAC, and as a component in pharmaceuticals such as antiemetics and anti-inflammatory agents."
-    },
-    {
       "keyword": "apoptosis",
       "depth": 2,
       "children": [
@@ -68,33 +39,47 @@
       "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
     },
     {
-      "keyword": "NF-kappaB",
+      "keyword": "NFkappaB",
       "depth": 2,
       "children": [
         {
-          "keyword": "response",
+          "keyword": "immunity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
         },
         {
-          "keyword": "cytokines",
+          "keyword": "inflammation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
         },
         {
-          "keyword": "receptors",
+          "keyword": "proliferation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        },
+        {
+          "keyword": "regulators",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulators are entities that control or influence biological processes, such as gene expression, cell cycle, and metabolic pathways, often through signaling mechanisms or enzymatic activity."
         }
       ],
       "duplicate": false,
-      "definition": "NF-kappaB is a transcription factor involved in inflammatory response, immune system regulation, and cell survival, often activated by various stimuli including cytokines, oxidized DNA, and Toll-like receptors."
+      "definition": "NFkappaB is a transcription factor that regulates genes involved in immunity, inflammation, cell proliferation, apoptosis, and negative regulators of NFkappaB, and is activated by various stimuli."
     },
     {
       "keyword": "IkappaBbeta",
@@ -104,41 +89,84 @@
           "keyword": "NF-kappaB",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "NF-kappaB is a transcription factor involved in inflammatory response, immune system regulation, and cell survival, often activated by various stimuli including cytokines, oxidized DNA, and Toll-like receptors."
         },
         {
-          "keyword": "turnover",
+          "keyword": "cytoplasm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Turnover refers to the process of dynamically updating batches and minimizing maximum turnover time and completion time in warehouse operations through an algorithm combining Greedy Randomized Adaptive Search Procedure and Variable Neighborhood Descent."
+          "definition": "Cytoplasm is the part of a cell enclosed by the cell membrane, consisting of cytosol, organelles, and inclusions, where various cellular processes occur."
         },
         {
-          "keyword": "enterocytes",
+          "keyword": "phosphorylation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enterocytes are intestinal cells that absorb dietary fats, mediated by saturable organic cation transporters, and clear free choline from the plasma within about 3 hours."
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
         },
         {
-          "keyword": "responses",
+          "keyword": "ubiquitination",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+          "definition": "Ubiquitination is a post-translational modification process involving the attachment of ubiquitin proteins to target proteins, regulating their function, localization, and degradation."
         },
         {
-          "keyword": "survival",
+          "keyword": "proteasome",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Survival refers to the ability to continue existing or recovering from adverse conditions, often following a biological, ecological, or mechanical challenge."
+          "definition": "The proteasome is a complex that degrades proteins by proteolysis, which is a critical process for regulating protein half-life and various cellular functions, including immunological processes."
         }
       ],
       "duplicate": false,
-      "definition": "IkappaBbeta is an inhibitory molecule of the NF-kappaB pathway that, when activated, undergoes turnover in enterocytes and is involved in the regulation of inflammatory responses and cell survival."
+      "definition": "IkappaBbeta is one of the inhibitory proteins that retain NF-kappaB in the cytoplasm, preventing its nuclear localization, and is involved in the regulation of NF-kappaB activity through phosphorylation, ubiquitination, and degradation."
+    },
+    {
+      "keyword": "inhibition",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coefficient",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coefficient refers to a numerical value representing the ratio of change in one quantity caused by a one-unit change of another quantity, often used in statistical analysis, mathematical models, and scientific experiments."
+        },
+        {
+          "keyword": "collusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Collusion refers to secret or illegal cooperation or conspiracy, especially in order to deceive or defraud others, as seen in various contexts such as academic peer reviewing, market manipulation, and government and industry interactions."
+        },
+        {
+          "keyword": "debt",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Debt is a financial obligation that is owed or due, often resulting in a liability or economic burden until repaid."
+        },
+        {
+          "keyword": "authority",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authority refers to the power or right to give orders, make decisions, and enforce obedience, often exercised by individuals in positions of governance or control."
+        },
+        {
+          "keyword": "change",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Change refers to a process involving alterations in state, condition, or magnitude, as observed in various scientific and technical contexts such as fluid dynamics, quantum systems, and structural modifications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
     }
   ],
-  "definition": "Declopramide is an N-substituted benzamide that induces apoptosis and inhibits NF-kappaB activation by inhibiting IkappaBbeta breakdown."
+  "definition": "Declopramide is a compound that induces rapid apoptosis and inhibits NFkappaB activation by inhibiting IkappaBbeta breakdown."
 }

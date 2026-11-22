@@ -1,7 +1,122 @@
 {
   "keyword": "etacrynic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "diuretic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diuresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diuresis refers to the increased production of urine by the kidneys, often induced by medications such as furosemide or as a physiological response to conditions like hypervolemia."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
+    },
+    {
+      "keyword": "HPLC",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemistry is the study of the composition, structure, properties, and reactions of substances, particularly as they relate to biological and environmental processes."
+        },
+        {
+          "keyword": "technique",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technique is a method or procedure applied to accomplish a specific task or achieve a particular goal in various contexts such as surgery, research, or analysis."
+        },
+        {
+          "keyword": "separating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separating refers to the process of dividing or distinguishing elements, as observed in the use of polarization maintaining fiber to differentiate strain from temperature, the analysis of ultrafine particle exposure in various bicycle lane settings, and the separation of DNA strands by an aptamer in the presence of OTA."
+        },
+        {
+          "keyword": "identifying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identifying is the process of recognizing, determining, or establishing the nature or characteristics of something, often used in the context of research, diagnostics, or analysis."
+        },
+        {
+          "keyword": "quantifying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantifying is the process of measuring and evaluating specific characteristics or quantities in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HPLC is a technique in analytical chemistry used for separating, identifying, and quantifying compounds in a mixture, utilizing shared instruments like plate readers, centrifuges, and HPLC systems."
+    },
+    {
+      "keyword": "urography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "media",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Media refers to various platforms and tools used for communication, information dissemination, and advertising, including printed materials, broadcasting, and digital platforms."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "ureters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The ureters are tubes that transport urine from the kidneys to the urinary bladder, and their function and pathology are studied in various medical contexts, including obstruction, peristalsis, and surgical interventions."
+        },
+        {
+          "keyword": "bladder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The bladder is an organ that stores urine, with documented involvement in conditions such as overactive bladder, urinary tract infections, and cancer, and is also a component in various medical devices and studies."
+        },
+        {
+          "keyword": "hydronephrosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydronephrosis is defined as dilatation of the drainage system of the kidney, including the calices, infundibula, and pelvis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Urography is a diagnostic imaging technique involving the use of contrast media to visualize the urinary tract, including the kidneys, ureters, and bladder, for the evaluation of conditions such as hydronephrosis, ectopic ureter, and renal tumors."
+    }
+  ],
+  "definition": "Etacrynic acid is a loop diuretic used in clinical practice to manage high fluid loads and control fluid balance, as demonstrated by its simultaneous determination with other diuretics by HPLC and its use in washout urography studies."
 }

@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "androgenic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "androgens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Androgens are hormones that regulate a wide range of physiological responses, including male sexual differentiation and maturation, and are involved in the development, growth, and maintenance of the prostate."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Androgenic refers to biological activity related to androgens, which are male sex hormones influencing characteristics such as muscle growth and male sexual development."
+    },
+    {
       "keyword": "steroid",
       "depth": 2,
       "children": [
@@ -68,63 +104,70 @@
       "definition": "Antitumor refers to agents or mechanisms that inhibit tumor growth or induce tumor cell death."
     },
     {
-      "keyword": "interaction",
+      "keyword": "hemopoiesis",
       "depth": 2,
       "children": [
         {
-          "keyword": "oscillation",
+          "keyword": "production",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Oscillation refers to the repetitive variation, fluctuation, or movement of a system or parameter, often characterized by a regular pattern, which can lead to instability or imbalance in various contexts such as network interactions, chemical processes, or biological systems."
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
         },
         {
-          "keyword": "systems",
+          "keyword": "marrow",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+          "definition": "Marrow is the central substance of bones, where hematopoiesis occurs, and is a focus in studies of bone marrow transplantation and its effects on diseases."
         },
         {
-          "keyword": "topology",
+          "keyword": "erythrocytes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Topology refers to the arrangement of points, lines, and surfaces in space, including the properties and relations unaffected by continuous deformations such as stretching or bending, and is used in various contexts such as mathematics, physics, and biology to describe the structure and connectivity of systems."
+          "definition": "Erythrocytes are cells that, when infected by Plasmodium falciparum, exhibit dramatic changes in morphology during egress as studied through segmentation of electron and soft X-ray tomography reconstructions."
         },
         {
-          "keyword": "processing",
+          "keyword": "leukocytes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+          "definition": "leukocytes are central players in sickle cell vaso-occlusion and are involved in the regulation of hematopoietic stem cell proliferation in bone marrow, with implications for atherosclerosis and inflammatory responses"
+        },
+        {
+          "keyword": "platelets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
         }
       ],
       "duplicate": false,
-      "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+      "definition": "Hemopoiesis is the process of blood cell production, including the generation and differentiation of erythrocytes, leukocytes, and platelets, primarily occurring in the bone marrow."
     },
     {
-      "keyword": "metabolism",
+      "keyword": "counts",
       "depth": 2,
       "children": [
         {
-          "keyword": "conversion",
+          "keyword": "populations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+          "definition": "Populations refer to a collection of individuals or entities that are studied or considered together, often in the context of genetic diversity, evolutionary biology, or demographic research."
         },
         {
-          "keyword": "elimination",
+          "keyword": "measurements",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+          "definition": "Measurements refer to the quantitative assessment of physical quantities, properties, or dimensions, typically using instruments or standardized procedures, to obtain objective data for analysis or comparison."
         }
       ],
       "duplicate": false,
-      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+      "definition": "Counts are the quantification of discrete entities, such as cellular populations or molecular measurements, within biomedical research."
     }
   ],
-  "definition": "Calusterone (7\u03b2,17\u03b1-dimethyltestosterone) is an orally effective weakly androgenic steroid that has been reported to have antitumor efficacy against advanced breast cancer in females."
+  "definition": "Calusterone (7\u03b2,17\u03b1-dimethyltestosterone) is an orally effective weakly androgenic steroid that has shown antitumor efficacy in early clinical trials against advanced breast cancer and has been used in various studies to assess its impact on hemopoiesis and platelet counts."
 }

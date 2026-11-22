@@ -1,11 +1,17 @@
 {
   "keyword": "resatorvid",
-  "definition": "Resatorvid is a specific inhibitor of TLR4, used to demonstrate the role of TLR4 in various inflammatory conditions and its potential as a therapeutic agent.",
+  "search_phrase": "resatorvid",
+  "search_forms": [
+    "resatorvid"
+  ],
+  "definition": "Resatorvid is a small molecule inhibitor of Toll-like receptor 4 (TLR4) signaling pathways, used to suppress inflammatory reactions and potentially exert therapeutic effects in various conditions such as neuroinflammation, cancer, and autoimmune diseases.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "TLR4",
+    "molecule",
     "inhibitor",
-    "anti-inflammatory"
+    "(TLR4)",
+    "reactions",
+    "neuroinflammation"
   ]
 }

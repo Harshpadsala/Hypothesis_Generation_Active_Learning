@@ -61,7 +61,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
@@ -101,43 +101,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "(ACE)",
+          "keyword": "inhibitor",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "ACE is associated with myocardial fibrosis in idiopathic atrial fibrillation patients and may be a risk factor for intracerebral hemorrhage, with a potential role in episodic memory impairment in amnestic mild cognitive impairment."
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         },
         {
-          "keyword": "Ca2+",
+          "keyword": "moexipril",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Moexipril is a long-acting angiotensin-converting enzyme (ACE) inhibitor, suitable for once-daily administration, that is a prodrug requiring hydrolysis in the liver to its active carboxylic metabolite, moexiprilat, to become effective, and has demonstrated efficacy in lowering blood pressure and being well tolerated in various clinical trials."
+        },
+        {
+          "keyword": "antihypertensive",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ca2+ is a divalent cation that plays a critical role in various cellular processes, including muscle contraction, neurotransmitter release, and enzyme activity."
+          "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
         },
         {
-          "keyword": "bradykinin",
+          "keyword": "cGMP",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bradykinin is a peptide that mediates various physiological processes, including vasodilation and inflammation, and its effects can be modulated by factors such as endothelial presence and nitric oxide synthesis."
+          "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
         },
         {
-          "keyword": "formation",
+          "keyword": "segments",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
-        },
-        {
-          "keyword": "vasodilation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+          "definition": "Segments refer to distinct, identifiable parts or sections within biological systems, structures, or processes, often used to describe divisions within anatomical structures or stages in a process."
         }
       ],
       "duplicate": false,
-      "definition": "moexiprilat, a prodrug of the pharmacologically active agent, significantly enhanced the increase in intracellular Ca2+ elicited by bradykinin and caused an increase in resting [Ca2+]i when given alone, suggesting its role in modulating bradykinin-induced endothelial autacoid formation."
+      "definition": "moexiprilat is the active metabolite of moexipril, a long-acting ACE inhibitor that potentiates antihypertensive effectiveness and enhances the increase in intracellular cGMP content, reflecting a distinct relaxation of coronary segments pre-constricted with prostaglandin F2\u03b1."
     },
     {
       "keyword": "pressure",

@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "CCR5",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "neurons",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurons are highly conserved cells abundant in the brain, especially in presynaptic terminals, with functions that are still not completely understood, and are implicated in various diseases and behaviors."
+        },
+        {
+          "keyword": "astrocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Astrocytes are glial cells that remove excess neurotransmitter from the synaptic cleft, contact neurons and blood vessels, express neurotransmitter receptors, and respond to neuronal activity, playing roles in homeostasis, glutamate control, and blood-brain barrier formation."
+        },
+        {
+          "keyword": "microglia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microglia are immune cells in the brain that, upon activation, can exhibit phagocytic activity and are involved in the response to injury and inflammation, characterized by distinct transcriptional reactive states."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CCR5 is a chemokine receptor expressed on some hematopoietic cells, in the central nervous system on neurons, astrocytes, and microglia, on epithelium, endothelium, vascular smooth muscle, and fibroblasts, and is involved in HIV infection and immune cell recruitment."
+    },
+    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -46,113 +89,120 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "lipophilic",
+      "keyword": "HIV",
       "depth": 2,
       "children": [
         {
-          "keyword": "lipids",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Lipids are one of the six bulk elements and the second most common element in the human body, forming the majority of major molecules such as DNA, proteins, carbohydrates, and themselves, playing a crucial role in the carbon cycle."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "soluble",
+          "keyword": "Virus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Soluble refers to substances that can dissolve in a solvent, forming a solution."
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
         },
         {
-          "keyword": "fats",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fats are essential nutrients that aid in the digestion of dietary fats, are involved in the production of bile for fat digestion, and are associated with various health conditions and dietary preferences."
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
         },
         {
-          "keyword": "membranes",
+          "keyword": "measures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+          "definition": "Measures refer to the evaluation of various performance indicators such as gain values, phase shifts, conversion efficiencies, and thermal measures in different systems and processes."
         }
       ],
       "duplicate": false,
-      "definition": "Lipophilic refers to substances that have an affinity for lipids, dissolving in or being soluble by fats rather than water, often characterized by their ability to integrate with lipid membranes or form lipid-based structures."
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
     },
     {
-      "keyword": "domain",
+      "keyword": "therapeutic",
       "depth": 2,
       "children": [
         {
-          "keyword": "algorithm",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         },
         {
-          "keyword": "Cordoba",
+          "keyword": "interventions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cordoba is a city in Argentina associated with various scientific and medical research activities, including studies on autoimmune prostatitis, liver cirrhosis, and the use of artificial hearts."
+          "definition": "Interventions refer to actions taken to manage, alter, or improve a health condition or system function, often involving medical, technological, or behavioral strategies."
         },
         {
-          "keyword": "rings",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Rings are circular formations or series, often used in various contexts such as jewelry, road infrastructure, biological structures, and system components."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "modules",
+          "keyword": "procedures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Modules are fundamental components of digital learning objects, created with the help of instructional design and pedagogical principles, used in lessons, modules, and curricula."
-        },
-        {
-          "keyword": "FPGAs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "FPGAs are programmable logic devices used in various applications, including as part of computing boards in heterogeneous systems, for image processing, control systems in smart structures, and for executing computational tasks that can be split into sequential sub-tasks."
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
         }
       ],
       "duplicate": false,
-      "definition": "The domain refers to a specific area of study, application, or interest, such as the area of research for a proposed video watermarking algorithm, the geographical region of the Emirate of Cordoba, the field of study for tor modules over commutative rings, or the sector of cloud computing utilizing FPGAs."
+      "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
     },
     {
-      "keyword": "HIV-1",
+      "keyword": "trials",
       "depth": 2,
       "children": [
         {
-          "keyword": "infection",
+          "keyword": "experiments",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
         },
         {
-          "keyword": "time",
+          "keyword": "data",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
         },
         {
-          "keyword": "fitness",
+          "keyword": "analysis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fitness is a general state of health and well-being that includes physical, mental, and sometimes social well-being, often associated with exercise, diet, and overall lifestyle."
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         }
       ],
       "duplicate": false,
-      "definition": "HIV-1 is a virus that accounts for approximately 60% of viral infections, shortens the generation time of viruses by 0.9 times, and increases viral fitness by 3.9 times."
+      "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
     }
   ],
-  "definition": "aplaviroc is a CCR5 inhibitor that binds to the CCR5 receptor with key interactions located in a predominantly lipophilic pocket in the interface of extracellular loops and within the upper transmembrane domain, used in the treatment of HIV-1 and associated with cases of liver toxicity leading to the termination of clinical trials."
+  "definition": "aplaviroc is a potent in vitro and in vivo CCR5 inhibitor, specifically binding to human cellular CCR5, demonstrating anti-HIV activity in the subnanomolar range, and used in clinical trials as a CCR5 antagonist for HIV treatment, which was later halted due to hepatotoxicity concerns."
 }

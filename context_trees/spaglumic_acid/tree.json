@@ -1,7 +1,159 @@
 {
   "keyword": "spaglumic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "molecule",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "composition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+    },
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "gene",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "heredity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heredity refers to the genetic transmission of characteristics from parent to offspring, involving the laws of genetics and influencing traits such as disease susceptibility, skin texture, and response to environmental factors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
+    },
+    {
+      "keyword": "function",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+    },
+    {
+      "keyword": "alteration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+        },
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        },
+        {
+          "keyword": "configuration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Configuration refers to the arrangement or organization of components in a system, particularly in the context of space, systems, or biological processes."
+        },
+        {
+          "keyword": "divider",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A divider is a device or method used to separate, measure, or navigate information or physical spaces, often in medical procedures, imaging, or signal processing."
+        },
+        {
+          "keyword": "Transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer is the act of moving or conveying something from one place to another, as in the movement of control, ownership, or responsibility, or the movement of substances or energy from one location to another."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Alteration refers to a change or modification in various contexts such as material processing, retailing strategies, network security, and system design to improve performance, stability, or functionality."
+    }
+  ],
+  "definition": "Spaglumic acid is a small molecule drug identified in the context of gene and molecular alterations related to organ function decrease and potential prevention of organ damage."
 }

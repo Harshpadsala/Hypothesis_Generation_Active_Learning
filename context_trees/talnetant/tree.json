@@ -3,113 +3,55 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "receptor",
+      "keyword": "antagonist",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "opposition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
         },
         {
-          "keyword": "signals",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
-        {
-          "keyword": "binding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-    },
-    {
-      "keyword": "antagonists",
-      "depth": 2,
-      "children": [
         {
           "keyword": "pharmacology",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
-        },
-        {
-          "keyword": "substances",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
-        },
-        {
-          "keyword": "receptors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
-        },
-        {
-          "keyword": "enzymes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
         }
       ],
       "duplicate": false,
-      "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "motility",
+      "keyword": "quinolinecarboxamide",
       "depth": 2,
       "children": [
         {
-          "keyword": "locomotion",
+          "keyword": "inhibitors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Locomotion refers to the movement from one place to another, often involving complex mechanisms and control systems, as seen in various contexts such as robotic locomotion in pipelines and human gait analysis."
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "antagonists",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "Motility refers to the capability of cells, especially spermatozoa, to move or exhibit locomotion, which is crucial for processes such as fertilization."
-    },
-    {
-      "keyword": "sensation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "state",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
-        },
-        {
-          "keyword": "awareness",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Awareness is the state of being conscious of and understanding a particular fact or situation, often related to knowledge, perception, and understanding of health issues, environmental concerns, or social matters."
-        },
-        {
-          "keyword": "reaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Sensation is a profound impact or response elicited by an event, object, or experience, often characterized by a heightened state of awareness or emotional reaction."
+      "definition": "quinolinecarboxamide is a chemical structure that forms the basis for various derivatives with applications in drug discovery, including PDE4 inhibitors, dopamine D3 receptor antagonists, histone deacetylase inhibitors, and potential treatments for disorders such as urinary incontinence and irritable bowel syndrome."
     },
     {
       "keyword": "schizophrenia",
@@ -141,5 +83,5 @@
       "definition": "Schizophrenia is a mental disorder characterized by disruptions in thought processes, perceptions, emotional responsiveness, and social behavior, often involving symptoms such as delusions, hallucinations, and cognitive impairments."
     }
   ],
-  "definition": "NK3 receptor antagonists, such as talnetant, inhibit motility and sensation in the enteric nervous system and are being investigated for their potential therapeutic effects in conditions like schizophrenia."
+  "definition": "Talnetant is a selective, orally active NK3 antagonist based on 4-quinolinecarboxamide, used in the development for the treatment of disorders such as urinary incontinence, irritable bowel syndrome, and schizophrenia."
 }

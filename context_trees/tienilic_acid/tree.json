@@ -1,7 +1,65 @@
 {
   "keyword": "tienilic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "diuretic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diuresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diuresis refers to the increased production of urine by the kidneys, often induced by medications such as furosemide or as a physiological response to conditions like hypervolemia."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
+    },
+    {
+      "keyword": "immunoallergic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "allergen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An allergen is a substance that can cause an allergic reaction, characterized by immune responses such as IgE-mediated sensitization and inflammation, and can lead to conditions like allergic rhinitis, asthma, and contact dermatitis."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunoallergic reactions involve both immune and allergic responses, typically characterized by the immune system's reaction to an allergen, leading to symptoms similar to allergies."
+    }
+  ],
+  "definition": "Tienilic acid is a uricosuric diuretic that was withdrawn from the market due to reports of serious drug-induced liver injury, considered primarily immunoallergic in nature."
 }

@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "prostone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+        },
+        {
+          "keyword": "secretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
+        },
+        {
+          "keyword": "constipation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constipation is a common gastrointestinal tract disorder characterized by infrequent bowel movements or difficult passage of stool, often accompanied by symptoms such as abdominal pain, bloating, and straining during bowel movements."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Prostone is a bicyclic fatty acid that selectively activates type-2 chloride channels, leading to intestinal fluid secretion and used in treatments for chronic idiopathic constipation and irritable bowel syndrome with constipation."
+    },
+    {
       "keyword": "channels",
       "depth": 2,
       "children": [
@@ -18,7 +54,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A predistorter is a model used to invert the effects of power amplifiers, particularly in communication devices, to reconstruct an amplified version of the input signal and reduce interference in adjacent channels."
+          "definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
         },
         {
           "keyword": "spectroscopy",
@@ -37,6 +73,28 @@
       ],
       "duplicate": false,
       "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+    },
+    {
+      "keyword": "(NSAID)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NSAIDs are a class of medications used for their analgesic, antipyretic, and anti-inflammatory properties, often involving the use of proton pump inhibitors for gastroprotection and COX-2 selective inhibitors for reduced gastrointestinal toxicity."
     },
     {
       "keyword": "ulcers",
@@ -80,43 +138,7 @@
       ],
       "duplicate": false,
       "definition": "Ulcers are open sores or lesions that develop when the skin or mucous membranes are eroded away, often due to prolonged pressure or underlying disease, and can be found in various locations such as the stomach, intestines, and extremities."
-    },
-    {
-      "keyword": "indomethacin",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "inhibitor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-        },
-        {
-          "keyword": "drug",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
-        },
-        {
-          "keyword": "nodulation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Nodulation is the process of root nodule formation in legumes, involving symbiotic bacteria such as Rhizobium and Frankia, which fix atmospheric nitrogen for plant use."
-        },
-        {
-          "keyword": "bleeding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bleeding refers to the escape of blood from the circulatory system through a wound or ruptured blood vessel, as well as the excessive or abnormal loss of blood, which can be a symptom of various medical conditions or result from surgical procedures."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Indomethacin is a cyclooxygenase inhibitor and a non-steroidal anti-inflammatory drug that impairs nodulation reactions in honeybees to bacterial challenge and is used in humans for conditions like arthritis, with potential side effects including gastrointestinal bleeding."
     }
   ],
-  "definition": "Cobiprostone is a compound that protects against indomethacin- and stress-induced gastric ulcers by activating Cl\u2212 channels."
+  "definition": "Cobiprostone is a member of the prostone family of compounds that selectively activate type-2 chloride channels, being clinically tested as a protectant against nonsteroidal anti-inflammatory drug (NSAID)-induced ulcers."
 }

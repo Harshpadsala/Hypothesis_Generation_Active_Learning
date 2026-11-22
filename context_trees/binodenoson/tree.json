@@ -17,7 +17,7 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
@@ -25,78 +25,77 @@
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
     },
     {
-      "keyword": "hyperemia",
+      "keyword": "receptor",
       "depth": 2,
       "children": [
         {
-          "keyword": "flow",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "tissue",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
         }
       ],
       "duplicate": false,
-      "definition": "Hyperemia refers to the condition of increased blood flow to different tissues, often resulting in redness and elevated temperature."
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     },
     {
-      "keyword": "bronchoconstriction",
+      "keyword": "imaging",
       "depth": 2,
       "children": [
         {
-          "keyword": "obstruction",
+          "keyword": "fields",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Obstruction refers to a blockage or hindrance that impedes progress or function, as exemplified by airflow obstruction in COPD, signal obstruction in communication systems, or physical blockage in medical procedures such as laryngeal stenosis or coronary artery obstruction."
+          "definition": "Fields are areas of land used for agricultural purposes, including the cultivation of crops and the rearing of livestock."
         },
         {
-          "keyword": "asthma",
+          "keyword": "reversal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+          "definition": "Reversal refers to the process or action of turning something back or in the opposite direction, often used in the context of changing direction, flow, or state."
+        },
+        {
+          "keyword": "electromagnetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electromagnetics is the study of electromagnetic fields and their interactions with matter, encompassing phenomena such as level sets in various scientific applications, reconstruction of vector fields with nonzero divergence in laser-induced underwater shock waves, and the application of array scanning methods in periodic structures."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "coupling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coupling refers to the process of connecting or joining two or more entities, systems, or concepts, often to enhance performance, functionality, or security."
         }
       ],
       "duplicate": false,
-      "definition": "Bronchoconstriction refers to the narrowing of the airways in the lungs due to the contraction of the smooth muscle, often resulting in wheezing, coughing, and difficulty breathing, and is associated with conditions such as asthma and allergic reactions."
-    },
-    {
-      "keyword": "responses",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "output",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
-        },
-        {
-          "keyword": "stimuli",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
-        },
-        {
-          "keyword": "analysis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+      "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
     }
   ],
-  "definition": "Binodenoson is a selective A2A adenosine receptor agonist that causes hyperemia without clinically significant bronchoconstriction or pulmonary responses, particularly in patients with mild, intermittent asthma."
+  "definition": "Binodenoson is a selective adenosine A2A receptor agonist used for myocardial perfusion imaging."
 }

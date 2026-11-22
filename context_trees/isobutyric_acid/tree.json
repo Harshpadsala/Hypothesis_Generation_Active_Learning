@@ -1,7 +1,65 @@
 {
   "keyword": "isobutyric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "serum",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "clotting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "clotting is the process of blood coagulation used to stop bleeding when a blood vessel is broken, and impaired in hereditary genetic disorders like hemophilia."
+        },
+        {
+          "keyword": "tests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+    }
+  ],
+  "definition": "Isobutyric acid is a short-chain fatty acid found at high levels in serum of colorectal cancer patients, implicated in influencing cancer proliferation and metastasis."
 }

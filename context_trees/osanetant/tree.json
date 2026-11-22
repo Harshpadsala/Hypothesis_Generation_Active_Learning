@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,90 +19,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
-    },
-    {
-      "keyword": "cough",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "irritation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Irritation is a measure of effect in light irritation caused by voltage and current unbalancing in an inverter circuit, manifested as flickering."
-        },
-        {
-          "keyword": "infection",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
-    },
-    {
-      "keyword": "bronchoconstriction",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "obstruction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Obstruction refers to a blockage or hindrance that impedes progress or function, as exemplified by airflow obstruction in COPD, signal obstruction in communication systems, or physical blockage in medical procedures such as laryngeal stenosis or coronary artery obstruction."
-        },
-        {
-          "keyword": "asthma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bronchoconstriction refers to the narrowing of the airways in the lungs due to the contraction of the smooth muscle, often resulting in wheezing, coughing, and difficulty breathing, and is associated with conditions such as asthma and allergic reactions."
-    },
-    {
-      "keyword": "hyperresponsiveness",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "constriction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Constriction refers to the narrowing or tightening of a passage or opening in the body, which can lead to various physiological effects such as reduced blood flow or altered organ function."
-        },
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "asthma",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Hyperresponsiveness is a condition characterized by an increased response to a given stimulus, often associated with airway constriction in respiratory diseases such as asthma."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "neurons",
@@ -134,12 +54,70 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "\u03b1-synuclein is a protein that, when aggregated, is implicated in the pathogenesis of neurodegenerative diseases such as Parkinson's disease and is transmissible between cells, potentially contributing to disease progression."
+          "definition": "\u03b1-synuclein is a presynaptic protein implicated in Parkinson's disease and other neurodegenerative diseases, characterized by its role in synaptic transmission and its propensity to aggregate into pathological forms such as Lewy bodies."
         }
       ],
       "duplicate": false,
       "definition": "Neurons are highly conserved cells abundant in the brain, especially in presynaptic terminals, with functions that are still not completely understood, and are implicated in various diseases and behaviors."
+    },
+    {
+      "keyword": "senktide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "agonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+        },
+        {
+          "keyword": "estrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estrogen is a steroid hormone that plays a critical role in the development and regulation of the female reproductive system and secondary sexual characteristics, and is involved in various physiological processes including bone density maintenance, cardiovascular health, and immune system modulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Senktide is a selective neurokinin-3 receptor (NK3-R) agonist that induces contraction in guinea pig colonic and iris sphincter muscles and stimulates LH release in the presence of estrogen."
+    },
+    {
+      "keyword": "noncompetitive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "modulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modulation is the process of varying a system's parameters to control its behavior, as exemplified in taxation incentives, DFIG control, gas valve operation, and urban spatial structure development."
+        },
+        {
+          "keyword": "diffusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diffusion refers to the process by which substances, such as riboflavin in corneal cross-linking, spread from areas of higher concentration to areas of lower concentration, both before and during UVA treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Noncompetitive interactions or mechanisms in biological processes and pharmacological interactions do not compete with the substrate or ligand for binding sites, often involving allosteric modulation or passive diffusion."
     }
   ],
-  "definition": "osanetant is a selective NK3 receptor antagonist that can inhibit cough, bronchoconstriction, and bronchial hyperresponsiveness in guinea pigs, and modulate dopamine neuron firing rates, with effects that can be blocked by other NK3 receptor antagonists."
+  "definition": "Osanetant is a neurokinin (NK3) receptor antagonist that blocks the senktide-induced increase in firing rates of dopamine neurons, indicating its potent blocker of NK3 receptor-mediated responses with noncompetitive properties in guinea pig."
 }

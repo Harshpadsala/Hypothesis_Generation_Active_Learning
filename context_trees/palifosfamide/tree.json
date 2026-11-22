@@ -3,73 +3,7 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agent",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "transactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Transactions refer to the exchange of goods, services, or financial instruments between parties, often involving the transfer of ownership and the management of expense accountability records."
-        },
-        {
-          "keyword": "management",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
-        },
-        {
-          "keyword": "antigens",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
-    },
-    {
-      "keyword": "activity",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "actions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
-        },
-        {
-          "keyword": "goal",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
-        }
-      ],
-      "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-    },
-    {
-      "keyword": "over-expression",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "expression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Over-expression refers to the condition where there is an increased level of gene or protein expression beyond the normal or baseline level in cells, often associated with various pathological states or responses to stimuli."
-    },
-    {
-      "keyword": "ifosfamide",
+      "keyword": "alkylator",
       "depth": 2,
       "children": [
         {
@@ -80,36 +14,36 @@
           "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
         },
         {
-          "keyword": "cancer",
+          "keyword": "DNA",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
         },
         {
-          "keyword": "osteosarcoma",
+          "keyword": "groups",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Osteosarcoma is the most common primary bone cancer, whose standard treatment includes pre-operative chemotherapy followed by resection, with chemotherapy response used for prognosis and management."
+          "definition": "In various contexts, 'groups' refer to collections of entities that share common characteristics or are organized for a specific purpose, such as constituent groups of a publication, numerical flux functions, research groups, sensor node coalitions, and user groups in communication networks."
         },
         {
-          "keyword": "lymphoma",
+          "keyword": "damage",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
         },
         {
-          "keyword": "cisplatin",
+          "keyword": "apoptosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
         }
       ],
       "duplicate": false,
-      "definition": "Ifosfamide is a chemotherapy drug used in the treatment of various cancers, including osteosarcoma and non-Hodgkin's lymphoma, often in combination with other agents such as cisplatin, etoposide, and cyclophosphamide."
+      "definition": "An alkylator is a class of chemotherapy drug that works by adding alkyl groups to DNA, leading to DNA damage and apoptosis, often used in combination with other agents for cancer treatment."
     },
     {
       "keyword": "metabolite",
@@ -153,7 +87,94 @@
       ],
       "duplicate": false,
       "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+    },
+    {
+      "keyword": "ifosfamide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "osteosarcoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteosarcoma is the most common primary bone cancer, whose standard treatment includes pre-operative chemotherapy followed by resection, with chemotherapy response used for prognosis and management."
+        },
+        {
+          "keyword": "lymphoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+        },
+        {
+          "keyword": "cisplatin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ifosfamide is a chemotherapy drug used in the treatment of various cancers, including osteosarcoma and non-Hodgkin's lymphoma, often in combination with other agents such as cisplatin, etoposide, and cyclophosphamide."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+    },
+    {
+      "keyword": "profile",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "attributes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Attributes refer to the inherent or designed characteristics, such as performance, efficiency, and design specifications, that define the functionality, suitability, and effectiveness of various devices, systems, or biological entities."
+        },
+        {
+          "keyword": "achievements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achievements refer to significant accomplishments or successful results, often in the context of research, development, or progress in various fields."
+        }
+      ],
+      "duplicate": false,
+      "definition": "profile is a detailed description or characteristic representation of an individual, situation, or concept, often used to assess or highlight specific attributes or achievements."
     }
   ],
-  "definition": "Palifosfamide (Pa), the stabilized active metabolite of ifosfamide, is a bifunctional DNA alkylating agent with broad anticancer activity, including against cells with ALDH over-expression resistant to cyclophosphamide. It has a favorable safety profile, rapid onset of action, and comparable activity by IV and PO routes, which permits optimization of dose-schedule."
+  "definition": "Palifosfamide is a bi-functional DNA alkylating agent, the active metabolite of ifosfamide, used in clinical trials for its anticancer activity and favorable safety profile."
 }

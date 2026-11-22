@@ -1,7 +1,16 @@
 {
   "keyword": "aminotransferase",
-  "definition": "An enzyme measured in blood tests to assess liver function, characterized by its role in catalyzing the transfer of an amino group from an amino acid to a keto acid.",
+  "search_phrase": "aminotransferase",
+  "search_forms": [
+    "aminotransferase"
+  ],
+  "definition": "Aminotransferase is an enzyme that catalyzes the transfer of an amino group from a donor to an acceptor molecule, playing a critical role in amino acid metabolism.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "enzyme",
+    "transfer",
+    "metabolism"
+  ],
+  "fix": "07 few-shot retry"
 }

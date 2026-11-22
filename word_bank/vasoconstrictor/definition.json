@@ -1,11 +1,15 @@
 {
   "keyword": "vasoconstrictor",
-  "definition": "A substance that induces vasoconstriction, reducing the diameter of blood vessels, thereby increasing blood pressure and reducing blood flow to certain areas of the body.",
+  "search_phrase": "vasoconstrictor",
+  "search_forms": [
+    "vasoconstrictor"
+  ],
+  "definition": "Vasoconstrictor is a substance or mechanism that induces the narrowing of blood vessels, reducing their diameter.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "pressure",
-    "vasoconstriction",
+    "vascular",
     "vessels"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

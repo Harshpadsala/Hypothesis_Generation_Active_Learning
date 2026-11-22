@@ -1,10 +1,14 @@
 {
   "keyword": "fiboflapon",
-  "definition": "Fiboflapon is a drug target for mucosal CTLs, under investigation for treatment of asthma.",
+  "search_phrase": "fiboflapon",
+  "search_forms": [
+    "fiboflapon"
+  ],
+  "definition": "Fiboflapon is a target for drug repositioning in the treatment of asthma, identified through its expression in mucosal CTLs.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "CTLs",
-    "asthma"
+    "asthma",
+    "CTLs"
   ]
 }

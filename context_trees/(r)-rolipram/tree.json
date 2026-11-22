@@ -1,7 +1,144 @@
 {
   "keyword": "(r)-rolipram",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "(PDE4)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+        },
+        {
+          "keyword": "TNF-\u03b1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TNF-\u03b1 is a proinflammatory cytokine primarily produced by macrophages but also found in lymphoid cells, mast cells, and endothelial cells, which upon binding to its receptors leads to the activation of nuclear factor-\u03baB and apoptosis."
+        },
+        {
+          "keyword": "IL-17A",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IL-17A is a proinflammatory cytokine that is associated with increased levels of Th17 cells and is implicated in various pathogenic processes involving neutrophils and is involved in the pathogenesis of conditions such as psoriasis, acne, and inflammatory bowel disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PDE4 is an enzyme that regulates the expression of genes in proinflammatory and anti-inflammatory cytokine pathways, including TNF-\u03b1, IL-10, IL-23, and IL-17A."
+    },
+    {
+      "keyword": "carbon-11",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tomography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tomography is a general imaging technique that creates detailed cross-sectional images of the body for medical diagnosis, often used to evaluate vitreoretinal diseases, spinal structures, and detect abnormalities such as tumors or aneurysms."
+        },
+        {
+          "keyword": "isotope",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An isotope is a variant of a chemical element where the atoms have the same number of protons but different numbers of neutrons, resulting in different mass numbers and sometimes different nuclear properties."
+        },
+        {
+          "keyword": "carbon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carbon is a chemical element that is a fundamental component of organic compounds and is involved in various biological, environmental, and technological processes, including its role in neurological conditions, its presence in compounds like carbon monoxide and carbon dioxide, and its use in materials like carbon nanotubes and solid oxide fuel cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Carbon-11 is a positron-emitting isotope of carbon used in positron emission tomography (PET) for imaging and studying various biological processes."
+    },
+    {
+      "keyword": "(PET)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Plan",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plan is a structured approach or strategy designed to achieve a specific goal or outcome, often involving multiple steps or stages, and used in various contexts such as UAV system coordination, medical studies, and metacognitive processes."
+        },
+        {
+          "keyword": "Eliminate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Eliminate refers to the process of removing, purging, or getting rid of something unwanted or unnecessary."
+        },
+        {
+          "keyword": "Track",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Track is a method or system used for monitoring, following, or recording the path or progress of an object or individual."
+        },
+        {
+          "keyword": "robotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Robotics is the interdisciplinary branch of engineering and science that deals with the design, construction, operation, and use of robots, encompassing the mechanical, electronic, and computer technologies required for the movement and control of these machines."
+        },
+        {
+          "keyword": "optimization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Optimization refers to the process of making the best or most effective use of a situation, resource, or system, often involving the transformation of the Chinese state into a machinery of economic optimization and capitalization during the reform era, distinct from Maoist state logic."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PET is a framework consisting of Plan, Eliminate, and Track modules designed to simplify control problems in engineering applications, particularly in robotics and optimization."
+    },
+    {
+      "keyword": "specificity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "accuracy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+        },
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Specificity is the degree to which a method, test, or procedure accurately identifies or measures the specific characteristic or condition it is intended to assess, without being influenced by other variables."
+    }
+  ],
+  "definition": "(r)-rolipram is a selective inhibitor of phosphodiesterase-4 (PDE4) isotype D, labeled with carbon-11 for use in positron emission tomography (PET) imaging, with approximately 80% binding specificity to PDE4 in the rat brain."
 }

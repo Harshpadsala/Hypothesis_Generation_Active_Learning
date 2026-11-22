@@ -31,6 +31,10 @@ Run directly:
 Author: Harsh Padsala
 Updated: 2026-10-15 (log output reduced to timestamped one line messages with
 the seconds of each step; banners and "Saved" or "Updated" lines removed)
+Updated: 2026-11-01 (search_forms: context windows are built around any of
+the forms the keyword was searched as, e.g. "protamine sulfate", or "(ABCD1)"
+and "ABCD1"; matching uses build_word_index.keyword_pattern; the file name
+keeps the keyword)
 """
 
 import os
@@ -39,6 +43,8 @@ import time
 
 import pandas as pd
 from nltk.tokenize import sent_tokenize
+
+from build_word_index import keyword_pattern  # CHANGE (2026-11-01): same whole word match as the search
 
 CLUSTER_REPRESENTATIVES_DIR = "cluster_representatives"
 
@@ -55,13 +61,20 @@ def find_keyword_sentence_indices(sentences, keyword):
     Parameters
     ----------
     sentences : list[str]
-    keyword : str
+    keyword : str or list[str]
+        CHANGE (2026-11-01): a list matches a sentence containing any of
+        its forms.
 
     Returns
     -------
     list[int]
     """
-    pattern = re.compile(rf"\b{re.escape(keyword)}\b", re.IGNORECASE)
+    # CHANGE (2026-11-01): was rf"\b{re.escape(keyword)}\b". keyword_pattern
+    # lets "(ABCD1)" match; re.ASCII makes \b treat letters like β the way
+    # DuckDB's search does (βN-acetylhistamine was found by the search but
+    # its sentence was not found here).
+    forms = [keyword] if isinstance(keyword, str) else list(keyword)
+    pattern = re.compile("|".join(f"(?:{keyword_pattern(form)})" for form in forms), re.IGNORECASE | re.ASCII)
     return [i for i, sentence in enumerate(sentences) if pattern.search(sentence)]
 
 
@@ -106,8 +119,8 @@ def build_context_windows(abstract, chunk_text, keyword):
         Full abstract text.
     chunk_text : str
         The representative's winning chunk text.
-    keyword : str
-        Keyword being searched for.
+    keyword : str or list[str]
+        Keyword being searched for, or every form it was searched as.
 
     Returns
     -------
@@ -138,7 +151,7 @@ def build_context_windows(abstract, chunk_text, keyword):
     return intermediate_context, local_context
 
 
-def add_context_windows_to_csv(keyword, cluster_dir=None):
+def add_context_windows_to_csv(keyword, cluster_dir=None, search_forms=None):
     """
     Load clusters_<keyword>.csv, add intermediate_context and
     local_context columns, and save it back to the same path.
@@ -149,7 +162,11 @@ def add_context_windows_to_csv(keyword, cluster_dir=None):
     cluster_dir : str or None
         Directory containing clusters_<keyword>.csv. Defaults to
         CLUSTER_REPRESENTATIVES_DIR if not given.
+    search_forms : list[str] or None
+        CHANGE (2026-11-01): forms the windows are built around, e.g.
+        ["protamine sulfate"] or ["(ABCD1)", "ABCD1"]. Defaults to [keyword].
     """
+    forms = search_forms or [keyword]
     step_start = time.time()
     target_dir = cluster_dir if cluster_dir is not None else CLUSTER_REPRESENTATIVES_DIR
     csv_path = os.path.join(target_dir, f"clusters_{keyword}.csv")
@@ -160,7 +177,7 @@ def add_context_windows_to_csv(keyword, cluster_dir=None):
 
     for _, row in representatives_df.iterrows():
         intermediate_context, local_context = build_context_windows(
-            row["abstract"], row["chunk_text"], keyword
+            row["abstract"], row["chunk_text"], forms
         )
         intermediate_contexts.append(intermediate_context)
         local_contexts.append(local_context)

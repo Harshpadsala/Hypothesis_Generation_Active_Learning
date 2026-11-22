@@ -1,9 +1,15 @@
 {
   "keyword": "scheme",
-  "definition": "A structured plan or system, often used in various contexts such as military, financial, medical, and social organization.",
+  "search_phrase": "scheme",
+  "search_forms": [
+    "scheme"
+  ],
+  "definition": "Scheme refers to organized plans or proposals, often for a particular purpose or project, as evidenced by various instances of structured approaches in historical events, medical treatment protocols, and industrial processes.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "plan"
-  ]
+    "treatment",
+    "plans"
+  ],
+  "fix": "07 few-shot retry"
 }

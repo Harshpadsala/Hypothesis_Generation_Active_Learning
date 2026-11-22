@@ -1,12 +1,17 @@
 {
   "keyword": "words",
-  "definition": "The maximum and minimum Half Power Beam Widths (HPBWs) are extracted regardless of pattern rotation, indicating that the maximum HPBW may occur in the H-plane and the minimum in the E-plane.",
+  "search_phrase": "words",
+  "search_forms": [
+    "words"
+  ],
+  "definition": "words are elements of language used to convey meaning, often in written or spoken form.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "Width",
-    "rotation",
-    "H-plane",
-    "E-plane"
-  ]
+    "language",
+    "meaning",
+    "written",
+    "spoken"
+  ],
+  "fix": "07 few-shot retry"
 }

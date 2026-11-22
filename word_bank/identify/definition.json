@@ -1,10 +1,16 @@
 {
   "keyword": "identify",
-  "definition": "To recognize, establish, or determine the nature or value of something, often through analysis or examination.",
+  "search_phrase": "identify",
+  "search_forms": [
+    "identify"
+  ],
+  "definition": "Identify is the process of determining or establishing the nature or characteristics of something based on evidence or reasoning.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "analysis",
-    "examination"
-  ]
+    "evidence",
+    "reasoning"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,13 +1,17 @@
 {
   "keyword": "girentuximab",
-  "definition": "Girentuximab is a radiolabeled antibody used in PET/CT imaging for the detection and characterization of clear cell renal cell carcinoma (ccRCC), with potential applications in watchful waiting (WW) duration assessment, disease staging, and surgical planning.",
+  "search_phrase": "girentuximab",
+  "search_forms": [
+    "girentuximab"
+  ],
+  "definition": "Girentuximab is a chimeric monoclonal antibody that targets carbonic anhydrase IX, highly expressed in clear cell renal cell carcinoma (ccRCC), used for imaging and potential therapeutic application.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "PET/CT",
-    "(ccRCC)",
     "antibody",
-    "(WW)",
-    "staging"
+    "IX",
+    "(ccRCC)",
+    "imaging",
+    "application"
   ]
 }

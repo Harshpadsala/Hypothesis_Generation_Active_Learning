@@ -1,7 +1,129 @@
 {
   "keyword": "oxidized_coenzyme_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "oxidized",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lesions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
+        },
+        {
+          "keyword": "fidelity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fidelity refers to the accuracy and precision of a process or mechanism, particularly in maintaining consistency, correctness, and reliability in various contexts such as DNA replication, simulation models, and medical procedures."
+        },
+        {
+          "keyword": "processivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processivity refers to the ability of enzymes, such as DNA polymerases and motor proteins, to catalyze consecutive chemical transformations or steps without releasing their substrate, often enhancing the efficiency and speed of biological processes."
+        },
+        {
+          "keyword": "ROS",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactive oxygen species (ROS) play a critical role in the pathogenesis of various diseases during pregnancy and the perinatal period, and are involved in cell stress, cancer driver mutations, and the modulation of immune responses."
+        },
+        {
+          "keyword": "glutathione",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxidized refers to a chemical state where a molecule, typically a biological one such as DNA, protein, or fatty acid, has undergone a reaction with active oxygen species, resulting in base damage, altered enzyme activity, or changes in redox state."
+    },
+    {
+      "keyword": "affinity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "design",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
+        },
+        {
+          "keyword": "clustering",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clustering refers to the grouping of quasi-isotropic laminates based on their ply clustering levels to investigate mechanical properties and failure mechanisms."
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "compatibility",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compatibility is the ability of different systems, components, or methods to function together without conflict or errors, as demonstrated in various applications such as ensuring the compatibility of vehicle seats with CRSs, the compatibility of mathematical models with pathological data, the compatibility of seismic data with Martian mantle layering, and the compatibility of algorithms with model-free control systems."
+        },
+        {
+          "keyword": "suitability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suitability is the capacity of a method, tool, or system to effectively meet the requirements or conditions of a specific purpose or situation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
+    },
+    {
+      "keyword": "reaction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "classification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Classification of perovskite materials is based on structural developments and thermodynamics engineering to minimize energy barriers for improved photocatalytic H2 production."
+        }
+      ],
+      "duplicate": false,
+      "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+    }
+  ],
+  "definition": "Oxidized coenzyme A is a molecule that, when activated, enhances the affinity for protein substrates without significantly affecting the maximum rate of enzymatic reaction."
 }

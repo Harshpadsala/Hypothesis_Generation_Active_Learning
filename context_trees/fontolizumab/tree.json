@@ -3,28 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antibody",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "antigens",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
-    },
-    {
       "keyword": "gamma",
       "depth": 2,
       "children": [
@@ -45,6 +23,28 @@
       ],
       "duplicate": false,
       "definition": "Gamma rays, a form of electromagnetic radiation, often pass undetected through our attention, similar to how some pernicious acts of violence are unnoticed."
+    },
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
       "keyword": "disease",
@@ -119,19 +119,19 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A proposed explanation or supposition set forth for testing or investigation, as observed in various scientific studies and experiments."
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
         },
         {
           "keyword": "method",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         }
       ],
       "duplicate": false,
       "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
     }
   ],
-  "definition": "Fontolizumab is a humanized monoclonal antibody targeting interferon gamma, currently in phase II clinical trials for the treatment of Crohn's disease, with some efficacy demonstrated in patients with active disease."
+  "definition": "Fontolizumab is a humanized anti-interferon gamma monoclonal antibody undergoing phase II clinical trials for the treatment of Crohn's disease."
 }

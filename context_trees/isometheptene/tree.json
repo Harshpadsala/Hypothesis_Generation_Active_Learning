@@ -46,9 +46,23 @@
       "definition": "Migraine is a neuro-vascular syndrome characterized by headache attacks associated with photophobia, phonophobia, nausea, and vomiting, often linked to vasomotor instability and susceptibility to triggers such as stress and insomnia."
     },
     {
-      "keyword": "analgesics",
+      "keyword": "acetaminophen",
       "depth": 2,
       "children": [
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "antipyretic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A drug with analgesic and antipyretic effects, commonly used to reduce fever."
+        },
         {
           "keyword": "relief",
           "depth": 3,
@@ -57,33 +71,33 @@
           "definition": "Relief refers to the alleviation of distress, pain, or difficulty, often through the provision of services or solutions in various contexts such as disaster response, healthcare, and technology."
         },
         {
-          "keyword": "medications",
+          "keyword": "reduction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
         }
       ],
       "duplicate": false,
-      "definition": "Analgesics are medications used primarily for pain relief, including a range of drugs such as opioids, nonsteroidal anti-inflammatory drugs, and adjuvant therapies."
+      "definition": "Acetaminophen is a medication used for pain relief and fever reduction, often found in combination with other drugs like hydrocodone, and is known for its analgesic and antipyretic properties."
     },
     {
       "keyword": "dichloralphenazone",
       "depth": 2,
       "children": [
         {
-          "keyword": "migraine",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Migraine is a neuro-vascular syndrome characterized by headache attacks associated with photophobia, phonophobia, nausea, and vomiting, often linked to vasomotor instability and susceptibility to triggers such as stress and insomnia."
-        },
-        {
-          "keyword": "attack",
+          "keyword": "hypnotic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An aggressive action or offensive move, often with the intent to harm or assert dominance, as characterized by its occurrence in various contexts such as neurodegenerative diseases, cyber-attacks, military confrontations, and pest attacks."
+          "definition": "A hypnotic is a substance that produces sedation or sleep, often used in medical settings for anesthesia or to treat insomnia."
+        },
+        {
+          "keyword": "preparation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
         },
         {
           "keyword": "treatment",
@@ -93,23 +107,59 @@
           "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         },
         {
-          "keyword": "(NSAIDs)",
+          "keyword": "sedative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "(NSAIDs are used for perioperative preemptive analgesia, treatment of osteoarthritis, management of stress ulcer with bleeding, and improving bone mineral density in postmenopausal osteoporosis, with considerations for blood pressure effects and gastrointestinal adverse reactions.)"
-        },
-        {
-          "keyword": "opiates",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Opiates are substances derived from the poppy plant, Papaver somniferum, used for their pharmacological properties in both legal and illicit drug manufacturing, including morphine, codeine, and thebaine."
+          "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
         }
       ],
       "duplicate": false,
-      "definition": "Dichloralphenazone is a combination medication used for the treatment of acute migraine attacks, recommended alongside other treatments such as NSAIDs, opiates, barbiturates, ergotamine or its derivative, dihydroergotamine, and triptans."
+      "definition": "Dichloralphenazone, used in combination with isometheptene mucate and acetaminophen, is a non-benzodiazepine hypnotic and anxiolytic preparation evaluated for its effects on sleep and early morning behavior, as well as its safety and effectiveness in treating migraines."
+    },
+    {
+      "keyword": "assays",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "studies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "presence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Presence refers to the existence or occurrence of a particular condition, factor, or entity in a specified context or environment."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Assays are experimental procedures carried out in scientific studies to test a hypothesis, measure the presence, amount, or activity of a substance, or evaluate the effects of treatments."
     }
   ],
-  "definition": "Isometheptene is a component used in combination with other medications for the treatment of acute migraine attacks."
+  "definition": "Isometheptene is a compound used in the treatment of acute migraine attacks, often combined with other medications such as acetaminophen and dichloralphenazone, and noted for its potential interactions with certain assays."
 }

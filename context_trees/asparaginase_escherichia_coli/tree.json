@@ -1,7 +1,130 @@
 {
   "keyword": "asparaginase_escherichia_coli",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "asparaginase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "L-asparaginase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "L-asparaginase is a bacterial enzyme used in the treatment of acute lymphoid leukemia (ALL), particularly as a first line of therapy for the induction of remission."
+        },
+        {
+          "keyword": "leukemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "toxicities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Toxicities refer to harmful or injurious effects caused by chemical substances, physical agents, or biological agents, often resulting in damage to living tissues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Asparaginase is an enzyme, specifically L-asparaginase, used in chemotherapy for acute lymphoblastic leukemia (ALL) and other malignancies, known for its ability to deplete asparagine and induce remission, and has been associated with various toxicities including pancreatitis and hypersensitivity reactions."
+    },
+    {
+      "keyword": "coli",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Algorithm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithm is a step-by-step procedure for calculations, data processing, and automated reasoning, often used in computer science and mathematics."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
+    },
+    {
+      "keyword": "enzyme",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "catalyst",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyst accelerates or precipitates processes such as the implementation of Convolutional Neural Networks on embedded devices, the selection of optimal edge servers using the Cuckoo search method, and the facilitation of secure transactions in blockchain protocols."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+    },
+    {
+      "keyword": "leukemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "marrow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Marrow is the central substance of bones, where hematopoiesis occurs, and is a focus in studies of bone marrow transplantation and its effects on diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+    }
+  ],
+  "definition": "Asparaginase Escherichia coli is an enzyme used in the treatment of acute lymphoblastic leukemia."
 }

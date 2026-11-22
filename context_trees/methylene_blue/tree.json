@@ -1,7 +1,158 @@
 {
   "keyword": "methylene_blue",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "photosensitizer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "species",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "species is a category used in biological taxonomy to classify and name groups of organisms sharing common characteristics"
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A photosensitizer is a compound that, upon activation by light, produces reactive oxygen species for therapeutic applications such as photodynamic therapy."
+    },
+    {
+      "keyword": "GMP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Problem",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problem is a situation or issue that requires attention, analysis, or resolution, often leading to debate or difficulty in finding a solution."
+        },
+        {
+          "keyword": "Optimization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Optimization is the systematic improvement of design, performance, or efficiency in various fields through systematic enhancement."
+        },
+        {
+          "keyword": "Relaxations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaxations refer to the process by which a nuclear 'spin' returns to thermal equilibrium after absorbing RF energy, characterized by time constants T1 and T2, and include endothelium-dependent and -independent relaxations in vascular tissues."
+        },
+        {
+          "keyword": "Input",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Input refers to the initial data or stimulus provided to a system, process, or analysis, which is then transformed or processed to produce an output or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Generalized Moment Problem (GMP) is an optimization framework used to obtain the optimal control input from candidate sequences, solving a hierarchical sequence of semidefinite relaxations to approximate the minima and minimizer."
+    },
+    {
+      "keyword": "microscopy",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
+    },
+    {
+      "keyword": "chromoendoscopy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dyes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dyes are a broad category of chemical compounds used for coloring various materials, including textiles, paper, and biological specimens, and are characterized by their ability to impart color upon application."
+        },
+        {
+          "keyword": "modes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modes refer to distinct operational or functional states or conditions, such as different operational states of a system, varying modes of communication, or different patterns of behavior or activity."
+        },
+        {
+          "keyword": "visualization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Visualization refers to the process of creating visual representations of data to enhance understanding and analysis, often involving graphical methods and software for effective communication of information."
+        },
+        {
+          "keyword": "patterns",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Patterns refer to distinct operational or structural arrangements, such as specific PWM switching patterns in electrical converters, characteristic movement or behavioral patterns in wildlife, or identifiable features in medical diagnostics like ECG patterns."
+        },
+        {
+          "keyword": "lesions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chromoendoscopy is a diagnostic technique involving the application of dyes or special imaging modes to enhance the visualization of mucosal patterns and lesions during endoscopy, particularly useful for identifying flat or sessile lesions and assessing mucosal changes."
+    },
+    {
+      "keyword": "identification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "features",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Features refer to the characteristics revealed through spectroscopy, photometry, polarization, and solutions in various scientific contexts, including non-zero torsion gravitational fields, Dirac equation solutions, and DBE oscillator behavior."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "diagnostics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnostics refers to the identification of diseases or conditions through the examination of symptoms, tests, and various medical procedures."
+        },
+        {
+          "keyword": "science",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Science is the systematic study of the structure and behavior of the physical and natural world through observation and experimentation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+    }
+  ],
+  "definition": "Methylene blue is used in various biomedical applications, including inhibiting cyclic GMP production, acting as a photosensitizer in photodynamic therapy, staining for microscopy, and as a marker in chromoendoscopy and bacterial identification."
 }

@@ -1,11 +1,15 @@
 {
   "keyword": "amlodipine",
-  "definition": "A calcium channel blocker used in the treatment of hypertension and angina, and studied for its effects on various physiological parameters and interactions with other medications.",
+  "search_phrase": "amlodipine",
+  "search_forms": [
+    "amlodipine"
+  ],
+  "definition": "Amlodipine is a calcium channel blocker used in the treatment of hypertension and angina.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "blocker",
-    "hypertension",
-    "angina"
-  ]
+    "hypertension"
+  ],
+  "fix": "07 few-shot retry"
 }

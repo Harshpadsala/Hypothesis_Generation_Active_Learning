@@ -1,7 +1,173 @@
 {
   "keyword": "gadofosveset_trisodium",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "FDA",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration is the process of managing and overseeing operations, resources, and personnel, often within a specific domain such as healthcare, technology, or organizational management."
+        },
+        {
+          "keyword": "approval",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Approval is the official agreement or acceptance of something, often following a review or consideration process, as observed in legislative acts, medical device authorization, research study endorsements, and societal acceptance."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The Food and Drug Administration (FDA) is an agency responsible for regulating drugs, medical devices, and food safety, ensuring that medications and treatments are safe and effective before approval for public use."
+    },
+    {
+      "keyword": "angiography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Angiography is a medical imaging technique used to visualize the inside of blood vessels and organs of the body, particularly the arteries, veins, and heart chambers."
+    },
+    {
+      "keyword": "relaxivity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "times",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "times refers to distinct periods characterized by specific conditions or events, such as the era when parasitic parameters in converter modeling were neglected, the study of teleparallel conformal vector fields, the oscillatory behavior of thermal and mass stratifications, the operation of an 8/spl times/8 antenna, the principle of optical trapping, the sensitivity of SQUIDs, the analysis of nonlinear partial differential equations, the resonance condition in LC circuits, the response of SQUID arrays, the trapping of cold electrons, the stability of vital signs, the absence of sporelings, the uniqueness of solutions to certain equations, the coupling of ring oscillators, the effect of physical exercise on osteocyte apoptosis, the performance of an algorithm, the decrease in tracking error with ADRC, the oscillation threshold in photonic crystals, and the increase in power amplification factor."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Relaxivity refers to the efficiency of contrast agents in altering the relaxation times (T1, T2, T2*) of water protons in magnetic resonance imaging, typically measured in mM^-1 s^-1."
+    },
+    {
+      "keyword": "albumin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "patients",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
+        },
+        {
+          "keyword": "food",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+        },
+        {
+          "keyword": "tests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Albumin is a protein used in medical treatments for critically ill patients with shock, sepsis, and respiratory failure, and is also a component of vegan and vegetarian food alternatives, as well as a key substance in various diagnostic tests and research studies."
+    }
+  ],
+  "definition": "Gadofosveset trisodium is a blood pool contrast agent, recently approved by the FDA for 3-D magnetic resonance angiography (MRA), which reversibly binds to albumin, increasing T1 relaxivity in a steady state for about an hour."
 }

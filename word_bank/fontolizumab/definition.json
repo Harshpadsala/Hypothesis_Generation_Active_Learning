@@ -1,12 +1,17 @@
 {
   "keyword": "fontolizumab",
-  "definition": "Fontolizumab is a humanized monoclonal antibody targeting interferon gamma, currently in phase II clinical trials for the treatment of Crohn's disease, with some efficacy demonstrated in patients with active disease.",
+  "search_phrase": "fontolizumab",
+  "search_forms": [
+    "fontolizumab"
+  ],
+  "definition": "Fontolizumab is a humanized anti-interferon gamma monoclonal antibody undergoing phase II clinical trials for the treatment of Crohn's disease.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "antibody",
     "gamma",
+    "antibody",
     "disease",
     "trials"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,7 +1,123 @@
 {
   "keyword": "acetic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "solvent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "extraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+        },
+        {
+          "keyword": "dielectric",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dielectric is a material characterized by its ability to be polarized by an electric field, often used in the context of its dielectric constant, which is related to its water content and affects navigability, safety in navigation tasks, and various other applications such as in microfluidic platforms, photovoltaic properties, and electrical insulation."
+        },
+        {
+          "keyword": "hydroponics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydroponics is a method of growing plants in water, not soil, using mineral nutrient solutions, often discussed in the context of plant culture techniques and nutrient mixes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+    },
+    {
+      "keyword": "synthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+    },
+    {
+      "keyword": "preparation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "advanced",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advanced refers to concepts, technologies, or phenomena that represent a higher stage of development, complexity, or sophistication in various fields."
+        },
+        {
+          "keyword": "purpose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'purpose' refers to the specific objective or goal that a study, experiment, or project aims to achieve or investigate."
+        },
+        {
+          "keyword": "event",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Event refers to significant occurrences that have historical, social, or cultural impacts, often documented and analyzed for their consequences and significance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+    }
+  ],
+  "definition": "Acetic acid is a chemical compound used in various applications, including as a solvent, in the synthesis of chemicals, and in the preparation of tissue samples for analysis."
 }

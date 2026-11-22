@@ -1,7 +1,122 @@
 {
   "keyword": "insulin_aspart",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "injectable",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "formulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formulation is the process of combining different substances to produce a distinct product, such as medicine, food, or material, often involving precise measurements and conditions."
+        },
+        {
+          "keyword": "injection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injection is the act of introducing a substance into the body through a needle puncture, typically for therapeutic or diagnostic purposes."
+        },
+        {
+          "keyword": "liquid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Liquid refers to a state of matter that flows freely and conforms to the shape of its container, often used in contexts such as biological environments, chemical reactions, and technological applications."
+        },
+        {
+          "keyword": "defects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Defects are deficiencies or imperfections that hinder performance, accuracy, or reliability in various contexts such as sensor technology, network protocols, and medical conditions."
+        },
+        {
+          "keyword": "modification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Injectable refers to a formulation that can be administered through injection, typically liquid, to conform to irregular defects or for direct delivery into the body, often requiring chemical modification for gelation or stability in vivo."
+    },
+    {
+      "keyword": "glucose",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monosaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+        },
+        {
+          "keyword": "EPS",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "EPS refers to a contractual agreement in Colombia that includes health-promoting entities, offering various levels of care and covering mostly low-complexity care and catastrophic illness."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+    },
+    {
+      "keyword": "subcutaneously",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "skin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Subcutaneously refers to the administration of substances directly into the subcutaneous tissue layer beneath the skin."
+    }
+  ],
+  "definition": "Insulin aspart is a fast-acting injectable insulin formulation used for blood glucose management, typically administered subcutaneously before meals."
 }

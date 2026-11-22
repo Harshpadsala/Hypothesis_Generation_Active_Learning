@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "primatized",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "chimeric",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chimeric refers to a combination of genetic material from different species, as exemplified by chimeric antigen receptor T cells and chimeric viruses employed for gene delivery."
+        },
+        {
+          "keyword": "human",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "human refers to Homo sapiens, a species known for its ability to perceive, process information, and react to stimuli, often involving complex reasoning and teleological evaluation."
+        },
+        {
+          "keyword": "macaque",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Macaque is a primate species extensively used in biomedical research, particularly for studies involving viral infections, immune responses, and as a model for human diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A primatized monoclonal antibody has a chimeric antibody structure of human and monkey that is close to an exact copy of a human antibody."
+    },
+    {
       "keyword": "IgG1",
       "depth": 2,
       "children": [
@@ -17,7 +53,7 @@
           "keyword": "antibody",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
         },
         {
@@ -39,23 +75,38 @@
       "definition": "IgG1 is a subclass of immunoglobulin G monoclonal antibody, often used in therapeutic applications and as a marker in diagnostic assays."
     },
     {
-      "keyword": "ligand",
+      "keyword": "CD4",
       "depth": 2,
       "children": [
         {
-          "keyword": "molecule",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "binds",
+          "keyword": "macrophages",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The concept of 'binds' encompasses the linking or connecting of entities, processes, or ideas, ranging from social connections within art collectives, dynamic web service compositions, ecological relationships between a city and its watershed, to the integration of theory and practice in humanities, the influence of social reality on individual behavior, the combination of data and ownership in data-centric architectures, the unification of various industries through tourism, the cohesion of thematic digital collections, the synchronization of Ca2+ and cAMP oscillations in pancreatic \u03b2-cells, the regulation of cAMP dynamics by Ca2+ and G protein-coupled receptors, the attachment of a monoclonal antibody to CD45 protein in cancer treatment, the interplay between cooperation and competition in industrial districts, the spiritual development in education, the formation of identity and social dominance, the critique of neoclassical theory by institutional economists, the creation of a shared sense of 'home', the chemical binding in the production of charcoal briquettes, and the binding of cisplatin to DNA in cancer treatment."
+          "definition": "Macrophages are immune cells that remove debris, destroy microorganisms, process antigens, kill abnormal cells, and secrete substances like lysozyme and Interferon, playing crucial roles in tissue homeostasis and immunity."
         },
+        {
+          "keyword": "monocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monocytes are part of our innate immunity, the body's ancient surveillance system that flags dangers, pathogens, and injuries, and are recruited to growing atherosclerotic lesions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD4 is a glycoprotein found on the surface of immune cells, specifically T helper cells, macrophages, and monocytes, playing a crucial role in the immune system's response to pathogens."
+    },
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
         {
           "keyword": "protein",
           "depth": 3,
@@ -64,11 +115,26 @@
           "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "complex",
+          "keyword": "antigens",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "lymphocytes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
         },
         {
           "keyword": "function",
@@ -76,83 +142,32 @@
           "children": [],
           "duplicate": false,
           "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
-    },
-    {
-      "keyword": "arthritis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "joints",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Joints are structures that connect bones and facilitate movement, often susceptible to conditions like arthritis and experiencing wear and tear or damage."
-        },
-        {
-          "keyword": "articular",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Refers to the joints in the body, particularly the knee joint where articular cartilage is present and can be affected by conditions such as osteoarthritis."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
-    },
-    {
-      "keyword": "diseases",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "function",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "disorders",
+          "keyword": "eosinophils",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+          "definition": "Eosinophils are white blood cells characterized by a granular cytoplasm, typically involved in immune responses to parasites and allergic reactions, and can be identified by their size of approximately 15 \u03bcm in diameter."
         },
         {
-          "keyword": "procedures",
+          "keyword": "basophils",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
-        },
-        {
-          "keyword": "electroencephalography",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Electroencephalography is a technique that measures electrical activity in the brain."
-        },
-        {
-          "keyword": "phonocardiography",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Phonocardiography is a non-invasive diagnostic tool used to assess cardiac function by recording and analyzing heart sounds and murmurs, often in conjunction with other methods such as electrocardiography and echocardiography."
+          "definition": "Basophils are immune cells that release histamine and other inflammatory mediators upon activation, playing a role in allergic responses and defense against extracellular pathogens."
         }
       ],
       "duplicate": false,
-      "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+      "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
     }
   ],
-  "definition": "Clenoliximab is a chimeric IgG1 monoclonal antibody targeting CD40 ligand, used in the treatment of rheumatoid arthritis and other autoimmune diseases."
+  "definition": "Clenoliximab is a primatized b humanized IgG1 CD4 monoclonal antibody specific for the CD4 molecule on the surface of T lymphocytes, being studied in patients with rheumatoid arthritis."
 }

@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "phosphonate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphate is a chemical compound that is used in various applications, including as an anticoagulant in medical settings, as a food additive, and in the context of environmental and ecological studies."
+        },
+        {
+          "keyword": "moiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "moiety refers to a section of the same tribe that is considered profane and is responsible for base tasks, contrasting with the sacred section within the same tribe."
+        },
+        {
+          "keyword": "affinity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
+        },
+        {
+          "keyword": "minerals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Minerals are naturally occurring, inorganic, solid substances with a specific chemical composition and distinct physical properties, found in geological formations and used in various applications such as in the production of goods, energy, and as nutritional elements."
+        },
+        {
+          "keyword": "synthase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphonate is a functional group or compound containing a phosphate group bonded to an organic moiety, often utilized in biochemistry and pharmaceuticals for its affinity to bone minerals and inhibitory effects on enzymes such as farnesyl diphosphate synthase."
+    },
+    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -46,64 +89,6 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "state",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "status",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The concept of 'status' refers to the current condition or state of various systems, structures, or elements, including their relationships, roles, and the effects of their interactions, as well as their performance or operational metrics."
-        },
-        {
-          "keyword": "life",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
-        },
-        {
-          "keyword": "scales",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "In the context of wave energy devices, scales refer to the varying periods and amplitudes of ocean waves, which the devices must oscillate with optimally across a range typically from 5 to 15 seconds."
-        }
-      ],
-      "duplicate": false,
-      "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
-    },
-    {
-      "keyword": "enzyme-catalyzed",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "reactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
-        },
-        {
-          "keyword": "enzymes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Enzyme-catalyzed refers to biochemical reactions facilitated by enzymes, which accelerate the rate of virtually all chemical reactions in biological systems."
-    },
-    {
       "keyword": "migration",
       "depth": 2,
       "children": [
@@ -138,7 +123,43 @@
       ],
       "duplicate": false,
       "definition": "Migration refers to the movement of people from rural to urban areas, often due to factors like urbanization, industrialization, and changes in agricultural labor availability, typically associated with cultural shifts and increased curiosity in different cultures."
+    },
+    {
+      "keyword": "mycolyltransferase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mycolates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mycolates are structural components of the cell envelope of Mycobacterium species, synthesized from trehalose and linked to arabinogalactan or protein, playing a role in the bacteria's virulence and cell wall architecture."
+        },
+        {
+          "keyword": "wall",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wall is a physical structure that defines boundaries, supports functions, or is used as a reference point in various contexts including navigation, construction, and technology."
+        },
+        {
+          "keyword": "assembly",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Assembly is the process of forming a complex structure from individual components or elements, often involving a sequence of steps or stages."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mycolyltransferase is an enzyme involved in the biosynthesis of mycolates, essential components of the mycobacterial cell wall, acting as a mycolyltransferase in the final stages of cell wall assembly and recognized as a potential target for antimycobacterial drugs."
     }
   ],
-  "definition": "Butylphosphonate is a compound that exhibits inhibitory activity in mycolyltransferase assays and is involved in the stabilization of the transition state in enzyme-catalyzed reactions, as well as influencing lymphocyte migration in inflammatory conditions."
+  "definition": "Butylphosphonate is a chemical compound that exhibits inhibitory activity in mycolyltransferase assays and affects lymphocyte migration in inflammatory bowel disease models."
 }

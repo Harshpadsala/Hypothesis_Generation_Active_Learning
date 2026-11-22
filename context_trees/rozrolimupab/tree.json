@@ -3,15 +3,73 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antibody",
+      "keyword": "recombinant",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "engineered",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "engineered is the process of designing and constructing systems or objects for a specific purpose, often involving advanced planning and technology."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Recombinant refers to DNA, cells, or proteins that have been genetically engineered or produced through a process involving the combination of genetic material from different sources, creating sequences that would not normally be found in the organism."
+    },
+    {
+      "keyword": "antibodies",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "pathogens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathogens are microorganisms that can cause disease in their host, including bacteria, viruses, fungi, and parasites, often leading to immune system responses and various health complications."
+        },
+        {
+          "keyword": "neutralize",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralize is the process of counteracting or mitigating the effects of something, often by making it ineffective or harmless."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+    },
+    {
+      "keyword": "RhD-specific",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "apheresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apheresis is the procedure used to remove blood from the body, separate or manipulate it in some manner, and then return it to the body."
         },
         {
           "keyword": "antigens",
@@ -19,50 +77,42 @@
           "children": [],
           "duplicate": false,
           "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        },
+        {
+          "keyword": "variations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variations refer to the multitude of different forms, methods, or outcomes that can exist within a particular context, often coexisting or merging and then separating, such as in spiritual practices, dialysis adequacy, analytic function composition, IoT transaction safety, RFID reader design, Bergman spaces, Shakespeare's character adaptations, blockchain consensus protocols, and more."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "responses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
         }
       ],
       "duplicate": false,
-      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+      "definition": "RhD-specific refers to the precise identification and analysis of RhD antigens and their genetic variations, including the use of apheresis for component collection, molecular biology methods for genotyping, and the study of immune responses to RhD antigens."
     },
     {
-      "keyword": "antigen",
+      "keyword": "thrombocytopenia",
       "depth": 2,
       "children": [
         {
-          "keyword": "antibody",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
-        },
-        {
-          "keyword": "response",
+          "keyword": "platelets",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
-    },
-    {
-      "keyword": "(ITP)",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "count",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Count is the act of determining the number of items, events, or occurrences, typically using a single, clear, well-formed sentence."
+          "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
         },
         {
           "keyword": "bleeding",
@@ -72,16 +122,16 @@
           "definition": "Bleeding refers to the escape of blood from the circulatory system through a wound or ruptured blood vessel, as well as the excessive or abnormal loss of blood, which can be a symptom of various medical conditions or result from surgical procedures."
         },
         {
-          "keyword": "abnormality",
+          "keyword": "count",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
+          "definition": "Count is the act of determining the number of items, events, or occurrences, typically using a single, clear, well-formed sentence."
         }
       ],
       "duplicate": false,
-      "definition": "(ITP) is characterized by a low platelet count and mucocutaneous bleeding, with immunity abnormality playing an important role in its pathophysiology."
+      "definition": "Thrombocytopenia is a condition characterized by an abnormally low number of platelets, which can lead to increased bleeding risk, particularly evident in clinical settings such as liver disease, severe infections, and certain genetic disorders."
     }
   ],
-  "definition": "Rozrolimupab is a monoclonal antibody product that recognizes multiple epitopes on the RhD antigen and has been found to be efficacious in ameliorating immune thrombocytopenia (ITP)."
+  "definition": "Rozrolimupab is a recombinant mixture of 25 fully human RhD-specific monoclonal antibodies, targeted against the RhD erythrocyte antigen, being investigated for its use in the treatment of primary immune thrombocytopenia."
 }

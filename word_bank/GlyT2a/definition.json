@@ -1,13 +1,16 @@
 {
   "keyword": "GlyT2a",
-  "definition": "GlyT2a is a neuronal glycine transporter that is not inhibited by N-arachidonoyl-glycine, unlike its counterpart GlyT1b, and is essential for glycine uptake and sodium selectivity, with tyrosine at position 289 being crucial for its function.",
+  "search_phrase": "GlyT2a",
+  "search_forms": [
+    "GlyT2a"
+  ],
+  "definition": "GlyT2a is a neuronal glycine transporter that differs from GlyT1b in stoichiometries, reverse uptake capabilities, and pre-steady-state kinetics, with a 3 Na+/1 Cl\u2212/gly stoichiometry and a five amino acids longer protein structure.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "transporter",
     "neuronal",
-    "selectivity",
-    "uptake",
-    "tyrosine"
+    "transporter",
+    "stoichiometry",
+    "kinetics"
   ]
 }

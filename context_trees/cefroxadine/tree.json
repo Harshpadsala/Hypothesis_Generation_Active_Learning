@@ -46,113 +46,85 @@
       "definition": "Cephalosporin is a class of antibiotics characterized by their broad-spectrum activity against various bacterial infections, typically administered orally or intravenously, and used for prophylaxis during surgeries."
     },
     {
-      "keyword": "hematological",
+      "keyword": "active",
       "depth": 2,
       "children": [
         {
-          "keyword": "blood",
+          "keyword": "attacks",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
         },
         {
-          "keyword": "disorders",
+          "keyword": "security",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
         },
         {
-          "keyword": "conditions",
+          "keyword": "authentication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
         }
       ],
       "duplicate": false,
-      "definition": "Hematological pertains to the branch of medicine focused on the study and treatment of blood-related disorders and conditions."
+      "definition": "Active refers to protocols and systems that are designed to resist active attacks, where adversaries deviate from the protocol description and engage in hostile actions, such as wiretapping or impersonation."
     },
     {
-      "keyword": "anemia",
+      "keyword": "activity",
       "depth": 2,
       "children": [
         {
-          "keyword": "deficiency",
+          "keyword": "actions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
         },
         {
-          "keyword": "cells",
+          "keyword": "goal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "delivery",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
-        },
-        {
-          "keyword": "damage",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
         }
       ],
       "duplicate": false,
-      "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     },
     {
-      "keyword": "use",
+      "keyword": "transporter",
       "depth": 2,
       "children": [
         {
-          "keyword": "(SQUID)",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "(SQUID) is a superconducting quantum interference device used in various studies to investigate the magnetic properties of materials, including nanocrystalline \u03b1-Fe/Nd2Fe14B alloys, where the addition of Ti is shown to enhance coercivity."
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         },
         {
-          "keyword": "accelerometer",
+          "keyword": "robotics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An accelerometer is a device used to measure physical activity, monitor vital signs, and assess various biomechanical and physiological parameters by recording acceleration forces."
+          "definition": "Robotics is the interdisciplinary branch of engineering and science that deals with the design, construction, operation, and use of robots, encompassing the mechanical, electronic, and computer technologies required for the movement and control of these machines."
         },
         {
-          "keyword": "change",
+          "keyword": "logistics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Change refers to a process involving alterations in state, condition, or magnitude, as observed in various scientific and technical contexts such as fluid dynamics, quantum systems, and structural modifications."
-        },
-        {
-          "keyword": "acceleration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acceleration is the rate of change of velocity with respect to time."
-        },
-        {
-          "keyword": "vibrations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Vibrations refer to oscillatory motions or fluctuations, often associated with sound waves, mechanical movements, or seismic activities, that can be measured and analyzed in various contexts such as satellite communication, urban settlements, handwriting analysis, peripheral neuropathy, musical sound, acoustic imaging, and structural monitoring."
+          "definition": "Logistics refers to the detailed coordination of a complex operation involving many people, facilities, or supplies, particularly in the context of transportation, warehousing, and delivery of goods."
         }
       ],
       "duplicate": false,
-      "definition": "The application of a superconducting quantum interference device (SQUID) as an accelerometer to measure acceleration by recording wave function phase changes due to transverse acceleration or vibrations."
+      "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
     }
   ],
-  "definition": "Cefroxadine is an orally active cephalosporin derivative associated with hematological abnormalities such as aplastic anemia following its therapeutic use."
+  "definition": "Cefroxadine is an orally active cephalosporin derivative with a spectrum of antibacterial activity identical to cephalexin, but exhibiting twofold greater efficacy against Escherichia coli and Klebsiella pneumoniae, and transported by H+/dipeptide transporter in the membrane."
 }

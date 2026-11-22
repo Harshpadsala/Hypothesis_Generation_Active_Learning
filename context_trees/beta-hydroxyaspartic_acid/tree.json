@@ -1,7 +1,159 @@
 {
   "keyword": "beta-hydroxyaspartic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "protein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+    },
+    {
+      "keyword": "C1r",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protease is an enzyme that cleaves peptide bonds within proteins, as demonstrated by its role in the cleavage of insulin-like growth factor-binding protein (IGFBP)-3 and its involvement in the processing of the mitochondrial fusion protein OPA1."
+        },
+        {
+          "keyword": "complement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complement refers to the enhancement or completion of something by adding additional elements or features to improve functionality or effectiveness."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "C4b",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C4b-binding protein, a multimeric plasma protein that regulates the classical pathway of the complement system by functioning as a cofactor to factor I in the degradation of C4b and accelerating the decay rate of the C4b2a complex."
+        }
+      ],
+      "duplicate": false,
+      "definition": "C1r is a serine protease that is part of the classical pathway of complement activation, specifically involved in the cleavage of C4 into C4a and C4b."
+    },
+    {
+      "keyword": "activation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "voltage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Voltage is a measure of electric potential difference, often expressed in volts, and is a fundamental concept in electrical circuits, used to describe the potential energy per unit charge."
+        },
+        {
+          "keyword": "speed",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with reference to the reduction of activation voltage and increase of switching speed in electronic components."
+    },
+    {
+      "keyword": "function",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+    }
+  ],
+  "definition": "Beta-hydroxyaspartic acid is an amino acid derivative involved in protein structure and function, as indicated by its presence in various proteins and its role in protein C activation and function."
 }

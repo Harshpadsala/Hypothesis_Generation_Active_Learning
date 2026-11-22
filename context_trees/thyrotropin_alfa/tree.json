@@ -1,7 +1,173 @@
 {
   "keyword": "thyrotropin_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "glycoprotein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "adhesion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adhesion refers to the ability of tire-road interaction to generate lateral forces, crucial for vehicle stability and control, and is influenced by factors such as road adhesion coefficient and sensor impedance variations."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "coli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "colitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Colitis is a chronic inflammatory condition of the colon, often associated with ulcerative colitis and Crohn's disease, characterized by symptoms such as abdominal pain, diarrhea, and rectal bleeding."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+    },
+    {
+      "keyword": "(TSH)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "hypothyroidism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypothyroidism is a condition characterized by an underactive thyroid gland, leading to decreased levels of thyroid hormones and symptoms such as fatigue, weight gain, and cold intolerance."
+        },
+        {
+          "keyword": "hyperthyroidism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hyperthyroidism is a condition characterized by excessive thyroid hormone production, leading to increased metabolic rate and various systemic effects including altered muscle viscoelastic properties, hyperhidrosis, and potential cardiovascular impacts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "TSH is a significant component of thyroid tests used to diagnose thyroid hormone behavior and thyroid disorders, potentially leading to hypothyroidism or hyperthyroidism."
+    },
+    {
+      "keyword": "(Tg)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "operator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operator is an individual responsible for controlling or managing a process, equipment, or system, often in a professional or technical context."
+        },
+        {
+          "keyword": "integrals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Integrals are mathematical entities used in various contexts such as defining ROR surfaces, converting X-ray peak integrals into weight fractions, evaluating Monte-Carlo Integration, and calculating the evolution of soliton width and chirp parameter in quantum stochastic calculus."
+        },
+        {
+          "keyword": "(Tg)",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Tg is an integral operator defined in the context of Hilbert space-valued stochastic integrals, where Tg(f)(z)=\u222b01f(tz)Rg(tz)dtt represents an integral operator on a Hilbert space."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tg is an integral operator defined in the context of Hilbert space-valued stochastic integrals, where Tg(f)(z)=\u222b01f(tz)Rg(tz)dtt represents an integral operator on a Hilbert space."
+    },
+    {
+      "keyword": "imaging",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fields",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fields are areas of land used for agricultural purposes, including the cultivation of crops and the rearing of livestock."
+        },
+        {
+          "keyword": "reversal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reversal refers to the process or action of turning something back or in the opposite direction, often used in the context of changing direction, flow, or state."
+        },
+        {
+          "keyword": "electromagnetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electromagnetics is the study of electromagnetic fields and their interactions with matter, encompassing phenomena such as level sets in various scientific applications, reconstruction of vector fields with nonzero divergence in laser-induced underwater shock waves, and the application of array scanning methods in periodic structures."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "coupling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coupling refers to the process of connecting or joining two or more entities, systems, or concepts, often to enhance performance, functionality, or security."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+    },
+    {
+      "keyword": "thyroidectomy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "gland",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thyroidectomy is a surgical procedure involving the removal of all or part of the thyroid gland."
+    }
+  ],
+  "definition": "Thyrotropin alfa is a heterodimeric glycoprotein containing human thyroid stimulating hormone (TSH), used as an adjunctive diagnostic tool for serum thyroglobulin (Tg) testing with or without radioiodine imaging in the follow-up of patients with well-differentiated thyroid cancer who have previously undergone thyroidectomy."
 }

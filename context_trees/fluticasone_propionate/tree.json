@@ -1,7 +1,122 @@
 {
   "keyword": "fluticasone_propionate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "corticosteroid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "cortisol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cortisol is a steroid hormone produced in the human body by the adrenal gland in response to elevated levels of stress, with normal levels ranging from 6-23 microgram per deciliter."
+        },
+        {
+          "keyword": "glucocorticoid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
+        },
+        {
+          "keyword": "suppression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
+    },
+    {
+      "keyword": "inhaled",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "air",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Air is a simple, low fabrication cost, compact medium without multilayers, coupling, via holes, air bridges, active or discrete components, utilized in antenna design and air transportation networks."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "medications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+        },
+        {
+          "keyword": "pollutants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pollutants are substances that can cause harm to the environment, human health, and various materials, often characterized by their presence in air, water, or soil and their potential to induce adverse effects such as toxicity, eutrophication, and contribution to climate change."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inhaled refers to the act of breathing in air or other substances, typically through the nose or mouth, which can include medications or pollutants."
+    },
+    {
+      "keyword": "spray",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "NDN",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "NDN is a new networking paradigm that changes the way data is accessed and retrieved in networks and distributed systems."
+        },
+        {
+          "keyword": "forwarding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Forwarding is the act of sending or transmitting goods, information, or messages to another location or person, often involving logistical considerations and efficiency improvements."
+        },
+        {
+          "keyword": "reidentification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reidentification is the process of confirming the identity of individuals, objects, or data, particularly emphasizing privacy protection and unauthorized access prevention."
+        },
+        {
+          "keyword": "oils",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oils are substances used in various applications such as steam distillation for essential oil extraction, MW-SCCO extraction for fatty acid concentration, and in the production of renewable energies like solar photovoltaic systems."
+        },
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Spray is used in various contexts such as data forwarding in NDN applications, vehicle reidentification, toxicity testing of essential oils, Cartan connection transformation, encapsulation in spray-drying process, and as a method in various protocols and procedures."
+    }
+  ],
+  "definition": "Fluticasone propionate is a corticosteroid used in the treatment of asthma, allergic rhinitis, and other respiratory conditions, often delivered via inhalers or nasal sprays."
 }

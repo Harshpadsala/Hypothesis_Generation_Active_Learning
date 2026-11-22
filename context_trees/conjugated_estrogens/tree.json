@@ -1,7 +1,180 @@
 {
   "keyword": "conjugated_estrogens",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "MRP1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cassette",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cassette is a device or container used for recording or storing various types of data, such as audio, video, or semiconductor processing, often involving a sequential or layered structure."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "MRP1 is a member of the ATP-binding cassette membrane transport superfamily, responsible for multidrug resistance in cancer cells, and is one of nine known human MRPs."
+    },
+    {
+      "keyword": "E217\u03b2G",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(MRP7)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "MRP7, also known as multidrug resistance-associated protein 7 (ABCC10), is a member of the ATP-binding cassette transporter family with five domains, including two nucleotide-binding domains (NBDs) and three membrane-spanning domains (MSDs), containing up to 17 transmembrane segments, and shares structural homology with other ABC transporters such as P-glycoprotein (ABCC2). It is involved in the efflux of several anticancer drugs, contributing to multidrug resistance."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "E217\u03b2G is a representative substrate for multidrug resistance protein 7 (MRP7) and involved in ATP-dependent transport activities."
+    },
+    {
+      "keyword": "E13SO4",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cassette",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A cassette is a device or container used for recording or storing various types of data, such as audio, video, or semiconductor processing, often involving a sequential or layered structure."
+        },
+        {
+          "keyword": "superfamily",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Superfamily is a taxonomic rank in biological classification that is above family and below order, representing a group of related families."
+        },
+        {
+          "keyword": "MRP1",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "MRP1 is a member of the ATP-binding cassette membrane transport superfamily, responsible for multidrug resistance in cancer cells, and is one of nine known human MRPs."
+        },
+        {
+          "keyword": "sulfation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sulfation is a critical post-translational modification process involving the addition of sulfate groups to molecules such as proteins and polysaccharides, influencing their function, solubility, and interaction with other biological molecules, predominantly mediated by the universal sulfate donor, phosphoadenosine phosphosulfate (PAPS)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "E13SO4 is a sulfated estrone derivative that is transported by the multidrug resistance protein 1 (MRP1), an ATP-binding cassette transporter belonging to subfamily C of the ABC superfamily of transport proteins."
+    },
+    {
+      "keyword": "sulfate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microbiology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microbiology is the study of microorganisms, their physiology, genetics, and ecology."
+        },
+        {
+          "keyword": "concrete",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concrete is a material used in construction, exemplified by its application in building structures such as stadiums, bridges, and reinforced concrete boxes."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        },
+        {
+          "keyword": "flux",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flux refers to the flow or transfer of something, such as energy, particles, or information, from one place to another or within a system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfate is involved in various biological processes and environmental studies, including sediment microbiology, concrete design, solar radiation management, and metabolic flux-based experiments."
+    },
+    {
+      "keyword": "sulfatase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sulfate",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Sulfate is involved in various biological processes and environmental studies, including sediment microbiology, concrete design, solar radiation management, and metabolic flux-based experiments."
+        },
+        {
+          "keyword": "estrone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estrone is a metabolite of ovarian function in women, used in the simultaneous measurement of urinary estrone-3-glucuronide and pregnanediol-3\u03b1-glucuronide, and is a gonadal steroid hormone involved in the conversion of androstenedione to estrone/estradiol, and is present in the urine as a biomarker for ovarian activity."
+        },
+        {
+          "keyword": "estrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estrogen is a steroid hormone that plays a critical role in the development and regulation of the female reproductive system and secondary sexual characteristics, and is involved in various physiological processes including bone density maintenance, cardiovascular health, and immune system modulation."
+        },
+        {
+          "keyword": "androgen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Androgen is a steroid hormone that plays a crucial role in the development and maintenance of male characteristics, and is involved in various physiological processes including the regulation of spermatogenesis and the growth of prostate cancer."
+        },
+        {
+          "keyword": "glycosaminoglycans",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycosaminoglycans are polysaccharides that are part of the extracellular matrix, proteoglycans, and are involved in various biological processes such as tissue repair, immune response, and cellular signaling."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfatase is an enzyme involved in the conversion of estrone sulfate into estrone and the transformation of androgens into estrogens, playing a significant role in the formation of biologically active estrogens in breast cancer cells, and is also implicated in the hydrolysis of glycosaminoglycans in lysosomal storage disorders."
+    }
+  ],
+  "definition": "Conjugated estrogens are endogenous organic anion substrates of MRP1, including E217\u03b2G, E13SO4, and dihydroepiandrosterone sulfate, playing a role in bone density maintenance and requiring conversion into unconjugated estrogens by the enzyme steroid sulfatase."
 }

@@ -3,47 +3,83 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "hydrolysis",
+      "keyword": "precursor",
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "algorithm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
         },
         {
-          "keyword": "water",
+          "keyword": "methods",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Water is a vital resource utilized in various applications such as household appliances, agriculture, and industrial processes, characterized by its role in reducing torque ripples in motor-drive systems, contributing to hygiene, economic activities, and being a critical component in environmental and agricultural management."
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
         },
         {
-          "keyword": "molecules",
+          "keyword": "method",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
-          "keyword": "bonds",
+          "keyword": "TD(\u03bb)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
+          "definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
         },
         {
-          "keyword": "carbohydrates",
+          "keyword": "filter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Carbohydrates are organic compounds that provide most calories and are important in helping to maintain normoglycemia, particularly in conditions like chronic liver disease where gluconeogenesis and glycogen storage capacity are reduced."
+          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
         }
       ],
       "duplicate": false,
-      "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+      "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+    },
+    {
+      "keyword": "hydrolyzed",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "current",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Current refers to the present time or the period of time that is happening now, often used in the context of describing contemporary mechanisms, protocols, or research."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "constituents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constituents are integral components or elements that form a larger whole, such as parts of a system, structure, or composition, playing a crucial role in the function, behavior, or characteristics of the system or composition."
+        },
+        {
+          "keyword": "isolation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isolation refers to the state of being separated from others, often leading to a lack of social interaction and support, which can result in increased illness, emotional strife, and decreased longevity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hydrolyzed refers to the process of exposing chemical compounds to electrical current to separate them into their elemental constituents, as exemplified by Humphry Davy's method to isolate sodium and potassium."
     },
     {
       "keyword": "ampicillin",
@@ -80,6 +116,35 @@
       ],
       "duplicate": false,
       "definition": "Ampicillin is an antibiotic that has been shown to be resisted by various bacterial strains, including E. coli and Enterococcus faecalis, and is used in combination with other drugs for treatment."
+    },
+    {
+      "keyword": "intramammary",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gland",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
+        },
+        {
+          "keyword": "ejection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ejection refers to the process of blood being pumped out of the heart's ventricles during systole, quantified by measures such as left ventricular ejection fraction (LVEF) and related to cardiac function and heart failure."
+        },
+        {
+          "keyword": "mastitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mastitis is an infectious disease in dairy cows characterized by increased somatic cell count in milk and is a leading cause of economic losses in the dairy industry."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intramammary refers to the area within the mammary gland, often associated with milk ejection and infections such as mastitis."
     },
     {
       "keyword": "plasma",
@@ -125,5 +190,5 @@
       "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
     }
   ],
-  "definition": "Hetacillin is an inactive precursor of ampicillin that undergoes rapid, complete hydrolysis to ampicillin in plasma, considered chemotherapeutically equivalent to ampicillin."
+  "definition": "Hetacillin is an inactive precursor of ampicillin that is rapidly hydrolyzed to ampicillin in plasma, chemotherapeutically equivalent to ampicillin, and used in various treatments including intramammary applications for mastitis and typhoid fever."
 }

@@ -3,56 +3,185 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "activity",
+      "keyword": "NAD+",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "transferase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "Transferase is an enzyme that catalyzes the transfer of specific functional groups from one molecule to another."
         },
         {
-          "keyword": "goal",
+          "keyword": "oxidation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "NAD+ is a critical redox cofactor involved in enzyme activities such as ADP ribosyl transferase activation after chemotherapy in cancer patients and is essential for processes like alcohol oxidation and aldehyde or ketone reduction."
     },
     {
-      "keyword": "fluorescence",
+      "keyword": "glycohydrolase",
       "depth": 2,
       "children": [
         {
-          "keyword": "microscopy",
+          "keyword": "(PARG)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
+          "definition": "PARG is an enzyme involved in the catabolism of poly(ADP-ribose), playing a role in DNA repair and regulation of transcription complexes at nucleosomes."
         },
         {
-          "keyword": "spectroscopy",
+          "keyword": "poly(ADP-ribose)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+          "definition": "poly(ADP-ribose) is a polymer composed of repeating ADP-ribose nucleotide units synthesized by the family of enzymes called poly(ADP-ribose) polymerases (PARPs)."
         },
         {
-          "keyword": "imaging",
+          "keyword": "ADP-ribose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+          "definition": "ADP-ribose is a molecule involved in the post-translational modification of proteins through ADP-ribosylation, catalyzed by enzymes such as poly(ADP-ribose) polymerase."
         }
       ],
       "duplicate": false,
-      "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
+      "definition": "A poly(ADP-ribose) glycohydrolase (PARG) is responsible for the catabolism of poly(ADP-ribose) (PAR), a reversible post-translational protein modification, hydrolyzing it to ADP-ribose."
+    },
+    {
+      "keyword": "analogue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "equivalent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
+    },
+    {
+      "keyword": "synaptosomes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "terminals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Terminals refer to the points of connection or end points in various systems, such as electrical circuits, communication devices, and biological structures."
+        },
+        {
+          "keyword": "physiology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physiology is the scientific study of normal mechanisms and vital functions of living systems."
+        },
+        {
+          "keyword": "isolated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isolated refers to systems, components, or data that are segregated or separated from others, often for security, control, or specific functional purposes."
+        },
+        {
+          "keyword": "morphological",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Morphological refers to the form and structure of organisms and their specific structural features, as studied through dissections and imaging techniques in various biological contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synaptosomes are isolated nerve terminals that preserve morphological and functional characteristics of the synapse, serving as an in vitro model system for synaptic physiology."
+    },
+    {
+      "keyword": "CD38",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hydrolase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hydrolase is an enzyme that catalyzes the hydrolysis of chemical bonds, as evidenced by its involvement in the degradation of peptidoglycan in bacteria and the breakdown of various substrates such as adenosine, 2\u2032-deoxyadenosine, and sacculi into small fragments."
+        },
+        {
+          "keyword": "cyclase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenylyl cyclase is an enzyme that converts adenosine triphosphate (ATP) to cyclic adenosine monophosphate (cAMP), a second messenger mediating a range of cellular activities."
+        },
+        {
+          "keyword": "cADPR",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cADPR is a cyclic ADP-ribose molecule involved in various cellular signaling pathways, including Ca2+ mobilization and insulin secretion."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD38 is a cell surface hydrolase and cyclase whose activation generates cADPR, a putative activator of the ryanodine receptor, and is expressed on a variety of immune cells, including B cells, T cells, and natural killer cells."
     }
   ],
-  "definition": "A fluorescent analogue of NAD, etheno-NAD, is utilized in vitro to evaluate the NADase activity of the TIR domain of the TIR-1 protein, where hydrolysis of its nicotinamide moiety leads to an increase in fluorescence."
+  "definition": "Etheno-NAD, a fluorescent analogue of NAD, is taken by synaptosomes and this uptake is attenuated by authentic NAD, but not by the connexin 43 inhibitor Gap 27, indicating its role in NAD+ metabolism and its interaction with enzymes such as CD38 and nicotinamide adenine dinucleotide-glycohydrolase."
 }

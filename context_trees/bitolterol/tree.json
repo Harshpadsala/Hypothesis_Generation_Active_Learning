@@ -3,26 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agonist",
+      "keyword": "bronchodilator",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "airway",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "The airway is a critical anatomical structure involved in respiration, where air is directed into and out of the lungs, and is also a focus for medical interventions such as airway management and advanced airway management scenarios."
         },
         {
-          "keyword": "receptor",
+          "keyword": "muscle",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+        },
+        {
+          "keyword": "relaxation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaxation refers to the process or state of being free from tension or anxiety, often sought through various activities or environments."
+        },
+        {
+          "keyword": "lungs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
     },
     {
       "keyword": "asthma",
@@ -53,7 +74,7 @@
           "keyword": "lungs",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
         },
         {
@@ -68,27 +89,56 @@
       "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
     },
     {
-      "keyword": "action",
+      "keyword": "metabolism",
       "depth": 2,
       "children": [
         {
-          "keyword": "trapping",
+          "keyword": "conversion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Trapping is the act of capturing or confining, often used in various contexts such as wildlife management, art, and technology."
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
         },
         {
-          "keyword": "loops",
+          "keyword": "elimination",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Loops refer to recurring patterns or cycles, either in physical structures such as in antennas or in conceptual frameworks like in literature and music."
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
         }
       ],
       "duplicate": false,
-      "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "administration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hosting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
     }
   ],
-  "definition": "Bitolterol is a \u03b22-adrenoreceptor agonist that has been developed to provide more specific targeting of the receptor and longer duration of action than epinephrine, used as maintenance therapy for chronic asthma."
+  "definition": "Bitolterol mesylate is a beta 2-adrenergic bronchodilator used in the treatment of asthma."
 }

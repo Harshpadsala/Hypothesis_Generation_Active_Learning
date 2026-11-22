@@ -1,0 +1,116 @@
+{
+  "keyword": "nitrofurantoin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "infections",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+    },
+    {
+      "keyword": "coli",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Algorithm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithm is a step-by-step procedure for calculations, data processing, and automated reasoning, often used in computer science and mathematics."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
+    },
+    {
+      "keyword": "UTIs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "coli",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "UTIs are a common type of infection, primarily caused by uropathogenic Escherichia coli, presenting significant therapeutic challenges due to increasing antimicrobial resistance."
+    },
+    {
+      "keyword": "aminoglycosides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aminoglycosides are antibiotics that interfere with various stages of protein synthesis, but some bacterial strains can develop resistance, with the risk of developing resistance being lowered by reducing the time and concentration necessary for treatment."
+    }
+  ],
+  "definition": "Nitrofurantoin is a drug highly resistant to cephalosporins, monobactams, \u03b2-lactamase inhibitor combinations, fluoroquinolones, but sensitive to aminoglycosides, norfloxacin, gentamycin, levofloxacin, and trimethoprim/sulfamethoxazole, used for treating urinary tract infections and showing resistance in E. coli isolates from MDRE UTIs."
+}

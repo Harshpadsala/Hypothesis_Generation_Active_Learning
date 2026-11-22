@@ -1,9 +1,17 @@
 {
   "keyword": "Modulator",
-  "definition": "A device or substance that alters the characteristics of a signal, system, or biological process",
+  "search_phrase": "Modulator",
+  "search_forms": [
+    "Modulator"
+  ],
+  "definition": "Modulator is a component that adjusts or regulates a process, system, or function, often by altering its operation or behavior.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "systems"
-  ]
+    "regulates",
+    "adjusts",
+    "operation",
+    "behavior"
+  ],
+  "fix": "07 few-shot retry"
 }

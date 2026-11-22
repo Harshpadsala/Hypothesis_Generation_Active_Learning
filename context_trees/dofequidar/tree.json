@@ -97,7 +97,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A device that mechanically moves fluids or gases, typically used to transfer liquids or circulate fluids within a system"
+          "definition": "Pump is a mechanical device used to move fluids or gases by mechanical action, often involving a reciprocating or rotary mechanism to create flow."
         },
         {
           "keyword": "resistance",
@@ -132,34 +132,70 @@
       "definition": "P-gp is an ATP-dependent efflux pump with broad substrate specificity associated with cellular drug resistance, particularly known for mediating the multidrug resistance phenotype in human cancer cells by transporting anti-cancer agents out of the cell."
     },
     {
-      "keyword": "doxorubicin",
+      "keyword": "chemotherapy",
       "depth": 2,
       "children": [
         {
-          "keyword": "agent",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         },
         {
-          "keyword": "cardiotoxicity",
+          "keyword": "medication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cardiotoxicity refers to the toxic effects of certain substances, particularly chemotherapeutic agents, on the heart, leading to conditions such as silent left ventricular dysfunction and reduced cardiac performance."
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
         },
         {
-          "keyword": "hyperpigmentation",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hyperpigmentation is characterized by areas of increased skin pigmentation, often resulting from conditions such as post-inflammatory hyperpigmentation, melasma, and various genetic disorders like McCune-Albright syndrome and neurofibromatosis type 1."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "Doxorubicin is a chemotherapeutic agent used in various regimens for treating cancers such as Hodgkin's lymphoma and breast cancer, and is known for its cardiotoxicity and potential to cause hyperpigmentation."
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "toxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "harm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Toxicity refers to the degree to which a chemical substance or a particular form of energy can cause harm to an organism, including the adverse effects of chemicals, drugs, and other potentially harmful substances on living organisms."
     }
   ],
-  "definition": "Dofequidar fumarate is a novel, orally active quinoline derivative that reverses multidrug resistance, particularly by inhibiting doxorubicin resistant cancer cell lines in the presence of P-gp."
+  "definition": "Dofequidar fumarate is a novel, orally active quinoline derivative that reverses multidrug resistance by inhibiting P-gp, potentially increasing the sensitivity of advanced or recurrent breast cancer to standard chemotherapy without increasing clinically significant toxicity."
 }

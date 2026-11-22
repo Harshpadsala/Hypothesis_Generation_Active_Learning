@@ -3,69 +3,40 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "product",
+      "keyword": "sponge",
       "depth": 2,
       "children": [
         {
-          "keyword": "object",
+          "keyword": "dressing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that can be identified, such as a physical item, concept, or event, which is the focus of study or discussion."
+          "definition": "Dressing is a procedure involving the application of materials to cover wounds, facilitate healing, and manage exudate, often with specific goals such as infection control, moisture maintenance, and protection from environmental factors."
         },
         {
-          "keyword": "service",
+          "keyword": "product",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Service is a function or activity offered for payment or as a public utility, such as the operation of spacecraft, high-power laser calibration, or judicial jury duty, which involves specific performance requirements, safety assurance, and control design."
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         },
         {
-          "keyword": "sale",
+          "keyword": "scaffold",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sale is the act of transferring ownership of goods, services, or property, typically involving a transaction between a buyer and a seller."
+          "definition": "Scaffold is a structure used to support or guide the growth of tissue or cells, often employed in tissue engineering and regenerative medicine."
         },
         {
-          "keyword": "exchange",
+          "keyword": "engineering",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Exchange is the process involving the reciprocal giving and receiving of items, information, or services between parties."
+          "definition": "Engineering is a discipline that involves the application of scientific and mathematical principles for the design, analysis, and construction of complex systems, structures, and processes, often with a focus on practicality and efficiency."
         }
       ],
       "duplicate": false,
-      "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
-    },
-    {
-      "keyword": "sponges",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "organisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
-        },
-        {
-          "keyword": "movement",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Movement refers to the change in position or posture of an object or entity, often involving the allocation of resources and the calculation of movement costs in response to various metrics, as well as the optimization of processes and the study of physical or abstract changes in position."
-        },
-        {
-          "keyword": "spicules",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Spicules are siliceous skeletal structures found in sponges and nematodes, composed of a central core of monolithic hydrated silica surrounded by layers of hydrated silica and proteinaceous material, and are involved in various biological processes such as energy transduction, catalysis, and morphological differentiation."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Sponges are simple, multicellular organisms that exhibit primitive circumferential movement patterns and are among the earliest forms of life on Earth, with a structure consisting of concentric cylindrical layers known as spicules."
+      "definition": "Sponge is a material used in various medical applications, including wound dressing, tissue anti-adhesive products, and as a component in biodegradable scaffolds for bone tissue engineering."
     },
     {
       "keyword": "inhibitor",
@@ -111,15 +82,29 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "kinases",
+      "keyword": "anti-osteoarthritis",
       "depth": 2,
       "children": [
         {
-          "keyword": "control",
+          "keyword": "osteoarthritis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+          "definition": "Osteoarthritis is a degenerative joint disease characterized by the progressive loss of cartilage and changes in bone, often leading to pain, stiffness, and functional impairment, commonly affecting the knee and hip joints."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        },
+        {
+          "keyword": "degeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
         },
         {
           "keyword": "repair",
@@ -127,68 +112,97 @@
           "children": [],
           "duplicate": false,
           "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
-        },
-        {
-          "keyword": "apoptosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
-        },
-        {
-          "keyword": "autophagy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Autophagy is a cellular degradation process involving the lysosomal breakdown of cellular components, regulated by a signaling system and playing roles in cell growth, aging, stress resistance, and disease processes."
-        },
-        {
-          "keyword": "maintenance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "maintenance is the process of preserving and maintaining an operational state or condition, often involving regular checks, repairs, and updates to prevent deterioration or failure."
         }
       ],
       "duplicate": false,
-      "definition": "Kinases are a family of serine/threonine kinases that produce multiple cellular responses, including changes in cell-cycle control, DNA repair, apoptosis, autophagy, and telomere maintenance, as well as pathways involving RNA processing and modulation of energy metabolism, especially when human mutations in key components of this signaling cascade cause genome instability and cancer."
+      "definition": "anti-osteoarthritis refers to therapeutic approaches aimed at modifying the progression of osteoarthritis by reducing cartilage degeneration and/or enhancing cartilage repair."
     },
     {
-      "keyword": "inhibitors",
+      "keyword": "anti-cancer",
       "depth": 2,
       "children": [
         {
-          "keyword": "enzymes",
+          "keyword": "treatments",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
         },
         {
-          "keyword": "function",
+          "keyword": "substances",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
         },
         {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "suppression",
+          "keyword": "approaches",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+          "definition": "Approaches are methods or ways of addressing problems, situations, or tasks, often with the aim of achieving a particular goal or outcome."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        },
+        {
+          "keyword": "inhibit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'inhibit' refers to actions or mechanisms that restrict, delay, or prevent certain processes or behaviors, such as the use of detailed models in optimisation due to capacity limitations and computational time, the prevention of premature convergence in algorithms through chaos mechanism, the reduction of air leakage in suction technology, the restraint of corporate investment due to high development costs, the suppression of electromagnetic wave propagation in structures, the adjustment of state variables to minimize errors, and the control of vibration in engineering."
         }
       ],
       "duplicate": false,
-      "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+      "definition": "anti-cancer refers to treatments, substances, or approaches that prevent, inhibit, or destroy cancer cells."
+    },
+    {
+      "keyword": "debromohymenialdisine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "Chk1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chk1 is an essential kinase that is regulated by Atr and required for the G2/M DNA damage checkpoint."
+        },
+        {
+          "keyword": "Chk2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chk2 is a nuclear protein kinase involved in the DNA damage-induced ataxia telangiectasia mutated-dependent checkpoint arrest at multiple cell cycle phases and is phosphorylated by checkpoint kinases such as Chk1 and ATM."
+        },
+        {
+          "keyword": "sponge",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Sponge is a material used in various medical applications, including wound dressing, tissue anti-adhesive products, and as a component in biodegradable scaffolds for bone tissue engineering."
+        },
+        {
+          "keyword": "alkaloid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Debromohymenialdisine is an ATP-competitive inhibitor that targets Chk1 and Chk2 kinases, with a unique hydrophobic pocket in Chk2 presenting an opportunity for rational drug design, isolated from marine sponges and exhibiting pharmacological activities including inhibition of G2/M arrest and potential treatment for Alzheimer's disease."
     }
   ],
-  "definition": "Hymenialdisine is a natural product found in marine sponges, which is an ATP-competitive inhibitor of several protein kinases and derivatives of this are showing promise as Chk2 inhibitors."
+  "definition": "Hymenialdisine is a marine sponge-derived natural inhibitor of protein kinases with previously reported anti-osteoarthritis and anti-cancer properties, and includes compounds such as debromohymenialdisine and hymenialdisine."
 }

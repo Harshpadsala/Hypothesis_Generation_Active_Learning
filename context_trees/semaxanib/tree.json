@@ -46,62 +46,47 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "VEGFR-2",
+      "keyword": "(VEGF)",
       "depth": 2,
       "children": [
         {
-          "keyword": "VEGF",
+          "keyword": "expression",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "VEGF is a protein that plays a crucial role in angiogenesis and is targeted by anti-angiogenic therapies such as Avastin\u00ae, with implications in cancer treatment, diabetic nephropathy, and wound healing."
+          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
         },
         {
-          "keyword": "angiogenesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
-        },
-        {
-          "keyword": "cell",
+          "keyword": "nerves",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+          "definition": "Nerves are structures that transmit signals between different parts of the body and the brain, often associated with sensations, movements, and autonomic functions."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "supply",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Supply refers to the provision or availability of something needed or required, particularly in the context of resources, goods, or services, often dependent on an external energy source and ceasing when that source is removed."
+        },
+        {
+          "keyword": "regeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regeneration refers to the process of renewal, restoration, or growth in biological organisms, including the regeneration of liver tissue, blood components, and neural pathways, as well as the restoration of function in damaged organs such as the heart and the liver."
         }
       ],
       "duplicate": false,
-      "definition": "VEGFR-2 is a receptor that, when bound by its ligand VEGF, induces endothelial cell proliferation and angiogenesis, and its inhibition can block tumor angiogenesis."
-    },
-    {
-      "keyword": "growth",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "expansion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
-        },
-        {
-          "keyword": "progression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
-        },
-        {
-          "keyword": "solutions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+      "definition": "VEGF expression can be detected in regenerated nerves, with increased positive expression peaking at 4 weeks post-surgery, especially enhanced in the ultrashortwave therapy group compared to BMSC and DMEM groups, indicating its role in promoting Schwann cell differentiation and proliferation, and providing increased blood supply for nerve regeneration."
     },
     {
       "keyword": "angiogenesis",
@@ -111,7 +96,7 @@
           "keyword": "cells",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
@@ -133,34 +118,27 @@
       "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
     },
     {
-      "keyword": "metastasis",
+      "keyword": "hypertension",
       "depth": 2,
       "children": [
         {
-          "keyword": "cancer",
+          "keyword": "pressure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         },
         {
-          "keyword": "spread",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
-        },
-        {
-          "keyword": "tumors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tumors are characterized by uncontrolled cell division and the potential to metastasize, often causing pressure on surrounding tissues such as the stomach."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         }
       ],
       "duplicate": false,
-      "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
     }
   ],
-  "definition": "Semaxanib is a tyrosine kinase inhibitor that potently inhibits VEGFR-2 and has been shown to significantly inhibit tumor growth, angiogenesis, and metastasis in a mouse orthotopic model of melanoma."
+  "definition": "Semaxanib is a small molecule tyrosine kinase inhibitor that targets the vascular endothelial growth factor (VEGF) signaling pathway, used in the treatment of colorectal cancer and other malignancies, and has been studied for its effects on pulmonary arterial hypertension and angiogenesis."
 }

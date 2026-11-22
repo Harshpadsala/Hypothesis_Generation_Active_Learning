@@ -46,128 +46,48 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "binding",
+      "keyword": "depression",
       "depth": 2,
       "children": [
         {
-          "keyword": "connection",
+          "keyword": "sadness",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+          "definition": "Sadness is a general emotional state characterized by feelings of discomfort, sorrow, or distress, often associated with loss, disappointment, or despair, and can influence various physiological and psychological responses."
         },
         {
-          "keyword": "contiguous",
+          "keyword": "interest",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
         },
         {
-          "keyword": "interaction",
+          "keyword": "symptoms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-    },
-    {
-      "keyword": "action",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "trapping",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Trapping is the act of capturing or confining, often used in various contexts such as wildlife management, art, and technology."
-        },
-        {
-          "keyword": "loops",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Loops refer to recurring patterns or cycles, either in physical structures such as in antennas or in conceptual frameworks like in literature and music."
-        }
-      ],
-      "duplicate": false,
-      "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
-    },
-    {
-      "keyword": "OCD",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disorder",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
-        },
-        {
-          "keyword": "thoughts",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Thoughts are the concept of non-linear feedback control and the method of total disturbance estimation/rejection considered key in the ADRC law for precisely estimating disturbances in various industrial applications."
-        },
-        {
-          "keyword": "fears",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fears are concerns that can cause anxiety or distress, often manifesting in various contexts such as health, environment, communication, and personal relationships."
-        },
-        {
-          "keyword": "ritualistic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ritualistic behavior is characterized by repetitive and/or ritualistic actions, often associated with severe difficulties in social interaction, communication deficits, and unusual behaviors, as seen in autism spectrum disorders and various cultural and historical contexts."
-        },
-        {
-          "keyword": "repetitive",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Refers to actions, patterns, or processes that occur repeatedly over time or in a recurring manner."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Obsessive-compulsive disorder (OCD) is characterized by the inability to resist or stop continuous abnormal thoughts, fears, or ritualistic, repetitive, and involuntary behavior."
-    },
-    {
-      "keyword": "oxidase-A",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "serotonin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
-        },
-        {
-          "keyword": "norepinephrine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Norepinephrine is a neurotransmitter and hormone associated with the body's stress response, involved in emotional reactions to stress, and can lead to depression when chronically released."
-        },
-        {
-          "keyword": "dopamine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Monoamine oxidase-A is an enzyme that regulates biliary proliferation and liver fibrosis during cholestasis and is involved in the metabolism of neurotransmitters such as serotonin, norepinephrine, and dopamine."
+      "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
     }
   ],
-  "definition": "Clorgiline is a selective monoamine oxidase type A inhibitor that blocks radioligand binding and prevents the positive inotropic action of certain compounds on atrial preparations, and is effective in the treatment of OCD symptoms."
+  "definition": "Clorgiline is a selective monoamine oxidase type A inhibitor used in the treatment of depression."
 }

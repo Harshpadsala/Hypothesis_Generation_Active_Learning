@@ -54,14 +54,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         },
         {
           "keyword": "concept",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations."
+          "definition": "Concept refers to the foundational idea or theory that underpins various studies and discussions across different domains, including the understanding of asthma, the use of UAVs as a Service, the role of follicle-stimulating hormone in reproductive sciences, the semiotic status of things in traditional cultures, the design of bridge coupler structures, the taxation of capital gains, the simulation hypothesis, and the baby lung concept in ARDS."
         },
         {
           "keyword": "originates",
@@ -89,63 +89,77 @@
       "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
     },
     {
-      "keyword": "cancer",
+      "keyword": "trials",
       "depth": 2,
       "children": [
         {
-          "keyword": "diseases",
+          "keyword": "experiments",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
         },
         {
-          "keyword": "growth",
+          "keyword": "data",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
         },
         {
-          "keyword": "spread",
+          "keyword": "analysis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         }
       ],
       "duplicate": false,
-      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+      "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
     },
     {
-      "keyword": "chemotherapy",
+      "keyword": "treatment",
       "depth": 2,
       "children": [
         {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "medication",
+          "keyword": "condition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
         },
         {
-          "keyword": "treatment",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "improve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
         }
       ],
       "duplicate": false,
-      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
     }
   ],
-  "definition": "Rubitecan, a synthetic derivative of camptothecin, is a topoisomerase I inhibitor used in chemotherapy and has shown promising results in clinical trials for various cancers, including pancreatic cancer."
+  "definition": "Rubitecan is an oral topoisomerase I inhibitor, a derivative of camptothecin, used in the treatment of various cancers including pancreatic cancer and non-small cell lung cancer."
 }

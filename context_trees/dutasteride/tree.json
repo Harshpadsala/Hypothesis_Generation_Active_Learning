@@ -50,20 +50,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "dihydrotestosterone",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dihydrotestosterone is a potent androgen derived from testosterone by 5-alpha-reductase conversion, involved in male genital development, immune function modulation, and various physiological effects."
-        },
-        {
-          "keyword": "hemostasis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hemostasis is a complex process that relies on a sensitive balance between the formation and breakdown of the thrombus, a three-dimensional polymer network of the fibrous protein fibrin, with neither the details of the fibrinogen-fibrin transition nor the exact mechanisms of thrombus degradation fully understood at the molecular or supramolecular level."
-        },
-        {
           "keyword": "androgen",
           "depth": 3,
           "children": [],
@@ -71,15 +57,29 @@
           "definition": "Androgen is a steroid hormone that plays a crucial role in the development and maintenance of male characteristics, and is involved in various physiological processes including the regulation of spermatogenesis and the growth of prostate cancer."
         },
         {
-          "keyword": "expression",
+          "keyword": "dihydrotestosterone",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+          "definition": "Dihydrotestosterone is a potent androgen derived from testosterone by 5-alpha-reductase conversion, involved in male genital development, immune function modulation, and various physiological effects."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "DHT is dihydrotestosterone, a metabolite of testosterone involved in hemostasis and modulation of androgen-related gene expression."
+      "definition": "Dihydrotestosterone (DHT) is a potent androgen involved in various physiological processes and is a key regulator in conditions such as prostate cancer, androgenic alopecia, and metabolic traits in PCOS."
     },
     {
       "keyword": "cancer",

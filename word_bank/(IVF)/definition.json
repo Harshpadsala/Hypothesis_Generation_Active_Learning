@@ -1,12 +1,18 @@
 {
   "keyword": "(IVF)",
-  "definition": "IVF is a medical procedure used to assist with fertilization where an egg is combined with sperm outside the body.",
+  "search_phrase": "IVF",
+  "search_forms": [
+    "(IVF)",
+    "IVF"
+  ],
+  "definition": "IVF is a medical procedure where an egg is fertilized by sperm outside the body, typically involving controlled ovarian hyperstimulation, egg retrieval, fertilization in a lab, and embryo transfer to the uterus.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "vitro",
     "fertilization",
-    "sperm",
     "egg",
-    "body"
+    "sperm",
+    "hyperstimulation"
   ]
 }

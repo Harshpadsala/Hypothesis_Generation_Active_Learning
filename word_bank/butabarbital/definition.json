@@ -1,12 +1,16 @@
 {
   "keyword": "butabarbital",
-  "definition": "Butabarbital is a barbiturate with a stoichiometry of one barbiturate-binding site per acetylcholine-binding site, as indicated by the complete inhibition of displaceable [14C]amobarbital binding by other barbiturates, except for barbital, which has a higher IC50.",
+  "search_phrase": "butabarbital",
+  "search_forms": [
+    "butabarbital"
+  ],
+  "definition": "Butabarbital is a barbiturate used in the symptomatic treatment of anxiety and studied for its pharmacokinetic properties, such as its intermediate rate of disappearance from plasma and its use as an internal standard in various analytical methods.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "barbiturate",
-    "site",
-    "[14C]amobarbital",
-    "IC50"
+    "standard",
+    "pharmacokinetics",
+    "methods"
   ]
 }

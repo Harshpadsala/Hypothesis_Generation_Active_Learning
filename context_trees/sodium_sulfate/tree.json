@@ -1,7 +1,180 @@
 {
   "keyword": "sodium_sulfate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "spectroscopy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+        },
+        {
+          "keyword": "quantification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantification is the process of measuring and analyzing numerical values to determine the quantity, extent, or volume of a variable or phenomenon."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+    },
+    {
+      "keyword": "metabolome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolites",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolites are secondary compounds produced by organisms, often with specific biological functions, that are highly species-specific and play a role in the survival of the producing organism within its natural habitat."
+        },
+        {
+          "keyword": "techniques",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Techniques refer to various methods and procedures used across different medical and scientific contexts, such as sampling methods, data acquisition triggers, surgical correction techniques, and approaches to managing heart failure."
+        },
+        {
+          "keyword": "analyses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analyses is the systematic examination of data or materials to discover, interpret, and understand their nature, properties, or significance, often involving numerical or statistical evaluation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The metabolome is the comprehensive profile of small molecule metabolites found within a biological system, as identified and quantified by specialized analytical techniques and computational analyses."
+    },
+    {
+      "keyword": "histopathology",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "examination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Examination is a systematic review or analysis of data, phenomena, or systems, often to assess characteristics, effects, or outcomes."
+        },
+        {
+          "keyword": "manifestations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "manifestations are the observable effects or symptoms that indicate the presence or progression of a disease, condition, or phenomenon."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Histopathology is the examination of tissues to study the manifestations of disease, particularly in the context of cancer diagnosis and the assessment of tissue samples for pathologic complete response."
+    },
+    {
+      "keyword": "colitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammatory refers to a biological response or process characterized by swelling, redness, heat, and often pain, typically resulting from infection, injury, or autoimmune reactions, and can affect various tissues and organs."
+        },
+        {
+          "keyword": "colon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The colon is a significant anatomical structure involved in the digestive process, often studied in relation to diseases such as cancer, and is a site for medical procedures like colonoscopy."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Colitis is a chronic inflammatory condition of the colon, often associated with ulcerative colitis and Crohn's disease, characterized by symptoms such as abdominal pain, diarrhea, and rectal bleeding."
+    },
+    {
+      "keyword": "gels",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fluoride",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fluoride is a chemical element that, when present in water or dental products, contributes to the remineralization of tooth enamel and is used in various studies to assess its impact on dental health and other biological systems"
+        },
+        {
+          "keyword": "carrageenan",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carrageenan is a hydrophilic colloid, a type of hydrophilic polymer derived from red seaweed, used as a thickening, gelling, and emulsifying agent in various industries, and studied for its effects on inflammation, wound healing, and as a component in experimental models."
+        },
+        {
+          "keyword": "electrophoresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrophoresis is a technique used for the separation of charged particles under an electric field, typically involving the migration of molecules through a gel matrix."
+        },
+        {
+          "keyword": "machine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A CNC machine consists of a sequence of variables associated with a domain, a set of constraints on these variables, and an objective function, represented by an incidence matrix called machine-part, which indicates the parts processed by different machines."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gels are substances used in various applications, including as mediums for topical fluoride administration in dentistry, components in the production of carrageenan, materials for electrophoresis in molecular biology, and Active Matter in computational systems."
+    }
+  ],
+  "definition": "Sodium sulfate is used in various biomedical applications, including as a standard for calibration in X-ray spectroscopy, in the study of sulfur metabolome, in the assessment of histopathology in colitis models, and in the construction of self-healing inorganic hydrated salt gels."
 }

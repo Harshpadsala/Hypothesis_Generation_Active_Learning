@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "non-hydrolyzable",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        },
+        {
+          "keyword": "ATP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+        },
+        {
+          "keyword": "studies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "non-hydrolyzable refers to molecules that mimic ATP but cannot be hydrolyzed, often used in structural studies and signaling pathway investigations to stabilize protein-nucleotide interactions."
+    },
+    {
       "keyword": "analog",
       "depth": 2,
       "children": [
@@ -30,49 +66,6 @@
       ],
       "duplicate": false,
       "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
-    },
-    {
-      "keyword": "hydrolysis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "reaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
-        },
-        {
-          "keyword": "water",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Water is a vital resource utilized in various applications such as household appliances, agriculture, and industrial processes, characterized by its role in reducing torque ripples in motor-drive systems, contributing to hygiene, economic activities, and being a critical component in environmental and agricultural management."
-        },
-        {
-          "keyword": "molecules",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
-        },
-        {
-          "keyword": "bonds",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
-        },
-        {
-          "keyword": "carbohydrates",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Carbohydrates are organic compounds that provide most calories and are important in helping to maintain normoglycemia, particularly in conditions like chronic liver disease where gluconeogenesis and glycogen storage capacity are reduced."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
     },
     {
       "keyword": "enzymes",
@@ -119,7 +112,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A predistorter is a model used to invert the effects of power amplifiers, particularly in communication devices, to reconstruct an amplified version of the input signal and reduce interference in adjacent channels."
+          "definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
         },
         {
           "keyword": "spectroscopy",
@@ -140,5 +133,5 @@
       "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
     }
   ],
-  "definition": "AMPCPR (\u03b1-\u03b2-methylene-ADPR) is an ADPR analog that is resistant to hydrolysis by several Nudix enzymes, including human NUDT5 and NUDT9, but supports channel activity of human TRPM2 channels."
+  "definition": "AMPCPR, a non-hydrolyzable ADPR analog, is resistant to hydrolysis by several Nudix enzymes but supports channel activity of human TRPM2 channels."
 }

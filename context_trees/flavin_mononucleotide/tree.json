@@ -1,7 +1,159 @@
 {
   "keyword": "flavin_mononucleotide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "cofactor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "graphs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Graphs are used to present data such as performance data for solar cells, temperature versus time during medical procedures, trends in economic indicators, and results from various studies, to illustrate and analyze patterns, relationships, and changes over time."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A cofactor is a substance that is necessary for the activity of an enzyme, as represented by its role in the kth diagonal element of the Laplacian matrix in a weighted digraph of spanning unicyclic graphs."
+    },
+    {
+      "keyword": "reactions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bonding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonding refers to the process of forming connections or relationships, either in a biological context such as calcium ion bonding with organic and inorganic molecules, or in various applications like channel bonding in WLANs, or in the context of executive contracts and family ties."
+        },
+        {
+          "keyword": "shell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Shell is a protective outer layer, often found in marine organisms and vehicles, that can be manipulated via simple keystrokes or mouse clicks."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+        },
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+    },
+    {
+      "keyword": "reductase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "glutathione",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reductase is an enzyme that catalyzes the reduction of molecules, as indicated by its involvement in the reduction of glutathione and the inhibition of dihydrofolate reductase, affecting glutathione levels and DNA synthesis."
+    },
+    {
+      "keyword": "monooxygenase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "oxygen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        }
+      ],
+      "duplicate": false,
+      "definition": "monooxygenase is an enzyme that catalyzes the incorporation of one atom of oxygen into its substrate while reducing the other atom to water, often involved in the metabolism of xenobiotics and the synthesis of biologically active compounds"
+    },
+    {
+      "keyword": "photochemistry",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "light",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of algebraic graph theories and matrix theories, light refers to the necessary and(or) sufficient conditions of group consensus with respect to a given admissible control set for systems with communication delays."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Photochemistry is the study of chemical reactions that involve the absorption of light, leading to the transformation of chemical compounds."
+    }
+  ],
+  "definition": "Flavin mononucleotide is a cofactor involved in enzymatic reactions, including those mediated by enzymes such as NADPH-cytochrome P450 reductase and flavin adenine dinucleotide-dependent monooxygenase, and implicated in processes such as photochemistry, electron transport, and luminescence."
 }

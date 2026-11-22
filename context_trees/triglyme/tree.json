@@ -11,22 +11,21 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Single-incision laparoscopic surgery (SILS) is a minimally invasive surgical technique that involves performing operations through a single incision, typically in the umbilicus, for the treatment of various conditions, including benign ovarian tumors and gastric stromal tumors."
+          "definition": "Single Incision Laparoscopic Surgery (SILS) is a minimally invasive surgical technique that involves performing procedures through a single incision in the abdomen, offering benefits like less postoperative pain and better cosmetic results."
         },
         {
           "keyword": "(Li[TFSA])",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "LiTFSA is a lithium salt, specifically lithium bis(trifluoromethanesulfonyl)amide, used in electrolyte solutions for various battery applications, characterized by its solvation properties, formation of solvate ionic liquids, and influence on electrochemical behavior and stability."
         },
         {
           "keyword": "G4)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "G4) refers to an equimolar complex of tetraethylene glycol dimethyl ether and lithium bis(trifluoromethanesulfonyl)amide (Li(G4)TFSI) used as the main lithium conductor in a less volatile electrolyte for lithium-ion batteries."
+          "definition": "G4 refers to a specific dosing regimen in a clinical trial involving the administration of Bu and L-Car, as well as a reference to G4 neutropenia and G4 thrombocytopenia as adverse events."
         }
       ],
       "duplicate": false,
@@ -62,7 +61,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Feed ing is the process of supplying food to individuals or systems, which encompasses direct nourishment, image processing for recognition, or data input for analysis and prediction across various contexts."
+          "definition": "Feeding is the process of providing food to individuals or organisms for consumption."
         },
         {
           "keyword": "administration",
@@ -80,25 +79,11 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "liquids",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Liquids are substances that flow and conform to the shape of their container, often used in medical contexts for feeding, drug administration, and diagnostic procedures."
-        },
-        {
-          "keyword": "glyme",
+          "keyword": "liquid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glyme refers to a class of oligoethers, specifically diglyme, triglyme, tetraglyme, and polyethylene glyme dimethyl ethers, used in solvate ionic liquids (SILs) with lithium salts, known for their thermal and electrochemical stability, non-flammability, and good ionic conductivity."
-        },
-        {
-          "keyword": "bis(trifluoromethylsulfonyl)amide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "bis(trifluoromethylsulfonyl)amide is a compound used in ionic liquids, known for its low solubility of lithium polysulfides, contributing to stable electrolyte properties in Li-S batteries and exhibiting high ionic conductivity in certain mixtures."
+          "definition": "Liquid refers to a state of matter that flows freely and conforms to the shape of its container, often used in contexts such as biological environments, chemical reactions, and technological applications."
         },
         {
           "keyword": "ionicity",
@@ -106,10 +91,31 @@
           "children": [],
           "duplicate": true,
           "definition": "Ionicity refers to the degree to which a substance dissociates into charged particles in solution, influencing the osmolality, hydrophilicity, and number of iodine atoms per molecule of iodinated contrast media (CM), with a focus on minimizing adverse events by altering these properties."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "Li(glyme)(1)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Li(glyme)(1) refers to a stable room-temperature ionic liquid consisting of a [Li(glyme)(1)](+) complex cation and a [TFSA](-) anion, characterized by high self-dissociativity at room temperature."
+        },
+        {
+          "keyword": "TFSA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TFSA is a solvate ionic liquid composed of lithium ions solvated by glyme and TFSA anions, exhibiting high self-dissociativity at room temperature."
         }
       ],
       "duplicate": false,
-      "definition": "Self-dissociativity refers to the high ionicity exhibited by equimolar complexes of glyme with lithium bis(trifluoromethylsulfonyl)amide at room temperature, maintaining a stable liquid state."
+      "definition": "Self-dissociativity refers to the high ionicity of the equimolar complex [Li(glyme)(1)][TFSA] or [Li(G3 or G4) 1 ][TFSA], which maintains a stable liquid state over a wide temperature range at room temperature."
     },
     {
       "keyword": "ionicity",

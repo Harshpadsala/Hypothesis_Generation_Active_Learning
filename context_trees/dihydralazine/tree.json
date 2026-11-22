@@ -72,6 +72,20 @@
           "definition": "Autoantibodies are immunoglobulins that target and react with self-antigens, leading to tissue injury and are implicated in various autoimmune diseases."
         },
         {
+          "keyword": "microsome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microsome refers to vesicles derived primarily from the endoplasmic reticulum (ER) after cell disruption, used in enzymatic assays and characterized by specific protein activities."
+        },
+        {
+          "keyword": "5-FU",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "5-FU is a chemotherapeutic agent used in the treatment of various cancers, including gastrointestinal, breast, head and neck, and colorectal cancers, often in combination with other drugs or as part of chemotherapy regimens."
+        },
+        {
           "keyword": "CYP1A2",
           "depth": 3,
           "children": [],
@@ -79,29 +93,15 @@
           "definition": "CYP1A2 is an enzyme involved in the metabolism of various substances, including caffeine, and is associated with genetic polymorphisms affecting drug metabolism and response."
         },
         {
-          "keyword": "diseases",
+          "keyword": "hepatitis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "reactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
-        },
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+          "definition": "Hepatitis is a serious medical condition necessitating more effective treatment, characterized by chronic liver disease and associated with various viral infections such as hepatitis A, B, and C."
         }
       ],
       "duplicate": false,
-      "definition": "Anti-CYP1A2 autoreactivity is not uncommon in liver diseases, and antibodies against CYP1A2 can be detected in cases of dihydralazine-(anti-CYP1A2) or tienilic acid-(anti-CYP2C9) induced hepatitis, during hypersensitivity reactions to aromatic anti-convulsants (anti-CYP3A), or in children treated with immunosuppressive drugs (CYP3A4, CYP2C9)."
+      "definition": "Anti-CYP1A2 antibodies are associated with autoimmune hepatitis and are involved in the inhibition of 5-FU formation activities in human liver microsomes, suggesting a role in drug-induced hepatitis."
     },
     {
       "keyword": "anti-CYP2C9",
@@ -115,18 +115,25 @@
           "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
         },
         {
-          "keyword": "2C9",
+          "keyword": "CYP2C9",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cytochrome P450 (CYP) 2C9 is involved in the metabolism of various drugs, including warfarin and voriconazole, and its genetic mutations can influence drug plasma concentrations and safety."
+          "definition": "CYP2C9 is a major cytochrome P450 enzyme that is involved in the metabolism of phenytoin and mutation of CYP2C9*2 and CYP2C9*3 alleles leads to decreased hydroxylation of phenytoin and hence the mean dose required to achieve therapeutic serum concentration is 30-40% lower than in those without the mutation."
         },
         {
-          "keyword": "enzyme",
+          "keyword": "hydroxylation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+          "definition": "Hydroxylation is a chemical process involving the addition of a hydroxyl group to an organic compound, typically catalyzed by enzymes such as peptidylglycine \u03b1-hydroxylating monooxygenase (PHM) and peptidyl-\u03b1-hydroxyglycine \u03b1-amidating lyase (PAL), and is integral to various biological pathways including drug metabolism and collagen modification."
+        },
+        {
+          "keyword": "microsomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microsomes are subcellular fractions obtained from cells, typically containing endoplasmic reticulum and associated organelles, used in vitro to study various biochemical processes including drug metabolism."
         },
         {
           "keyword": "inhibition",
@@ -134,17 +141,10 @@
           "children": [],
           "duplicate": false,
           "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
-        },
-        {
-          "keyword": "metabolism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         }
       ],
       "duplicate": false,
-      "definition": "Anti-CYP2C9 refers to antibodies that specifically target and inhibit the activity of the cytochrome P450 2C9 enzyme, which is involved in the metabolism of various drugs, including nelfinavir and desogestrel."
+      "definition": "Anti-CYP2C9 refers to monoclonal antibodies that specifically inhibit the cytochrome P450 2C9 (CYP2C9) enzyme, affecting the metabolism of various drugs by suppressing the hydroxylation activities catalyzed by liver microsomes."
     },
     {
       "keyword": "genotoxic",

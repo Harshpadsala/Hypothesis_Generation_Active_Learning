@@ -43,29 +43,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "phosphaturia",
+          "keyword": "alfacalcidol",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Phosphaturia refers to the excessive excretion of phosphate in the urine, often associated with kidney dysfunction and various metabolic disorders."
+          "duplicate": true,
+          "definition": "Alfacalcidol is a synthetic prohormone, 1\u03b1(OH)D3, used in doses of 0.5\u20132 \u03bcg per day to treat conditions such as secondary hyperparathyroidism, osteoporosis, and renal bone disease."
         },
         {
-          "keyword": "hypophosphatemia",
+          "keyword": "analogue",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hypophosphatemia is a metabolic condition characterized by an abnormally low level of phosphate in the blood, often following vitamin D deficiency, leading to biochemical rickets or osteomalacia."
+          "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
         },
         {
-          "keyword": "(PTH)",
+          "keyword": "25-hydroxylation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "PTH is a peptide hormone secreted by the parathyroid glands that regulates calcium and phosphorus metabolism, with levels significantly higher in patients with chronic renal failure and correlated with inflammatory markers and nutritional status."
+          "definition": "25-hydroxylation is a biochemical process involving the conversion of cholesterol and vitamin D into 25-hydroxy derivatives in the liver, crucial for their activation and regulation of calcium metabolism."
+        },
+        {
+          "keyword": "hyperparathyroidism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hyperparathyroidism refers to a condition characterized by elevated levels of parathyroid hormone, often leading to secondary hyperparathyroidism, which can result in symptoms such as hypocalcemia, bone disease, and cardiovascular issues."
+        },
+        {
+          "keyword": "deficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
         }
       ],
       "duplicate": false,
-      "definition": "1\u03b1(OH)D3, a synthetic prohormone, is utilized in medical management for conditions like TIO and CSHS, aiming to compensate for hyperphosphaturia and hypophosphatemia by transiently increasing circulating phosphorus levels, and is known to suppress PTH secretion."
+      "definition": "1\u03b1(OH)D3, also known as alfacalcidol, is a synthetic prohormone and a vitamin D analogue pre-hydroxylated in the first position, which requires hepatic 25-hydroxylation to obtain full biological activity, used in the treatment of conditions like secondary hyperparathyroidism and for the prevention or treatment of vitamin D deficiency."
     },
     {
       "keyword": "hyperparathyroidism",

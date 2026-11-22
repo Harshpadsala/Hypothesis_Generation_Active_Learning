@@ -3,121 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "inhibitor",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "reaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
-        },
-        {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "etching",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "pharmaceuticals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-    },
-    {
-      "keyword": "topical",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "issues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Issues are concerns or problems that require attention or resolution in various scientific, medical, and social contexts."
-        },
-        {
-          "keyword": "interest",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
-        },
-        {
-          "keyword": "importance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The concept of importance is emphasized in various contexts, including the optimization of magnetometer SQUIDs, synchronization of clocks, control of soliton propagation, error function approximation in convection-diffusion problems, significance in laser dynamics, wireless conference call security, antenna pattern stability, numerical analysis of resonators, quantum scattering theory, electromagnetic energy characterization, EDs treatment, chaotic system synchronization, collision dynamics in supercontinuum generation, integral equation solutions, and the relevance of the Considere-Engesser formula in column mechanics."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Topical refers to subjects or issues that are currently of great interest or importance."
-    },
-    {
-      "keyword": "pressure",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "dynamics",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "congestion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
-        },
-        {
-          "keyword": "infrastructure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
-        },
-        {
-          "keyword": "monitoring",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-    },
-    {
       "keyword": "glaucoma",
       "depth": 2,
       "children": [
@@ -125,7 +10,7 @@
           "keyword": "pressure",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         },
         {
@@ -154,34 +39,135 @@
       "definition": "Glaucoma is a leading cause of irreversible visual impairment and blindness, characterized by increased intraocular pressure and damage to the optic nerve, often associated with conditions like hypertension and diabetic retinopathy."
     },
     {
-      "keyword": "luxation",
+      "keyword": "miotic",
       "depth": 2,
       "children": [
         {
-          "keyword": "dislocation",
+          "keyword": "constriction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dislocation refers to the misalignment or displacement of bones or joints from their normal anatomical position, often resulting from trauma or disease, and can lead to pain, dysfunction, and the need for medical intervention."
+          "definition": "Constriction refers to the narrowing or tightening of a passage or opening in the body, which can lead to various physiological effects such as reduced blood flow or altered organ function."
         },
         {
-          "keyword": "correction",
+          "keyword": "glaucoma",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Correction refers to the process of identifying and rectifying errors, inaccuracies, or inappropriate actions, as well as improving or amending a situation, often in the context of education, medical procedures, or scientific research."
+          "duplicate": true,
+          "definition": "Glaucoma is a leading cause of irreversible visual impairment and blindness, characterized by increased intraocular pressure and damage to the optic nerve, often associated with conditions like hypertension and diabetic retinopathy."
         },
         {
-          "keyword": "surgical",
+          "keyword": "surgery",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Surgical refers to procedures involving incision of the body tissues to treat disease, injury, or deformity."
+          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
         }
       ],
       "duplicate": false,
-      "definition": "Luxation refers to the dislocation or displacement of a bone from its normal position, often requiring manual or surgical correction."
+      "definition": "miotic refers to a drug or agent that causes constriction of the pupil, often used in the treatment of glaucoma and for pupillary dilation during eye surgery."
+    },
+    {
+      "keyword": "lens",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "examination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Examination is a systematic review or analysis of data, phenomena, or systems, often to assess characteristics, effects, or outcomes."
+        },
+        {
+          "keyword": "diopter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diopter is a unit of measurement used to quantify the refractive power of lenses, including those in eyeglasses, contact lenses, and refractive instruments such as phoropters and trial lenses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A lens is used for stereoscopic fundus examination to classify diabetic retinopathy (DR) according to the modified Airlie House system with a 90 diopter lens."
+    },
+    {
+      "keyword": "sodium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "life",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
+        },
+        {
+          "keyword": "reactors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactors are devices used for chemical reactions, often involving the conversion of heat and pressure into electricity, as well as for various industrial processes, including the treatment of wastewater and the production of materials."
+        },
+        {
+          "keyword": "electrolyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An electrolyte is a substance that produces an electrically conducting solution when dissolved in a polar solvent, such as water, with constituents that can carry electric current."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sodium is a chemical element that is essential for life and is commonly used in various biomedical applications such as nuclear reactors, fermentation processes, and as an electrolyte in medical treatments."
+    },
+    {
+      "keyword": "potassium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "depolarization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depolarization refers to the reduction of the membrane potential difference in cells, often induced by ion channel activation, leading to a less negative or positive membrane potential."
+        },
+        {
+          "keyword": "balance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Balance refers to a state of equilibrium or stability, often pertaining to physical equilibrium or the capacity to maintain physical stability, with metaphorical applications in finance, performance, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Potassium plays a critical role in cardiovascular function, affecting heart rate, blood pressure, and ventricular depolarization, and is involved in the pathophysiology of conditions like cirrhosis and portal hypertension, as well as in the immune response and electrolyte balance."
     }
   ],
-  "definition": "Demecarium bromide is a cholinesterase inhibitor used topically as an alternative to pilocarpine for lowering intraocular pressure without increasing the facility of outflow, and is utilized in the treatment of glaucoma and lens luxation in dogs."
+  "definition": "Demecarium bromide is a miotic agent used in ophthalmology, particularly for the treatment of glaucoma and as an alternative to pilocarpine, known to alter cation and water balance in the lens, causing increased sodium, decreased potassium, and gain in lens water."
 }

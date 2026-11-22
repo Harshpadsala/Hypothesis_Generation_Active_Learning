@@ -3,78 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "inhibitor",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "reaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
-        },
-        {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "etching",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "pharmaceuticals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-    },
-    {
-      "keyword": "antisecretory",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "secretion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
-        },
-        {
-          "keyword": "antagonists",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
-        },
-        {
-          "keyword": "inhibitors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Antisecretory drugs, such as H2-receptor antagonists and proton-pump inhibitors, are used to inhibit gastric acid secretion for the treatment of conditions like peptic ulcer disease and gastroesophageal reflux disease."
-    },
-    {
       "keyword": "antidiarrheal",
       "depth": 2,
       "children": [
@@ -111,77 +39,127 @@
       "definition": "Antidiarrheal refers to medications or substances used to treat diarrhea by reducing bowel movement frequency and improving stool consistency."
     },
     {
-      "keyword": "oligomer",
+      "keyword": "FDA-approved",
       "depth": 2,
       "children": [
         {
-          "keyword": "complex",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "sequences",
+          "keyword": "devices",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sequences refer to ordered lists of elements or events, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
         },
         {
-          "keyword": "replication",
+          "keyword": "therapies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+          "definition": "Therapies encompass the use of stem cells for cardiac diseases, optimization of cancer therapies through mathematical models, development of novel mathematical models for CML hematopoiesis and TKI treatment, exploration of drug effects on postprandial glucose levels and carotid artery atherosclerosis, and the application of various medical and surgical therapies for conditions such as NOWS, chronic HBV infection, and breast cancer."
+        },
+        {
+          "keyword": "authorization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "authorization is the process of obtaining official permission or approval for an action, event, or activity"
+        },
+        {
+          "keyword": "Administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration is the process of managing and overseeing operations, resources, and personnel, often within a specific domain such as healthcare, technology, or organizational management."
         }
       ],
       "duplicate": false,
-      "definition": "An oligomer is a molecular complex formed by the combination of a few monomer units, typically represented by their primary monomeric sequences and assumed to undergo template-directed, non-enzymatic replication."
+      "definition": "FDA-approved refers to drugs, devices, or therapies that have received authorization for use from the U.S. Food and Drug Administration."
     },
     {
-      "keyword": "lechleri",
+      "keyword": "regulator",
       "depth": 2,
       "children": [
         {
-          "keyword": "blood",
+          "keyword": "water",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+          "definition": "Water is a vital resource utilized in various applications such as household appliances, agriculture, and industrial processes, characterized by its role in reducing torque ripples in motor-drive systems, contributing to hygiene, economic activities, and being a critical component in environmental and agricultural management."
         },
         {
-          "keyword": "antimicrobial",
+          "keyword": "GRP78",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+          "definition": "GRP78, also known as BiP, is a molecular chaperone in the endoplasmic reticulum that binds to misfolded proteins to facilitate their correct folding and prevent aggregation, and is involved in the unfolded protein response (UPR) and endoplasmic reticulum stress (ERS)."
         },
         {
-          "keyword": "antiviral",
+          "keyword": "autophagy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antiviral refers to treatments or substances that inhibit the growth or replication of viruses, often used in the context of medications for viral infections."
+          "definition": "Autophagy is a cellular degradation process involving the lysosomal breakdown of cellular components, regulated by a signaling system and playing roles in cell growth, aging, stress resistance, and disease processes."
         },
         {
-          "keyword": "anti-inflammatory",
+          "keyword": "bortezomib",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+          "definition": "Bortezomib is a boronic acid dipeptide developed as a proteasome inhibitor, specifically for antitumor therapy in multiple myeloma."
         },
         {
-          "keyword": "antidiarrheal",
+          "keyword": "GATA4",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "Antidiarrheal refers to medications or substances used to treat diarrhea by reducing bowel movement frequency and improving stool consistency."
+          "duplicate": false,
+          "definition": "GATA4 is a transcription factor that regulates cardiac and thyroid differentiation, is involved in the pathogenesis of congenital heart defects, and modulates the expression of genes related to cardiac hypertrophy and fibrosis."
         }
       ],
       "duplicate": false,
-      "definition": "lechleri is a South American tree whose latex, known as Dragon's blood, is used in folk medicine and has been investigated for its antimicrobial, antiviral, anti-inflammatory, and antidiarrheal properties."
+      "definition": "A regulator is a substance or factor that controls or has a controlling effect on a biological process, such as the transformation of nanosheets into nanorods using water, the inhibition of GRP78 affecting autophagy and bortezomib's anti-myeloma effect, the role of GATA4 in root development and dentin formation, the regulation of adipocyte proliferation and lipid synthesis, the use of a regulator in traffic management systems, the development of a new rock-analogue material for gas\u2013solid coupling model tests, the regulation of food intake by macronutrient signals, the use of a tool in thrombectomy, the detection of NDMA in drugs by a regulator, the role of a setter in volleyball, the identification of a transcriptional regulator in progenitor cells, the design of a two-stream network with a guiding stream, the regulation of signaling pathways by primary cilia, the identification of a small pool screening approach for novel proteins, the control of food intake by RFID sensors and solenoids."
+    },
+    {
+      "keyword": "channels",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "channel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A passage or medium through which something is conveyed or transferred, such as a communication channel, a physical channel like a river or a beam, or a conceptual channel like a semiotic status in ritual context."
+        },
+        {
+          "keyword": "predistorter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
+        },
+        {
+          "keyword": "spectroscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+        },
+        {
+          "keyword": "microarrays",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microarrays are a technology used to measure, simultaneously, the level of gene expression for every gene in a genome."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
     }
   ],
-  "definition": "Crofelemer is an FDA-approved chloride channel inhibitor, specifically a proanthocyanidin oligomer extracted from Croton lechleri, used as an antisecretory antidiarrheal agent for treating HIV-related diarrhea."
+  "definition": "Crofelemer is a plant-derived, FDA-approved antidiarrheal agent that targets cystic fibrosis transmembrane conductance regulator and calcium-activated chloride channels, used for the treatment of noninfectious diarrhea in HIV patients on antiretroviral therapy."
 }

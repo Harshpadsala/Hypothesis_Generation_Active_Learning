@@ -1,13 +1,17 @@
 {
   "keyword": "fluoroquinolones-resistant",
-  "definition": "Fluoroquinolones-resistant refers to bacterial strains, including Shigella and Enterobacterales, that exhibit resistance to fluoroquinolone antibiotics, often associated with specific gene mutations in gyrA and parC genes, but not mediated by R plasmids.",
+  "search_phrase": "fluoroquinolones-resistant",
+  "search_forms": [
+    "fluoroquinolones-resistant"
+  ],
+  "definition": "Fluoroquinolones-resistant refers to bacterial strains that have developed resistance to fluoroquinolone antibiotics, as evidenced by their ability to survive and proliferate despite the presence of these drugs.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "Shigella",
-    "acid",
-    "gyrA",
-    "parC",
-    "(QRDR)"
+    "resistance",
+    "fluoroquinolones",
+    "strains",
+    "antibiotics",
+    "gene"
   ]
 }

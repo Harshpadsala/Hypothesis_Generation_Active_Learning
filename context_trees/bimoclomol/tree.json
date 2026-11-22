@@ -3,47 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "proteins",
+      "keyword": "protein",
       "depth": 2,
       "children": [
         {
-          "keyword": "biomolecules",
+          "keyword": "interactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Biomolecules are functional entities that include proteins, lipids, carbohydrates, and nucleic acids, playing crucial roles in biological processes and structures, and are the source of cholesterol-free, low-calorie foods with health benefits."
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
         },
         {
-          "keyword": "acids",
+          "keyword": "reactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
         },
         {
-          "keyword": "enzymes",
+          "keyword": "replication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
         },
         {
-          "keyword": "molecules",
+          "keyword": "transcription",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
         },
         {
-          "keyword": "transporters",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transporters are proteins that facilitate the movement of substances across cell membranes, including drug transporters, ion channels, and organic anion transporters."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
     },
     {
       "keyword": "cytoprotective",
@@ -67,14 +67,14 @@
           "keyword": "expression",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
         },
         {
           "keyword": "enzymes",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
         }
       ],
@@ -82,113 +82,77 @@
       "definition": "Cytoprotective refers to mechanisms and processes that protect cells from damage, including the upregulation of protective genes, inhibition of harmful enzymes, and reduction of oxidative stress."
     },
     {
-      "keyword": "coinducer",
+      "keyword": "expression",
       "depth": 2,
       "children": [
         {
-          "keyword": "expression",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
-        },
-        {
-          "keyword": "signal-dependent",
+          "keyword": "density",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signal-dependent refers to processes or mechanisms in biological systems that are regulated or activated in response to specific signaling events."
+          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
+        },
+        {
+          "keyword": "silicon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Silicon is a chemical element used in various applications, including as a semiconductor in electronics, in the fabrication of microelectromechanical systems (MEMS), and in the production of photovoltaic cells."
+        },
+        {
+          "keyword": "SiO2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SiO2 is utilized in various applications such as internal structures of automobile exhaust systems for CO2 absorption, IR-emitting materials for therapeutic effects, substrates for chemical reactions, components in sensor designs, and materials for optical force sensing, among others."
+        },
+        {
+          "keyword": "capacitance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Capacitance is defined as the ability to store and release electrical energy in a system, typically quantified as the ratio of the voltage change to the resulting charge change, and is a key parameter in the design and analysis of electronic circuits, capacitors, and various biological and physical systems."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "A substance that induces or enhances the expression of a particular gene or set of genes, often in a signal-dependent manner."
+      "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
     },
     {
-      "keyword": "nervous",
+      "keyword": "models",
       "depth": 2,
       "children": [
         {
-          "keyword": "neurons",
+          "keyword": "superintegrable",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Neurons are highly conserved cells abundant in the brain, especially in presynaptic terminals, with functions that are still not completely understood, and are implicated in various diseases and behaviors."
+          "definition": "A superintegrable system has more integrals of motion than degrees of freedom, with quasi-periodic motions around tori of dimension less than the degrees of freedom."
         },
         {
-          "keyword": "stroke",
+          "keyword": "problem",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
+          "definition": "Problem is a significant issue or challenge that requires attention, solution, or adjustment."
         },
         {
-          "keyword": "aneurysm",
+          "keyword": "oscillator",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An aneurysm is a bulging, weakened area in the wall of an artery, often resulting in a risk of rupture."
-        },
-        {
-          "keyword": "gene",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
-        },
-        {
-          "keyword": "polymorphism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Polymorphism is the ability of a chemical compound to exist in different crystal forms or structures, influencing its processing and storage properties."
+          "definition": "An oscillator is a system that exhibits periodic motion or fluctuations, often characterized by a regular repetition of a cycle, which can be described by mathematical models such as the simple harmonic oscillator or more complex systems like coupled oscillators."
         }
       ],
       "duplicate": false,
-      "definition": "The nervous system, particularly its response to stimuli, inflammation, and injury, as well as its role in various diseases and conditions."
-    },
-    {
-      "keyword": "cardiac",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "heart",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The heart is central to various systems and processes, including cardiovascular dynamics, energy systems, and control mechanisms in both biological and technological contexts."
-        },
-        {
-          "keyword": "arrhythmias",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Arrhythmias are episodes of abnormal heart rhythms, which can include ventricular fibrillation and other forms of cardiac arrhythmias, often associated with conditions such as cardiac arrest and sudden cardiac death."
-        },
-        {
-          "keyword": "surgery",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
-        },
-        {
-          "keyword": "catheters",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Catheters are medical devices used in various treatments and procedures, including endovascular treatments, dialysis, and central venous access, often involving complex technologies like guidewire-imaging techniques and are critical for the delivery of medications and monitoring of patients."
-        },
-        {
-          "keyword": "cardiomyopathies",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cardiomyopathies are uncommon, although they are significant contributors to serious cardiovascular problems during pregnancy and are associated with sudden cardiac death, often without obvious structural heart disease changes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The cardiac keyword refers to the heart and its associated functions, particularly focusing on cardiac diseases, arrhythmias, and surgical interventions."
+      "definition": "Models are mathematical or computational representations used to simulate and analyze systems, such as the Kepler problem, harmonic oscillator with rational frequencies, and the rational Calogero-Moser system, which are examples of maximally superintegrable systems."
     }
   ],
-  "definition": "Bimoclomol (BIM), a stress proteins coinducer, acts synergistically with a mild stressor to activate cytoprotective stress proteins and has been utilized in animal models for the treatment of various nervous, cardiac, and cerebrovascular diseases."
+  "definition": "Bimoclomol is a novel heat shock protein (HSP) coinducer that increases Heat Shock Protein (HSP) expression and reduces functional and structural pathology in various animal models, potentially providing cytoprotective effects."
 }

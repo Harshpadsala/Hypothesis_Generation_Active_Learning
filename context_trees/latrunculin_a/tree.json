@@ -1,7 +1,130 @@
 {
   "keyword": "latrunculin_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "actin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microfilaments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microfilaments are integral components of the cytoskeleton, involved in maintaining cell shape, enabling cellular movements, and playing roles in various cellular processes such as division, signaling, and maintenance of cell polarity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "actin is a protein that forms microfilaments and is involved in cell structure and motility, as evidenced by its detection in various cellular assays and its role in cell signaling and cytoskeletal dynamics"
+    },
+    {
+      "keyword": "polymerization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monomers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monomers are individual molecular units that can bind together to form polymers, as seen in the synthesis of silicon-based polymers, the polymerization of styrene, and the formation of fibrin monomers in blood coagulation."
+        },
+        {
+          "keyword": "chain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polymerization refers to the chemical process where monomers are chemically bonded to form a polymer chain or a three-dimensional network."
+    },
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "cellular",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "automata",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Automata is a theoretical model of computation used to simulate the behavior of logical systems, often represented as a grid of cells with rules for state transitions."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "symbols",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In scientific and technical contexts, symbols are used to denote variables, constants, operations, and specific entities such as elements, compounds, or units, facilitating concise and standardized communication."
+        },
+        {
+          "keyword": "grid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "grid is a system used for physical planning and organization, exemplified by the layout of cities like Philadelphia between the Delaware and Schuylkill rivers to accommodate population growth and public spaces."
+        },
+        {
+          "keyword": "rule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rule refers to a principle or regulation governing conduct, often applied to various contexts such as legal, scientific, or organizational frameworks."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cellular automata are discrete dynamical systems that consist of patterns of symbols on a grid, which change according to a locally determined transition rule."
+    }
+  ],
+  "definition": "Latrunculin A is an actin-binding drug that inhibits actin polymerization and is used extensively to sequester monomeric actin in living cells, affecting various physiological functions and cellular processes."
 }

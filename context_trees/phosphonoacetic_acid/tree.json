@@ -1,7 +1,166 @@
 {
   "keyword": "phosphonoacetic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "polymerase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "motor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Motor refers to the components and systems responsible for generating mechanical power in vehicles and machinery, including engines and electric motors."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polymerase is a molecular motor protein that copies DNA into RNA during transcription, as revealed by optical tweezers studies."
+    },
+    {
+      "keyword": "cycloheximide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "translation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Translation refers to the process of converting text or speech from one language into another."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cycloheximide is a chemical compound used experimentally to inhibit protein synthesis, affecting processes such as mRNA translation and the stability of proteins."
+    },
+    {
+      "keyword": "decompaction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chromatin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromatin structure and dynamics are influenced by genetic features, epigenetic modifications, and transcription factor activity, affecting gene expression and cellular processes."
+        },
+        {
+          "keyword": "modification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+        },
+        {
+          "keyword": "activation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with reference to the reduction of activation voltage and increase of switching speed in electronic components."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Decompaction refers to the process of chromatin structure becoming less condensed, often associated with transcriptional activation, histone modification, and remodeling activities."
+    },
+    {
+      "keyword": "HSV-EdC",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "HSV",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "HSV refers to Herpes Simplex Virus, a neurotropic virus that infects a large fraction of the adult population and is associated with conditions such as Herpes Simplex Type-1 and Type-2."
+        },
+        {
+          "keyword": "genomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genomes are sequences of DNA that encode the genetic information of organisms, including the coding sequences for proteins and regulatory elements, and are used to study the genetic basis of traits, evolution, and disease."
+        },
+        {
+          "keyword": "analog",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+        },
+        {
+          "keyword": "5-ethynyl-2\u2032-deoxycytidine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "5-ethynyl-2\u2032-deoxycytidine is a nucleoside analog used for pulse-labeling of DNA in cells, detectable by click chemistry conjugation with fluorescent dyes or biotin."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HSV-EdC refers to HSV genomes labeled with the nucleoside analog 5-ethynyl-2\u2032-deoxycytidine for detection of input viral DNA in infected cells."
+    }
+  ],
+  "definition": "Phosphonoacetic acid is an inhibitor of viral DNA polymerase and viral late gene expression, preventing morphological decompaction of HSV-EdC genomes and demonstrating resistance to cycloheximide but sensitivity to phosphonoacetic acid."
 }

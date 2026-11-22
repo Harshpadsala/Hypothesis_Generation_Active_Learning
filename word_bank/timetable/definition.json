@@ -1,13 +1,16 @@
 {
   "keyword": "timetable",
-  "definition": "A structured schedule of events, procedures, or activities to be followed at specific times",
+  "search_phrase": "timetable",
+  "search_forms": [
+    "timetable"
+  ],
+  "definition": "Timetable refers to a systematic arrangement of activities or events according to a set schedule or plan.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "schedule",
-    "events",
-    "procedures",
-    "activities",
-    "times"
-  ]
+    "plan",
+    "arrangement"
+  ],
+  "fix": "07 few-shot retry"
 }

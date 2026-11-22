@@ -1,13 +1,17 @@
 {
   "keyword": "\u03b3-secretase",
-  "definition": "\u03b3-Secretase is a high molecular mass protein complex that catalyzes the intramembrane cleavage of its protein substrates, involved in processes such as Notch signaling and phagocytosis, and implicated in the generation of amyloid \u03b2-peptides in Alzheimer's disease.",
+  "search_phrase": "\u03b3-secretase",
+  "search_forms": [
+    "\u03b3-secretase"
+  ],
+  "definition": "\u03b3-secretase is a protease complex composed of PS and three additional proteins, Nicastrin (NCT), APH-1 (APH-1a L/S or APH-1b), and PEN-2, responsible for the intramembrane proteolysis of substrates including the amyloid-\u03b2 precursor protein (APP) and Notch receptor, and essential for the generation of amyloid \u03b2-protein (A\u03b2) from APP.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "complex",
-    "cleavage",
-    "signaling",
-    "\u03b2-peptides",
-    "disease"
+    "PS",
+    "Nicastrin",
+    "APH-1",
+    "PEN-2"
   ]
 }

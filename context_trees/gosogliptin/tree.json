@@ -46,69 +46,76 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "Mellitus",
+      "keyword": "T2DM",
       "depth": 2,
       "children": [
         {
-          "keyword": "sugar",
+          "keyword": "hyperglycemia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+          "definition": "Hyperglycemia is a condition characterized by an excess of glucose in the bloodstream, typically resulting from insufficient insulin secretion or insulin resistance."
         },
         {
-          "keyword": "production",
+          "keyword": "insulin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
         },
         {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "disease",
+          "keyword": "impairment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Impairment is a condition or action that limits, reduces, or hinders the normal function, performance, or quality of a system, process, or individual, often leading to a decrease in efficiency or effectiveness."
         },
         {
-          "keyword": "foot",
+          "keyword": "disorders",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The foot is the anatomical region of the body specifically between the knee and the heel, used for standing, walking, or running."
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        },
+        {
+          "keyword": "glycemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycemia refers to the presence of glucose in the blood, a critical indicator of metabolic control and a key factor in the pathophysiology of diabetes mellitus."
         }
       ],
       "duplicate": false,
-      "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin, often accompanied by comorbidities such as cardiovascular disease and diabetic foot."
+      "definition": "Type 2 diabetes mellitus (T2DM) is a complex heterogeneous group of metabolic disorders characterized by hyperglycemia and/or impaired insulin action/secretion, comprising about 90% of the diabetic population worldwide."
     },
     {
-      "keyword": "HbA1c",
+      "keyword": "monotherapy",
       "depth": 2,
       "children": [
         {
-          "keyword": "hemoglobin",
+          "keyword": "drug",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hemoglobin is a protein in red blood cells that carries oxygen from the lungs to the body's tissues and returns carbon dioxide from the tissues to the lungs."
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
         },
         {
-          "keyword": "glucose",
+          "keyword": "modality",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+          "definition": "Modality refers to a method, approach, or system used in various contexts such as medical treatment, signal processing, or transportation."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
         }
       ],
       "duplicate": false,
-      "definition": "HbA1c refers to glycated hemoglobin, a form of hemoglobin that is chemically linked to glucose, used as a biomarker to assess the average plasma glucose concentration over prolonged periods."
+      "definition": "Monotherapy refers to the use of a single drug or treatment modality for managing a condition, as opposed to combination therapy which involves multiple drugs or treatments."
     },
     {
       "keyword": "metformin",
@@ -132,7 +139,7 @@
           "keyword": "glucose",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
         },
         {
@@ -145,7 +152,43 @@
       ],
       "duplicate": false,
       "definition": "Metformin is a biguanide medication primarily used to treat type 2 diabetes by improving insulin sensitivity and lowering blood glucose levels."
+    },
+    {
+      "keyword": "efficacy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "simulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Simulation refers to the use of models to replicate and study complex systems, processes, or phenomena, often for the purpose of analysis, prediction, or training."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "treatments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+        },
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Efficacy is the ability to produce a desired or intended result, often demonstrated through simulation or experimental results in various contexts such as control systems, medical treatments, and technological applications."
     }
   ],
-  "definition": "Gosogliptin is a DPP-4 inhibitor used in the treatment of Type 2 Diabetes Mellitus, demonstrated to decrease HbA1c levels when used as monotherapy or in combination with metformin."
+  "definition": "Gosogliptin is a DPP-4 inhibitor used as monotherapy or in combination with metformin in the treatment of T2DM, demonstrated for its efficacy and safety in clinical studies."
 }

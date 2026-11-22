@@ -1,7 +1,143 @@
 {
   "keyword": "glycerol_phenylbutyrate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "scavenger",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "A scavenger is a cell or molecule that captures and neutralizes harmful substances, such as free radicals or pathogens, often playing a role in immune response or environmental cleanup."
+    },
+    {
+      "keyword": "disorders",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+    },
+    {
+      "keyword": "phenylbutyrate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "adrenoleukodystrophy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adrenoleukodystrophy is a genetic disorder characterized by mutations in the ATP-binding cassette sub-family D member1 (ABCD1) gene, leading to peroxisomal dysfunction, elevated very long chain fatty acids (VLCFAs) in plasma and tissue, and resulting in adrenal gland dysfunction and neurological deficits due to myelin sheath destruction around neurons."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phenylbutyrate is a chemical compound used as a histone deacetylase inhibitor, investigated for therapeutic effects in conditions such as pulmonary arterial hypertension, sickle cell disease, adrenoleukodystrophy, and spinal muscular atrophy."
+    },
+    {
+      "keyword": "glycerol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "culture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Culture encompasses traditional knowledge, particularly in the context of indigenous medical systems, and is integral to the classification and intervention strategies within these systems."
+        },
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "(brGDGTs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Branched glycerol dialkyl glycerol tetraethers (brGDGTs) are a suite of bacterial lipids used as robust temperature and pH paleoproxies in terrestrial environments."
+        },
+        {
+          "keyword": "paleotemperatures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paleotemperatures are reconstructed from various proxies such as planktic foraminifera Mg/Ca and TEX86, branched glycerol dialkyl glycerol tetraethers (brGDGTs), and isotopic analyses, indicating historical sea-surface and lake sediment temperatures, with evidence of climatic cooling and variations in salinity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycerol is used in various biomedical applications, including as a medium for cell culture, in the production of corrosion inhibitors, in the formulation of electrochemical energy conversion systems, and in the reconstruction of paleotemperatures using branched Glycerol Dialkyl Glycerol Tetraethers (brGDGTs)."
+    },
+    {
+      "keyword": "phenylacetylglutamine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolite",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "toxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Toxin is a harmful or poisonous substance, typically one produced within living cells or organisms."
+        },
+        {
+          "keyword": "hippurate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hippurate is a microbial metabolite associated with increased gut bacterial diversity and improved glycemia, and is involved in the metabolism of drugs and uremic toxins, potentially affecting drug binding to albumin in kidney failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phenylacetylglutamine is a gut microbiota-derived metabolite involved in alternative nitrogen elimination pathways, associated with cardiovascular disease, and used in the conjugation process to produce phenylacetylglutamine and hippurate for excretion in urine."
+    }
+  ],
+  "definition": "Glycerol phenylbutyrate (GPB) is an ammonia scavenger drug approved for chronic management in patients with urea cycle defect disorders, composed of three molecules of phenylbutyrate esterified to a glycerol backbone, used as an alternative pathway for nitrogen disposal through urinary excretion of phenylacetylglutamine."
 }

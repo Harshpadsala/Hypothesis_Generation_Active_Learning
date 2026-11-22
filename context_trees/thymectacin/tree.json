@@ -3,42 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "BVdU",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "analogue",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
-        },
-        {
-          "keyword": "depletion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Depletion refers to the reduction or exhaustion of a resource, such as the wireless spectrum due to the exponential growth of connected devices, or the loss of body parts as a metaphor for environmental and human violence."
-        },
-        {
-          "keyword": "phosphorylation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
-        },
-        {
-          "keyword": "kinase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
-        }
-      ],
-      "duplicate": false,
-      "definition": "BVDU is a nucleoside analogue that exhibits high efficacy in converting dUMP, phosphorylates monophosphate forms of certain nucleoside analogs, and is involved in mtDNA depletion in cancer cells, with its expression detected in specific leukemia cell lines."
-    },
-    {
       "keyword": "phosphoramidate",
       "depth": 2,
       "children": [
@@ -67,7 +31,7 @@
           "keyword": "phosphorylation",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
         },
         {
@@ -97,34 +61,84 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
       "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
     },
     {
-      "keyword": "therapy",
+      "keyword": "BVdU",
       "depth": 2,
       "children": [
         {
-          "keyword": "cryotherapy",
+          "keyword": "analogue",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+          "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
         },
         {
-          "keyword": "vasoconstriction",
+          "keyword": "depletion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+          "definition": "Depletion refers to the reduction or exhaustion of a resource, such as the wireless spectrum due to the exponential growth of connected devices, or the loss of body parts as a metaphor for environmental and human violence."
+        },
+        {
+          "keyword": "phosphorylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
+        },
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         }
       ],
       "duplicate": false,
-      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+      "definition": "BVDU is a nucleoside analogue that exhibits high efficacy in converting dUMP, phosphorylates monophosphate forms of certain nucleoside analogs, and is involved in mtDNA depletion in cancer cells, with its expression detected in specific leukemia cell lines."
+    },
+    {
+      "keyword": "naphthyl",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Naphthyl refers to a naphthyl group, a structural component in various chemical compounds, often involved in pharmacological activity and biological interactions."
     }
   ],
-  "definition": "Thymectacin is a BVdU phosphoramidate prodrug investigated for its potential in cancer therapy, particularly against colon cancer."
+  "definition": "Thymectacin is a BVdU phosphoramidate prodrug that has recently entered clinical trials against colon cancer, with naphthyl as a new phosphate masking group."
 }

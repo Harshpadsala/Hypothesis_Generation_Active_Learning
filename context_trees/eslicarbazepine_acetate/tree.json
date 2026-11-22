@@ -1,7 +1,94 @@
 {
   "keyword": "eslicarbazepine_acetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radio frequency identification (RFID) is a technology used for tracking purposes that employs radio waves for identification without the need for contact, and is utilized in various sectors including supply chain management, waste management, and healthcare."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        },
+        {
+          "keyword": "tag",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tag is a label or marker used in various contexts such as cloning detection, circuit modeling, and variable identification in systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+    },
+    {
+      "keyword": "seizures",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+    }
+  ],
+  "definition": "Eslicarbazepine acetate is a third-generation antiepileptic drug approved as monotherapy for partial-onset seizures in adults and as adjunctive therapy in patients aged above 6 years in the European Union, known for blocking voltage-gated sodium- and calcium channels, and associated with a lower incidence of rash compared to other antiepileptic drugs."
 }

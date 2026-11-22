@@ -1,12 +1,18 @@
 {
   "keyword": "levobetaxolol",
-  "definition": "Levobetaxolol is a cardioselective beta-blocker that has been demonstrated to reduce intraocular pressure in patients affected with primary open-angle glaucoma and ocular hypertension.",
+  "search_phrase": "levobetaxolol",
+  "search_forms": [
+    "levobetaxolol"
+  ],
+  "definition": "Levobetaxolol is a cardioselective beta-blocker that reduces intraocular pressure in patients with primary open-angle glaucoma and ocular hypertension and may have neuroprotective activity.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "beta-blocker",
     "pressure",
     "glaucoma",
-    "hypertension"
-  ]
+    "hypertension",
+    "neuroprotective"
+  ],
+  "fix": "07 few-shot retry"
 }

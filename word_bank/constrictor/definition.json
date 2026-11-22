@@ -1,13 +1,15 @@
 {
   "keyword": "constrictor",
-  "definition": "A substance or mechanism that induces contraction or narrowing, such as in blood vessels, smooth muscles, or arteries.",
+  "search_phrase": "constrictor",
+  "search_forms": [
+    "constrictor"
+  ],
+  "definition": "Constrictor refers to a mechanism or substance that causes narrowing or contraction, as observed in physiological responses or mechanical devices.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "contraction",
-    "narrowing",
-    "vessels",
-    "muscles",
-    "arteries"
-  ]
+    "mechanism",
+    "contraction"
+  ],
+  "fix": "07 few-shot retry"
 }

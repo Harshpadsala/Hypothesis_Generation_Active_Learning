@@ -1,13 +1,15 @@
 {
   "keyword": "motor",
-  "definition": "A device that converts various forms of energy into mechanical energy, often used to facilitate movement or operation in various systems such as vehicles, machinery, and electronics.",
+  "search_phrase": "motor",
+  "search_forms": [
+    "motor"
+  ],
+  "definition": "Motor refers to the components and systems responsible for generating mechanical power in vehicles and machinery, including engines and electric motors.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "energy",
-    "conversion",
-    "vehicles",
-    "machinery",
-    "electronics"
-  ]
+    "engines",
+    "motors"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,12 +1,17 @@
 {
   "keyword": "idronoxil",
-  "definition": "Idronoxil (NOX66) is a radiosensitizer that targets ENOX2, an enzyme expressed on cancer cells, to promote apoptosis and modulate the immune microenvironment, particularly in non-small cell lung cancer (NSCLC) and metastatic prostate cancer (mCRPC).",
+  "search_phrase": "idronoxil",
+  "search_forms": [
+    "idronoxil"
+  ],
+  "definition": "Idronoxil (NOX66) is an inhibitor of external NADH oxidase type 2 with downstream pro-apoptotic actions including radio-sensitization, used in combination with LuPSMA-617 to enhance treatment responses in men with metastatic progressive disease.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "radiosensitizer",
-    "ENOX2",
+    "oxidase",
     "apoptosis",
-    "microenvironment"
+    "radio-sensitization",
+    "ENOX2",
+    "chemotherapy"
   ]
 }

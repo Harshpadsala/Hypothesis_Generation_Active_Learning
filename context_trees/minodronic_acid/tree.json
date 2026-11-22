@@ -1,7 +1,137 @@
 {
   "keyword": "minodronic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "bisphosphonate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "osteoporosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "osteonecrosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteonecrosis is a condition characterized by extensive histopathological findings in the skeletal system, including mandibular and maxillary osteonecrosis and fibrosis, indicating a chronic response likely due to trauma occurring weeks prior to the stranding event, with severe fractures and impeded feeding suggested by an empty gastrointestinal tract."
+        },
+        {
+          "keyword": "jaw",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The jaw is the lower part of the face, primarily involved in mastication and articulation, which can be affected by various medical conditions, trauma, and surgical interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bisphosphonate is a class of drugs that includes alendronic acid, risedronate, and zoledronic acid, used to treat osteoporosis and other bone diseases, but sometimes associated with adverse effects like osteonecrosis of the jaw."
+    },
+    {
+      "keyword": "function",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+    },
+    {
+      "keyword": "resorption",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "osteoclasts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteoclasts are cells responsible for bone resorption, characterized by their ability to degrade bone matrix and are involved in bone remodeling, with disruptions in their activity leading to skeletal abnormalities and diseases."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "calcification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Calcification refers to the accumulation of calcium salts in body tissue, which can occur in various forms such as tissue hardening or the formation of bone-like structures in soft tissue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resorption is a biological process involving the breakdown and absorption of substances, such as bone matrix, teeth, or calcified structures, often mediated by cells like osteoclasts, and can be influenced by factors like inflammation, medications, or mechanical stress."
+    },
+    {
+      "keyword": "osteoporosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deterioration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
+        },
+        {
+          "keyword": "fractures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fractures are breaks or cracks in bones or other rigid structures such as teeth or ceramics, often resulting from trauma, disease, or repetitive stress."
+        },
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "model",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
+        },
+        {
+          "keyword": "pattern",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pattern refers to a consistent and repeatable arrangement or sequence, such as an A-line or B-line pattern observed in ultrasound diagnostics, a synchronized formation in multi-agent systems, or a specific switching sequence in electronic control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
+    }
+  ],
+  "definition": "Minodronic acid hydrate is a potent nitrogen-containing bisphosphonate with strong inhibitory effects on bone resorption by suppressing osteoclastic function, used in the treatment of osteoporosis."
 }

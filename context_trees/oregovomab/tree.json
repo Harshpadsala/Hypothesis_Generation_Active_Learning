@@ -54,92 +54,106 @@
       "definition": "CA125 mRNA expression is significantly higher in primary epithelial ovarian cancer (EOC) compared to benign tumors, borderline tumors, and normal ovarian tissue, and higher CA125 mRNA expression is associated with decreased frequency of lymph node metastasis and better overall survival in EOC patients."
     },
     {
-      "keyword": "cancer",
+      "keyword": "immunogenic",
       "depth": 2,
       "children": [
         {
-          "keyword": "diseases",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "growth",
+          "keyword": "pathogen",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+          "definition": "A potentially lethal, highly contagious pathogen elicits cell-mediated immunity involving cytokines and chemokines, primarily forming and maintaining granulomas to contain its spread within the body."
         },
         {
-          "keyword": "spread",
+          "keyword": "vaccine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+          "definition": "Vaccine is a biological preparation that provides active acquired immunity to a particular infectious disease by stimulating the body's immune response."
+        },
+        {
+          "keyword": "mechanism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
         }
       ],
       "duplicate": false,
-      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+      "definition": "Immunogenic refers to the ability of a substance, such as a pathogen, vaccine, or cell death mechanism, to provoke an immune response."
     },
     {
-      "keyword": "chemoimmunotherapy",
+      "keyword": "responses",
       "depth": 2,
       "children": [
         {
-          "keyword": "chemotherapy",
+          "keyword": "output",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
         },
         {
-          "keyword": "immunotherapy",
+          "keyword": "stimuli",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
         },
         {
-          "keyword": "cancer",
+          "keyword": "analysis",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
         }
       ],
       "duplicate": false,
-      "definition": "Chemoimmunotherapy refers to the combined use of chemotherapy and immunotherapy to treat cancer, often resulting in prolonged remission but with a risk of relapse."
+      "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
     },
     {
-      "keyword": "immunotherapy",
+      "keyword": "cells",
       "depth": 2,
       "children": [
         {
-          "keyword": "cells",
+          "keyword": "electropermeabilization",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
         },
         {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "kinetics",
+          "keyword": "spindle",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Kinetics refers to the study of rates of chemical processes, including the rates of reaction and the mechanisms by which reactions occur, as well as the motion and behavior of particles."
+          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        },
+        {
+          "keyword": "centrosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
         }
       ],
       "duplicate": false,
-      "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
     }
   ],
-  "definition": "Oregovomab is a murine IgG\u03ba1 monoclonal antibody targeting CA125, used in chemoimmunotherapy for ovarian cancer, acting as a therapeutic vaccine to induce immune responses against CA125-expressing tumor cells."
+  "definition": "Oregovomab is a murine IgG\u03ba1 monoclonal antibody that binds to the circulating tumor-associated antigen CA125, rendering it more immunogenic and inducing immune responses against CA125-expressing tumor cells."
 }

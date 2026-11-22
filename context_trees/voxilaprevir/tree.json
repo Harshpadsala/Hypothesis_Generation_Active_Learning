@@ -5,9 +5,45 @@
     {
       "keyword": "pan\u2010genotypic",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "(HCV)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hepatitis C virus (HCV) is a major cause of chronic hepatitis, cirrhosis, and hepatocellular carcinoma, with infection associated with metabolic abnormalities and a high rate of non-response to standard treatment."
+        },
+        {
+          "keyword": "(DAA)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Direct-acting antivirals (DAAs) are used in the treatment of hepatitis C virus (HCV) infection, improving sustained virological response rates and offering alternatives to interferon-based therapies."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "efficacy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficacy is the ability to produce a desired or intended result, often demonstrated through simulation or experimental results in various contexts such as control systems, medical treatments, and technological applications."
+        },
+        {
+          "keyword": "safety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+        }
+      ],
       "duplicate": false,
-      "definition": null
+      "definition": "Pan\u2010genotypic regimens, such as SOF/VEL with or without VOX, demonstrate excellent efficacy and safety, significantly impact patients' experience during and after achieving sustained virologic response in DAA-na\u00efve patients with HCV, regardless of HCV genotype."
     },
     {
       "keyword": "virus",
@@ -18,7 +54,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "infect",
@@ -35,22 +71,22 @@
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "organisms",
+          "keyword": "replicate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+          "definition": "To replicate is to duplicate or reproduce an experiment, process, or system, often to verify results or to understand underlying mechanisms."
         },
         {
-          "keyword": "dynamics",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         }
       ],
       "duplicate": false,
-      "definition": "A biological agent that can infect organisms and cause disease, often studied through models of transmission dynamics, detection methods, and impacts on health systems"
+      "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
     },
     {
       "keyword": "inhibitor",

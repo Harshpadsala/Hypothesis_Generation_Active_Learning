@@ -1,7 +1,16 @@
 {
   "keyword": "tertiary-amine",
-  "definition": null,
+  "search_phrase": "tertiary-amine",
+  "search_forms": [
+    "tertiary-amine"
+  ],
+  "definition": "Tertiary-amine refers to a functional group in organic chemistry where a nitrogen atom is bonded to three organic substituents.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "group",
+    "nitrogen",
+    "chemistry"
+  ],
+  "fix": "07 few-shot retry"
 }

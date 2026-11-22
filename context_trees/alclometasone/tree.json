@@ -39,6 +39,49 @@
       "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
     },
     {
+      "keyword": "disorders",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+    },
+    {
+      "keyword": "dermatitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "(Th2)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Th2 cells are a subset of T helper cells that produce anti-inflammatory cytokines IL-4 and IL-10, typically associated with allergic responses and characterized by a Th2 cytokine response."
+        },
+        {
+          "keyword": "impairment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impairment is a condition or action that limits, reduces, or hinders the normal function, performance, or quality of a system, process, or individual, often leading to a decrease in efficiency or effectiveness."
+        },
+        {
+          "keyword": "pruritus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pruritus is a sensation of itching that can be associated with various conditions, including allergic reactions, chronic diseases, and as a side effect of certain medications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dermatitis is a chronic inflammatory skin disease characterized by T helper 2 cell (Th2)-shifted abnormal immunity, skin barrier impairment, and pruritus."
+    },
+    {
       "keyword": "psoriasis",
       "depth": 2,
       "children": [
@@ -61,77 +104,27 @@
       "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
     },
     {
-      "keyword": "rosacea",
+      "keyword": "planus",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorder",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
-        },
-        {
-          "keyword": "skin",
+          "keyword": "pes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
+          "definition": "pes refers to a group of muscles originating from the pelvis and inserting on the femur, including the gracilis, adductor longus, adductor brevis, gracilis, and adductor magnus, with the gracilis being part of the pes anserine group."
         },
         {
-          "keyword": "eyes",
+          "keyword": "arch",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Eyes are the organs of vision, studied in various contexts such as ocular sonography for diagnostic purposes, and subject to conditions like diabetic retinopathy (DR), glaucoma, and cataracts."
+          "definition": "An architectural element that spans an opening or space, often utilized in theater and building designs"
         }
       ],
       "duplicate": false,
-      "definition": "Rosacea is a common inflammatory skin disorder that can affect the skin and eyes, more prevalent in individuals older than 30 years old, predominantly affecting women, and associated with factors such as obesity, smoking history, and alcohol consumption."
-    },
-    {
-      "keyword": "treatments",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "practice",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Practice refers to the application or implementation of a method, idea, or pattern in real-world scenarios or routines."
-        },
-        {
-          "keyword": "management",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
-        },
-        {
-          "keyword": "care",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Care involves meticulous handling and attention to detail in various contexts such as numerical methods, system stability, and control systems to ensure accuracy, stability, and desired performance outcomes."
-        },
-        {
-          "keyword": "outcomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
-        },
-        {
-          "keyword": "research",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Research is the systematic investigation into and study of materials, sources, problems, or theories to establish facts, principles, and discover new knowledge."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+      "definition": "planus refers to a condition characterized by a flat or flattened arch, particularly in the context of pes planus"
     }
   ],
-  "definition": "Alclometasone dipropionate is a low-potency topical corticosteroid used in dermatological treatments, including psoriasis and rosacea, and has been compared with other corticosteroids like hydrocortisone and betamethasone."
+  "definition": "alclometasone is a topical corticosteroid used in the treatment of various inflammatory skin disorders, including atopic dermatitis, contact dermatitis, psoriasis, and lichen planus."
 }

@@ -90,8 +90,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "Solid oxide fuel cells (SOFCs) are electrochemical conversion devices that typically consist of contiguous electrical and ionic conduction solid phases in an interconnected porous structure, with performance and lifetime strongly dependent on electrode microstructure."
         }
       ],
       "duplicate": false,
@@ -102,36 +101,36 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "sirohaem",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "Sirohaem is a modified tetrapyrrole and a key prosthetic group of several enzymes involved in nitrogen and sulfur metabolisms, synthesized through a pathway formed by three independent enzymes."
         },
         {
-          "keyword": "iron",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Iron is a ferromagnetic material used in various applications such as electrical arc furnaces in steel production, components in photonic crystal structures for optical communication, and as a medium in magnetic sensors like magnetometers."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "siroheme",
+          "keyword": "CysGB",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "Siroheme is a prosthetic group synthesized from the tetrapyrrole primogenitor uroporphyrinogen III in higher plants and bacteria, involving methylation, oxidation, and ferrochelation reactions."
+          "duplicate": false,
+          "definition": "CysGB is the N-terminal catalytic domain of the Escherichia coli CysG protein, which mediates ferrochelation and dehydrogenation reactions in the transformation of uroporphyrinogen III into sirohaem."
         },
         {
-          "keyword": "III",
+          "keyword": "dehydrogenation",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "III focuses on the socio-cultural factors contributing to the prevalence of rape."
+          "duplicate": false,
+          "definition": "Dehydrogenation is a chemical reaction that involves the removal of hydrogen from a molecule, often facilitated by enzymes or catalysts, resulting in the formation of various metabolites or products."
         }
       ],
       "duplicate": false,
-      "definition": "Ferrochelation is a chemical reaction involving the incorporation of iron into a molecule, specifically observed in the synthesis of siroheme from uroporphyrinogen III in higher plant sulfite and nitrite reductases."
+      "definition": "Ferrochelation is a biological process involving the transformation of uroporphyrinogen III into sirohaem, mediated through the N-terminal, or CysGB, catalytic domain of the Escherichia coli CysG protein, which catalyzes a ferrochelation and dehydrogenation reaction."
     },
     {
       "keyword": "tetrapyrrole",
@@ -155,7 +154,7 @@
           "keyword": "iron",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Iron is a ferromagnetic material used in various applications such as electrical arc furnaces in steel production, components in photonic crystal structures for optical communication, and as a medium in magnetic sensors like magnetometers."
         },
         {

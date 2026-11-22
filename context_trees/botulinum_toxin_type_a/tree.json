@@ -1,7 +1,94 @@
 {
   "keyword": "botulinum_toxin_type_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "spasticity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reflex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reflex refers to an involuntary and nearly instantaneous movement in response to a stimulus, which is mediated by the nervous system."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "speed",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Spasticity is a stretch reflex disorder characterized by an abnormal increase in muscle resistance that is dependent on passive stretch speed, potentially interfering with daily activities, movement, speech, and associated with muscle pain and discomfort."
+    },
+    {
+      "keyword": "dystonia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "contractions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contractions are processes involving the shortening or tightening of muscles or materials, often observed in various physiological, material, and mechanical contexts."
+        },
+        {
+          "keyword": "movements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dystonia is a movement disorder characterized by sustained or intermittent muscle contractions causing abnormal, often repetitive, movements, postures, or both."
+    },
+    {
+      "keyword": "hyperhidrosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sweating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sweating is the process of excreting excess heat through the production and evaporation of sweat from sweat glands, often associated with physical exertion, high temperatures, or emotional stress."
+        },
+        {
+          "keyword": "innervation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Innervation refers to the distribution of nerves to various parts of the body, including the modulation of sensory and motor functions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hyperhidrosis is a condition characterized by excessive sweating not related to heat or exercise."
+    },
+    {
+      "keyword": "disorders",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+    }
+  ],
+  "definition": "Botulinum toxin type A (BoNT-A) is used clinically for the treatment of upper limb spasticity, cervical dystonia, hyperhidrosis, and various movement disorders, with a focus on its efficacy and safety."
 }

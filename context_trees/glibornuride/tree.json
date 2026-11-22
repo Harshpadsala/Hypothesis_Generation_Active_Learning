@@ -3,164 +3,206 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "sulfonylurea",
+      "keyword": "derivative",
       "depth": 2,
       "children": [
         {
-          "keyword": "mellitus",
+          "keyword": "product",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         },
+        {
+          "keyword": "concept",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concept refers to the foundational idea or theory that underpins various studies and discussions across different domains, including the understanding of asthma, the use of UAVs as a Service, the role of follicle-stimulating hormone in reproductive sciences, the semiotic status of things in traditional cultures, the design of bridge coupler structures, the taxation of capital gains, the simulation hypothesis, and the baby lung concept in ARDS."
+        },
+        {
+          "keyword": "originates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Originates is the point or place where something begins, arises, or is derived from."
+        },
+        {
+          "keyword": "on",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "On refers to the contact between a flag and a surface, typically air or wind, causing it to flutter."
+        },
+        {
+          "keyword": "modification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
+    },
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "beta-cell",
+      "depth": 2,
+      "children": [
         {
           "keyword": "secretion",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
         },
         {
-          "keyword": "levels",
+          "keyword": "diabetes",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+          "duplicate": false,
+          "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+        },
+        {
+          "keyword": "immunosuppressants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunosuppressants are drugs used after organ transplantation to prevent rejection by inhibiting the body's immunological response, characterized by a narrow therapeutic window."
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
         }
       ],
       "duplicate": false,
-      "definition": "Sulfonylurea is a class of drugs used in the treatment of diabetes mellitus, often in combination with other medications, and is associated with the regulation of insulin secretion and blood glucose levels."
+      "definition": "beta-cell is a cell type in the pancreas responsible for insulin secretion, often implicated in diabetes and affected by immunosuppressants, with mechanisms of action and dysfunction explored in various studies."
     },
     {
-      "keyword": "glucose",
+      "keyword": "secretion",
       "depth": 2,
       "children": [
         {
-          "keyword": "monosaccharide",
+          "keyword": "substances",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
         },
         {
-          "keyword": "EPS",
+          "keyword": "produced",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "EPS refers to a contractual agreement in Colombia that includes health-promoting entities, offering various levels of care and covering mostly low-complexity care and catastrophic illness."
+          "definition": "produced refers to the generation or creation of various processes, items, and solutions through specified methods or conditions."
         },
         {
-          "keyword": "monitoring",
+          "keyword": "discharged",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+          "definition": "discharged is the act of officially releasing or authorizing someone to leave a hospital, military service, or other institution after completion of a service or treatment."
         },
         {
-          "keyword": "regulation",
+          "keyword": "cell",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "gland",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
         }
       ],
       "duplicate": false,
-      "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
-    },
-    {
-      "keyword": "transaminase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzymes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "blood",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Transaminase refers to enzymes, specifically glutamate oxaloacetic transaminase and glutamate pyruvate transaminase, whose levels are measured in blood to assess liver function and damage."
-    },
-    {
-      "keyword": "levels",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cryptography",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cryptography is the practice and study of techniques for secure communication in the presence of third parties, often involving encryption and decryption of information."
-        },
-        {
-          "keyword": "spectra",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Spectra refer to various ranges or distributions, such as the range of scientific inquiry in higher education, the range of social strategies in educational reform, the range of wavelengths analyzed by spectrometers, and the range of responses in clinical studies."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
-    },
-    {
-      "keyword": "glutathione",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antioxidant",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
-        },
-        {
-          "keyword": "inflammation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "detoxification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+      "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
     }
   ],
-  "definition": "Glibornuride is a sulfonylurea derivative that, when administered, decreases blood glucose levels, serum aspartate transaminase activity, and total lipid levels, while increasing blood glutathione levels, and has shown beneficial effects in patients with cerebral infarction when used before and during the acute phase of infarction."
+  "definition": "Glibornuride is a sulphonylurea derivative used as an oral hypoglycaemic drug in diabetics, characterized by its pharmacokinetics, binding affinity to beta-cells, and effects on insulin secretion and glucose metabolism."
 }

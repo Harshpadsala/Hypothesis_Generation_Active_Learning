@@ -1,7 +1,87 @@
 {
   "keyword": "acrylic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "polymerization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monomers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monomers are individual molecular units that can bind together to form polymers, as seen in the synthesis of silicon-based polymers, the polymerization of styrene, and the formation of fibrin monomers in blood coagulation."
+        },
+        {
+          "keyword": "chain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polymerization refers to the chemical process where monomers are chemically bonded to form a polymer chain or a three-dimensional network."
+    },
+    {
+      "keyword": "cross-linking",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bonding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonding refers to the process of forming connections or relationships, either in a biological context such as calcium ion bonding with organic and inorganic molecules, or in various applications like channel bonding in WLANs, or in the context of executive contracts and family ties."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "functionality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functionality refers to the capacity of a system, component, or process to perform its intended purpose or function, often emphasized in the context of software packages, medical treatments, or biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cross-linking refers to the chemical process where two or more molecules are bonded together, often resulting in changes in physical properties such as increased stability or altered functionality, as seen in various biological systems, materials science, and industrial applications."
+    }
+  ],
+  "definition": "Acrylic acid is a chemical compound used in various applications, including the synthesis of polymers, coatings, and as a cross-linking agent."
 }

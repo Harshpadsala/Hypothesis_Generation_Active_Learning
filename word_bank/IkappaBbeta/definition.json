@@ -1,13 +1,17 @@
 {
   "keyword": "IkappaBbeta",
-  "definition": "IkappaBbeta is an inhibitory molecule of the NF-kappaB pathway that, when activated, undergoes turnover in enterocytes and is involved in the regulation of inflammatory responses and cell survival.",
+  "search_phrase": "IkappaBbeta",
+  "search_forms": [
+    "IkappaBbeta"
+  ],
+  "definition": "IkappaBbeta is one of the inhibitory proteins that retain NF-kappaB in the cytoplasm, preventing its nuclear localization, and is involved in the regulation of NF-kappaB activity through phosphorylation, ubiquitination, and degradation.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "NF-kappaB",
-    "turnover",
-    "enterocytes",
-    "responses",
-    "survival"
+    "cytoplasm",
+    "phosphorylation",
+    "ubiquitination",
+    "proteasome"
   ]
 }

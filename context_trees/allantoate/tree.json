@@ -57,54 +57,47 @@
           "definition": "Repression is the phenomenon where the initial glucose concentration in wort inhibits the utilization of other carbohydrates by yeast, a process known as 'carbon catabolite repression'."
         },
         {
-          "keyword": "prion",
+          "keyword": "permease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Prion is a pathogenic agent primarily affecting the nervous system, characterized by its ability to induce misfolding of normal cellular prion proteins, leading to neurodegenerative disorders such as Creutzfeldt-Jakob disease, and is associated with genetic mutations in the PRNP gene."
+          "definition": "A permease is a protein in bacterial transport systems that actively assists in substrate entry, often at higher intracellular concentrations than in the medium, and is genetically controlled without a direct isolation assay."
         },
         {
-          "keyword": "Ure2p",
+          "keyword": "Dal5",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ure2p is an inactive, self-propagating, filamentous form of the Ure2 protein, a regulator of nitrogen catabolism in yeast, with large aggregates considered dead-end products in the context of URE3 prion elimination."
+          "definition": "Dal5 is a gene encoding a permease for ureidosuccinate, involved in nitrogen catabolite repression and regulated by the Tor1/2 protein kinases, essential for allantoate transport in Saccharomyces cerevisiae."
         },
         {
-          "keyword": "transport",
+          "keyword": "biosynthesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+        },
+        {
+          "keyword": "assimilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Assimilation is the process by which different types of service discovery are integrated and adapted in amalgam networks, affecting the challenge of service discovery, particularly in networks like 6LoWPANs with low power and bandwidth."
         }
       ],
       "duplicate": false,
-      "definition": "Ureidosuccinate is a compound involved in nitrogen catabolite repression and transport in yeast, with its uptake being repressed by good nitrogen sources and facilitated by the prion form of Ure2p."
+      "definition": "Ureidosuccinate (USA) is an intermediate in uracil biosynthesis that resembles allantoate, a poor but usable nitrogen source, and its uptake is repressed by good nitrogen sources. It is transported via the degradative allantoate transport system, which is regulated by nitrogen catabolite repression (NCR). The regulatory characteristics of ureidosuccinate transport in Saccharomyces cerevisiae led to the hypothesis that ureidosuccinate is transported via the allantoate permease Dal5, which was confirmed by the inability of dal5 or urep1 mutant strains to transport allantoate or ureidosuccinate."
     },
     {
       "keyword": "ureidoglycolate",
       "depth": 2,
       "children": [
         {
-          "keyword": "allantoicase",
+          "keyword": "hydrolysis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Allantoicase (EC 3.5.3.4) catalyzes the conversion of allantoate into ureidoglycolate and urea, one of the final steps in the degradation of purines to urea."
-        },
-        {
-          "keyword": "urea",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Urea is a waste product formed in the liver from the breakdown of proteins and is excreted by the kidneys, often measured in blood tests to assess kidney function."
-        },
-        {
-          "keyword": "glyoxylate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Glyoxylate, a metabolite involved in the glyoxylate cycle, is oxidized to glycine by alanine:glyoxylate aminotransferase under normal physiological conditions, but can be converted to oxalate if alanine:glyoxylate aminotransferase is deficient or mistargeted to mitochondria."
+          "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
         },
         {
           "keyword": "degradation",
@@ -112,10 +105,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "hydrolase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hydrolase is an enzyme that catalyzes the hydrolysis of chemical bonds, as evidenced by its involvement in the degradation of peptidoglycan in bacteria and the breakdown of various substrates such as adenosine, 2\u2032-deoxyadenosine, and sacculi into small fragments."
         }
       ],
       "duplicate": false,
-      "definition": "Ureidoglycolate is a compound catalyzed by the enzyme allantoicase (EC 3.5.3.4) to be converted into urea and glyoxylate, representing one of the final steps in the degradation of purines to urea in microorganisms, amphibians, and fish, with the mechanism of this enzymatic reaction being unknown."
+      "definition": "Ureidoglycolate is an intermediate in the degradation of purines to urea, hydrolyzed by enzymes such as ureidoglycolate hydrolase."
     },
     {
       "keyword": "urease",
@@ -139,7 +139,7 @@
           "keyword": "hydrolysis",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
         },
         {
@@ -186,19 +186,11 @@
           "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
         },
         {
-          "keyword": "\u03b2/\u03b1)8-barrel",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "status": "failed",
-          "definition": null
-        },
-        {
           "keyword": "center",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A point around which periodic solutions or limit cycles of a dynamical system can bifurcate, often associated with stability and the structure of solutions."
+          "definition": "Center refers to a fixed point or region around which certain dynamical systems, such as differential equations or Hamiltonian systems, exhibit specific behaviors like limit cycle bifurcations or stability."
         }
       ],
       "duplicate": false,

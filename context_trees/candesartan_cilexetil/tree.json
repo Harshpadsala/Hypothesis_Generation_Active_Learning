@@ -1,7 +1,152 @@
 {
   "keyword": "candesartan_cilexetil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "cilexetil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "prodrug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+        },
+        {
+          "keyword": "antagonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Candesartan cilexetil is a prodrug of the angiotensin II receptor antagonist CV-11974, used for lowering blood pressure and exhibiting antimicrobial activity."
+    },
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "absorption",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "motions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Motions are a series of actions or movements, often formal or ceremonial, or the act of moving or being moved, as in the context of meetings, dance, or robotic coordination."
+        },
+        {
+          "keyword": "serum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+        },
+        {
+          "keyword": "light",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of algebraic graph theories and matrix theories, light refers to the necessary and(or) sufficient conditions of group consensus with respect to a given admissible control set for systems with communication delays."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+    },
+    {
+      "keyword": "cardiovascular",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "heart",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The heart is central to various systems and processes, including cardiovascular dynamics, energy systems, and control mechanisms in both biological and technological contexts."
+        },
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The cardiovascular system encompasses the heart and blood vessels, playing a critical role in circulating blood throughout the body to supply tissues with oxygen and nutrients and remove metabolic wastes."
+    }
+  ],
+  "definition": "Candesartan cilexetil is a prodrug that is rapidly and completely converted to the active compound candesartan during gastrointestinal absorption, used in the treatment of hypertension and other cardiovascular conditions."
 }

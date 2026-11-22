@@ -3,47 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "derivative",
+      "keyword": "receptor",
       "depth": 2,
       "children": [
         {
-          "keyword": "product",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "concept",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         },
         {
-          "keyword": "originates",
+          "keyword": "binding",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Originates is the point or place where something begins, arises, or is derived from."
-        },
-        {
-          "keyword": "on",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "On refers to the contact between a flag and a surface, typically air or wind, causing it to flutter."
-        },
-        {
-          "keyword": "modification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
         }
       ],
       "duplicate": false,
-      "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     },
     {
       "keyword": "conduction",
@@ -75,106 +61,48 @@
       "definition": "Conduction refers to the transmission of heat, electricity, or signals through a medium, often involving the movement of electrons or ions, and is a fundamental process in various scientific and technological contexts."
     },
     {
-      "keyword": "receptors",
+      "keyword": "tachyarrhythmias",
       "depth": 2,
       "children": [
         {
-          "keyword": "surface",
+          "keyword": "arrhythmias",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The exterior boundary or outermost layer of an object or structure, as referenced in various contexts such as lymphocyte infiltration in seminoma tissue, flag placement on the lunar surface during the Apollo 11 mission, and the exterior of buildings and devices."
+          "definition": "Arrhythmias are episodes of abnormal heart rhythms, which can include ventricular fibrillation and other forms of cardiac arrhythmias, often associated with conditions such as cardiac arrest and sudden cardiac death."
         },
         {
-          "keyword": "transduction",
+          "keyword": "supraventricular",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transduction is identified as a key characteristic of technology in the relational process of becoming, described as bringing together disparate things into composites of relations that evolve and propagate a structure throughout a domain, or 'overflow existing modalities of perception and movement on many scales.'"
+          "definition": "Supraventricular arrhythmias originate above the ventricular tissue, typically involving the atria or the atrioventricular node."
         },
         {
-          "keyword": "binding",
+          "keyword": "ventricular",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Ventricular refers to the lower chamber of the heart, responsible for pumping blood to the lungs and the rest of the body."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "cardiomyopathies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cardiomyopathies are uncommon, although they are significant contributors to serious cardiovascular problems during pregnancy and are associated with sudden cardiac death, often without obvious structural heart disease changes."
         }
       ],
       "duplicate": false,
-      "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
-    },
-    {
-      "keyword": "pressure",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "dynamics",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "congestion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
-        },
-        {
-          "keyword": "infrastructure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
-        },
-        {
-          "keyword": "monitoring",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-    },
-    {
-      "keyword": "bronchospasm",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "fibers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fibers are structures that appear in various contexts such as twistor lines in complex projective space, nerve fibers in the compound action potential, hollow fibers in cell retention systems, and components of optical communication systems and artificial turf fill materials."
-        },
-        {
-          "keyword": "secretions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Secretions refer to bodily fluids or substances expelled from various organs or glands, often playing a role in disease transmission, physiological processes, or as indicators of health conditions."
-        },
-        {
-          "keyword": "dyspnea",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dyspnea refers to the sensation of difficult or uncomfortable breathing, often characterized by a feeling of insufficient air intake to satisfy the body's demands, commonly associated with various respiratory and cardiac conditions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bronchospasm refers to the constriction of the airways in the lungs, often triggered by activation of vagal sensory C fibers, leading to symptoms such as reflex bronchospasm, mucus secretions, and dyspnea."
+      "definition": "Tachyarrhythmias are a spectrum of arrhythmias characterized by rapid heart rates, including supraventricular and ventricular tachyarrhythmias, often encountered as complications in adults with coronary heart disease (CHD) and in various cardiomyopathies."
     }
   ],
-  "definition": "Tecadenoson is a novel adenosine derivative that prolongs AV nodal conduction by selective activation of the A1-adenosine receptors without causing A2 -adenosine receptor-mediated reductions in blood pressure or bronchospasm, and is under clinical investigation for the treatment of supraventricular tachyarrhythmias."
+  "definition": "Tecadenoson is a selective A1 adenosine derivative that prolongs AV nodal conduction without A2-mediated reductions in blood pressure or A2B/A3-mediated bronchospasm, and is used in the management of supraventricular tachyarrhythmias."
 }

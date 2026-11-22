@@ -1,12 +1,15 @@
 {
   "keyword": "pruriceptors",
-  "definition": "Pruriceptors are sensory receptors in the skin that are responsible for the sensation of itch.",
+  "search_phrase": "pruriceptors",
+  "search_forms": [
+    "pruriceptors"
+  ],
+  "definition": "Pruriceptors are a subclass of primary afferent sensory neurons that express molecular receptors activated by itch-evoking ligands and include several types of Transient Receptor Potential (TRP) channels.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "sensation",
-    "receptors",
-    "C-fibers",
-    "TRPV1"
+    "neurons",
+    "ligands",
+    "channels"
   ]
 }

@@ -1,13 +1,17 @@
 {
   "keyword": "(SQUID)",
-  "definition": "(SQUID) is a superconducting quantum interference device used in various studies to investigate the magnetic properties of materials, including nanocrystalline \u03b1-Fe/Nd2Fe14B alloys, where the addition of Ti is shown to enhance coercivity.",
+  "search_phrase": "SQUID",
+  "search_forms": [
+    "(SQUID)",
+    "SQUID"
+  ],
+  "definition": "A Superconducting Quantum Interference Device (SQUID) is a highly sensitive magnetic flux sensor based on magnetic flux quantization and the Josephson effect, used for detecting magnetic fields and currents.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "device",
-    "coercivity",
-    "nanocrystalline",
-    "alloys",
-    "addition"
+    "Device",
+    "sensor",
+    "quantization",
+    "effect"
   ]
 }

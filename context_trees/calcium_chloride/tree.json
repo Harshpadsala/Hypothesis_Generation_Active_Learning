@@ -1,7 +1,115 @@
 {
   "keyword": "calcium_chloride",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "microscopy",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Microscopy is a technique involving the use of microscopes to visualize small objects or details not visible to the naked eye, employing various methods such as fluorescence, electron, light, transmission electron, and scanning electron microscopy."
+    },
+    {
+      "keyword": "concrete",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "construction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Construction is the process of building structures, such as bridges, using specific methods like biophysical larval dispersal models, waveguide construction, and the development of economic enterprise budgets for converting waste biomass into biochar."
+        },
+        {
+          "keyword": "stadiums",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stadiums are venues that host sports events and are utilized for various purposes, including as mobile hospitals during health crises, and as locations for public health promotion campaigns."
+        },
+        {
+          "keyword": "bridges",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bridges are structures that connect two points over an obstacle such as a body of water or a valley, facilitating transportation and connectivity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Concrete is a material used in construction, exemplified by its application in building structures such as stadiums, bridges, and reinforced concrete boxes."
+    },
+    {
+      "keyword": "glue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "adhesive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adhesive is a substance or material used to bind or stick objects together, often applied in medical procedures, material science, and various applications requiring bonding."
+        },
+        {
+          "keyword": "surgical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surgical refers to procedures involving incision of the body tissues to treat disease, injury, or deformity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glue is a substance used for bonding materials together, as evidenced by its application in various contexts such as paper mache, prostheses, ornament construction, and surgical procedures."
+    },
+    {
+      "keyword": "waste",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "byproduct",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Byproduct is an additional or secondary product derived from a manufacturing or chemical process, often with potential use or value."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        },
+        {
+          "keyword": "practices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Practices in various engineering and scientific fields involve the application of concepts such as FT stability and boundedness, advanced control schemes, and system optimization for improved performance and efficiency."
+        },
+        {
+          "keyword": "activities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activities encompass research and development efforts aimed at creating, improving, and innovating various technologies, devices, and systems across multiple fields such as optoelectronics, photonic platforms, semiconductor fabrication, antenna design, computational electromagnetism, and aeroacoustics."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Waste is a byproduct resulting from various processes, including industrial production, agricultural practices, and human activities, that is often considered undesirable and requires management or disposal."
+    }
+  ],
+  "definition": "Calcium chloride is used in various biomedical applications, including as a component in electron microscopy fixation solutions, in the study of self-healing concrete, in the production of fibrin glue, and in the extraction of calcium from eggshell waste."
 }

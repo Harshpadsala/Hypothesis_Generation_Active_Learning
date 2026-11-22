@@ -54,74 +54,52 @@
       "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
-      "keyword": "pneumoniae",
+      "keyword": "pneumonia",
       "depth": 2,
       "children": [
         {
-          "keyword": "pneumonia",
+          "keyword": "infection",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
         },
         {
-          "keyword": "inflammation",
+          "keyword": "sacs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+          "definition": "Sacs are membrane-bound structures found in various biological and technological contexts, including the extraction of venom from wasps, the storage of urine in turtles, and the encapsulation of extracellular vesicles."
         },
         {
-          "keyword": "meningitis",
+          "keyword": "lungs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Meningitis is an inflammation of the meninges, which covers the brain and spinal cord."
+          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+        },
+        {
+          "keyword": "phlegm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phlegm is associated with various respiratory and systemic conditions, often requiring differentiation and treatment approaches in traditional Chinese medicine and modern medical practices."
+        },
+        {
+          "keyword": "fever",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
         }
       ],
       "duplicate": false,
-      "definition": "Pneumoniae refers to the bacterium Streptococcus pneumoniae, which causes inflammation in the lungs and can lead to severe diseases such as pneumococcal meningitis."
+      "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
     },
     {
-      "keyword": "aureus",
+      "keyword": "multidrug-resistant",
       "depth": 2,
       "children": [
-        {
-          "keyword": "Gram-positive",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
-    },
-    {
-      "keyword": "MRSA",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Methicillin-resistant",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Methicillin-resistant Staphylococcus aureus (MRSA) is a bacterium that causes serious infections in various parts of the body that are difficult to treat due to limited therapeutic options and is associated with high mortality rates, particularly in hospitalized patients."
-        },
-        {
-          "keyword": "aureus",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
-        },
         {
           "keyword": "resistance",
           "depth": 3,
@@ -130,16 +108,23 @@
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "infections",
+          "keyword": "bacteria",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
         }
       ],
       "duplicate": false,
-      "definition": "Methicillin-resistant Staphylococcus aureus (MRSA) is a type of bacterial infection resistant to several antibiotics, often associated with skin infections like furunculosis or cellulitis, and has been reported in various settings including sports facilities and hospitals."
+      "definition": "Multidrug-resistant refers to organisms, particularly bacteria, that have developed resistance to multiple antimicrobial drugs, making them difficult to treat with standard antibiotic therapies."
     }
   ],
-  "definition": "Nemonoxacin is a quinolone antibiotic with efficacy against Streptococcus pneumoniae and Staphylococcus aureus, including MRSA, used in the treatment of community-acquired pneumonia."
+  "definition": "Nemonoxacin is a novel nonfluorinated quinolone antibiotic with potent in vitro and in vivo activities against a range of pathogens, including multidrug-resistant strains, and is approved for the treatment of community-acquired pneumonia."
 }

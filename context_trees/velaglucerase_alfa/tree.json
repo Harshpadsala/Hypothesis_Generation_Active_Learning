@@ -1,7 +1,152 @@
 {
   "keyword": "velaglucerase_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "recombinant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "engineered",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "engineered is the process of designing and constructing systems or objects for a specific purpose, often involving advanced planning and technology."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Recombinant refers to DNA, cells, or proteins that have been genetically engineered or produced through a process involving the combination of genetic material from different sources, creating sequences that would not normally be found in the organism."
+    },
+    {
+      "keyword": "\u03b2-glucocerebrosidase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "glucocerebroside",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "glucocerebroside is a glycolipid that accumulates in macrophages due to a deficiency of the enzyme glucocerebrosidase, leading to Gaucher disease and associated multiorgan involvement."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "\u03b2-glucocerebrosidase is an enzyme deficient in Gaucher disease, leading to accumulation of glucocerebroside in macrophages and associated with various clinical manifestations, including skeletal involvement and enzyme replacement therapy."
+    },
+    {
+      "keyword": "Therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method that involves the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "Disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "number",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "number refers to a mathematical concept used to quantify and measure various attributes including the number of components in a system, the number of states in a quantum system, or the number of levels in an inverter."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "equilibrium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equilibrium refers to a state of balance or stability, often involving equal forces or influences, where there is no net change over time, as seen in various biological, chemical, physical, and economic systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Disease is characterized by its stability criteria in terms of the basic reproduction number, with a condition that if the basic reproduction number is less than or equal to 1, it is a necessary and sufficient condition for the global stability of the disease-free equilibrium."
+    },
+    {
+      "keyword": "Disorder",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "constraints",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constraints are limitations or restrictions that affect processes, decisions, or outcomes in various contexts, such as differential equations, photocatalysis, legal proceedings, thromboembolism prevention, environmental settlements, and systemic research."
+        },
+        {
+          "keyword": "loss",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Loss refers to a general concept that encompasses various phenomena such as energy loss, reduction in power, decrease in efficiency, and the diminishing of coherence or phase in different systems, including biological, physical, and informational contexts."
+        },
+        {
+          "keyword": "delay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delay refers to the postponement of an event, process, or action from its scheduled or expected time."
+        },
+        {
+          "keyword": "packets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Packets are containers used for storing and transporting items such as biscuits, sweets, drugs, or takeaway food, often utilized in various settings like rehearsal spaces, kitchens, or during picnics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Disorder is a state of confusion or uncertainty, often resulting from the introduction of network constraints such as data packet loss, network-induced delay, and disorder of received packets in communication networks, affecting system performance and control."
+    }
+  ],
+  "definition": "Velaglucerase alfa is a recombinant version of the human \u03b2-glucocerebrosidase (GBA), a protein drug used in Enzyme Replacement Therapy (ERT) for Gaucher Disease (GD), a Lysosomal Storage Disorder (LSD), with the same amino acid sequence as naturally occurring human glucocerebrosidase."
 }

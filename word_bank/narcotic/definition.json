@@ -1,12 +1,15 @@
 {
   "keyword": "narcotic",
-  "definition": "A compound or preparation used for its analgesic and sometimes euphoric effects, often associated with a risk of dependence and abuse.",
+  "search_phrase": "narcotic",
+  "search_forms": [
+    "narcotic"
+  ],
+  "definition": "Narcotic refers to a substance or preparation with psychoactive properties, often used for pain relief or recreational purposes, which can lead to physical and psychological dependence.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "analgesic",
-    "euphoric",
-    "dependence",
-    "abuse"
-  ]
+    "psychoactive",
+    "dependence"
+  ],
+  "fix": "07 few-shot retry"
 }

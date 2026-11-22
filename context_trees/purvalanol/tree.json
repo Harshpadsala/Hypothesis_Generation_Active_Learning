@@ -134,10 +134,45 @@
     {
       "keyword": "phospho-cdc2-(Thr-161)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "phosphorylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
+        },
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
+        },
+        {
+          "keyword": "SNAP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SNAP is a system for capturing and analyzing data through snapshots of limited time periods or recording voiceovers for projects, as well as a method for producing silicon nanowires and a framework for iterated function systems."
+        },
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "Phospho-cdc2-(Thr-161) is a phosphorylated form of the cdc2 kinase involved in cell cycle regulation, inhibited by SNAP, leading to cell growth arrest and increased G2/M phase fractions."
     }
   ],
   "definition": "Purvalanol is a compound that inhibits CDK1 and CDK2, leading to cell cycle arrest and enhanced cytotoxicity in various cell lines, and is involved in the regulation of early development."

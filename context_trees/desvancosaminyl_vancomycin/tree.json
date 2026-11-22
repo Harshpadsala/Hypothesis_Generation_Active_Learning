@@ -1,7 +1,115 @@
 {
   "keyword": "desvancosaminyl_vancomycin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "glycopeptide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "peptide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
+        },
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycopeptide is a molecular structure that includes a peptide linked to a sugar, often utilized in antibiotics and with roles in various biological processes and pharmaceuticals."
+    },
+    {
+      "keyword": "chromatography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+        },
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+    },
+    {
+      "keyword": "behavior",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stimuli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        },
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "responses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+    }
+  ],
+  "definition": "Desvancosaminyl vancomycin is a glycopeptide substance analyzed using hydrophilic interaction chromatography, characterized by its retention behavior in the presence of various stationary phase conditions, acetonitrile content, buffer salt, and pH levels."
 }

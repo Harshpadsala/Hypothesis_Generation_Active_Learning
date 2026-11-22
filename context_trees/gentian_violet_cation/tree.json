@@ -1,7 +1,144 @@
 {
   "keyword": "gentian_violet_cation",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "triphenylmethane",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dye",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dye is a substance used to change the color of fabric, ink, or other materials, often used in printing, textile dyeing, and scientific experiments for visualization purposes."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "methane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methane is a hydrocarbon gas that can be produced through anaerobic digestion of organic material, used as a fuel source, and is a significant greenhouse gas with a high global warming potential."
+        },
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "mutagenicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutagenicity refers to the property of chemical agents that can induce genetic mutations, as demonstrated by various assays and studies on different organisms and cell types."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Triphenylmethane is a chemical compound that serves as a reference molecule in molecular docking simulations, is involved in the degradation pathway of triphenylmethane dye MG in bacteria, and is a component of various dyes and drugs, including those with mutagenic and carcinogenic properties."
+    },
+    {
+      "keyword": "binding",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "contiguous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+    },
+    {
+      "keyword": "affinities",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "constant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constant refers to a value that does not change over time or under varying conditions."
+        },
+        {
+          "keyword": "rates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rates refer to the frequency or speed at which something happens or is done, especially in the context of data transmission, medical condition incidence, or financial transactions."
+        },
+        {
+          "keyword": "constants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Constants refer to fixed values in mathematical and scientific contexts that define the behavior of systems, often used to describe equilibrium dissociation constants or rate constants."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The term 'affinities' refers to the relative binding strengths or preferences between molecules, such as ligands and their receptors, or between different molecules in various biochemical interactions."
+    },
+    {
+      "keyword": "entry",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "spacecraft",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spacecraft are vehicles designed for space travel or operation, which includes landing on celestial bodies and conducting scientific research, such as the NASA Mars 2020 Perseverance rover mission."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "classification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Classification of perovskite materials is based on structural developments and thermodynamics engineering to minimize energy barriers for improved photocatalytic H2 production."
+        },
+        {
+          "keyword": "initiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "initiation is the process of starting or commencing an action, event, or procedure, often involving the establishment of a new system, control, or operation"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Entry refers to a point of access or initiation, particularly in the context of systems, processes, or events such as spacecraft entry, traffic sign recognition, or the initiation of a network protocol."
+    }
+  ],
+  "definition": "Gentian violet cation is a triphenylmethane compound with strong binding affinities for blocking active binding sites, potentially useful in decreasing viral activity and entry into human cells."
 }

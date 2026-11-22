@@ -36,29 +36,36 @@
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "carcinogenesis",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Carcinogenesis is the process by which normal cells are transformed into cancer cells, involving genetic alterations and non-genotoxic mechanisms."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "metastasis",
+          "keyword": "neurons",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
+          "definition": "Neurons are highly conserved cells abundant in the brain, especially in presynaptic terminals, with functions that are still not completely understood, and are implicated in various diseases and behaviors."
         },
         {
-          "keyword": "marker",
+          "keyword": "astrocytes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A marker is used to denote specific locations, states, or events, such as on a geographical map, in particle tracking, or to identify objects or conditions in various scientific and technical contexts."
+          "definition": "Astrocytes are glial cells that remove excess neurotransmitter from the synaptic cleft, contact neurons and blood vessels, express neurotransmitter receptors, and respond to neuronal activity, playing roles in homeostasis, glutamate control, and blood-brain barrier formation."
+        },
+        {
+          "keyword": "microglia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microglia are immune cells in the brain that, upon activation, can exhibit phagocytic activity and are involved in the response to injury and inflammation, characterized by distinct transcriptional reactive states."
         }
       ],
       "duplicate": false,
-      "definition": "(CCR5) is a chemokine receptor that plays a role in carcinogenesis, development, and metastasis of breast cancer, and may be an important tumor marker to predict axillary lymph node metastasis and prognosis of breast cancer."
+      "definition": "CCR5 is a chemokine receptor expressed on some hematopoietic cells, in the central nervous system on neurons, astrocytes, and microglia, on epithelium, endothelium, vascular smooth muscle, and fibroblasts, and is involved in HIV infection and immune cell recruitment."
     },
     {
       "keyword": "response",
@@ -83,70 +90,48 @@
       "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
     },
     {
-      "keyword": "(ARDS)",
+      "keyword": "SARS-CoV-2",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorder",
+          "keyword": "COVID-19",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+          "definition": "COVID-19 is a global pandemic caused by the SARS-CoV-2 virus, impacting human health, socio-economic conditions, and leading to widespread implementation of lockdowns and health measures."
         },
         {
-          "keyword": "onset",
+          "keyword": "droplets",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Onset refers to the initial occurrence or development of a particular event, condition, or phase in various contexts such as diseases, technological implementations, or natural processes."
+          "definition": "Droplets are small liquid particles that can be formed by condensation, vaporization, or as a result of bodily functions, and are significant in various contexts such as respiratory transmission of diseases, medical imaging, and material science."
         },
         {
-          "keyword": "damage",
+          "keyword": "aerosols",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+          "definition": "Aerosols are small particles or droplets suspended in the air, which can be generated by various natural and human activities, and can carry pathogens, chemicals, or other substances, potentially affecting human health and the environment."
         },
         {
-          "keyword": "hypoxemia",
+          "keyword": "syndrome",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hypoxemia is a condition characterized by low blood oxygen levels, often associated with severe pneumonia, respiratory distress, and requiring oxygen therapy, particularly in cases like portal-venous congestion and acute respiratory distress syndrome."
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
         },
         {
-          "keyword": "edema",
+          "keyword": "neuroinvasion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Edema is a condition characterized by an excess accumulation of fluid in the interstitial spaces of tissues or within body cavities, leading to swelling, which can be observed in various organs and systems such as the lungs, brain, and skin."
+          "definition": "Neuroinvasion refers to the process by which infectious agents, such as prions, viruses, or bacteria, cross the blood-brain barrier to enter and infect the central nervous system."
         }
       ],
       "duplicate": false,
-      "definition": "ARDS is a severe clinical disorder characterized by its acute onset, diffuse alveolar damage, intractable hypoxemia, and non-cardiogenic pulmonary edema."
-    },
-    {
-      "keyword": "failure",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "inefficiency",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inefficiency refers to a general lack of effectiveness or productivity, often due to wastefulness or poor management, as observed in various contexts such as algorithm optimization, whistleblowing discouragement, sound-field threshold testing, guanosine sensitivity, and resource material use in sericulture."
-        },
-        {
-          "keyword": "malfunction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": null
-        }
-      ],
-      "duplicate": false,
-      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+      "definition": "SARS-CoV-2 is responsible for COVID-19, a disease with varying severity, and is transmitted through infectious droplets and aerosols."
     }
   ],
-  "definition": "Leronlimab is a humanized IgG4,\u03ba monoclonal antibody targeting C-C chemokine receptor type 5 (CCR5), used in the treatment of COVID-19 and originally developed for HIV therapy."
+  "definition": "Leronlimab is a humanized IgG4,\u043a monoclonal antibody targeting the C-C chemokine receptor type 5 (CCR5), investigated for its therapeutic effects in severe COVID-19 patients and as a potential treatment for cancer."
 }

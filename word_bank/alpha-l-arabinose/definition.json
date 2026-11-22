@@ -1,13 +1,16 @@
 {
   "keyword": "alpha-l-arabinose",
-  "definition": "Alpha-L-arabinose is a sugar residue that, when present in terminal positions on polysaccharides, significantly increases proliferation and ATP-synthesis in keratinocytes and fibroblasts, and enhances collagen synthesis in skin equivalents, with its activity dependent on its terminal position and susceptible to enzymatic removal.",
+  "search_phrase": "alpha-l-arabinose",
+  "search_forms": [
+    "alpha-l-arabinose"
+  ],
+  "definition": "Alpha-L-arabinose is a terminal sugar residue found in the side chains of arabinogalactan-proteins, which plays a significant role in immunological activity and is connected mainly to core galactose moieties via position 6.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "residue",
-    "proliferation",
-    "ATP-synthesis",
-    "synthesis",
-    "removal"
+    "arabinogalactan-proteins",
+    "activity",
+    "galactose"
   ]
 }

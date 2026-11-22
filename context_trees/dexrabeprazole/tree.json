@@ -89,63 +89,70 @@
       "definition": "GERD is a condition characterized by the migration of stomach contents to the lower part of the esophagus, which can occur after meals and during sleep, potentially leading to symptoms such as pyrosis and regurgitation with acidity."
     },
     {
-      "keyword": "efficacy",
+      "keyword": "racemic",
       "depth": 2,
       "children": [
         {
-          "keyword": "simulation",
+          "keyword": "chiral",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Simulation refers to the use of models to replicate and study complex systems, processes, or phenomena, often for the purpose of analysis, prediction, or training."
+          "definition": "Chiral refers to molecules that have non-superimposable mirror images, often existing in two forms known as enantiomers, which can have different biological activities and interactions."
         },
         {
-          "keyword": "systems",
+          "keyword": "enantiomers",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+          "definition": "Enantiomers are stereoisomers that are mirror images of each other and cannot be superimposed, often exhibiting different biological activities."
         },
         {
-          "keyword": "treatments",
+          "keyword": "activity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
-        },
-        {
-          "keyword": "applications",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         }
       ],
       "duplicate": false,
-      "definition": "Efficacy is the ability to produce a desired or intended result, often demonstrated through simulation or experimental results in various contexts such as control systems, medical treatments, and technological applications."
+      "definition": "Racemic refers to a mixture of equal parts of two enantiomers of a chiral molecule, exhibiting no net optical activity."
     },
     {
-      "keyword": "profile",
+      "keyword": "therapeutic",
       "depth": 2,
       "children": [
         {
-          "keyword": "attributes",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Attributes refer to the inherent or designed characteristics, such as performance, efficiency, and design specifications, that define the functionality, suitability, and effectiveness of various devices, systems, or biological entities."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         },
         {
-          "keyword": "achievements",
+          "keyword": "interventions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Achievements refer to significant accomplishments or successful results, often in the context of research, development, or progress in various fields."
+          "definition": "Interventions refer to actions taken to manage, alter, or improve a health condition or system function, often involving medical, technological, or behavioral strategies."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
         }
       ],
       "duplicate": false,
-      "definition": "profile is a detailed description or characteristic representation of an individual, situation, or concept, often used to assess or highlight specific attributes or achievements."
+      "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
     }
   ],
-  "definition": "Dexrabeprazole is a proton pump inhibitor used in the treatment of gastroesophageal reflux disease (GERD), with efficacy comparable to esomeprazole at a lower dose, demonstrating a favorable safety profile."
+  "definition": "Dexrabeprazole is a proton pump inhibitor used in the treatment of gastroesophageal reflux disease (GERD), demonstrated to be effective at 10 mg daily, equivalent to 20 mg of its racemic counterpart rabeprazole."
 }

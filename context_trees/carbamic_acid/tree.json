@@ -1,7 +1,129 @@
 {
   "keyword": "carbamic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "pesticides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "pests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pests are depicted as weeds, apes, mimics, and other forms that can avoid definition and cause harm, such as damaging crops or infesting homes, and are subjects of control measures in various contexts."
+        },
+        {
+          "keyword": "contamination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contamination refers to the undesirable presence of substances, such as pathogens, chemicals, or physical impurities, that can cause harm or interfere with processes, particularly in medical, environmental, and industrial contexts."
+        },
+        {
+          "keyword": "risks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risks refer to potential dangers or adverse outcomes associated with various activities, conditions, or substances, including environmental pollutants, cyberattacks on CAVs, battery safety concerns, and the operation of electrical grids and medical devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pesticides are chemicals used to control pests, including insects, weeds, and diseases, that can contaminate water sources and affect the quality of water, as well as pose health risks to humans and wildlife."
+    },
+    {
+      "keyword": "agents",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+    },
+    {
+      "keyword": "retigabine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "channel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A passage or medium through which something is conveyed or transferred, such as a communication channel, a physical channel like a river or a beam, or a conceptual channel like a semiotic status in ritual context."
+        },
+        {
+          "keyword": "opener",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An opener is a mechanism or substance that initiates or facilitates an action, such as opening a pathway, channel, or container, or serves as an 'eye opener' by providing new insights or understanding."
+        },
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "currents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Currents refer to the flow of charged particles, typically electrons, through a conductor or medium, often characterized by their direction, velocity, and magnitude."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Retigabine is a Kv7 channel opener that enhances potassium currents mediated by human KCNQ2/3 and KCNQ3/5 potassium channels, exhibiting potent anticonvulsant activity and used as an antiepileptic drug."
+    }
+  ],
+  "definition": "Carbamic acid is a chemical compound that serves as a precursor to carbamate pesticides and is involved in various biological processes and synthetic applications, including as a precursor to antifertility agents and in the synthesis of drugs like retigabine."
 }

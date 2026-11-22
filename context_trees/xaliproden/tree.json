@@ -3,49 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "compound",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "mixture",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
-        },
-        {
-          "keyword": "communications",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
-        },
-        {
-          "keyword": "methods",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "control",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
-    },
-    {
       "keyword": "neurotrophic",
       "depth": 2,
       "children": [
@@ -82,69 +39,90 @@
       "definition": "Neurotrophic factors are molecules that support the growth, survival, and/or differentiation of neurons, playing a key role in neuroprotection, synaptic plasticity, and the promotion of cell survival while inhibiting apoptosis."
     },
     {
-      "keyword": "agonist",
+      "keyword": "pathway",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "route",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
         },
         {
-          "keyword": "receptor",
+          "keyword": "direction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
     },
     {
-      "keyword": "sclerosis",
+      "keyword": "neuroprotective",
       "depth": 2,
       "children": [
         {
-          "keyword": "condition",
+          "keyword": "agents",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
         },
         {
-          "keyword": "hardening",
+          "keyword": "strategies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hardening is the process where skin becomes more tolerant and improves with continued exposure to a new product, known as skin hardening in dermatology, and the process of increasing resistance or rigidity in materials and structures, such as the hardening of concrete or the hardening of polymer chains in materials science."
+          "definition": "Strategies refer to systematic plans or methods designed to achieve specific goals, such as reducing aircraft noise transmission below 200 Hz using acoustic metamaterials, ensuring equal current sharing in DC-MG systems, overcoming design difficulties in quasi-optical mode converters, applying cavity mode theory in AND gate design, measuring intra- and interspecific association among predators, managing privacy concerns in cloud computing, developing conservation strategies for marine turtles, designing antennas for communication, investigating optimal control in NCSs, characterizing electrical parameters of guard rings, extending unstable domains in homogeneous cases, reducing aircraft trailing vortices, fabricating gratings with specific properties, investigating quantum effects in laser-driven plasma, enhancing laminar mixing, designing micromachined quadruplet filters, investigating FPVSI control parameters, regularizing speed in control systems, proposing coupled patch antennas, presenting fuzzy-based controllers for DFIG, and researching school gun violence prevention strategies."
         },
         {
-          "keyword": "elasticity",
+          "keyword": "injury",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Elasticity refers to the ability of an object or material to resume its normal shape after being stretched or compressed, as well as the measure of this ability, which is quantified by the modulus of elasticity."
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
         },
         {
-          "keyword": "tissue",
+          "keyword": "degeneration",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+          "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
         },
         {
-          "keyword": "myelin",
+          "keyword": "diseases",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Myelin refers to the protective sheath formed by oligodendrocytes in the central nervous system, essential for the propagation of action potentials."
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
         }
       ],
       "duplicate": false,
-      "definition": "Sclerosis is a pathological condition characterized by the hardening and loss of elasticity of tissue, often affecting the brain and spinal cord in multiple sclerosis, and the joints in osteoarthritis."
+      "definition": "Neuroprotective refers to agents or strategies that safeguard the nervous system against injury or degeneration, often used in the context of neurodegenerative diseases, ischemic events, or exposure to toxins."
     },
     {
       "keyword": "neuropathy",
@@ -181,7 +159,29 @@
       ],
       "duplicate": false,
       "definition": "Neuropathy is a condition that affects the nerves, often associated with diabetes, leading to symptoms such as numbness, tingling, and pain, and can result in complications like foot ulcers and infections."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
     }
   ],
-  "definition": "Xaliproden is a non-peptide compound with neurotrophic properties, used as a 5-HT1A agonist, investigated for its potential in preventing and treating neurodegenerative disorders such as amyotrophic lateral sclerosis and oxaliplatin-induced neuropathy."
+  "definition": "Xaliproden is a synthetic compound with neurotrophic properties that exhibits neuroprotective effects by activating the mitogen-activated protein kinase pathway and is investigated for its potential in treating neurodegenerative disorders and chemotherapy-induced neuropathy."
 }

@@ -40,8 +40,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "eIF2a(P) is a phosphorylated form of eukaryotic initiation factor 2 alpha that inhibits protein synthesis during brain reperfusion after global ischemia."
         },
         {
           "keyword": "COX-2",
@@ -69,41 +68,48 @@
       "definition": "The a-subunit is involved in various biological processes, including protein synthesis regulation, immune response, and enzyme function, and is associated with specific diseases and treatments."
     },
     {
-      "keyword": "disorder",
+      "keyword": "prophylaxis",
       "depth": 2,
       "children": [
         {
-          "keyword": "networks",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         },
         {
-          "keyword": "loss",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Loss refers to a general concept that encompasses various phenomena such as energy loss, reduction in power, decrease in efficiency, and the diminishing of coherence or phase in different systems, including biological, physical, and informational contexts."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "delay",
+          "keyword": "conditions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Delay refers to the postponement of an event, process, or action from its scheduled or expected time."
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
         },
         {
-          "keyword": "packets",
+          "keyword": "procedures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Packets are containers used for storing and transporting items such as biscuits, sweets, drugs, or takeaway food, often utilized in various settings like rehearsal spaces, kitchens, or during picnics."
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
         }
       ],
       "duplicate": false,
-      "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+      "definition": "Prophylaxis refers to preventive treatment or measures taken to prevent disease, particularly in the context of various medical conditions and procedures such as HIV progression, graft-versus-host disease, cytokine expression post-spinal cord injury, and the use of antibiotics and anticoagulants in surgical settings."
     }
   ],
-  "definition": "Catridecacog is a recombinant coagulation factor XIII A-subunit used for treating rare congenital factor XIII A-subunit deficiency by enhancing clot stability and preventing bleeding."
+  "definition": "Catridecacog is a recombinant coagulation factor XIII A-subunit used for treating rare congenital factor XIII A-subunit deficiency and can be safely and effectively utilized for surgical prophylaxis."
 }

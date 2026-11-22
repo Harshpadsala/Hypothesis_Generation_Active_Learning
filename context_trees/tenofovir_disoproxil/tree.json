@@ -1,7 +1,172 @@
 {
   "keyword": "tenofovir_disoproxil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "analogue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "equivalent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
+    },
+    {
+      "keyword": "HIV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "Virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "measures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measures refer to the evaluation of various performance indicators such as gain values, phase shifts, conversion efficiencies, and thermal measures in different systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+    },
+    {
+      "keyword": "nephrotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "vancomycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vancomycin is an antibiotic used to treat serious bacterial infections, particularly those caused by Gram-positive bacteria, including methicillin-resistant Staphylococcus aureus (MRSA) and vancomycin-resistant enterococci (VRE)."
+        },
+        {
+          "keyword": "cisplatin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+    },
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    }
+  ],
+  "definition": "Tenofovir disoproxil is a nucleotide analogue used to treat chronic hepatitis B infection and prevent HIV, associated with potential nephrotoxicity causing Fanconi syndrome."
 }

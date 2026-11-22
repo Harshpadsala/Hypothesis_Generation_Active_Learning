@@ -1,11 +1,16 @@
 {
   "keyword": "spermatocyte",
-  "definition": "A cell in the process of meiosis that can generate multiple spermatozoa but is arrested before completing meiosis in certain conditions such as non-obstructive azoospermia.",
+  "search_phrase": "spermatocyte",
+  "search_forms": [
+    "spermatocyte"
+  ],
+  "definition": "Spermatocyte refers to a cell in the process of spermatogenesis that undergoes meiotic division to eventually form spermatozoa.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "meiosis",
-    "spermatozoa",
-    "azoospermia"
-  ]
+    "spermatogenesis",
+    "division",
+    "spermatozoa"
+  ],
+  "fix": "07 few-shot retry"
 }

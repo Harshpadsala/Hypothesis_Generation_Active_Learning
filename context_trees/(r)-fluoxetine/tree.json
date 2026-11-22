@@ -1,7 +1,101 @@
 {
   "keyword": "(r)-fluoxetine",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "enantiomer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stereoisomer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A stereoisomer is a molecule that has the same molecular formula and sequence of bonded atoms as another molecule but a different three-dimensional orientation of the atoms in space."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
+    },
+    {
+      "keyword": "fluoxetine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "currents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Currents refer to the flow of charged particles, typically electrons, through a conductor or medium, often characterized by their direction, velocity, and magnitude."
+        },
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fluoxetine is a selective serotonin reuptake inhibitor that potentiates oxidation currents in adult tissues and is used in the treatment of depression, anxiety, and certain types of cancer, with considerations for its effects on pregnancy and potential interactions with other medications."
+    },
+    {
+      "keyword": "reuptake",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "astrocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Astrocytes are glial cells that remove excess neurotransmitter from the synaptic cleft, contact neurons and blood vessels, express neurotransmitter receptors, and respond to neuronal activity, playing roles in homeostasis, glutamate control, and blood-brain barrier formation."
+        },
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reuptake is a process related to the specific reuptake system in astrocytes, which plays a role in brain homeostasis and glutamate control in synapses."
+    }
+  ],
+  "definition": "(r)-fluoxetine is an enantiomer of fluoxetine, primarily affecting serotonin reuptake with its biological effects residing in the S enantiomer."
 }

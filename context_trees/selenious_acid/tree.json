@@ -1,7 +1,93 @@
 {
   "keyword": "selenious_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "quiescence",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cycles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycles refer to repeated or periodic events or processes, such as menstrual cycles, cycles of fertility treatments, or the cyclical nature of certain biological or environmental phenomena"
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+        },
+        {
+          "keyword": "halt",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "halt is the action or process of stopping or preventing something from continuing"
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Quiescence is a state of inactivity or dormancy, often used in the context of cell cycles, immune response, or disease progression where there is a temporary halt or reduction in activity."
+    },
+    {
+      "keyword": "labeling",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "identifiers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identifiers are unique symbols or numbers assigned to entities for data management and retrieval purposes."
+        },
+        {
+          "keyword": "descriptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Descriptors are specific characteristics or features used to quantify, categorize, or identify aspects of objects, systems, or phenomena in various scientific and technical contexts."
+        },
+        {
+          "keyword": "objects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Objects are entities that can be identified, catalogued, and analyzed for their characteristics, usage, and impact in various contexts such as injury patterns in films, medical diagnoses, and mechanical systems."
+        },
+        {
+          "keyword": "areas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "areas refer to regions of interest in magnetometer design where the coherent phase or single-junction state of a symmetrical dc superconducting quantum interference device (SQUID) is found to be unstable."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Labeling is the process of assigning identifiers or descriptors to objects, areas, or concepts for recognition, categorization, or tracking purposes."
+    }
+  ],
+  "definition": "Selenious acid is a chemical compound used in cell culture media and research to induce cellular quiescence and is incorporated into proteins for labeling studies."
 }

@@ -1,7 +1,151 @@
 {
   "keyword": "metocurine_iodide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "relaxant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "sedation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Relaxant refers to agents that induce relaxation, often used in medical procedures to reduce muscle tension or as a means to alleviate anxiety before surgery."
+    },
+    {
+      "keyword": "dose-dependent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "degranulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degranulation is the process where cells release granules containing various substances, often as a response to stimuli, which can include activation, allergic reactions, or pathogen encounters."
+        },
+        {
+          "keyword": "thickness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thickness refers to the measure of the dimension of an object's width or depth, as discussed in various contexts such as geological formations, medical imaging, and material science."
+        },
+        {
+          "keyword": "reactivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactivity refers to the ability of systems, such as embedded systems design, to adapt dynamically to changes, ensuring optimal use of resources while maintaining autonomy, and responding to environmental or operational demands."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "enhancement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enhancement refers to the improvement or augmentation of various characteristics, such as bandwidth in antenna systems, isolation in MIMO antennas, growth and nutrient digestibility in diets, visual learning sensitivity, reward-associated stimulus sensitivity, endotoxin level in diagnostics, Lewis acid activation in chemical reactions, and didanosine exposure in disease etiology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dose-dependent effects were observed in various studies, including inhibition of MCs degranulation, endometrial thickness reduction, and decreased aggregate of Th1 cell population, as well as in the modulation of platelet reactivity, antifungal activity, and contrast enhancements in MRI."
+    },
+    {
+      "keyword": "force",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        },
+        {
+          "keyword": "velocity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Velocity refers to the speed of change or the rate at which something happens, often highlighted in contexts of business growth, technological advancement, and strategic decision-making in high-velocity environments."
+        },
+        {
+          "keyword": "direction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "shape",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Shape refers to the geometric configuration or outline of an object, as used in various contexts such as battery design, data security, dance music, and botanical descriptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "force is a physical quantity that represents the interaction between objects, capable of causing an object to change its velocity, direction, or shape"
+    },
+    {
+      "keyword": "depression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sadness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sadness is a general emotional state characterized by feelings of discomfort, sorrow, or distress, often associated with loss, disappointment, or despair, and can influence various physiological and psychological responses."
+        },
+        {
+          "keyword": "interest",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+    }
+  ],
+  "definition": "Metocurine iodide is a fully methylated analog of d-tubocurarine that produces dose-dependent decreases in isometric force and the maximum velocity of force development in muscle, with less myocardial depression compared to d-tubocurarine at equipotent concentrations."
 }

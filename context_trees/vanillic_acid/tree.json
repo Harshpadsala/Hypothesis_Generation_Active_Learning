@@ -1,7 +1,137 @@
 {
   "keyword": "vanillic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "carcinogenesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "alterations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alterations refer to changes or modifications made to systems, structures, or processes, often to improve performance, adapt to new conditions, or address issues."
+        },
+        {
+          "keyword": "mechanisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
+        },
+        {
+          "keyword": "transformation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transformation refers to the process of change from one state or condition to another, as evidenced by various applications such as laser power transformation efficiency, electronic state dimensionality changes, and the transformation of spectral information to time-domain."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Carcinogenesis is the process by which normal cells are transformed into cancer cells, involving genetic alterations and non-genotoxic mechanisms."
+    },
+    {
+      "keyword": "colitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammatory refers to a biological response or process characterized by swelling, redness, heat, and often pain, typically resulting from infection, injury, or autoimmune reactions, and can affect various tissues and organs."
+        },
+        {
+          "keyword": "colon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The colon is a significant anatomical structure involved in the digestive process, often studied in relation to diseases such as cancer, and is a site for medical procedures like colonoscopy."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Colitis is a chronic inflammatory condition of the colon, often associated with ulcerative colitis and Crohn's disease, characterized by symptoms such as abdominal pain, diarrhea, and rectal bleeding."
+    }
+  ],
+  "definition": "Vanillic acid is a dihydroxybenzoic acid derivative used as a flavoring agent with chemopreventive effects on carcinogenesis and in ulcerative colitis."
 }

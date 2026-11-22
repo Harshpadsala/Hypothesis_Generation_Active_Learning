@@ -1,13 +1,17 @@
 {
   "keyword": "alvespimycin",
-  "definition": "Alvespimycin is a heat shock protein 90 (Hsp90) inhibitor, a synthetic derivative of the ansamycin antibiotic geldanamycin, used in clinical trials for its antiproliferative activity and ability to induce degradation of client proteins such as HER2, with applications in treating acute myeloid leukaemia and chronic myeloid leukaemia.",
+  "search_phrase": "alvespimycin",
+  "search_forms": [
+    "alvespimycin"
+  ],
+  "definition": "Alvespimycin is a geldanamycin analogue that inhibits the N-terminal ATPase activity of HSP90, showing clinical activity in acute myeloid leukaemia and potential in combination with other treatments to increase therapeutic index.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "inhibitor",
-    "derivative",
     "geldanamycin",
-    "HER2",
-    "(AML)"
+    "HSP90",
+    "ATPase",
+    "leukaemia",
+    "liposome"
   ]
 }

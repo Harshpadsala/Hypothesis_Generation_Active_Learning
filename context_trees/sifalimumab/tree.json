@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "G1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "theory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Theory refers to a proposed framework for constructing a new cavity laser based on waveguide cavity theory, involving coaxial-off grating and plane grating for spectral branch selection."
+        },
+        {
+          "keyword": "Gromov",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gromov is a term associated with various mathematical and biomedical concepts, including a distance measure in category theory, a study of genealogies in population genetics, and a surname linked to research in cancer biology and embryology."
+        },
+        {
+          "keyword": "spaces",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spaces are defined as areas where various activities, such as foraging, burrowing, and medical assessments, take place, often characterized by constraints that affect interactions like whisker deployment in mammals or the movement of medical instruments."
+        },
+        {
+          "keyword": "proper",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proper refers to the correct or suitable arrangement, action, or condition, often emphasized in contexts requiring precision or adherence to standards."
+        },
+        {
+          "keyword": "geodesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Geodesic refers to a method involving the analysis of geodesic distances and paths for damage detection and location in structures, as well as in various scientific and engineering contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "G1 is a concept in geometric group theory introduced by Gromov, playing a role in analysis on general metric spaces, often assumed to be proper and geodesic."
+    },
+    {
       "keyword": "antibody",
       "depth": 2,
       "children": [
@@ -25,40 +68,33 @@
       "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
-      "keyword": "alpha",
+      "keyword": "IFN-\u03b1",
       "depth": 2,
       "children": [
         {
-          "keyword": "coefficient",
+          "keyword": "interferon",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A numerical value representing a measurable property or characteristic, often used in statistical analysis, mathematical functions, and various scientific measurements, indicating the degree of a particular attribute or the rate of change in a system."
+          "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
         },
         {
-          "keyword": "problem",
+          "keyword": "genes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A challenge or difficulty that requires a solution, often leading to a sense of hopelessness or the need for intervention."
+          "definition": "Genes are represented as binary sequences in computational models, which are converted into decimal variables according to specific constraints for further analysis."
         },
         {
-          "keyword": "matting",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Matting is a process or material used for covering or protecting surfaces, including applications in medical imaging, animal behavior, and photography."
-        },
-        {
-          "keyword": "perception",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Perception refers to the process of organizing, identifying, and interpreting sensory information to understand the environment, as demonstrated in studies examining community perceptions of environmental impacts, patient attitudes towards deprescribing, and the effectiveness of exercise interventions on low-back pain."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "alpha refers to a blending coefficient estimated in an occlusion problem formulation as an alpha matting problem, facilitating depth perception in virtual objects."
+      "definition": "IFN-\u03b1 is a type I interferon that induces the expression of hundreds of antiviral proteins and plays a critical role in antiviral immunity by binding to the type I interferon receptor and activating a defense program of interferon-stimulated genes."
     },
     {
       "keyword": "erythematosus",
@@ -68,5 +104,5 @@
       "definition": "Erythematosus refers to a condition associated with systemic lupus erythematosus, characterized by immune system abnormalities and potential organ damage."
     }
   ],
-  "definition": "Sifalimumab is a fully human anti-interferon alpha monoclonal antibody being studied as a treatment for systemic lupus erythematosus."
+  "definition": "Sifalimumab is a fully human immunoglobulin G1 monoclonal antibody that binds to and neutralizes most IFN-\u03b1 subtypes, being evaluated as a treatment for systemic lupus erythematosus (SLE)."
 }

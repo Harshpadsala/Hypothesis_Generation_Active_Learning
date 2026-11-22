@@ -1,10 +1,17 @@
 {
   "keyword": "detector",
-  "definition": "A device that detects non-verbal signals to distinguish the accuracy of transmitted information, commonly used in lie detection.",
+  "search_phrase": "detector",
+  "search_forms": [
+    "detector"
+  ],
+  "definition": "Detector is a device used to identify, analyze, and respond to various signals, often non-verbal, for the purpose of truth detection or environmental monitoring.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "signals",
-    "detection"
-  ]
+    "signal",
+    "non-verbal",
+    "detection",
+    "monitoring"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -3,119 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "terpene",
+      "keyword": "P450cam",
       "depth": 2,
       "children": [
         {
-          "keyword": "biloba",
+          "keyword": "P450",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ginkgo biloba is a plant species used traditionally as food and medicine, with applications in drug development and tea consumption, and studied for its unique properties and potential applications in various biomedical contexts."
+          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
         },
         {
-          "keyword": "compounds",
+          "keyword": "camphor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+          "duplicate": true,
+          "definition": "Camphor is a compound found in paregoric, used in cooling oils for its antioncotic properties and ability to invigorate blood circulation, and is also a component in various essential oils and biodegradable copolyesters."
         },
         {
-          "keyword": "oil",
+          "keyword": "oxidation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Oil is a substance used in various contexts such as energy production, lubrication, and as a medium in scientific experiments like the Millikan oil-drop experiment, and also referenced in the context of food and traditional practices."
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "putida",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Putida is a bacterium used in various studies for its ability to degrade pollutants, produce bioactive compounds, and its role in microbial consortia, including its interactions with other species and its potential in bioremediation and biotechnology applications."
         }
       ],
       "duplicate": false,
-      "definition": "Terpene compounds are essential for the quality of Ginkgo biloba and are widely used in food, medicine, and natural health products."
-    },
-    {
-      "keyword": "ligand",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "molecule",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
-        },
-        {
-          "keyword": "binds",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The concept of 'binds' encompasses the linking or connecting of entities, processes, or ideas, ranging from social connections within art collectives, dynamic web service compositions, ecological relationships between a city and its watershed, to the integration of theory and practice in humanities, the influence of social reality on individual behavior, the combination of data and ownership in data-centric architectures, the unification of various industries through tourism, the cohesion of thematic digital collections, the synchronization of Ca2+ and cAMP oscillations in pancreatic \u03b2-cells, the regulation of cAMP dynamics by Ca2+ and G protein-coupled receptors, the attachment of a monoclonal antibody to CD45 protein in cancer treatment, the interplay between cooperation and competition in industrial districts, the spiritual development in education, the formation of identity and social dominance, the critique of neoclassical theory by institutional economists, the creation of a shared sense of 'home', the chemical binding in the production of charcoal briquettes, and the binding of cisplatin to DNA in cancer treatment."
-        },
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "complex",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
-    },
-    {
-      "keyword": "Olfr57",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hepatic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hepatic refers to the liver, encompassing conditions, diseases, and processes related to this organ."
-        },
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "membrane",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "membrane induces chattering effects in engineering systems due to excessive large gains of the controller, resulting in unwanted oscillations in control inputs and system outputs"
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "proteins",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Olfr57 is identified as a hepatic olfactory receptor that can be expressed on the plasma membrane of HEK293T cells under specific conditions involving chaperone proteins."
+      "definition": "P450cam is a cytochrome P450 enzyme from Pseudomonas putida, studied for its role in the oxidation of camphor and potential applications in environmental pollutant degradation and synthetic chemistry."
     },
     {
       "keyword": "hydroxylation",
@@ -147,48 +75,84 @@
       "definition": "Hydroxylation is a chemical process involving the addition of a hydroxyl group to an organic compound, typically catalyzed by enzymes such as peptidylglycine \u03b1-hydroxylating monooxygenase (PHM) and peptidyl-\u03b1-hydroxyglycine \u03b1-amidating lyase (PAL), and is integral to various biological pathways including drug metabolism and collagen modification."
     },
     {
-      "keyword": "P450cam",
+      "keyword": "regioselectivity",
       "depth": 2,
       "children": [
         {
-          "keyword": "P450",
+          "keyword": "functionalization",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+          "definition": "Functionalization is the process of adding functional groups or molecules to a material's surface to alter its chemical properties, enhance its interaction with biological systems, or impart new functionalities, often used in the context of nanomaterials, polymers, and biomedical applications."
         },
         {
-          "keyword": "camphor",
+          "keyword": "salts",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Camphor is a compound found in paregoric, used in cooling oils for its antioncotic properties and ability to invigorate blood circulation, and is also a component in various essential oils and biodegradable copolyesters."
+          "definition": "Salts are compounds that can form when an acid and a base react, often resulting in the formation of water and a salt, and are involved in various biological and chemical processes such as electrochemical corrosion, dialysis, and as components in food additives."
         },
         {
-          "keyword": "oxidation",
+          "keyword": "transformations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+          "definition": "Transformations refer to the changes in composition and phase of electrodes during electrochemical cycling of lithium-ion batteries, the evolution of legal and jurisprudential developments observed by Justice Blackmun, the alterations in the properties and behavior of substances in food, the modifications in the nitrogen cycle in the Chesapeake Bay, and the adjustments in the properties of materials and systems in various scientific and technological contexts."
         },
         {
-          "keyword": "enzyme",
+          "keyword": "reactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
         },
         {
-          "keyword": "putida",
+          "keyword": "fullerenes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Putida is a bacterium used in various studies for its ability to degrade pollutants, produce bioactive compounds, and its role in microbial consortia, including its interactions with other species and its potential in bioremediation and biotechnology applications."
+          "definition": "Fullerenes are nanospheres of carbon that are extremely stable and highly reactive with oxygen free radicals, often derivatized to become water soluble, and used in various biomedical applications due to their unique structure and physical and chemical properties."
         }
       ],
       "duplicate": false,
-      "definition": "P450cam is a cytochrome P450 enzyme from Pseudomonas putida, studied for its role in the oxidation of camphor and potential applications in environmental pollutant degradation and synthetic chemistry."
+      "definition": "Regioselectivity refers to the preference in chemical reactions for the formation of one constitutional isomer over another, as evidenced by high selectivity in C\u2013H functionalization reactions to aryltetrafluorothianthrenium salts and in various enzyme-catalyzed transformations."
+    },
+    {
+      "keyword": "camphor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioncotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antioncotic refers to substances that inhibit the growth or multiplication of cancer cells."
+        },
+        {
+          "keyword": "circulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Circulation refers to the movement and flow of substances, such as blood or charge, within biological systems or electronic converters."
+        },
+        {
+          "keyword": "oil",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oil is a substance used in various contexts such as energy production, lubrication, and as a medium in scientific experiments like the Millikan oil-drop experiment, and also referenced in the context of food and traditional practices."
+        },
+        {
+          "keyword": "copolyester",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Copolyester refers to a biodegradable polymer synthesized through copolymerization, often used in medical applications, environmental degradation, and as a component in composite materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Camphor is a compound found in paregoric, used in cooling oils for its antioncotic properties and ability to invigorate blood circulation, and is also a component in various essential oils and biodegradable copolyesters."
     }
   ],
-  "definition": "Norcamphor is a terpene that, along with camphor and fenchone, has been identified as a ligand for Olfr57 without inducing its activation, suggesting a potentially narrow binding pocket, and is involved in various chemical syntheses and enzyme interactions."
+  "definition": "Norcamphor is a compound that undergoes specific hydroxylation reactions catalyzed by cytochrome P450cam, yielding different regioselective hydroxylation products compared to its structural analog camphor."
 }

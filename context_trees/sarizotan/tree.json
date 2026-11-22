@@ -17,12 +17,41 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     },
     {
       "keyword": "antidyskinetic",
@@ -54,84 +83,48 @@
       "definition": "Antidyskinetic refers to interventions that decrease abnormal involuntary movements in models of L-DOPA-induced dyskinesia, associated with decreased striatal and peripheral inflammation."
     },
     {
-      "keyword": "pharmacokinetics",
+      "keyword": "disease",
       "depth": 2,
       "children": [
         {
-          "keyword": "absorption",
+          "keyword": "hypertension",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
         },
         {
-          "keyword": "distribution",
+          "keyword": "tuberculosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
         },
         {
-          "keyword": "metabolism",
+          "keyword": "2019",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
         },
         {
-          "keyword": "excretion",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
-    },
-    {
-      "keyword": "tolerability",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "substance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
-        },
-        {
-          "keyword": "disturbances",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disturbances refer to various disruptions or irregularities that affect systems, processes, or measurements, often requiring correction or mitigation."
-        },
-        {
-          "keyword": "faults",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Faults refer to inaccuracies, malfunctions, or deviations from the intended or correct operation, often necessitating repair or recalibration, particularly in instruments like aneroid sphygmomanometers and electronic components."
-        },
-        {
-          "keyword": "variations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Variations refer to the multitude of different forms, methods, or outcomes that can exist within a particular context, often coexisting or merging and then separating, such as in spiritual practices, dialysis adequacy, analytic function composition, IoT transaction safety, RFID reader design, Bergman spaces, Shakespeare's character adaptations, blockchain consensus protocols, and more."
-        },
-        {
-          "keyword": "performance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tolerability is the capacity of a system, process, or substance to function effectively despite experiencing disturbances, faults, or variations, maintaining its performance and safety standards."
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
     }
   ],
-  "definition": "Sarizotan is a serotonin 1a agonist and Dopamine D2-like receptor agonist that has shown potential antidyskinetic effects by lowering breathlessness by 15\u201330% in MeCP2-mutant mice without influencing motor function, and has been evaluated in Phase I and Phase II clinical trials for its pharmacokinetic properties and tolerability."
+  "definition": "Sarizotan is a 5-HT1A receptor agonist with high affinity for D3 and D4 receptors, used in clinical trials for its potential antidyskinetic effects."
 }

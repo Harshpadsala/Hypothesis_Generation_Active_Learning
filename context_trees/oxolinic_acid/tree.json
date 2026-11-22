@@ -1,7 +1,123 @@
 {
   "keyword": "oxolinic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "quinolone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "broad-spectrum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Broad-spectrum refers to a wide range of applications or phenomena, such as treatments effective against a variety of conditions, or methods applicable to a wide range of situations or substances."
+        }
+      ],
+      "duplicate": false,
+      "definition": "quinolone is a class of synthetic broad-spectrum antibiotics effective against a wide range of bacteria, often used for treatment of various infections and sometimes included in traveler's first-aid kits"
+    },
+    {
+      "keyword": "antimicrobial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
+        },
+        {
+          "keyword": "AcrAB-TolC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AcrAB-TolC is a tripartite multidrug efflux system in Escherichia coli that extrudes various substrates including antibiotics, dyes, and steroids, with AcrB as the inner membrane pump component."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "genotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "assay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An assay is a methodical procedure for testing or experimenting, often used in scientific and medical contexts to measure, analyze, or determine the presence, quantity, or quality of a substance or the response of a biological system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Genotoxicity refers to the property of chemical agents or conditions that damage the genetic information within a cell, leading to mutations, which may or may not be repairable, and potentially resulting in carcinogenesis or other adverse health effects."
+    }
+  ],
+  "definition": "Oxolinic acid is a quinolone antimicrobial agent used in veterinary medicine, tested for its efficacy against various pathogens, and analyzed for its pharmacokinetics, environmental distribution, and genotoxicity."
 }

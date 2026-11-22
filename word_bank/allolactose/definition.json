@@ -1,7 +1,17 @@
 {
   "keyword": "allolactose",
-  "definition": null,
+  "search_phrase": "allolactose",
+  "search_forms": [
+    "allolactose"
+  ],
+  "definition": "Allolactose is a metabolic intermediate in lactose metabolism and a natural inducer of the lac operon in E. coli.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "intermediate",
+    "operon",
+    "coli",
+    "inductor"
+  ],
+  "fix": "07 few-shot retry"
 }

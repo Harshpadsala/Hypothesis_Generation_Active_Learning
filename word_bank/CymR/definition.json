@@ -1,13 +1,17 @@
 {
   "keyword": "CymR",
-  "definition": "CymR is a repressor involved in the global control of cysteine metabolism in Bacillus subtilis, forming a stable complex with CysK, a key enzyme for cysteine biosynthesis, and is part of a signal transduction mechanism responsive to cysteine availability.",
+  "search_phrase": "CymR",
+  "search_forms": [
+    "CymR"
+  ],
+  "definition": "CymR is a repressor that controls the expression of cysteine metabolism operons and is inducible by p-cumate, negatively regulating genes involved in cysteine biosynthesis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "repressor",
     "metabolism",
-    "CysK",
-    "transduction",
+    "p-cumate",
+    "operon",
     "biosynthesis"
   ]
 }

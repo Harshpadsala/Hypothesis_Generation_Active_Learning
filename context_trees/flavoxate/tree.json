@@ -5,9 +5,31 @@
     {
       "keyword": "tertiary-amine",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "nitrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nitrogen is an element that is naturally occurring in various compounds such as alkaloids, organic compounds with positively charged nitrogen atoms, and is used in medical applications like PET imaging with radioisotopes such as Nitrogen-13, and in pharmaceuticals like nitrogen mustards, as well as in agricultural studies involving nitrogen application rates."
+        },
+        {
+          "keyword": "chemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemistry is the study of the composition, structure, properties, and reactions of substances, particularly as they relate to biological and environmental processes."
+        }
+      ],
       "duplicate": false,
-      "definition": null
+      "definition": "Tertiary-amine refers to a functional group in organic chemistry where a nitrogen atom is bonded to three organic substituents."
     },
     {
       "keyword": "antimuscarinic",

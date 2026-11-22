@@ -44,6 +44,16 @@ generation_*.json
 relevancy_*.json
 groundedness_*.json
 
+# ===================== Embeddings (tree.json files are kept) =====================
+raw_enc_*.json
+final_embedding_*.json
+baseline*_embedding_*.json
+
+# ===================== Cleanup, logs, failure reports and fixes =====================
+cleanup/
+logs/
+failure_reports/
+failure_fixes/
 
 # ===================== Notebooks =====================
 .ipynb_checkpoints/

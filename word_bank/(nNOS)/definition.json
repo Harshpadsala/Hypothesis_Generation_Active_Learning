@@ -1,13 +1,16 @@
 {
   "keyword": "(nNOS)",
-  "definition": "nNOS is an enzyme involved in the formation of fatigue-induced stress and neurotoxicity in the hippocampal formation, with its expression being upregulated by exercise-induced fatigue stress.",
+  "search_phrase": "nNOS",
+  "search_forms": [
+    "(nNOS)",
+    "nNOS"
+  ],
+  "definition": "nNOS is an enzyme that catalyzes the production of nitric oxide (NO) from L-arginine, primarily functioning as a neuronal nitric oxide synthase in the brain and playing roles in neurotransmission, neurogenic bowel function, and blood pressure regulation.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "enzyme",
-    "formation",
-    "stress",
-    "neurotoxicity",
-    "upregulated"
+    "synthase",
+    "oxide",
+    "L-arginine"
   ]
 }

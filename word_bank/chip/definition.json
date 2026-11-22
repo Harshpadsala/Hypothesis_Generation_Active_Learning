@@ -1,12 +1,15 @@
 {
   "keyword": "chip",
-  "definition": "A small piece of material, often semiconductor-based, used in various technological applications such as computing, data storage, and sensing",
+  "search_phrase": "chip",
+  "search_forms": [
+    "chip"
+  ],
+  "definition": "chip is a component used in various applications for storing and processing data",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "semiconductor",
-    "computing",
     "storage",
-    "sensing"
-  ]
+    "processing"
+  ],
+  "fix": "07 few-shot retry"
 }

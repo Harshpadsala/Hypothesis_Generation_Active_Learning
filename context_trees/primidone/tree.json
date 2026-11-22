@@ -36,6 +36,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
           "keyword": "seizures",
           "depth": 3,
           "children": [],
@@ -43,29 +50,15 @@
           "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
         },
         {
-          "keyword": "convulsions",
+          "keyword": "contractions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Convulsions are involuntary, violent, and sudden contractions of muscles in one or more parts of the body, often occurring in clusters or sequences, and can be symptomatic of various conditions such as epilepsy, febrile seizures, or reactions to certain substances."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        },
-        {
-          "keyword": "model",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
+          "definition": "Contractions are processes involving the shortening or tightening of muscles or materials, often observed in various physiological, material, and mechanical contexts."
         }
       ],
       "duplicate": false,
-      "definition": "A substance that induces seizures or convulsions, often used in research to model epileptic activity."
+      "definition": "Convulsant is a chemical agent that induces seizures or has the potential to cause involuntary muscle contractions."
     },
     {
       "keyword": "tremor",
@@ -82,7 +75,7 @@
           "keyword": "contractions",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Contractions are processes involving the shortening or tightening of muscles or materials, often observed in various physiological, material, and mechanical contexts."
         },
         {

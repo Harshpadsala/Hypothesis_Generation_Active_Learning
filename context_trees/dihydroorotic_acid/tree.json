@@ -1,7 +1,130 @@
 {
   "keyword": "dihydroorotic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "dehydrogenase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "hydrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+    },
+    {
+      "keyword": "uracil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Uracil is a nucleotide that is incorporated into RNA and is involved in the coding of amino acids, as demonstrated by experiments where poly-uracil (UUU) in cell-free mixtures produces a long chain of a single amino acid."
+    },
+    {
+      "keyword": "biosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+    }
+  ],
+  "definition": "Dihydroorotic acid is a compound utilized in the pyrimidine biosynthetic pathway, specifically catalyzed by the enzyme dihydroorotic acid dehydrogenase (DHODH) to convert dihydroorotic acid to orotic acid, and is involved in the regulation of gene transcription for pyrimidine biosynthesis genes."
 }

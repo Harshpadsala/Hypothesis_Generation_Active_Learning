@@ -3,49 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "disease",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hypertension",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
-        },
-        {
-          "keyword": "tuberculosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
-        },
-        {
-          "keyword": "2019",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "norovirus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
-        }
-      ],
-      "duplicate": false,
-      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-    },
-    {
       "keyword": "agonist",
       "depth": 2,
       "children": [
@@ -66,35 +23,6 @@
       ],
       "duplicate": false,
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
-    },
-    {
-      "keyword": "disability",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "stroke",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
-        },
-        {
-          "keyword": "mortality",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mortality refers to the state of being subject to death or the risk of death, often used to describe the risk or rate of death in a population or the death rate of a particular condition or treatment."
-        },
-        {
-          "keyword": "functioning",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Functioning refers to the ability of a system, component, or process to operate or perform as intended under specified conditions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Disability refers to the condition of being unable to perform certain tasks or activities to a degree that hinders normal functioning, often due to illness, injury, or age, and is a significant cause of disability and death worldwide."
     },
     {
       "keyword": "dyskinesia",
@@ -118,7 +46,7 @@
           "keyword": "disease",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
@@ -131,7 +59,86 @@
       ],
       "duplicate": false,
       "definition": "Dyskinesia is a movement disorder characterized by involuntary, erratic, or abnormal movements, often associated with medication side effects in conditions like Parkinson's disease and tardive dyskinesia."
+    },
+    {
+      "keyword": "l-dopa",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        },
+        {
+          "keyword": "precursor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+        },
+        {
+          "keyword": "barrier",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A barrier is an obstacle or hindrance that prevents or restricts passage, understanding, or effective communication, as illustrated in various contexts such as geometric illustrations, sign language comprehension, climate change impacts, hearing protection, and technological challenges."
+        }
+      ],
+      "duplicate": false,
+      "definition": "L-dopa is a precursor to dopamine used in the treatment of Parkinson's disease, often in combination with peripheral decarboxylase inhibitors to increase its lifetime in the blood."
+    },
+    {
+      "keyword": "primates",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "behaviors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behaviors refer to the actions and reactions of individuals or groups in response to external stimuli or internal processes, often studied in relation to health, psychology, and social dynamics."
+        },
+        {
+          "keyword": "abilities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abilities are the capacity to perform tasks, functions, or produce effects, often in specific contexts such as cognitive, physical, or legal domains."
+        },
+        {
+          "keyword": "bipedalism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bipedalism is a form of locomotion characterized by walking on two legs, distinct from quadrupedalism in the animal kingdom, and associated with specific anatomical adaptations in humans such as the shape of the pelvis and the lower limbs."
+        },
+        {
+          "keyword": "use",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "use refers to the application of superconducting quantum interference devices (SQUID) as accelerometers in electronic interferometry for acceleration measurement"
+        },
+        {
+          "keyword": "capacity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Capacity refers to the maximum amount of data transmission, energy storage, or volume that a system, component, or medium can handle or contain, often characterized by metrics such as channel or transmission capacity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Primates are a diverse order of mammals that exhibit complex social behaviors, advanced cognitive abilities, and unique anatomical features such as bipedalism, tool use, and large cranial capacity."
     }
   ],
-  "definition": "Pardoprunox is a partial D2 receptor agonist used in the treatment of early Parkinson's disease, which has shown efficacy in reducing motor disability and dyskinesia, with dose-related tolerability issues."
+  "definition": "Pardoprunox is a dopamine partial D2/D3 agonist that reverses motor deficits in MPTP-treated primates without hyperactivity, indicating potential to alleviate dyskinesia without compromising l-dopa's beneficial actions."
 }

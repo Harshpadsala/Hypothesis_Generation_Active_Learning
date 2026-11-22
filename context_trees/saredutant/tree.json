@@ -3,88 +3,9 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "tachykinin",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "neuropeptide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Neuropeptide is a signaling molecule that influences various physiological processes, including stress response, immune function, and metabolism, often acting through specific receptors."
-        },
-        {
-          "keyword": "family",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
-        },
-        {
-          "keyword": "receptors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
-        },
-        {
-          "keyword": "antagonists",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
-        },
-        {
-          "keyword": "autophagy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Autophagy is a cellular degradation process involving the lysosomal breakdown of cellular components, regulated by a signaling system and playing roles in cell growth, aging, stress resistance, and disease processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tachykinin is a neuropeptide that belongs to the tachykinin neuropeptide family, involved in various physiological functions and as a target for drug development due to its diverse roles in diseases."
-    },
-    {
-      "keyword": "receptor",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "signals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
-        },
-        {
-          "keyword": "binding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-    },
-    {
       "keyword": "antagonist",
       "depth": 2,
       "children": [
-        {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
         {
           "keyword": "opposition",
           "depth": 3,
@@ -98,10 +19,46 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+    },
+    {
+      "keyword": "acetylcholine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "contraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "contraction is the process of becoming smaller or tighter, often used to describe muscle contractions, the reduction of economic activity, or the narrowing of a physical space or concept"
+        },
+        {
+          "keyword": "toxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Toxin is a harmful or poisonous substance, typically one produced within living cells or organisms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
     },
     {
       "keyword": "bronchoconstriction",
@@ -118,7 +75,7 @@
           "keyword": "asthma",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
         }
       ],
@@ -126,9 +83,59 @@
       "definition": "Bronchoconstriction refers to the narrowing of the airways in the lungs due to the contraction of the smooth muscle, often resulting in wheezing, coughing, and difficulty breathing, and is associated with conditions such as asthma and allergic reactions."
     },
     {
-      "keyword": "asthma",
+      "keyword": "acid",
       "depth": 2,
       "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "pigs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "animals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Animals are entities capable of movement and sensory perception, often possessing complex behaviors and physiological processes, including self-propulsion and alignment in collective behaviors."
+        },
+        {
+          "keyword": "food",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+        },
+        {
+          "keyword": "physiology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physiology is the scientific study of normal mechanisms and vital functions of living systems."
+        },
         {
           "keyword": "disease",
           "depth": 3,
@@ -137,37 +144,16 @@
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "inflammation",
+          "keyword": "genetics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "passages",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Passages are utilized in various contexts such as vehicle communication in 6G V2X systems, clustering of training sequences, characterization of tumors, antigen preparation, nonadiabatic passages in quantum systems, longitudinal studies on reading skills, optimization of cell culture conditions, fabrication of internal cooling passages, deposition of metallic nanoparticles, generation of synthetic passages in perovskite-based solar cells, and the creation of cryptographic mix-zones for enhanced protection in communication systems."
-        },
-        {
-          "keyword": "lungs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
-        },
-        {
-          "keyword": "tightening",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tightening refers to the process of making something more compact or less relaxed, often to improve security or performance, as in securing a connection or optimizing a system's operation."
+          "definition": "Genetics is the scientific study of genes, heredity, and genetic variation in living organisms."
         }
       ],
       "duplicate": false,
-      "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+      "definition": "Pigs are domesticated animals commonly raised for food, with studies on their physiology, disease, and genetics, as well as their use in various research models."
     }
   ],
-  "definition": "saredutant is a nonpeptide tachykinin NK2 receptor antagonist that partially inhibits NKA-induced bronchoconstriction in asthmatics, suggesting potential therapeutic use for asthma."
+  "definition": "Saredutant, also known as SR 48968, is a nonpeptidic NK2-R antagonist that blocks the increase in acetylcholine levels in the hippocampus and amygdala, mediated by medial septal NK2-R, and inhibits bronchoconstriction induced by citric acid when combined with an NK2 receptor antagonist in guinea pigs."
 }

@@ -55,9 +55,16 @@ both logs use the date format month/day/year hour:minute:second)
 Updated: 2026-10-17 (DEPTH_CAP lowered from 4 to 3)
 Updated: 2026-10-17 (root keywords read from diseases.txt; existing trees are
 skipped; a failing root is reported and skipped, see main)
+Updated: 2026-11-01 (search_forms_for: a keyword with "_" is searched as its
+phrase with spaces, a keyword with brackets as itself and without brackets,
+doc_ids merged; folders, files and tree nodes keep the keyword as written;
+definition.json gets search_forms and search_phrase fields; a keyword with "/" is
+logged and skipped, see process_keyword_into_word_bank; nodes without a
+definition are removed from the tree and a root without one gets no tree.json)
 """
 
 import os
+import re
 import csv
 import json
 import time
@@ -91,8 +98,8 @@ CONTEXT_TREES_DIR = "context_trees"
 # CHANGE (2026-10-17): the roots are now read from a text file, one keyword
 # per line (blank lines and repeated keywords are ignored). To run a short
 # list by hand instead, set ROOT_KEYWORDS_FILE = None and fill ROOT_KEYWORDS.
-# ROOT_KEYWORDS_FILE = "diseases.txt"
-ROOT_KEYWORDS_FILE = "prep_drugs.txt"
+ROOT_KEYWORDS_FILE = "diseases.txt"
+# ROOT_KEYWORDS_FILE = "prep_drugs.txt"
 ROOT_KEYWORDS = ["covid"]
 # ROOT_KEYWORDS = ["endometriosis","covid","ketamine","iodine","covid","hypertension"]
 
@@ -102,6 +109,36 @@ MAX_CHILDREN = 5
 # Tree depth cap. Root is depth 1; a node at DEPTH_CAP is still
 # grounded and given a definition, but is not expanded further.
 DEPTH_CAP = 3  # CHANGE (2026-10-17): was 4
+
+
+def search_forms_for(keyword):
+    """Return the forms a keyword is searched as, and the form given to the model.
+
+    CHANGE (2026-11-01):
+    - "_" becomes a space: protamine_sulfate -> "protamine sulfate"
+      (abstracts never contain the "_" form).
+    - A keyword with brackets is searched both as written and without
+      brackets: (ABCD1) -> "(ABCD1)" and "ABCD1"; their doc_ids are merged.
+    - The model (and the keyword-in-definition check) gets the form without
+      brackets only when the whole keyword is wrapped in brackets, e.g.
+      "ABCD1" for (ABCD1); otherwise the form with brackets, e.g.
+      "(r)-atenolol", because "r-atenolol" would be wrong.
+
+    Parameters
+    ----------
+    keyword : str
+
+    Returns
+    -------
+    tuple[list[str], str]
+        (search_forms, search_phrase)
+    """
+    phrase = keyword.replace("_", " ")
+    bare = re.sub(r"[()\[\]{}]", "", phrase).strip(" -")
+    search_forms = list(dict.fromkeys(form for form in [phrase, bare] if form))
+    wrapped = re.fullmatch(r"[(\[{].*[)\]}]", phrase) is not None
+    search_phrase = bare if wrapped and bare else phrase
+    return search_forms, search_phrase
 
 
 def word_bank_dir_for(keyword):
@@ -245,21 +282,35 @@ def process_keyword_into_word_bank(keyword, model, tokenizer, device, root_keywo
         that case.
     """
     keyword_start = time.time()
+
+    # CHANGE (2026-11-01): the keyword is used as a folder and file name, and
+    # "/" made nested folders (ERK1/2 -> word_bank/ERK1/2/), so saving
+    # clusters_ERK1/2.csv crashed and the whole tree was lost. Such keywords
+    # are logged and skipped, before any folder is created.
+    if "/" in keyword:
+        print(f"[{time.strftime('%H:%M:%S')}] {keyword}: skipped, '/' in keyword")
+        append_keyword_log(root_keyword, keyword, 0.0, 0, "skipped: '/' in keyword")
+        return None
+
     entry_dir = word_bank_dir_for(keyword)
     os.makedirs(entry_dir, exist_ok=True)
 
-    representatives_df = build_reps.build_representatives_csv(keyword, output_dir=entry_dir)
+    # CHANGE (2026-11-01): searched, given context and defined by its search
+    # forms (see search_forms_for); folder and file names keep the keyword.
+    search_forms, phrase = search_forms_for(keyword)
+
+    representatives_df = build_reps.build_representatives_csv(keyword, output_dir=entry_dir, search_forms=search_forms)
     if representatives_df is None:
         append_keyword_log(root_keyword, keyword, 0.0, 0, build_reps.NO_RESULT["reason"] or "no result")
         return None
 
-    add_ctx.add_context_windows_to_csv(keyword, cluster_dir=entry_dir)
+    add_ctx.add_context_windows_to_csv(keyword, cluster_dir=entry_dir, search_forms=search_forms)
     csv_path = os.path.join(entry_dir, f"clusters_{keyword}.csv")
     representatives_df = pd.read_csv(csv_path)
 
     evidence_rows = list(zip(representatives_df["doc_id"], representatives_df["intermediate_context"].fillna("")))
     generation_start = time.time()
-    result = gen_def.generate_grounded_definition(model, tokenizer, device, keyword, evidence_rows)
+    result = gen_def.generate_grounded_definition(model, tokenizer, device, phrase, evidence_rows)
     print(f"[{time.strftime('%H:%M:%S')}] {keyword}: definition generated ({time.time() - generation_start:.1f}s)")
 
     generation_path = os.path.join(entry_dir, f"generation_{keyword}.json")
@@ -274,6 +325,8 @@ def process_keyword_into_word_bank(keyword, model, tokenizer, device, root_keywo
 
     entry = {
         "keyword": keyword,
+        "search_phrase": phrase,  # CHANGE (2026-11-01): given to the model
+        "search_forms": search_forms,  # CHANGE (2026-11-01): searched, doc_ids merged
         "definition": parsed.definition if parsed else None,
         "context_level_used": "intermediate",
         "keyword_verified": result["keyword_verified"],
@@ -366,7 +419,27 @@ def build_context_tree(root_keyword, model, tokenizer, device):
                     queue.append(child_node)
 
     fill_definitions(root_node)
+    remove_undefined_children(root_node)  # CHANGE (2026-11-01)
     return root_node
+
+
+def remove_undefined_children(node):
+    """Recursively remove every child node that has no definition.
+
+    CHANGE (2026-11-01): failed nodes (no documents found, skipped, model
+    output that could not be parsed) used to stay in tree.json with
+    definition null and status failed. They are now left out; why each
+    one failed is still in the keyword log. A root with no definition is
+    handled in main (no tree.json is saved).
+
+    Parameters
+    ----------
+    node : dict
+        Modified in place.
+    """
+    node["children"] = [child for child in node["children"] if child.get("definition")]
+    for child in node["children"]:
+        remove_undefined_children(child)
 
 
 def fill_definitions(node):
@@ -415,10 +488,13 @@ def main():
     A root whose tree.json already exists is skipped, so a restarted run
     continues with the first unfinished root. A root that fails with an
     unexpected error is reported and skipped, and the run carries on with
-    the next one; it has no tree.json, so a later run tries it again."""
+    the next one; it has no tree.json, so a later run tries it again.
+    CHANGE (2026-11-01): a root that gets no definition is not saved
+    either (no tree.json), so a later run also tries it again; why it
+    failed is in the keyword log."""
     run_start = time.time()
     root_keywords = load_root_keywords()
-    n_built = n_skipped = n_failed = 0
+    n_built = n_skipped = n_failed = n_undefined = 0
     device = gen_def.get_device()
 
     model, tokenizer = gen_def.load_model_and_tokenizer(device)
@@ -436,6 +512,10 @@ def main():
             tree_start = time.time()
             try:
                 tree = build_context_tree(root_keyword, model, tokenizer, device)
+                if not tree.get("definition"):  # CHANGE (2026-11-01): root without a definition is not saved
+                    n_undefined += 1
+                    print(f"[{time.strftime('%H:%M:%S')}] tree '{root_keyword}': root has no definition, no tree.json saved")
+                    continue
                 os.makedirs(out_dir, exist_ok=True)
                 with open(out_path, "w") as f:
                     json.dump(tree, f, indent=2)
@@ -451,7 +531,7 @@ def main():
         gen_def.unload_model(model, device)
         print(
             f"[{time.strftime('%H:%M:%S')}] model unloaded, whole run total {time.time() - run_start:.1f}s "
-            f"({n_built} trees built, {n_skipped} skipped, {n_failed} failed)"
+            f"({n_built} trees built, {n_skipped} skipped, {n_failed} failed, {n_undefined} roots without a definition)"
         )
 
 

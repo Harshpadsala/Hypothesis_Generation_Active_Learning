@@ -29,6 +29,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "lincRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "lincRNA is a long noncoding RNA transcribed from intergenic regions of yeast and animal genomes, playing important roles in key biological processes."
+        },
+        {
           "keyword": "micropeptides",
           "depth": 3,
           "children": [],
@@ -43,22 +50,15 @@
           "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "pathways",
+          "keyword": "Hmgn1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
-        },
-        {
-          "keyword": "vertebrate-specific",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "vertebrate-specific refers to genes, proteins, or mechanisms that are unique or predominantly found in vertebrates and not in invertebrates."
+          "definition": "Hmgn1 is a vertebrate-specific chromatin architectural protein, encoded by two putative lincRNAs (linc-mipep and linc-wrb), required for the development of vertebrate-specific brain cell types, and involved in NMDA receptor-mediated pathways."
         }
       ],
       "duplicate": false,
-      "definition": "linc-mipep encodes micropeptides with homology to the vertebrate-specific chromatin architectural protein, Hmgn1, and is required for the development of vertebrate-specific brain cell types, with its absence leading to dysregulation of NMDA receptor-mediated pathways."
+      "definition": "linc-mipep is a lincRNA that encodes micropeptides with homology to the vertebrate-specific chromatin architectural protein, Hmgn1, and is required for the development of vertebrate-specific brain cell types."
     },
     {
       "keyword": "activity",

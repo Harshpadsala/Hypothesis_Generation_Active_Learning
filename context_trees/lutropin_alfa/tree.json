@@ -1,7 +1,152 @@
 {
   "keyword": "lutropin_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "hormone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "circulates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "circulates refers to the movement or flow of substances, such as blood, plasma, or information, within a system or across a space"
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "regulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulate is the process of controlling or maintaining the rate or speed of a process, activity, or mechanism, often through the use of rules, standards, or mechanisms."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+    },
+    {
+      "keyword": "stimulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "middleware",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Middleware is a software layer that facilitates communication, data exchange, and management services among disparate applications, systems, or components, often in distributed computing environments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Stimulation refers to a process involving the initiation, recognition, and co-stimulation processes to detect and respond to denial of service attacks in web services, particularly at the service-oriented middleware layer."
+    },
+    {
+      "keyword": "fertilization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "tube",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "tube is a cylindrical structure used in various contexts such as hypersurfaces in quaternionic projective space, components in electrical circuits, and containers for biological samples."
+        },
+        {
+          "keyword": "organism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organism is a living entity capable of performing vital functions such as growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fertilization is the process by which a sperm cell unites with an egg cell, typically occurring in the fallopian tube, leading to the development of a new organism."
+    },
+    {
+      "keyword": "development",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "progress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progress refers to the advancement or development towards a goal, as evidenced by the multitude of developments across various fields including clinical trials supporting PSMA PET scan for prostate cancer, mathematical function extensions, tuberculosis control improvements, quantum gate demonstrations, RFID security advancements, coupled-oscillator array design, free space quantum channel establishment, and MIMO radar system enhancements for drone detection."
+        },
+        {
+          "keyword": "advancement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advancement refers to the progressive development and improvement of technologies, methodologies, and systems, particularly through the application of predictive control (PC) based methods in electric drive and power electronic, and the establishment of explicit models for system behavior prediction."
+        },
+        {
+          "keyword": "contexts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contexts refer to various settings or environments in which specific processes, phenomena, or activities occur, influencing their characteristics, outcomes, or interpretations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+    },
+    {
+      "keyword": "response",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "effectiveness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effectiveness is the capacity of a method, treatment, or system to produce a desired or intended result, as demonstrated through experimental results, simulations, or comparative analysis in various contexts such as medical treatments, technological advancements, and educational interventions."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+    }
+  ],
+  "definition": "Lutropin alfa, a recombinant form of luteinizing hormone, is used in controlled ovarian stimulation for IVF, particularly in women with poor ovarian response, and is part of a fixed-ratio combination with follitropin alfa for follicular development."
 }

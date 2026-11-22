@@ -39,47 +39,76 @@
       "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
     },
     {
-      "keyword": "substance",
+      "keyword": "VEGF",
       "depth": 2,
       "children": [
         {
-          "keyword": "material",
+          "keyword": "angiogenesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
         },
         {
-          "keyword": "chemical",
+          "keyword": "factor-alpha",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemical refers to substances with a definite composition and properties that can participate in chemical reactions, often used in various contexts such as environmental monitoring, medical treatments, and industrial processes."
+          "definition": "factor-alpha is a pro-inflammatory cytokine involved in antitumor immunity and promotion of liver tumorigenesis, also known as tumor necrosis factor-alpha."
         },
         {
-          "keyword": "phytoplankton",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Phytoplankton are marine microorganisms that propel by shape deformation, consisting of rotational forward movement or cyclic beating with distinct spatiotemporal patterns, achieving actuation through rotary motors like in Escherichia coli, dynein motors that produce bending waves like in sperms and in ciliated protozoa, and whole body deformations as observed for marine phytoplankton Eutreptiella gymnastica, with directional swimming regarded as a forward motion by shape deformation at very small Reynolds numbers."
-        },
-        {
-          "keyword": "schemes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Schemes refer to various structured plans or methods implemented in different contexts such as legal nominations, medical treatments, research methodologies, and governmental policies."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+      "definition": "VEGF is a protein that plays a crucial role in angiogenesis and is targeted by anti-angiogenic therapies such as Avastin\u00ae, with implications in cancer treatment, diabetic nephropathy, and wound healing."
+    },
+    {
+      "keyword": "trials",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "experiments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+        },
+        {
+          "keyword": "data",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
+        }
+      ],
+      "duplicate": false,
+      "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
     },
     {
       "keyword": "degeneration",
@@ -89,7 +118,7 @@
           "keyword": "function",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         },
         {
@@ -118,5 +147,5 @@
       "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
     }
   ],
-  "definition": "Bevasiranib is an anti-vascular endothelial growth factor (VEGF) small interfering RNA (siRNA) therapeutic substance intended for use in age-related macular degeneration, which has completed phase 2 trials."
+  "definition": "Bevasiranib is a small interfering RNA molecule targeting VEGF, currently in phase III trials for the treatment of macular degeneration."
 }

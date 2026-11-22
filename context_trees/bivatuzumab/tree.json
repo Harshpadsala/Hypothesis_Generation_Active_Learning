@@ -3,6 +3,28 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
       "keyword": "CD44v6",
       "depth": 2,
       "children": [
@@ -32,63 +54,99 @@
       "definition": "CD44v6 expression is associated with the invasiveness, recurrence, and metastasis of various cancers, and may have a synergistic effect in tumor invasive growth."
     },
     {
-      "keyword": "antibody",
+      "keyword": "application",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "transform",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Transform refers to the process of changing in form, structure, or appearance, often to improve or adapt, as observed in election simulations, field transformation, material composites, and medical procedures."
         },
         {
-          "keyword": "antigens",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         }
       ],
       "duplicate": false,
-      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+      "definition": "Application refers to the use of Fourier transform for efficient regeneration of multilevel multidimensional signals in designing regenerative transmission systems."
     },
     {
-      "keyword": "mertansine",
+      "keyword": "treatment",
       "depth": 2,
       "children": [
         {
-          "keyword": "maytansinoid",
+          "keyword": "condition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Maytansinoid is a potent tubulin-targeting agent used in antibody-drug conjugates (ADCs) for cancer treatment, often linked to monoclonal antibodies through non-cleavable or cleavable linkers, and activated in targeted cancer cells by lysosomal degradation."
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
         },
         {
-          "keyword": "cytotoxic",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "conjugate",
+          "keyword": "improve",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
-        },
-        {
-          "keyword": "antitumor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antitumor refers to agents or mechanisms that inhibit tumor growth or induce tumor cell death."
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
         }
       ],
       "duplicate": false,
-      "definition": "mertansine is a thiol-containing maytansinoid, used as a cytotoxic component in antibody-drug conjugates for cancer treatment."
+      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
     }
   ],
-  "definition": "Bivatuzumab mertansine is a novel CD44v6-targeting humanized monoclonal antibody coupled to the toxin mertansine, used in a phase I dose escalation trial for treating squamous cell carcinomas of the head and neck."
+  "definition": "Bivatuzumab is a humanized monoclonal antibody targeting CD44v6, developed for therapeutic applications in cancer treatment, particularly in head and neck squamous cell carcinoma, and evaluated for safety, maximum tolerated dose, pharmacokinetics, immunogenicity, and therapeutic potential."
 }

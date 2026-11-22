@@ -1,13 +1,17 @@
 {
   "keyword": "n-acetylmethionine",
-  "definition": "N-acetylmethionine is a high-affinity substrate for the enzyme ACY1, used in assays to measure its activity, and is implicated in various metabolic pathways and biological processes, including as a potential biomarker for nonalcoholic steatohepatitis and in the context of oxidative stress and enzyme inactivation.",
+  "search_phrase": "n-acetylmethionine",
+  "search_forms": [
+    "n-acetylmethionine"
+  ],
+  "definition": "n-acetylmethionine serves as a substrate for enzymes such as cystathionase and is involved in the methionine salvage pathway, with roles in various biochemical processes including the hydrolysis of N-acetylarginine and N-acetylmethionine, and as a potential therapeutic agent in conditions like amyotrophic lateral sclerosis and acute kidney injury.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "ACY1",
-    "activity",
-    "stress",
-    "pathways",
-    "biomarker"
+    "cystathionase",
+    "pathway",
+    "hydrolysis",
+    "sclerosis",
+    "injury"
   ]
 }

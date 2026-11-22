@@ -1,11 +1,15 @@
 {
   "keyword": "converter",
-  "definition": "A device that transforms or converts one type of energy or physical quantity into another, often used in various applications such as energy conversion, signal processing, and control systems.",
+  "search_phrase": "converter",
+  "search_forms": [
+    "converter"
+  ],
+  "definition": "converter is a device that transforms one form of energy or physical quantity into another.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "conversion",
-    "processing",
-    "systems"
-  ]
+    "transformation",
+    "quantity"
+  ],
+  "fix": "07 few-shot retry"
 }

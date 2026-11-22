@@ -3,9 +3,16 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "analog",
+      "keyword": "analogue",
       "depth": 2,
       "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
         {
           "keyword": "representation",
           "depth": 3,
@@ -21,87 +28,80 @@
           "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
         },
         {
-          "keyword": "choices",
+          "keyword": "equivalent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
         }
       ],
       "duplicate": false,
-      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
     },
     {
-      "keyword": "fat",
+      "keyword": "tissue",
       "depth": 2,
       "children": [
         {
-          "keyword": "fat-tailed",
+          "keyword": "cellular",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fat-tailed refers to a distribution pattern characterized by a heavy tail, indicating a higher probability of extreme values, commonly observed in various biological, ecological, and financial contexts."
+          "definition": "Cellular automata are discrete dynamical systems that consist of patterns of symbols on a grid, which change according to a locally determined transition rule."
         },
         {
-          "keyword": "tails",
+          "keyword": "organizational",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tails refer to the extended structures in various biological and technological contexts, including cellular components, sperm appendages, lizard appendages, and regenerative processes."
+          "definition": "Organizational refers to the structured arrangement and management of activities, resources, and people within an entity, often to achieve specific goals or functions."
         },
         {
-          "keyword": "distribution",
+          "keyword": "function",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
-        },
-        {
-          "keyword": "t-copula",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A t-copula function is used to describe the joint cumulative distribution function (JCDF) for high-dimensional joint distributions, capturing the fat tail of the error distribution better than the multivariate normal copula."
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "Fat refers to a property of distributions, systems, or structures that exhibit heavy tails or large values, often associated with higher variability and risk, and is used in various contexts such as statistical distributions, biological structures, and network topologies."
+      "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
     },
     {
-      "keyword": "HIV",
+      "keyword": "patients",
       "depth": 2,
       "children": [
         {
-          "keyword": "disease",
+          "keyword": "healthcare",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Healthcare is a system that encompasses the provision of medical services, including the management of health systems, clinical trials infrastructure, and the integration of technology for monitoring and treatment, as well as addressing social and health inequities exacerbated by crises like COVID-19."
         },
         {
-          "keyword": "Virus",
+          "keyword": "care",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
+          "definition": "Care involves meticulous handling and attention to detail in various contexts such as numerical methods, system stability, and control systems to ensure accuracy, stability, and desired performance outcomes."
         },
         {
-          "keyword": "therapy",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
-        },
-        {
-          "keyword": "measures",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Measures refer to the evaluation of various performance indicators such as gain values, phase shifts, conversion efficiencies, and thermal measures in different systems and processes."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+      "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
     },
     {
       "keyword": "lipodystrophy",
@@ -111,7 +111,7 @@
           "keyword": "tissue",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
         },
         {
@@ -126,7 +126,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
         },
         {
           "keyword": "regulation",
@@ -139,7 +139,7 @@
           "keyword": "patients",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
         }
       ],
@@ -147,5 +147,5 @@
       "definition": "Lipodystrophy is a medical condition characterized by the loss of adipose tissue, which can be associated with insulin resistance, and is linked to mutations in the lamin A/C gene, abnormalities in fat cell regulation, and potential genetic contributions, particularly in the context of HIV-infected patients."
     }
   ],
-  "definition": "Tesamorelin is a growth hormone-releasing factor analog used to treat visceral fat accumulation in HIV-infected patients, with effects on reducing visceral adipose tissue and potentially impacting liver fat."
+  "definition": "Tesamorelin is a growth hormone-releasing factor analogue indicated for the reduction of visceral adipose tissue in HIV-infected patients with lipodystrophy."
 }

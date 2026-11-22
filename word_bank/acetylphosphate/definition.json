@@ -1,13 +1,17 @@
 {
   "keyword": "acetylphosphate",
-  "definition": "Acetylphosphate is a low-affinity phosphate donor capable of phosphorylating response regulators like DesR, and is involved in enzymatic reactions such as the NAD+-dependent oxidation to acetyl-CoA and acetylphosphate, and can act as an autocatalytic phosphoryl transfer from low molecular weight phosphates.",
+  "search_phrase": "acetylphosphate",
+  "search_forms": [
+    "acetylphosphate"
+  ],
+  "definition": "Acetylphosphate is a metabolic intermediate formed by the enzymatic conversion of pyruvate, serving as an energy source for calcium transport in skeletal muscle and involved in various enzymatic reactions, including those catalyzed by acetyl-CoA synthetase and glutaconyl-CoA decarboxylase.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "oxidation",
-    "phosphorylation",
-    "regulator",
-    "decarboxylase",
-    "kinetics"
+    "intermediate",
+    "pyruvate",
+    "transport",
+    "muscle",
+    "synthetase"
   ]
 }

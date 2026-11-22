@@ -1,6 +1,152 @@
 {
   "keyword": "gabapentin",
   "depth": 1,
-  "children": [],
-  "definition": null
+  "children": [
+    {
+      "keyword": "anticonvulsant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "seizures",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticonvulsant refers to a drug used to prevent or treat seizures by stabilizing nerve cell activity in the brain."
+    },
+    {
+      "keyword": "pain",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "physical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physical pertains to the tangible, material aspects of existence, often involving the study of forces, motion, and the properties of matter, as well as the application of mechanical principles in biological processes and systems."
+        },
+        {
+          "keyword": "emotional",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Emotional refers to feelings, emotions, or affective states, particularly as they relate to psychological processes, social interactions, and responses to stimuli."
+        },
+        {
+          "keyword": "psychological",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Psychological refers to aspects related to the mind or mental processes, including perception, cognition, emotion, and behavior."
+        },
+        {
+          "keyword": "harm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+        },
+        {
+          "keyword": "illness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Illness is a condition that affects the body, causing discomfort, dysfunction, or disease, often characterized by symptoms that are not precisely clear at each moment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
+    },
+    {
+      "keyword": "neuralgia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pain",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
+        },
+        {
+          "keyword": "nerve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "nerve refers to the central nerve for the interconnection of the industrial Internet, a key component in technology-based intelligent solutions for smart city infrastructures, and a critical element in various physiological processes and medical applications such as auditory nerve stimulation and cochlear implants."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neuralgia refers to persistent, severe, localized pain along the course of a nerve, often described as a sharp, burning, or electric shock-like sensation, typically in the distribution of a specific nerve or nerves."
+    },
+    {
+      "keyword": "seizures",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+    },
+    {
+      "keyword": "epilepsy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "seizures",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+        },
+        {
+          "keyword": "electroencephalogram",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An electroencephalogram is a recording of the electrical activity in the brain obtained through noninvasive electrodes mounted on the scalp, used to analyze brain states, differentiate seizure types, and assess sleep quality."
+        },
+        {
+          "keyword": "focal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Focal is a central point of interest or importance in various contexts, such as in system design, control theory, or optimization problems."
+        },
+        {
+          "keyword": "generalized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'generalized' is used to describe a broad or widespread application or occurrence, as seen in the generalized application of a method across various materials in laser machining, the generalized approach to defining ictal semiology in epilepsy, the generalized lithostratigraphic division in geology, and the generalized use of a diagnostic tool across different patient groups."
+        },
+        {
+          "keyword": "waves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waves refer to periodic oscillations that transfer energy through space and matter, often characterized by their ability to cause motion or force in objects, such as the undulating motion of ocean waves or the oscillatory nature of sound and light waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+    }
+  ],
+  "definition": "Gabapentin is an anticonvulsant drug used to help control partial seizures in the treatment of epilepsy and to manage postherpetic neuralgia, and is also used off-label for neuropathic pain and as part of multimodal pain regimens."
 }

@@ -1,7 +1,108 @@
 {
   "keyword": "dihydrofolic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "active",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Active refers to protocols and systems that are designed to resist active attacks, where adversaries deviate from the protocol description and engage in hostile actions, such as wiretapping or impersonation."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "tetrahydrofolate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "folate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Folate is a water-soluble B vitamin that is crucial for DNA synthesis, cell division, and growth, and is involved in the metabolism of homocysteine."
+        },
+        {
+          "keyword": "homocysteine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Homocysteine is a biomolecule associated with various metabolic and cardiovascular conditions, including hyperhomocysteinemia, which can lead to increased risk of vascular injury and is linked with factors such as elevated plasma homocysteine levels, metabolic syndrome, and cardiovascular diseases."
+        },
+        {
+          "keyword": "reductase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reductase is an enzyme that catalyzes the reduction of molecules, as indicated by its involvement in the reduction of glutathione and the inhibition of dihydrofolate reductase, affecting glutathione levels and DNA synthesis."
+        },
+        {
+          "keyword": "synthase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
+        },
+        {
+          "keyword": "transcarbamoylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcarbamoylase is an enzyme involved in the urea cycle, catalyzing the conversion of carbamoyl phosphate and ornithine to citrulline."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tetrahydrofolate is involved in the remethylation pathway requiring vitamin B12, folate, and the enzyme 5,10-methylene-tetrahydrofolate reductase (MTHFR) for homocysteine remethylation in the kidney and liver, and is a substrate for thymidylate synthase and aspartate transcarbamoylase, with implications in DNA synthesis and repair."
+    }
+  ],
+  "definition": "Dihydrofolic acid is a biologically active compound formed from folic acid in the liver, essential for DNA synthesis, replication, and repair, and is a precursor to tetrahydrofolate."
 }

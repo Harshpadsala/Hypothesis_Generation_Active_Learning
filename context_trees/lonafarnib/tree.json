@@ -50,6 +50,27 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+        },
+        {
+          "keyword": "gene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
+        },
+        {
+          "keyword": "progerin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progerin is a mutant form of prelamin A that accumulates in the nuclei of cells, causing Hutchinson-Gilford progeria syndrome, characterized by alterations in genome architecture, nuclear morphology, epigenetic states, and various phenotypes in mesenchymal lineage cells."
+        },
+        {
           "keyword": "aging",
           "depth": 3,
           "children": [],
@@ -57,22 +78,15 @@
           "definition": "Aging refers to the process of becoming older, which is generally associated with a decline in physical and cognitive functions, and can influence various aspects such as employment, health, and societal roles."
         },
         {
-          "keyword": "lamins",
+          "keyword": "envelope",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Nuclear lamins, which are type V intermediate filament proteins, provide tensile strength to the nucleus and play a role in maintaining nuclear structure, DNA replication and repair, and transcription."
-        },
-        {
-          "keyword": "proteins",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+          "definition": "An envelope is a flat paper container with a closing device, such as a flap or a string, used for sending letters or documents, as well as in various scientific and technological contexts for organizing, storing, or transmitting information."
         }
       ],
       "duplicate": false,
-      "definition": "(HGPS) is a rare and severe premature aging disease caused by mutations in the gene encoding nuclear envelope proteins of A-type lamins."
+      "definition": "Hutchinson-Gilford progeria syndrome (HGPS) is an ultra-rare condition caused by a de novo autosomal dominant mutation in the LMNA gene, resulting in the accumulation of a truncated form of lamin A called progerin, leading to premature aging phenotypes."
     },
     {
       "keyword": "laminopathies",
@@ -82,8 +96,8 @@
           "keyword": "gene",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+          "duplicate": true,
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
         },
         {
           "keyword": "dystrophies",

@@ -1,7 +1,108 @@
 {
   "keyword": "pyrroloquinoline_quinone",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "quinone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acceptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An acceptor is a component in various biomedical and computational models that either receives, processes, or interacts with inputs, such as a cellular acceptor in metabolic pathways, a computational model in pattern recognition, or a component in surgical procedures and data acquisition systems."
+        },
+        {
+          "keyword": "chain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
+        },
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "vaccine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccine is a biological preparation that provides active acquired immunity to a particular infectious disease by stimulating the body's immune response."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "quinone is a chemical compound that acts as an electron acceptor in various biological processes and is involved in the electron transport chain, with applications in treatments for mitochondrial disorders and as a component in certain vaccines and antioxidants."
+    },
+    {
+      "keyword": "cofactor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "graphs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Graphs are used to present data such as performance data for solar cells, temperature versus time during medical procedures, trends in economic indicators, and results from various studies, to illustrate and analyze patterns, relationships, and changes over time."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A cofactor is a substance that is necessary for the activity of an enzyme, as represented by its role in the kth diagonal element of the Laplacian matrix in a weighted digraph of spanning unicyclic graphs."
+    },
+    {
+      "keyword": "dehydrogenase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "hydrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+    }
+  ],
+  "definition": "Pyrroloquinoline quinone is a water-soluble, thermo-stable triglyceride-quinone, widely distributed in nature, characterized as a mammalian vitamin-like redox cofactor, and involved in the biosynthesis of glucose dehydrogenase and other quinoprotein dehydrogenases."
 }

@@ -1,13 +1,18 @@
 {
   "keyword": "(MAO-B)",
-  "definition": "(MAO-B) is an enzyme that primarily distributes in lung, heart, liver, spleen, and kidney, with lesser presence in cerebrum, intestine, and skeletal muscle.",
+  "search_phrase": "MAO-B",
+  "search_forms": [
+    "(MAO-B)",
+    "MAO-B"
+  ],
+  "definition": "MAO-B is an enzyme that metabolizes dopamine and potentially activates exogenous neurotoxicants, with relevance for Parkinson's disease and implicated in various psychiatric and neurological disorders.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "enzyme",
-    "distribution",
-    "lung",
-    "heart",
-    "liver"
+    "dopamine",
+    "neurotoxicants",
+    "disease",
+    "disorders"
   ]
 }

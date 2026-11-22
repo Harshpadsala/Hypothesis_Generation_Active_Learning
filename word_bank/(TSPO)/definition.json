@@ -1,12 +1,18 @@
 {
   "keyword": "(TSPO)",
-  "definition": "(TSPO) is a protein whose expression is increased after traumatic brain injury and has an effect on reducing blood glucose levels.",
+  "search_phrase": "TSPO",
+  "search_forms": [
+    "(TSPO)",
+    "TSPO"
+  ],
+  "definition": "TSPO, formerly known as the peripheral-type benzodiazepine receptor, is an 18-kDa drug- and cholesterol-binding protein localized to the outer mitochondrial membrane and implicated in a variety of cell and mitochondrial functions.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "receptor",
+    "18-kDa",
     "protein",
-    "expression",
-    "injury",
-    "glucose"
+    "membrane",
+    "functions"
   ]
 }

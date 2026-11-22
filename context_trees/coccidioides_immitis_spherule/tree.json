@@ -1,7 +1,137 @@
 {
   "keyword": "coccidioides_immitis_spherule",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "fungal",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fungal refers to organisms belonging to the kingdom Fungi, which includes yeasts, molds, and mushrooms, known for their role in various diseases, infections, and as a source of bioactive compounds."
+    },
+    {
+      "keyword": "vaccine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "preparation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "immunity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vaccine is a biological preparation that provides active acquired immunity to a particular infectious disease by stimulating the body's immune response."
+    },
+    {
+      "keyword": "development",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "progress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progress refers to the advancement or development towards a goal, as evidenced by the multitude of developments across various fields including clinical trials supporting PSMA PET scan for prostate cancer, mathematical function extensions, tuberculosis control improvements, quantum gate demonstrations, RFID security advancements, coupled-oscillator array design, free space quantum channel establishment, and MIMO radar system enhancements for drone detection."
+        },
+        {
+          "keyword": "advancement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advancement refers to the progressive development and improvement of technologies, methodologies, and systems, particularly through the application of predictive control (PC) based methods in electric drive and power electronic, and the establishment of explicit models for system behavior prediction."
+        },
+        {
+          "keyword": "contexts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contexts refer to various settings or environments in which specific processes, phenomena, or activities occur, influencing their characteristics, outcomes, or interpretations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+    },
+    {
+      "keyword": "coccidioidomycosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "immitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coccidioides immitis is a fungus that can cause a potentially severe infection known as coccidioidomycosis, primarily identified through biochemical testing and radiographic evidence of pulmonary involvement."
+        },
+        {
+          "keyword": "posadasii",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "posadasii is a dimorphic fungus species endemic to the Southwestern United States and Central and South America, known to cause coccidioidomycosis or Valley Fever, with potential for disseminated disease."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "mycosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mycosis refers to a fungal infection of the skin or nails, often presenting with symptoms such as rash, scaling, and discoloration."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Coccidioidomycosis, also known as Valley Fever, is a potentially severe infection caused by dimorphic fungi Coccidioides immitis and Coccidioides posadasii, endemic in the southwestern United States, and can present with a range of symptoms from asymptomatic to severe, including respiratory and systemic involvement."
+    }
+  ],
+  "definition": "Coccidioides immitis spherule is a fungal structure used in vaccine development for protection against coccidioidomycosis."
 }

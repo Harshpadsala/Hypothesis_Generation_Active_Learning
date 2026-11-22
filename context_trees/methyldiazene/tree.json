@@ -3,71 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "methyl",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "group",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
-        },
-        {
-          "keyword": "atom",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An atom with n unpaired electrons has an effective magnetic moment of (1) \u03bceff=n(n+2)\u03bcB, where (In the spirit of order-of-magnitude calculations, I will use single-digit precision for all quantities) (2) \u03bcB=Bohrmagneton=9\u00d710\u221224JT, For iron atoms, n is at most 5, and a complex of 40 aligned Fe atoms would therefore have a magnetic moment of at best (3) m=40\u00d75(5+2)\u03bcB=2\u00d710\u221221JT."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Methyl is a chemical group consisting of one carbon atom bonded to three hydrogen atoms, often denoted as -CH3, which is a fundamental unit in organic chemistry and is involved in various chemical reactions and compounds."
-    },
-    {
-      "keyword": "diazene",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "reduction-oxidation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reduction-oxidation is a biological process involving electron transfer reactions that are central to metabolic pathways, immune responses, and cellular signaling, often associated with the generation of reactive oxygen species and modulation of kinases and transcriptional control pathways."
-        },
-        {
-          "keyword": "RPA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "RPA refers to both a method for quantifying salmon thyroid-stimulating hormone mRNA expression and a measure of public expenditure prioritization in governments, predicting lower homicide levels with effective resource allocation."
-        },
-        {
-          "keyword": "ssDNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "ssDNA refers to single-stranded DNA, a type of nucleic acid that plays a crucial role in various biological processes such as replication, recombination, and repair."
-        },
-        {
-          "keyword": "intermediate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Intermediate refers to a state or level that is between two extremes or stages, often used to describe a transitional phase or a point between two distinct conditions."
-        },
-        {
-          "keyword": "reactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Diazene is a chemical entity characterized by its involvement in reduction-oxidation regulation of RPA ssDNA binding activity, transformation into a reactive intermediate during peptide synthesis, and presence in various chemical reactions and metabolic pathways."
-    },
-    {
       "keyword": "oxidation",
       "depth": 2,
       "children": [
@@ -104,92 +39,134 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "Solid oxide fuel cells (SOFCs) are electrochemical conversion devices that typically consist of contiguous electrical and ionic conduction solid phases in an interconnected porous structure, with performance and lifetime strongly dependent on electrode microstructure."
         }
       ],
       "duplicate": false,
       "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
     },
     {
-      "keyword": "EPR",
+      "keyword": "monomethylhydrazine",
       "depth": 2,
       "children": [
         {
-          "keyword": "resonance",
+          "keyword": "propellant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resonance refers to the amplified impact and heightened significance of stories shared by Indigenous individuals, particularly on the day following the inauguration of the first Native American presidential cabinet member, as part of efforts to broaden American historical narratives."
+          "definition": "Propellant is a substance used to propel an object, such as in rocket engines or inhalers, often involving rapid vaporization to produce thrust or deliver medication."
         },
         {
-          "keyword": "fields",
+          "keyword": "toxic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fields are areas of land used for agricultural purposes, including the cultivation of crops and the rearing of livestock."
+          "definition": "Toxic refers to substances or conditions that are harmful, poisonous, or damaging to living organisms, often causing adverse effects or death."
         },
         {
-          "keyword": "radiation",
+          "keyword": "intermediate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+          "definition": "Intermediate refers to a state or level that is between two extremes or stages, often used to describe a transitional phase or a point between two distinct conditions."
         },
         {
-          "keyword": "dynamics",
+          "keyword": "toxicity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+          "definition": "Toxicity refers to the degree to which a chemical substance or a particular form of energy can cause harm to an organism, including the adverse effects of chemicals, drugs, and other potentially harmful substances on living organisms."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
         }
       ],
       "duplicate": false,
-      "definition": "Electron paramagnetic resonance (EPR) is a technique used to study materials with unpaired electrons, employing magnetic fields and electromagnetic radiation to determine the electronic structure and dynamics."
+      "definition": "Monomethylhydrazine is a toxic chemical compound used as a rocket propellant and a metabolic intermediate in the toxicity of certain mushrooms, known to be involved in the formation of monomethylhydrazine toxins and studied for its effects on various biological systems."
     },
     {
-      "keyword": "spectroscopy",
+      "keyword": "methanol",
       "depth": 2,
       "children": [
         {
-          "keyword": "radiation",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
-        },
-        {
-          "keyword": "interaction",
+          "keyword": "solvent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
         },
         {
-          "keyword": "identification",
+          "keyword": "alcohol",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+          "definition": "Alcohol is a substance that, when ingested, can lead to conditions such as cirrhosis of the liver, and is associated with various health risks including hypertension, cardiovascular diseases, and is a contributing factor to criminal activities such as rape."
         },
         {
-          "keyword": "quantification",
+          "keyword": "extraction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Quantification is the process of measuring and analyzing numerical values to determine the quantity, extent, or volume of a variable or phenomenon."
+          "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
         },
         {
-          "keyword": "substances",
+          "keyword": "chromatography",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+        },
+        {
+          "keyword": "precursor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
         }
       ],
       "duplicate": false,
-      "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+      "definition": "Methanol is a chemical solvent and a simple alcohol used in various biological extraction and chromatography processes, as well as a precursor to formaldehyde and other chemicals."
+    },
+    {
+      "keyword": "methane",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hydrocarbon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hydrocarbon is a compound consisting entirely of hydrogen and carbon, typically found in fossil fuels and used as a source of energy or chemical feedstock."
+        },
+        {
+          "keyword": "gas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gas is a substance in the gaseous state, which is typically less dense than air and can be ignited or compressed, used as a fuel or for heating, and is found in various applications such as lighting systems and chemical analysis."
+        },
+        {
+          "keyword": "source",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Source refers to the origin or point from which something originates, emanates, or is derived, as well as the starting point of a process or chain of events."
+        },
+        {
+          "keyword": "digestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Digestion is the biological process by which the body breaks down food into smaller components for absorption and energy production."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Methane is a hydrocarbon gas that can be produced through anaerobic digestion of organic material, used as a fuel source, and is a significant greenhouse gas with a high global warming potential."
     }
   ],
-  "definition": "Methyldiazene is a chemical compound characterized by the presence of a methyl group attached to a diazene moiety, as evidenced by its formation in the oxidation of monomethylhydrazine and its detection in N2-dependent EPR spectroscopic analysis."
+  "definition": "Methyldiazene refers to a chemical compound that is a product of the oxidation of monomethylhydrazine, characterized by its formation under specific conditions and its reactivity in various chemical processes."
 }

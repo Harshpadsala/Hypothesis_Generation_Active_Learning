@@ -48,10 +48,31 @@
     {
       "keyword": "(PKC\u03b2)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "PLC\u03b3",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PLC\u03b3 is a phospholipase C isoform activated by tyrosine kinase activity of activated receptors of polypeptide growth factors and is involved in signaling pathways such as RAS-MAPK, PI3K/AKT, and PLC\u03b31."
+        },
+        {
+          "keyword": "mutations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "PKC\u03b2 is a pivotal signaling molecule downstream of PLC\u03b3, frequently mutated in cutaneous T-cell lymphoma, and implicated in B-cell receptor signaling, with unexpected roles in T-cell receptor signaling."
     },
     {
       "keyword": "tumors",

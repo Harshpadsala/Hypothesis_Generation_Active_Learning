@@ -1,13 +1,15 @@
 {
   "keyword": "anti-TNF\u03b1",
-  "definition": "anti-TNF\u03b1 refers to therapeutic agents targeting the TNF-alpha cytokine to modulate immune response in inflammatory diseases.",
+  "search_phrase": "anti-TNF\u03b1",
+  "search_forms": [
+    "anti-TNF\u03b1"
+  ],
+  "definition": "anti-TNF\u03b1 antibody inhibits by approximately 50% the release of IL-6 induced by TNF\u03b1 stimulation.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "agents",
-    "TNF-alpha",
-    "cytokine",
-    "response",
-    "diseases"
+    "TNF\u03b1",
+    "IL-6",
+    "antibody"
   ]
 }

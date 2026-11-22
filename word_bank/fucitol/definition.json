@@ -1,13 +1,17 @@
 {
   "keyword": "fucitol",
-  "definition": "Fucitol is a monosaccharide product of the \u03b2-elimination of O-fucose, detectable by chromatographic analysis and conversion from O-linked fucose, particularly in the context of autofucosylation reactions and its susceptibility to mild base.",
+  "search_phrase": "fucitol",
+  "search_forms": [
+    "fucitol"
+  ],
+  "definition": "Fucitol is a monosaccharide that can be released from the EGF repeat by alkali-induced \u03b2-elimination and is identified as a product in various analytical methods.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "monosaccharide",
     "\u03b2-elimination",
-    "analysis",
-    "O-fucose",
-    "autofucosylation"
-  ]
+    "chromatography",
+    "GC-MS"
+  ],
+  "fix": "07 few-shot retry"
 }

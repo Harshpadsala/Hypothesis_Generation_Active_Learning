@@ -32,69 +32,47 @@
       "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
-      "keyword": "microglia",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "brain",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "activation",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with reference to the reduction of activation voltage and increase of switching speed in electronic components."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "phagocytosis",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Phagocytosis is a cellular process involving the engulfment and digestion of particles, including bacteria and cellular debris, by specialized cells such as macrophages and neutrophils."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
         },
         {
-          "keyword": "states",
+          "keyword": "business",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "Microglia are immune cells in the brain that, upon activation, can exhibit phagocytic activity and are involved in the response to injury and inflammation, characterized by distinct transcriptional reactive states."
-    },
-    {
-      "keyword": "monocytes",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "immunity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
-        },
-        {
-          "keyword": "atherosclerosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Atherosclerosis is the deadliest type of heart disease caused by soft or 'vulnerable' plaque formation in the coronary arteries."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Monocytes are part of our innate immunity, the body's ancient surveillance system that flags dangers, pathogens, and injuries, and are recruited to growing atherosclerotic lesions."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
       "keyword": "cells",
@@ -131,7 +109,50 @@
       ],
       "duplicate": false,
       "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+    },
+    {
+      "keyword": "macrophages",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "phagocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phagocytes are immune cells that engulf and digest pathogens and cellular debris, playing a crucial role in innate immunity and tissue homeostasis."
+        },
+        {
+          "keyword": "homeostasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Homeostasis refers to the maintenance of stable internal physiological and chemical conditions necessary for survival, as demonstrated by its role in cellular processes, organismal health, and response to environmental changes."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        },
+        {
+          "keyword": "lysozyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lysozyme is a humoral factor that plays key roles in defending the mucosal compartment by protecting against antigens, inhaled particles, and resident microorganisms, and is involved in immune responses and enzymatic activities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Macrophages are immune cells that remove debris, destroy microorganisms, process antigens, kill abnormal cells, and secrete substances like lysozyme and Interferon, playing crucial roles in tissue homeostasis and immunity."
     }
   ],
-  "definition": "Meclocycline is a tetracycline antibiotic identified as an activator of human microglia and monocytes, potentially useful in curbing the growth of brain tumor initiating cells (BTICs)."
+  "definition": "Meclocycline is a tetracycline antibiotic identified for its activity against clinical UPEC strain UTI89 and used in the treatment of acne vulgaris, with effects on human T cells and macrophages."
 }

@@ -3,62 +3,90 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "flavonoid",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "compound",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "receptors",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "antioxidant",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
         },
         {
-          "keyword": "antimicrobial",
+          "keyword": "business",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "Flavonoid is a bioactive compound known to modulate GABA type A receptors and exhibit antioxidant properties, potentially beneficial for Alzheimer's disease treatment and possessing antimicrobial activity."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
-      "keyword": "Agent",
+      "keyword": "disruption",
       "depth": 2,
       "children": [
         {
-          "keyword": "importation",
+          "keyword": "model",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Importation is the act of bringing goods, services, people, or information into a country from abroad, often to address shortages or take advantage of lower costs, which can lead to policy discussions on regulation and control."
+          "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
         },
         {
-          "keyword": "opportunities",
+          "keyword": "kinases",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The concept of opportunities encompasses new possibilities and avenues for exploration, advancement, and application across various fields such as experimental physics, renewable energy integration, pedagogy, and waste management."
+          "definition": "Kinases are a family of serine/threonine kinases that produce multiple cellular responses, including changes in cell-cycle control, DNA repair, apoptosis, autophagy, and telomere maintenance, as well as pathways involving RNA processing and modulation of energy metabolism, especially when human mutations in key components of this signaling cascade cause genome instability and cancer."
+        },
+        {
+          "keyword": "network",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
+        },
+        {
+          "keyword": "fistulas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fistulas are abnormal connections between blood vessels or organs, often resulting from surgical procedures, infections, or congenital defects, that can lead to complications such as obstruction, pressure necrosis, and fistulas themselves."
+        },
+        {
+          "keyword": "coupling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coupling refers to the process of connecting or joining two or more entities, systems, or concepts, often to enhance performance, functionality, or security."
         }
       ],
       "duplicate": false,
-      "definition": "An individual or entity that acts or intervenes in a particular situation, often with the intent to influence or control outcomes, such as a customs agent preventing excessive importation or a musical agent advising on career opportunities."
+      "definition": "Disruption refers to the interruption or disturbance of normal function, stability, or continuity in various contexts such as engine control systems, cellular signaling, visual classification, fluid dynamics, power systems, and medical conditions."
     },
     {
       "keyword": "vasculature",
@@ -97,6 +125,42 @@
       "definition": "Vasculature refers to the network of blood vessels in an organism, including arteries, veins, and capillaries, which are essential for the transportation of blood."
     },
     {
+      "keyword": "supply",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "source",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Source refers to the origin or point from which something originates, emanates, or is derived, as well as the starting point of a process or chain of events."
+        },
+        {
+          "keyword": "resources",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resources refer to various entities such as energy, materials, and information utilized in processes or systems, including the fabrication of devices, optimization of communication networks, and provision of healthcare services."
+        },
+        {
+          "keyword": "goods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Goods are manufactured items that are frequently subject to becoming outdated by newer designs before reaching their useful life span, reflecting a modern trend towards shorter life cycles for cheaper products."
+        },
+        {
+          "keyword": "services",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Services refer to the various functionalities and support provided to end-users, including energy provision through microgrids (MGs), enhanced traffic efficiency through connected and automated vehicles (CAVs), and data-driven market trend predictions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Supply refers to the provision or availability of something needed or required, particularly in the context of resources, goods, or services, often dependent on an external energy source and ceasing when that source is removed."
+    },
+    {
       "keyword": "ischemia",
       "depth": 2,
       "children": [
@@ -104,7 +168,7 @@
           "keyword": "supply",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Supply refers to the provision or availability of something needed or required, particularly in the context of resources, goods, or services, often dependent on an external energy source and ceasing when that source is removed."
         },
         {
@@ -131,50 +195,7 @@
       ],
       "duplicate": false,
       "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
-    },
-    {
-      "keyword": "necrosis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "death",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "tissues",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
-        },
-        {
-          "keyword": "ischemia",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
-        },
-        {
-          "keyword": "trauma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Trauma refers to severe physical injury or wound, often associated with significant psychological impact, as indicated by its mention in various contexts such as economic and financial structure disruptions, leading causes of death and disability, and the need for specialized medical care in resource-constrained settings."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Necrosis refers to the pathological death of cells or tissues in the body, often resulting from factors such as ischemia, toxins, or trauma, leading to a cascade of disorders affecting the whole body."
     }
   ],
-  "definition": "Vadimezan is a flavonoid, non-tubulin-binding Tumor-Vascular Disrupting Agent (Tumor-VDA) that induces breakdown of established tumor vasculature, leading to tumor ischemia and extensive necrosis, with limited effects on angiogenesis at the tumor periphery."
+  "definition": "Vadimezan is a small-molecule, flavonoid tumor-vascular disrupting agent that induces breakdown of established tumor vasculature, leading to tumor ischemia and extensive necrosis, with limited effects on angiogenesis at the tumor periphery."
 }

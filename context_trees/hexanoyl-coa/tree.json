@@ -3,48 +3,76 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "substrate",
+      "keyword": "dehydrogenase",
       "depth": 2,
       "children": [
         {
-          "keyword": "surface",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "The exterior boundary or outermost layer of an object or structure, as referenced in various contexts such as lymphocyte infiltration in seminoma tissue, flag placement on the lunar surface during the Apollo 11 mission, and the exterior of buildings and devices."
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
-          "keyword": "material",
+          "keyword": "hydrogen",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
         }
       ],
       "duplicate": false,
-      "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+      "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
     },
     {
-      "keyword": "determination",
+      "keyword": "transferase",
       "depth": 2,
       "children": [
         {
-          "keyword": "decision-making",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Decision-making is the process of choosing a course of action from among multiple alternatives, often involving real-time information from network-connected physical devices and contributing to various fields such as healthcare, environmental science, and business strategy."
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
-          "keyword": "problem-solving",
+          "keyword": "catalyze",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Problem-solving is a cognitive process that involves identifying, analyzing, and resolving problems through a series of steps, often including defining the problem, generating potential solutions, evaluating and selecting the best solution, and implementing and monitoring the chosen solution."
+          "definition": "catalyze is to initiate or accelerate a process, development, or change."
+        },
+        {
+          "keyword": "groups",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, 'groups' refer to collections of entities that share common characteristics or are organized for a specific purpose, such as constituent groups of a publication, numerical flux functions, research groups, sensor node coalitions, and user groups in communication networks."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         }
       ],
       "duplicate": false,
-      "definition": "Determination is the process of establishing or ascertaining something with certainty, often involving decision-making or problem-solving."
+      "definition": "Transferase is an enzyme that catalyzes the transfer of specific functional groups from one molecule to another."
     },
     {
       "keyword": "biosynthesis",
@@ -76,70 +104,77 @@
       "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
     },
     {
-      "keyword": "HI0828",
+      "keyword": "acyl-CoA",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "acids",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
         },
         {
-          "keyword": "encoded",
+          "keyword": "\u03b2-oxidation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Encoded refers to the representation or transmission of information using specific codewords or signals, often for secure communication or data storage purposes."
+          "definition": "\u03b2-oxidation is a metabolic process involving the degradation of fatty acids within mitochondria and peroxisomes, generating acetyl-CoA which enters the tricarboxylic acid cycle to produce ATP"
         },
         {
-          "keyword": "gene",
+          "keyword": "metabolism",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         },
         {
-          "keyword": "influenzae",
+          "keyword": "esterification",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Haemophilus influenzae is a bacterium that can cause respiratory tract infections and epiglottitis, and is targeted by vaccines and antibiotics."
-        },
-        {
-          "keyword": "fold",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A method to construct an effectively distributed protocol that solves the finite-time consensus problem of SMASs and improves the convergence rate of systems, especially when the initial disagreement state is large."
+          "definition": "Esterification is a chemical reaction that forms an ester as the reaction product from an alcohol and an acid."
         }
       ],
       "duplicate": false,
-      "definition": "HI0828 is a protein encoded by the HI0828 gene of Haemophilus influenzae, characterized by an \u03b1/\u03b2 ferredoxin-like fold as determined by its crystal structure."
+      "definition": "Acyl-CoA refers to a group of coenzymes that play a key role in energy metabolism, particularly in the esterification of fatty acids and their subsequent \u03b2-oxidation."
     },
     {
-      "keyword": "activity",
+      "keyword": "enzyme",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "catalyst",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "catalyst accelerates or precipitates processes such as the implementation of Convolutional Neural Networks on embedded devices, the selection of optimal edge servers using the Cuckoo search method, and the facilitation of secure transactions in blockchain protocols."
         },
         {
-          "keyword": "goal",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
     }
   ],
-  "definition": "hexanoyl-coa is a substrate used in kinetic parameter determination reactions and involved in the biosynthesis of cannabinoids, not catalyzed by HI0828 or exhibiting esterase activity."
+  "definition": "Hexanoyl-CoA is a substrate for various enzymes, involved in the biosynthesis of cannabinoids and other metabolic pathways, and is recognized by specific enzymes such as medium-chain acyl-CoA dehydrogenase and fatty acyl-CoA transferase."
 }

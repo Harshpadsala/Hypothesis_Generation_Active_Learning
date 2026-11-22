@@ -3,72 +3,178 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "pregnancy",
+      "keyword": "calcium",
       "depth": 2,
       "children": [
         {
-          "keyword": "mellitus",
+          "keyword": "formation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
         },
         {
-          "keyword": "ultrasound",
+          "keyword": "function",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "ultrasound is a diagnostic imaging technique using high-frequency sound waves to produce images of structures within the body, commonly used for examining the abdomen, heart, blood vessels, and other organs, and for guiding needle placement in minimally invasive procedures."
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         },
         {
-          "keyword": "malformation",
+          "keyword": "signaling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Malformation refers to an abnormal structure or position of an organ or tissue, often present from birth and potentially associated with genetic syndromes or environmental factors."
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         }
       ],
       "duplicate": false,
-      "definition": "Pregnancy is a condition in which a female's uterus supports the development of an embryo and fetus, as evidenced by ultrasound detection of fetal malformations and gestational diabetes mellitus."
+      "definition": "Calcium is a chemical element that plays a critical role in bone formation, muscle function, and various cellular processes, including the regulation of intracellular signaling pathways and ion channel activity."
     },
     {
-      "keyword": "predictive_performance",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "ROC_curve",
+      "keyword": "phosphorus",
       "depth": 2,
       "children": [
         {
-          "keyword": "ability",
+          "keyword": "DNA",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "ability is the capacity to anticipate and navigate through challenging situations, which is refined through experience and volume."
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
         },
         {
-          "keyword": "threshold",
+          "keyword": "RNA",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Threshold is a predefined value used to determine the point at which a particular condition is met, such as the onset of a physiological response, the initiation of a control mechanism, or the transition between different states or phases."
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "ATP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+        },
+        {
+          "keyword": "fertilizers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fertilizers are substances used to supply essential nutrients to plants to promote growth, typically including a combination of organic and inorganic materials."
+        },
+        {
+          "keyword": "prediction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prediction is the act of forecasting or estimating future events or outcomes based on current data, trends, or models."
         }
       ],
       "duplicate": false,
-      "definition": "ROC_curve is a graphical plot illustrating the diagnostic ability of a binary classifier system as its discrimination threshold is varied."
+      "definition": "Phosphorus is a chemical element that is essential for life, involved in various biological processes such as DNA, RNA, and ATP synthesis, and is a key component of agricultural fertilizers, with applications ranging from water quality prediction models to micromotor fabrication and soil nutrient analysis."
     },
     {
-      "keyword": "area_under_curve",
+      "keyword": "cancer",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "osteoporosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deterioration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
+        },
+        {
+          "keyword": "fractures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fractures are breaks or cracks in bones or other rigid structures such as teeth or ceramics, often resulting from trauma, disease, or repetitive stress."
+        },
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "model",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
+        },
+        {
+          "keyword": "pattern",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pattern refers to a consistent and repeatable arrangement or sequence, such as an A-line or B-line pattern observed in ultrasound diagnostics, a synchronized formation in multi-agent systems, or a specific switching sequence in electronic control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
     }
   ],
-  "definition": "Vitamin_D is a significant factor associated with pregnancy outcomes, as indicated by its moderate predictive performance in ROC curve analysis."
+  "definition": "Vitamin D is essential for bone health, associated with reduced risk of various cancers, regulates the immune system, and is involved in calcium and phosphorus metabolism, with deficiency linked to increased risk of infections, autoimmune disorders, and cardiovascular diseases."
 }

@@ -1,7 +1,109 @@
 {
   "keyword": "adenylosuccinic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "dicarboxylate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+        },
+        {
+          "keyword": "polymers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polymers are large-scale molecules used in various applications, including dynamic light scattering for studying their dynamics, smart polymers for treating airway collapse, and fibre-reinforced polymers for modern construction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dicarboxylate refers to a dicarboxylic acid or its derivatives, often involved in transport processes, metabolic pathways, and as ligands in coordination polymers."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "myopathies",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "involvement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Involvement refers to the active participation or engagement in processes, systems, or decision-making across various contexts such as interdisciplinary approaches, autonomous systems, research, and engineering solutions."
+        },
+        {
+          "keyword": "severity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Severity refers to the intensity or seriousness of a condition, event, or phenomenon, often used to describe the impact or consequences on health, economic, or environmental aspects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Myopathies are a heterogeneous group of connective tissue diseases (CTD) that can present with both muscular and extramuscular involvement, affect multiple organs, and have a wide range of severity."
+    }
+  ],
+  "definition": "Adenylosuccinic acid (ASA) is a small molecule dicarboxylate that could be a strong clinical development candidate for inherited myopathies involving dysregulated purine nucleotide metabolism."
 }

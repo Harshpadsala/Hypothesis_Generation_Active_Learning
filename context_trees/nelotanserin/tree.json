@@ -3,78 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "parasomnias",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disturbances",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disturbances refer to various disruptions or irregularities that affect systems, processes, or measurements, often requiring correction or mitigation."
-        },
-        {
-          "keyword": "sleepwalking",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sleepwalking is a parasomnia characterized by complex behaviors initiated during non-rapid eye movement sleep without full consciousness, often including sitting up in bed, walking, or manipulating objects, typically associated with incomplete arousal from deep sleep."
-        },
-        {
-          "keyword": "terrors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Terror refers to intense fear or dread, often associated with nightmares, sleep disturbances, and parasomnias, as well as metaphorically with global threats and conflicts."
-        },
-        {
-          "keyword": "erections",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Erectile function and related phenomena, including spontaneous erections, induced erections, and erectile dysfunction, often associated with various medical conditions and treatments."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Parasomnias are undesirable physical phenomena, events, or experiences that occur while falling asleep, being asleep, or while waking up from sleep, including a wide variety of sleep disturbances such as sleepwalking, night terrors, and sleep-related painful erections."
-    },
-    {
-      "keyword": "antagonists",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "pharmacology",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
-        },
-        {
-          "keyword": "substances",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
-        },
-        {
-          "keyword": "receptors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
-        },
-        {
-          "keyword": "enzymes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
-    },
-    {
       "keyword": "agonist",
       "depth": 2,
       "children": [
@@ -95,7 +23,87 @@
       ],
       "duplicate": false,
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "disturbances",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "noise",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "noise refers to unwanted or disruptive sounds, often considered as disruptive or unpleasant, affecting environments, systems, or processes."
+        },
+        {
+          "keyword": "timing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The timing of ocular sonography diagnosis of DR complications is crucial, as it helps determine the clinical treatment or timing of surgery and predict visual outcomes."
+        },
+        {
+          "keyword": "instabilities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Instabilities refer to a general phenomenon characterized by the onset of irregular or unpredictable behavior in systems, often leading to pattern formation, self-organization, or structural changes, as observed in various scientific contexts such as reaction-diffusion systems, biological growth, and physical processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Disturbances refer to various disruptions or irregularities that affect systems, processes, or measurements, often requiring correction or mitigation."
+    },
+    {
+      "keyword": "dementia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deterioration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
+        },
+        {
+          "keyword": "neuroses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuroses are characterized by high values for eight of nine criteria for discrimination, indicating marked neuroticism, particularly in patients unable to regularly wear dentures, and are associated with conditions such as anxiety, depression, and various psychiatric comorbidities."
+        },
+        {
+          "keyword": "activities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activities encompass research and development efforts aimed at creating, improving, and innovating various technologies, devices, and systems across multiple fields such as optoelectronics, photonic platforms, semiconductor fabrication, antenna design, computational electromagnetism, and aeroacoustics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dementia is a progressive degenerative dementia, which appears with intellectual deterioration and neuroses, leading to impaired daily living activities."
+    },
+    {
+      "keyword": "hallucinations",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "schizophrenia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Schizophrenia is a mental disorder characterized by disruptions in thought processes, perceptions, emotional responsiveness, and social behavior, often involving symptoms such as delusions, hallucinations, and cognitive impairments."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hallucinations are perceptual experiences that occur in the absence of an external stimulus, often characterized by vivid sensory perceptions such as hearing voices or seeing visions, as seen in conditions like schizophrenia, Parkinson's disease, and postpartum psychosis."
     }
   ],
-  "definition": "Nelotanserin is a compound acting as an inverse agonist at 5-HT2A serotonin receptors, used for the prophylaxis and treatment of REM sleep disorders."
+  "definition": "Nelotanserin is a potent, selective 5-HT(2A) inverse agonist in development for the treatment of behavioral disturbances, including visual hallucinations, in patients with Lewy body dementia."
 }

@@ -67,7 +67,7 @@
           "keyword": "diabetes",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
         },
         {
@@ -82,41 +82,48 @@
       "definition": "Obesity is a condition characterized by excess adipose deposition below the skin layer and in abdominal cavities, often associated with health problems such as diabetes, high blood pressure, respiratory ailments, and more."
     },
     {
-      "keyword": "inhibitors",
+      "keyword": "diabetes",
       "depth": 2,
       "children": [
         {
-          "keyword": "enzymes",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
-          "keyword": "function",
+          "keyword": "levels",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
         },
         {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "suppression",
+          "keyword": "insulin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
         }
       ],
       "duplicate": false,
-      "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
     }
   ],
-  "definition": "Cetilistat is a pancreatic lipase inhibitor approved for management of obesity, particularly after the serious adverse effects exhibited by its analogue orlistat."
+  "definition": "Cetilistat is a pancreatic lipase inhibitor approved for the management of obesity, derived from Alizyme's research program, and under investigation for potential management of type 2 diabetes."
 }

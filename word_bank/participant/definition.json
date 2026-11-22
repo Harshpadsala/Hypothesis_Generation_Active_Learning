@@ -1,12 +1,17 @@
 {
   "keyword": "participant",
-  "definition": "An individual involved in a study, program, or activity, often contributing data or experiences for analysis or collaboration.",
+  "search_phrase": "participant",
+  "search_forms": [
+    "participant"
+  ],
+  "definition": "Participant refers to individuals involved in various activities, studies, or systems, such as clinical trials, drone tracking, insurance purchasing, or educational programs, often contributing data, experiences, or outcomes relevant to the research or process.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "data",
-    "experiences",
-    "analysis",
-    "collaboration"
-  ]
+    "trial",
+    "tracking",
+    "purchasing",
+    "program"
+  ],
+  "fix": "07 few-shot retry"
 }

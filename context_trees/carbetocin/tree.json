@@ -5,9 +5,45 @@
     {
       "keyword": "oxytocin",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "induction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Induction is the process in which an electric current is produced by the relative motion between a conductor and a magnetic field."
+        },
+        {
+          "keyword": "hemorrhage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hemorrhage is a condition characterized by excessive bleeding, either internally or externally, often resulting from injury, disease, or other medical complications, and can lead to significant health risks such as stroke or organ failure."
+        },
+        {
+          "keyword": "uterotonic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A uterotonic agent is a medication used to induce contraction of the uterus, typically administered during the third stage of labor or to manage postpartum hemorrhage."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
+        }
+      ],
       "duplicate": false,
-      "definition": null
+      "definition": "Oxytocin is involved in childbirth, breastfeeding, and social interactions, and is used in labor induction, with its effectiveness compared to other methods in reducing postpartum hemorrhage and shortening operation time."
     },
     {
       "keyword": "synthetic",
@@ -96,7 +132,7 @@
           "keyword": "induction",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Induction is the process in which an electric current is produced by the relative motion between a conductor and a magnetic field."
         },
         {

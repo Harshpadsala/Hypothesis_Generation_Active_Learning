@@ -1,7 +1,158 @@
 {
   "keyword": "feruloyl_coenzyme_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "feruloyl",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "esterases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Esterases are enzymes that hydrolyze esters, playing roles in drug metabolism, including the rapid hydrolysis of remifentanil by tissue esterases, and are involved in the metabolism of various substances such as succinylcholine and fentanyl."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "esterification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Esterification is a chemical reaction that forms an ester as the reaction product from an alcohol and an acid."
+        },
+        {
+          "keyword": "transesterification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transesterification is a chemical reaction process involving the exchange of ester groups between an alcohol and a carboxylic acid, often catalyzed by an enzyme or chemical catalyst, resulting in the production of esters and glycerol, commonly used in the production of biodiesel from vegetable oils."
+        },
+        {
+          "keyword": "feruloyl-CoA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Feruloyl-CoA is a substrate for enzymes involved in the biosynthesis of various compounds, including coumarins, curcuminoids, and vanillin, and is also a product of the phenylpropanoid pathway."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Feruloyl esterases are enzymes that cleave ester bonds and synthesize high-added value molecules through esterification and transesterification reactions, particularly acting on feruloyl-CoA."
+    },
+    {
+      "keyword": "degradation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "level",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The speed of propagation of level sets in solutions to Fisher-KPP reaction-diffusion equations with fractional diffusion is exponential in time, independent of space direction."
+        },
+        {
+          "keyword": "gain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
+        },
+        {
+          "keyword": "confinement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Confinement refers to the restriction of movement or activity within a defined space, often used in contexts such as livestock operations, automotive systems, and various biological and physical processes."
+        },
+        {
+          "keyword": "parameters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+        },
+        {
+          "keyword": "stabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stabilization refers to the process of making something stable, often involving the use of external fixation systems, mechanical oscillators, or thermal insulation techniques to maintain a desired state or condition."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+    },
+    {
+      "keyword": "genes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "variables",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variables include experimental parameters such as size, distance, and fabrication roughness, which are analyzed in simulations and studies to determine effects on resonance frequencies, transmittance characteristics, coupling efficiencies, and bending/scattering losses."
+        },
+        {
+          "keyword": "chromosome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "chromosome is a structure containing DNA and associated proteins, found in cells, that carries genetic information and is involved in processes such as chromosomal abnormalities detection, gene mapping, and inheritance patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Genes are represented as binary sequences in computational models, which are converted into decimal variables according to specific constraints for further analysis."
+    },
+    {
+      "keyword": "scopoletin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coumarin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coumarin is a naturally occurring compound with a variety of pharmacological activities, serving as the basic structure for numerous derivatives that exhibit diverse physiological activities."
+        },
+        {
+          "keyword": "anti-cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "anti-cancer refers to treatments, substances, or approaches that prevent, inhibit, or destroy cancer cells."
+        },
+        {
+          "keyword": "anti-inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "cardioprotective",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cardioprotective refers to mechanisms, treatments, or substances that confer protection to the heart, often by reducing the risk of ischemia-reperfusion injury, improving cardiac function, or modulating inflammation and metabolic processes."
+        },
+        {
+          "keyword": "hepatoprotective",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hepatoprotective refers to substances or interventions that prevent damage to the liver, often by acting as antioxidants, anti-inflammatory agents, or by enhancing liver regeneration and function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Scopoletin is a coumarin compound isolated from various plants, known for its diverse pharmacological activities including anti-cancer, anti-diabetic, anti-inflammatory, cardioprotective, hepatoprotective, and neurological effects, and is involved in multiple molecular pathways such as AMPK, EGFR, MAPK/ERK, NF-\u03baB, PI3K/Akt/mTOR, and STAT3, as well as in the regulation of metabolic and inflammatory markers."
+    }
+  ],
+  "definition": "Feruloyl coenzyme A is an intermediate in the degradation of ferulic acid, characterized by genes atu1416, atu1417, and atu1420, and catalyzed by GmF6\u2032H1 to produce scopoletin."
 }

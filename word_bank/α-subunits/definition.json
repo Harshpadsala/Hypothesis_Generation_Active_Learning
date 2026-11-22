@@ -1,11 +1,17 @@
 {
   "keyword": "\u03b1-subunits",
-  "definition": "\u03b1-subunits mediate local, receptor-independent activation of G protein \u03b1-subunits and localize GTP-supply, with the potential interference of \u03b2-subunit phosphorylation in \u03b2\u03b3-dependent signaling.",
+  "search_phrase": "\u03b1-subunits",
+  "search_forms": [
+    "\u03b1-subunits"
+  ],
+  "definition": "\u03b1-subunits are components of various protein complexes, including G proteins, ion channels, and enzymes, playing roles in signaling pathways, electrical conduction, and metabolic processes.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "GTP",
-    "\u03b2-subunits",
-    "transduction"
+    "proteins",
+    "channels",
+    "enzymes",
+    "KCNQ1",
+    "KCNH2"
   ]
 }

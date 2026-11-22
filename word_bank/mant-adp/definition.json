@@ -1,12 +1,17 @@
 {
   "keyword": "mant-adp",
-  "definition": "mant-ADP is a fluorescent ADP analog used to study nucleotide binding and kinetics in the context of ATPase activity and myosin function.",
+  "search_phrase": "mant-adp",
+  "search_forms": [
+    "mant-adp"
+  ],
+  "definition": "mant-ADP is a fluorescent analogue of ADP that binds to the regulatory region of AMPK, used in high throughput screening assays to identify molecules that modulate AMPK activity independently of the canonical ATP-binding pocket.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "analog",
-    "binding",
-    "activity",
-    "function"
+    "analogue",
+    "ADP",
+    "AMPK",
+    "screening",
+    "region"
   ]
 }

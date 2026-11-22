@@ -17,114 +17,178 @@
           "keyword": "agent",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "duplicate": true,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
       "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
     },
     {
-      "keyword": "inhibitor",
+      "keyword": "cytotoxic",
       "depth": 2,
       "children": [
-        {
-          "keyword": "reaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
-        },
-        {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "etching",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "pharmaceuticals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-    },
-    {
-      "keyword": "cytotoxicity",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "viability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
-        },
         {
           "keyword": "death",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        },
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various applications, including environmental monitoring, surveillance, drug development, and biological research, that can have diverse effects ranging from beneficial to harmful."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
         }
       ],
       "duplicate": false,
-      "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+      "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
     },
     {
-      "keyword": "cells",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "electropermeabilization",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "spindle",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "chromosomes",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
         },
         {
-          "keyword": "centrosomes",
+          "keyword": "business",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "AQ4",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Astrocyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Astrocyte refers to a type of glial cell in the brain that plays a critical role in maintaining ionic homeostasis, neurotransmitter clearance, and providing metabolic support to neurons."
+        },
+        {
+          "keyword": "Synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are specialized junctions between neurons where neurotransmitters are released from the presynaptic neuron and received by the postsynaptic neuron, often located on dendrites and not the soma."
+        },
+        {
+          "keyword": "Morphogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Morphogenesis refers to the biological process that causes an organism or organ to develop its shape, involving cellular differentiation, division, and organization."
+        },
+        {
+          "keyword": "Slc1a2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SLC1A2, also known as GLT-1, is the major glutamate transporter in the brain, predominantly expressed in astrocytes, and involved in the transport of glutamate across the basolateral membrane of secretory cells."
+        },
+        {
+          "keyword": "Kcnj10",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kcnj10 encodes the inwardly rectifying potassium channel Kir4.1, and loss-of-function mutations lead to SeSAME/EAST syndrome characterized by epilepsy, ataxia, renal salt wasting, and sensorineural deafness."
+        }
+      ],
+      "duplicate": false,
+      "definition": "AQ4 is a key gene associated with mature astrocyte functions, differentially expressed during astrocyte morphogenesis and contacting numerous synapses."
+    },
+    {
+      "keyword": "tension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "strain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strain refers to the deformation or displacement of an object or material under applied forces, often analyzed in terms of stress and deformation rates."
+        },
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        },
+        {
+          "keyword": "complexity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complexity refers to the intricate interplay of various factors and the depth of interactions across different domains, including the multifaceted nature of theatrical performances, the nuanced relationships between spirituality and politics, the detailed study of wave propagation in nonlinear optics, the integration challenges of photonic platforms, the multifarious aspects of synthetic lethality in cancer therapy, the sophisticated design and fabrication processes in photonics, the detailed analysis of genetic networks, the historical complexity of economic and social structures, the mechanical complexity of merry-go-rounds, the intricate problem-solving in intersecting circles, and the design space expansion in metasurfaces."
+        },
+        {
+          "keyword": "isolation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isolation refers to the state of being separated from others, often leading to a lack of social interaction and support, which can result in increased illness, emotional strife, and decreased longevity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tension refers to the state of stress or strain experienced by an object or system, often highlighting the conflict between performance and cost, efficiency and complexity, or isolation and sharing."
     }
   ],
-  "definition": "Banoxantrone is a hypoxia-activated prodrug that is enzymatically reduced to a potent DNA topoisomerase II inhibitor, exhibiting selective cytotoxicity in hypoxic tumor cells."
+  "definition": "Banoxantrone is a hypoxia-activated prodrug that is enzymatically reduced to a cytotoxic DNA-binding agent, AQ4, preferentially in conditions of low oxygen tension, targeting and accumulating in tumor sites for chemotherapy."
 }

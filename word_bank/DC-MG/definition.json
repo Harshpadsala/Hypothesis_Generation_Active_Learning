@@ -1,12 +1,17 @@
 {
   "keyword": "DC-MG",
-  "definition": "A key aspect of operation of a DC-MG is ensuring equal current sharing between system agents as well as accurate and stable DC voltage control, with centralized approaches facing scalability problems for large-scale MGs.",
+  "search_phrase": "DC-MG",
+  "search_forms": [
+    "DC-MG"
+  ],
+  "definition": "DC-MG is a decentralized control system that integrates various energy sources, storage units, and loads at a common dc-side, ensuring equal current sharing and stable DC voltage control, particularly in the context of residential applications and energy sustainability.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "sharing",
     "control",
-    "scalability",
-    "approaches"
+    "sources",
+    "loads",
+    "dc-side",
+    "sharing"
   ]
 }

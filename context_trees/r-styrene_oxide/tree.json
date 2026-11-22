@@ -1,7 +1,194 @@
 {
   "keyword": "r-styrene_oxide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "metabolite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+    },
+    {
+      "keyword": "glutathione",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "detoxification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+    },
+    {
+      "keyword": "lung",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "respiration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
+        },
+        {
+          "keyword": "exchange",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exchange is the process involving the reciprocal giving and receiving of items, information, or services between parties."
+        },
+        {
+          "keyword": "pneumonia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "The lung is an organ involved in respiration, where gas exchange occurs, and is susceptible to diseases such as pneumonia and lung cancer, and is a focus of research in various medical conditions and treatments."
+    },
+    {
+      "keyword": "CC10",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "identity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of identity encompasses cultural and gender aspects, reflecting an individual's sense of self within societal norms, values, and personal characteristics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CC10 is a secretory protein mainly synthesized in the pulmonary Clara cells, used to assign secretory cell identity, and plays an important protective role in the respiratory tract."
+    },
+    {
+      "keyword": "epidemiological",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "states",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "determinants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Determinants are factors that influence or determine the outcome of a process, such as the risk factors for cervical cancer, the parameters affecting emulsion systems, the stability of a system, or the factors affecting the quality of castings."
+        },
+        {
+          "keyword": "populations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Populations refer to a collection of individuals or entities that are studied or considered together, often in the context of genetic diversity, evolutionary biology, or demographic research."
+        },
+        {
+          "keyword": "problems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problems refer to challenges or difficulties encountered in various fields such as environmental pollution, healthcare, technology, and social issues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Epidemiological studies investigate the distribution and determinants of health-related states or events in specified populations, and the application of this study to control health problems."
+    }
+  ],
+  "definition": "R-styrene oxide is a primary metabolite of styrene that significantly decreases glutathione levels in lung tissues and affects CC10 protein expression in mice."
 }

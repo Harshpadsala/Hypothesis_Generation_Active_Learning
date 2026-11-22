@@ -1,11 +1,16 @@
 {
   "keyword": "corrector",
-  "definition": "A device or method used to adjust, regulate, or improve a system or process, often by compensating for errors or deficiencies.",
+  "search_phrase": "corrector",
+  "search_forms": [
+    "corrector"
+  ],
+  "definition": "Corrector refers to a method or device used to adjust, regulate, or improve a system or process, often by compensating for errors or deficiencies.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "adjustment",
     "regulation",
-    "compensation"
-  ]
+    "compensation",
+    "adjustment"
+  ],
+  "fix": "07 few-shot retry"
 }

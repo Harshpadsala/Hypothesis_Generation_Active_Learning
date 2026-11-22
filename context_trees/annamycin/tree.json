@@ -3,6 +3,35 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "strains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+    },
+    {
       "keyword": "lipophilic",
       "depth": 2,
       "children": [
@@ -37,35 +66,6 @@
       ],
       "duplicate": false,
       "definition": "Lipophilic refers to substances that have an affinity for lipids, dissolving in or being soluble by fats rather than water, often characterized by their ability to integrate with lipid membranes or form lipid-based structures."
-    },
-    {
-      "keyword": "antibiotic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "strains",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
-        },
-        {
-          "keyword": "program",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
       "keyword": "liposomes",
@@ -111,70 +111,77 @@
       "definition": "Liposomes are vesicles composed of lipid bilayers used for drug delivery, encapsulating substances such as antitumor antibiotics and cholesterol, and can be engineered for targeted delivery or activated by external stimuli like ultrasound."
     },
     {
-      "keyword": "damage",
+      "keyword": "resistance",
       "depth": 2,
       "children": [
         {
-          "keyword": "congestion",
+          "keyword": "blur",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
+          "definition": "Blur refers to a visual or auditory phenomenon where details become indistinct or unclear, often due to factors such as image blocking, speech rate, or environmental conditions."
         },
         {
-          "keyword": "stability",
+          "keyword": "changes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
         },
         {
-          "keyword": "degradation",
+          "keyword": "distortion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+          "definition": "Distortion refers to the alteration or deformation of an object or image, as seen in various contexts such as image processing, explosive effects on glass, protein conformation, customer experience, and physical systems in nature."
+        },
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "overhead",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Overhead refers to the additional burden or cost associated with certain activities or processes, such as the noise from jets affecting survey responses at an airport testing site, the additional computational and communication overhead in IKEv2 protocols, the cost of running an anodizing process with an overhead conveyor, and the overhead in ESD protection for ICs."
         }
       ],
       "duplicate": false,
-      "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+      "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
     },
     {
-      "keyword": "apoptosis",
+      "keyword": "cardiotoxicity",
       "depth": 2,
       "children": [
         {
-          "keyword": "developmental",
+          "keyword": "agents",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Developmental refers to processes, systems, or methods that are in the stage of growth, maturation, or progression towards a more advanced or complex state."
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
         },
         {
-          "keyword": "regulated",
+          "keyword": "dysfunction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Regulated refers to processes or systems that are controlled or maintained within set parameters or limits, often to achieve a desired outcome or maintain stability."
+          "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
         },
         {
-          "keyword": "cytogenetic",
+          "keyword": "performance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
-        },
-        {
-          "keyword": "cell",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
         }
       ],
       "duplicate": false,
-      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+      "definition": "Cardiotoxicity refers to the toxic effects of certain substances, particularly chemotherapeutic agents, on the heart, leading to conditions such as silent left ventricular dysfunction and reduced cardiac performance."
     }
   ],
-  "definition": "Annamycin is a non-cardiotoxic lipophilic anthracycline antibiotic with high affinity for lipid membranes, formulated in multilamellar liposomes (L-Ann), that circumvents typical multidrug resistance both in vitro and in vivo, and accumulates in multidrug-resistant cell lines, leading to DNA damage and apoptosis, currently undergoing phase I clinical evaluation."
+  "definition": "Annamycin is a lipophilic anthracycline antibiotic formulated in multilamellar liposomes, demonstrating the ability to circumvent multidrug resistance in vitro and in vivo, with reduced cardiotoxicity compared to traditional anthracyclines."
 }

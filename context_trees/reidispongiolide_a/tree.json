@@ -1,7 +1,159 @@
 {
   "keyword": "reidispongiolide_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "macrolide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "erythromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Erythromycin is a macrolide antibiotic used in the treatment of various bacterial infections, including pertussis, streptococcal pharyngitis, and cat-scratch disease, and is known to confer resistance to certain bacteria through mechanisms such as the erm gene."
+        },
+        {
+          "keyword": "clarithromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clarithromycin is an antibiotic used in the treatment of various bacterial infections, including upper respiratory tract infections and Helicobacter pylori eradication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Macrolide is a class of antibiotics that includes erythromycin and clarithromycin, used to treat a variety of bacterial infections and known for their ability to suppress inflammatory reactions."
+    },
+    {
+      "keyword": "actin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microfilaments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microfilaments are integral components of the cytoskeleton, involved in maintaining cell shape, enabling cellular movements, and playing roles in various cellular processes such as division, signaling, and maintenance of cell polarity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "actin is a protein that forms microfilaments and is involved in cell structure and motility, as evidenced by its detection in various cellular assays and its role in cell signaling and cytoskeletal dynamics"
+    },
+    {
+      "keyword": "polymerization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monomers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monomers are individual molecular units that can bind together to form polymers, as seen in the synthesis of silicon-based polymers, the polymerization of styrene, and the formation of fibrin monomers in blood coagulation."
+        },
+        {
+          "keyword": "chain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polymerization refers to the chemical process where monomers are chemically bonded to form a polymer chain or a three-dimensional network."
+    },
+    {
+      "keyword": "microfilament",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytoskeleton",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The cytoskeleton is a complex network of interlinked filaments and tubules that extends throughout the cytoplasm, providing structural support, facilitating cellular movement, and playing a role in intracellular transport and cell division."
+        },
+        {
+          "keyword": "maintenance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "maintenance is the process of preserving and maintaining an operational state or condition, often involving regular checks, repairs, and updates to prevent deterioration or failure."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        },
+        {
+          "keyword": "fusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fusion is the process of combining or integrating different elements to form a coherent whole."
+        },
+        {
+          "keyword": "actin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "actin is a protein that forms microfilaments and is involved in cell structure and motility, as evidenced by its detection in various cellular assays and its role in cell signaling and cytoskeletal dynamics"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Microfilament is a structural component of the cytoskeleton involved in cell shape maintenance, intracellular transport, and cellular processes such as axonal transport and vesicle fusion, often interacting with proteins like actin, tropomyosin, and vinculin."
+    },
+    {
+      "keyword": "antiproliferative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mofetil",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mycophenolate mofetil, a prodrug of mycophenolic acid, is widely used as an immunosuppressant in kidney, heart, and liver transplantation and as a medication to treat other ailments."
+        },
+        {
+          "keyword": "miRNA-182",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "miRNA-182, which is induced after activation of na\u00efve T cells and regulated by IL-2/Stat5, downregulates the antiproliferative transcription factor Foxo1, resulting in chronic T-cell proliferation, and is specifically induced in chronically activated effector/memory Th1 cells, controlling survival of these cells by targeting Bim and Pten."
+        },
+        {
+          "keyword": "Foxo1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Foxo1 is a transcription factor that regulates the expression of IL-7R and is involved in the competition for survival cytokines among non-T cell lymphocytes and T cells, and is implicated in various signaling pathways and diseases."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "Bim",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "BIM refers to a method of bonding roll-to-roll extruded films onto polymer parts, involving pre-patterned microstructured V-shaped grooves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antiproliferative refers to the property of substances or mechanisms that inhibit or prevent the proliferation of cells, as evidenced by studies on mycophenolate mofetil, miRNA-regulated gene expression in T cells, and the antiproliferative effects of various compounds and natural extracts."
+    }
+  ],
+  "definition": "Reidispongiolide A is a marine-organism-derived macrolide that can bind to, sever, and inhibit polymerization of actin, leading to microfilament destabilization and antiproliferative activity."
 }

@@ -1,13 +1,16 @@
 {
   "keyword": "player",
-  "definition": "A participant in a game, sport, or other competitive activity, whose performance and decisions can influence the outcome.",
+  "search_phrase": "player",
+  "search_forms": [
+    "player"
+  ],
+  "definition": "Player is an individual participating in a sport or game, whose actions and decisions influence the outcome, often requiring interaction with other players.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "game",
     "sport",
-    "activity",
-    "performance",
-    "decisions"
-  ]
+    "game",
+    "outcome"
+  ],
+  "fix": "07 few-shot retry"
 }

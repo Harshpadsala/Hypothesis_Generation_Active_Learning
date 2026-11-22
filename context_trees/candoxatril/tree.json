@@ -3,9 +3,16 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "neprilysin",
+      "keyword": "endopeptidase",
       "depth": 2,
       "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
         {
           "keyword": "protein",
           "depth": 3,
@@ -14,49 +21,34 @@
           "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
+          "keyword": "zinc-dependent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Zinc-dependent refers to proteins and enzymes that require zinc ions as a cofactor for their catalytic activity, playing critical roles in various biological processes such as tissue remodeling, immune response, and enzyme function."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
+        },
+        {
           "keyword": "degradation",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
-        },
-        {
-          "keyword": "peptides",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Peptides are short chains of amino acids that play key roles in biological processes, including acting as hormones, neurotransmitters, and immune system components."
-        },
-        {
-          "keyword": "(ARNI)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "status": "failed",
-          "definition": null
-        },
-        {
-          "keyword": "failure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
         }
       ],
       "duplicate": false,
-      "definition": "Neprilysin is a protein that is involved in the degradation of biologically active peptides, including natriuretic peptides, and is targeted by angiotensin receptor\u2013neprilysin inhibitors (ARNI) for therapeutic effects in heart failure."
+      "definition": "Endopeptidase is an enzyme that acts on a protein, typically a zinc-dependent endopeptidase, involved in the degradation of peptide bonds within proteins."
     },
     {
-      "keyword": "(ANP)",
+      "keyword": "hypertension",
       "depth": 2,
       "children": [
-        {
-          "keyword": "hormone",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
-        },
         {
           "keyword": "pressure",
           "depth": 3,
@@ -65,110 +57,16 @@
           "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         },
         {
-          "keyword": "balance",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Balance refers to a state of equilibrium or stability, often pertaining to physical equilibrium or the capacity to maintain physical stability, with metaphorical applications in finance, performance, and technology."
-        },
-        {
-          "keyword": "pancreatitis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acute pancreatitis is a condition characterized by the sudden inflammation of the pancreas, often presenting with severe abdominal pain and requiring medical intervention, as highlighted by patient experiences and clinical studies."
-        },
-        {
-          "keyword": "hypertension",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         }
       ],
       "duplicate": false,
-      "definition": "ANP is a hormone involved in the regulation of blood pressure and fluid balance, which is elevated in conditions such as acute necrotizing pancreatitis and pregnancy-induced hypertension."
-    },
-    {
-      "keyword": "natriuresis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "sodium",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sodium is a chemical element that is essential for life and is commonly used in various biomedical applications such as nuclear reactors, fermentation processes, and as an electrolyte in medical treatments."
-        },
-        {
-          "keyword": "urine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
-        },
-        {
-          "keyword": "pressure",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-        },
-        {
-          "keyword": "excretion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Natriuresis refers to the process of sodium excretion in the urine, which is a key mechanism for regulating blood volume and blood pressure."
-    },
-    {
-      "keyword": "cGMP",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "messenger",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A messenger is an individual or entity that conveys messages, information, or objects from one person or place to another, often playing a role in communication, transportation, or ceremonial functions."
-        },
-        {
-          "keyword": "neuroplasticity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Neuroplasticity refers to the ability of the brain to form new neural pathways and synaptic connections, often in response to learning or experience, and is implicated in recovery from brain injury and adaptation to environmental changes."
-        },
-        {
-          "keyword": "vasodilation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
-        },
-        {
-          "keyword": "oxide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
-        }
-      ],
-      "duplicate": false,
-      "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
-    },
-    {
-      "keyword": "(Ang-II)",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
     }
   ],
-  "definition": "Candoxatril is a potent, orally available inhibitor of neprilysin that mediates an increase in plasma ANP, natriuresis, cGMP, and circulating Ang-II, but has limited effects on blood pressure in hypertensive patients."
+  "definition": "Candoxatril is an orally available inhibitor of the neutral endopeptidase (E.C.3.4.24.11) which degrades atrial natriuretic factor (ANF), studied for its safety and efficacy in essential hypertension and its effects on natriuresis, diuresis, and vasorelaxation."
 }

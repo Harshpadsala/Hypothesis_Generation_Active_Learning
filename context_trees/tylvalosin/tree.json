@@ -3,6 +3,35 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "macrolide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "erythromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Erythromycin is a macrolide antibiotic used in the treatment of various bacterial infections, including pertussis, streptococcal pharyngitis, and cat-scratch disease, and is known to confer resistance to certain bacteria through mechanisms such as the erm gene."
+        },
+        {
+          "keyword": "clarithromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clarithromycin is an antibiotic used in the treatment of various bacterial infections, including upper respiratory tract infections and Helicobacter pylori eradication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Macrolide is a class of antibiotics that includes erythromycin and clarithromycin, used to treat a variety of bacterial infections and known for their ability to suppress inflammatory reactions."
+    },
+    {
       "keyword": "antibiotic",
       "depth": 2,
       "children": [
@@ -32,113 +61,106 @@
       "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
-      "keyword": "infections",
+      "keyword": "synthesis",
       "depth": 2,
       "children": [
         {
-          "keyword": "microorganisms",
+          "keyword": "compounds",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
         },
         {
-          "keyword": "disease",
+          "keyword": "methods",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
         },
         {
-          "keyword": "symptoms",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         }
       ],
       "duplicate": false,
-      "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
     },
     {
-      "keyword": "pharmacokinetics",
+      "keyword": "Gram-positive",
       "depth": 2,
       "children": [
         {
-          "keyword": "absorption",
+          "keyword": "bacteria",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
         },
         {
-          "keyword": "distribution",
+          "keyword": "sepsis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+          "definition": "Sepsis is a systemic inflammatory response syndrome that can lead to organ dysfunction and is associated with high mortality rates, often requiring intensive care and specific treatment protocols."
         },
         {
-          "keyword": "metabolism",
+          "keyword": "meningitis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "Meningitis is an inflammation of the meninges, which covers the brain and spinal cord."
         },
         {
-          "keyword": "excretion",
+          "keyword": "aureus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+          "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
+        },
+        {
+          "keyword": "Staphylococci",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Staphylococci are the most common causal agents of infective endocarditis and are frequently isolated in blood cultures, particularly in patients with prosthetic valves and implantable cardiac devices."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+      "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
     },
     {
-      "keyword": "(MIC)",
+      "keyword": "Gram-negative",
       "depth": 2,
       "children": [
         {
-          "keyword": "concentration",
+          "keyword": "peptidoglycan",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+          "definition": "Peptidoglycan is a structural component of bacterial cell walls, crucial for their survival and involved in innate immune recognition."
         },
         {
-          "keyword": "antimicrobial",
+          "keyword": "space",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+          "definition": "Space refers to the vast, seemingly boundless three-dimensional extent in which objects and events have relative position and direction, encompassing everything from celestial bodies to the concept of outer limits beyond Earth's atmosphere."
         },
         {
-          "keyword": "microorganism",
+          "keyword": "membrane",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A microorganism is an organism that can cause infections such as gonorrhea, tuberculosis, and opportunistic infections in immunocompromised patients, and is also involved in processes like bioremediation of hydrocarbon contamination and the degradation of pollutants like phenol."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-        },
-        {
-          "keyword": "incubation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Incubation refers to the period before the onset of symptoms, during which an individual may be infectious or a process may be developing, as exemplified by the need for more time to let subconscious thoughts develop or the delay in the appearance of symptoms despite exposure to pathogens."
+          "definition": "membrane induces chattering effects in engineering systems due to excessive large gains of the controller, resulting in unwanted oscillations in control inputs and system outputs"
         }
       ],
       "duplicate": false,
-      "definition": "(MIC) is the minimal inhibitory concentration, the lowest concentration of an antimicrobial that will inhibit the visible growth of a microorganism after overnight incubation."
+      "definition": "Gram-negative bacteria are characterized by a cell wall structure with a thin peptidoglycan layer located in the periplasmic space between the inner and outer membranes."
     }
   ],
-  "definition": "Tylvalosin is a macrolide antibiotic used for treating respiratory and enteric bacterial infections in swine and poultry, with its efficacy and pharmacokinetics evaluated through various studies."
+  "definition": "Tylvalosin tartrate is a macrolide antibiotic that has antibacterial activity against Gram-positive, some Gram-negative organisms, and mycoplasma, acting by inhibiting protein synthesis in bacterial cells."
 }

@@ -3,9 +3,59 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "4-sulfatase",
+      "keyword": "formulation",
       "depth": 2,
       "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
+        },
+        {
+          "keyword": "measurements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measurements refer to the quantitative assessment of physical quantities, properties, or dimensions, typically using instruments or standardized procedures, to obtain objective data for analysis or comparison."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Formulation is the process of combining different substances to produce a distinct product, such as medicine, food, or material, often involving precise measurements and conditions."
+    },
+    {
+      "keyword": "N-acetylgalactosamine-4-sulfatase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "VI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virtual Instrument, a client in a TCP DAQ server that acquires data from sensors for processing"
+        },
+        {
+          "keyword": "syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+        },
         {
           "keyword": "glycosaminoglycans",
           "depth": 3,
@@ -14,29 +64,15 @@
           "definition": "Glycosaminoglycans are polysaccharides that are part of the extracellular matrix, proteoglycans, and are involved in various biological processes such as tissue repair, immune response, and cellular signaling."
         },
         {
-          "keyword": "chondroitin-4-sulfate",
+          "keyword": "storage",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chondroitin-4-sulfate is a glycosaminoglycan that is a component of extracellular matrices and is involved in various biological processes, including tissue organization and inflammation, and is associated with certain diseases and conditions."
-        },
-        {
-          "keyword": "sulfate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sulfate is involved in various biological processes and environmental studies, including sediment microbiology, concrete design, solar radiation management, and metabolic flux-based experiments."
-        },
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+          "definition": "Storage refers to the preservation of items, such as blood samples in biobanks, culled duck meatballs, eggs, and historical artifacts, in controlled conditions to maintain their integrity over time."
         }
       ],
       "duplicate": false,
-      "definition": "4-sulfatase is an enzyme that removes 4-sulfate groups from glycosaminoglycans such as chondroitin-4-sulfate (C4S) and dermatan sulfate, involved in their degradation and associated with lysosomal storage diseases like Mucopolysaccharidosis VI (MPS VI)."
+      "definition": "N-acetylgalactosamine-4-sulfatase is an enzyme deficiency causing Mucopolysaccharidosis type VI, also known as Maroteaux-Lamy syndrome, characterized by accumulation of dermatan sulfate due to lack of enzyme activity leading to lysosomal storage of partially degraded glycosaminoglycans."
     },
     {
       "keyword": "therapy",
@@ -61,34 +97,77 @@
       "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
     },
     {
-      "keyword": "VI",
+      "keyword": "enzyme",
       "depth": 2,
       "children": [
         {
-          "keyword": "server",
+          "keyword": "catalyst",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A server is a system that processes data, such as a cloud server for IoT sensors or a server for executing control algorithms in a flocking behavior model."
+          "definition": "catalyst accelerates or precipitates processes such as the implementation of Convolutional Neural Networks on embedded devices, the selection of optimal edge servers using the Cuckoo search method, and the facilitation of secure transactions in blockchain protocols."
         },
         {
-          "keyword": "sensors",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
-          "keyword": "acquisition",
+          "keyword": "substrate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acquisition is the process of obtaining or securing something, such as data, materials, or rights, often involving systematic collection or procurement."
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         }
       ],
       "duplicate": false,
-      "definition": "Virtual Instrument, a client in a TCP DAQ server that acquires data from sensors for processing"
+      "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+    },
+    {
+      "keyword": "MPS-VI",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "N-acetylgalactosamine-4-sulfatase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "N-acetylgalactosamine-4-sulfatase is an enzyme deficiency causing Mucopolysaccharidosis type VI, also known as Maroteaux-Lamy syndrome, characterized by accumulation of dermatan sulfate due to lack of enzyme activity leading to lysosomal storage of partially degraded glycosaminoglycans."
+        },
+        {
+          "keyword": "sulfate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sulfate is involved in various biological processes and environmental studies, including sediment microbiology, concrete design, solar radiation management, and metabolic flux-based experiments."
+        },
+        {
+          "keyword": "skeleton",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The skeleton refers to the structural framework of an organism or object, consisting of bones or rigid supports, as exemplified by the mechanical structure of an acoustic sensor designed like a fish bone."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mucopolysaccharidosis type VI (MPS-VI), caused by mutational inactivation of the glycosaminoglycan-degrading enzyme arylsulfatase B (Arsb), is a lysosomal storage disorder primarily affecting the skeleton, characterized by the defective degradation of dermatan sulfate due to the deficiency of N-acetylgalactosamine-4-sulfatase (4S)."
     }
   ],
-  "definition": "Galsulfase, a recombinant human N-acetylgalactosamine 4-sulfatase, is used as enzyme replacement therapy (ERT) for mucopolysaccharidosis VI (MPS VI), improving endurance with an acceptable safety profile."
+  "definition": "Galsulfase is a recombinant formulation of the lysosomal enzyme N-acetylgalactosamine-4-sulfatase, which is deficient in patients with mucopolysaccharidosis type VI (MPS-VI; also known as Maroteaux\u2013Lamy syndrome), used as enzyme replacement therapy (ERT) for this condition."
 }

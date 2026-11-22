@@ -3,22 +3,29 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antagonist",
+      "keyword": "inhibitor",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
-          "keyword": "opposition",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
         },
         {
           "keyword": "resistance",
@@ -26,80 +33,123 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "IKr",
+      "keyword": "antidepressant",
       "depth": 2,
       "children": [
         {
-          "keyword": "hERG",
+          "keyword": "depression",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "hERG refers to the human ether-\u00e0-go-go-related gene, a potassium channel that contributes to cardiac repolarization and whose dysfunction can lead to Long QT syndrome."
+          "duplicate": true,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
         },
         {
-          "keyword": "repolarization",
+          "keyword": "medication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Repolarization is the process during which cardiac myocytes return to their resting membrane potential after depolarization, involving outward potassium currents and inward calcium currents, which is critical for the heart's rhythmic contractions and is assessed as a risk factor for sudden cardiac events."
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
         },
         {
-          "keyword": "arrhythmias",
+          "keyword": "neurotransmitters",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Arrhythmias are episodes of abnormal heart rhythms, which can include ventricular fibrillation and other forms of cardiac arrhythmias, often associated with conditions such as cardiac arrest and sudden cardiac death."
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
         }
       ],
       "duplicate": false,
-      "definition": "IKr is the rapid component of the delayed rectifier potassium current, primarily mediated by the hERG channel, which plays a major role in cardiac repolarization and is associated with arrhythmias when dysfunctional."
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
     },
     {
-      "keyword": "INa",
+      "keyword": "dependence",
       "depth": 2,
       "children": [
         {
-          "keyword": "current",
+          "keyword": "vulnerability",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Current refers to the present time or the period of time that is happening now, often used in the context of describing contemporary mechanisms, protocols, or research."
+          "definition": "Vulnerability refers to the susceptibility to harmful influences or the capacity to be harmed, as indicated by increased risk of myocardial infarction or stroke in areas prone to plaque rupture, heightened sensitivity to environmental stressors in oysters, and susceptibility to instabilities in power systems."
         },
         {
-          "keyword": "aldosterone",
+          "keyword": "limitation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Aldosterone is a hormone that plays a crucial role in the regulation of blood pressure and fluid homeostasis as part of the renin-angiotensin-aldosterone system (RAAS)."
-        },
-        {
-          "keyword": "benzamil",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Benzamil is a sodium channel blocker, particularly an inhibitor of the epithelial sodium channel (ENaC), used in diuretic therapy and research to modulate Na+ transport."
-        },
-        {
-          "keyword": "Na,K-ATPase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Na,K-ATPase is an integral membrane protein complex involved in the regulation of intracellular Na+ and K+ ion levels."
+          "definition": "Limitation is a constraint or restriction that affects the performance, applicability, or outcome of a system, process, or concept."
         }
       ],
       "duplicate": false,
-      "definition": "INa refers to the sodium current across the monolayer, which is influenced by aldosterone and can be modulated by compounds like benzamil."
+      "definition": "Dependence is a reliance or need for something, often leading to vulnerability or limitation, as seen in various contexts such as social, economic, technological, and biological systems."
     },
     {
-      "keyword": "currents",
+      "keyword": "depression",
       "depth": 2,
       "children": [
+        {
+          "keyword": "sadness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sadness is a general emotional state characterized by feelings of discomfort, sorrow, or distress, often associated with loss, disappointment, or despair, and can influence various physiological and psychological responses."
+        },
+        {
+          "keyword": "interest",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+    },
+    {
+      "keyword": "fibrillation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        },
         {
           "keyword": "flow",
           "depth": 3,
@@ -108,59 +158,16 @@
           "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
         },
         {
-          "keyword": "particles",
+          "keyword": "arrhythmia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Particles are small localized objects of matter that are often involved in physical processes, such as being visible in a thundercloud as projectiles, forming ice particles around mud, being used in scientific experiments to visualize flow patterns, and being components of chemical compounds and structures."
-        },
-        {
-          "keyword": "conductor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A conductor is a material or device that facilitates or allows the flow of electricity, heat, or sound, often used in various scientific and industrial applications such as in the fabrication of microelectronics, thermal management, and acoustic systems."
-        },
-        {
-          "keyword": "medium",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Medium refers to a level of intensity or quantity, often used to describe the concentration of a substance or the scale of an object or event."
+          "definition": "arrhythmia refers to an irregular heartbeat, which can manifest as a variety of conditions including ventricular fibrillation and bradycardia, often associated with complications such as cardiac arrest and sudden death."
         }
       ],
       "duplicate": false,
-      "definition": "Currents refer to the flow of charged particles, typically electrons, through a conductor or medium, often characterized by their direction, velocity, and magnitude."
-    },
-    {
-      "keyword": "blockade",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "geopolitical",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Geopolitical refers to the influence of factors such as economic stability, community support, and regional divisions on the accessibility and use of resources like exoskeletons, and encompasses the analysis of health issues like HIV/AIDS within specific geopolitical zones in Nigeria, as well as the distribution of malaria intervention commodities and the impact of geopolitical factors on health awareness and disease control."
-        },
-        {
-          "keyword": "economic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'economic' refers to aspects related to the management of resources, efficiency, and financial benefits, particularly in the context of technology, trade, and environmental sustainability."
-        },
-        {
-          "keyword": "physiological",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Physiological refers to the functions and activities of living organisms, including the body's responses and processes such as metabolism, growth, and adaptation."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A blockade is an imposition of a restriction or obstruction, often by an external force, that prevents or hinders movement, access, or communication."
+      "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
     }
   ],
-  "definition": "Vanoxerine is a dopamine transporter (DAT1) antagonist that potently inhibits IKr, INa, and L-type Ca currents, exhibiting frequency-dependent channel blockade, which promotes atrial-selective Na channel block and effective antifibrillatory actions."
+  "definition": "Vanoxerine, also known as GBR12909, is a dopamine re-uptake inhibitor with potential antidepressant activity and has been investigated for its effects on monoamine transporters and its use in treating cocaine dependence, depression, and atrial fibrillation."
 }

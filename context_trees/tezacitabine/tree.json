@@ -46,6 +46,42 @@
       "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
     },
     {
+      "keyword": "phosphorylation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
+    },
+    {
       "keyword": "reductase",
       "depth": 2,
       "children": [
@@ -53,7 +89,7 @@
           "keyword": "enzyme",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
@@ -97,5 +133,5 @@
       "definition": "Termination refers to the process of ending or concluding an activity, phase, or operation, often evaluated in terms of its impact on outcomes or resources."
     }
   ],
-  "definition": "Tezacitabine (FMdC, 2\u2019-deoxy-2\u2019-fluoromethylene cytidine) is a nucleoside analogue characterized by a dual mechanism of action, following intracellular phosphorylation, the FMdC diphosphate form irreversibly inhibits ribonucleotide reductase, while the FMdC triphosphate can be incorporated into DNA during replication or repair resulting in DNA chain termination."
+  "definition": "Tezacitabine is a nucleoside analogue characterized by a dual mechanism of action. Following intracellular phosphorylation, the tezacitabine diphosphate irreversibly inhibits ribonucleotide reductase, while the tezacitabine triphosphate can be incorporated into DNA during replication or repair, resulting in DNA chain termination."
 }

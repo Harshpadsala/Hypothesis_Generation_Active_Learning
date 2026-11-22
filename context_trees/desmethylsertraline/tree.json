@@ -10,7 +10,7 @@
           "keyword": "antidepressant",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
         },
         {
@@ -30,6 +30,35 @@
       ],
       "duplicate": false,
       "definition": "Sertraline is an antidepressant medication used to treat depression, anxiety disorders, and certain other mental/mood conditions, often in combination with other treatments like therapy."
+    },
+    {
+      "keyword": "antidepressant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "neurotransmitters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
     },
     {
       "keyword": "metabolite",
@@ -111,56 +140,41 @@
       "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
     },
     {
-      "keyword": "CYP2C9",
+      "keyword": "milk",
       "depth": 2,
       "children": [
         {
-          "keyword": "P450",
+          "keyword": "product",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         },
         {
-          "keyword": "phenytoin",
+          "keyword": "temperatures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Phenytoin is a medication used for its anti-epileptic properties to treat and prevent seizures, and is commercially available in various dosage forms."
+          "definition": "Temperatures refer to the degree or intensity of heat present in a substance or object, typically measured in degrees Celsius or Fahrenheit."
         },
         {
-          "keyword": "hydroxylation",
+          "keyword": "preservatives",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hydroxylation is a chemical process involving the addition of a hydroxyl group to an organic compound, typically catalyzed by enzymes such as peptidylglycine \u03b1-hydroxylating monooxygenase (PHM) and peptidyl-\u03b1-hydroxyglycine \u03b1-amidating lyase (PAL), and is integral to various biological pathways including drug metabolism and collagen modification."
+          "definition": "Preservatives are chemicals used to inhibit the growth of microorganisms in various products, including food, pharmaceuticals, and cosmetics, to prolong shelf life and maintain product quality."
+        },
+        {
+          "keyword": "making",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Making is the process of creating or bringing something into existence, often involving the combination of elements or resources to produce a new entity or outcome"
         }
       ],
       "duplicate": false,
-      "definition": "CYP2C9 is a major cytochrome P450 enzyme that is involved in the metabolism of phenytoin and mutation of CYP2C9*2 and CYP2C9*3 alleles leads to decreased hydroxylation of phenytoin and hence the mean dose required to achieve therapeutic serum concentration is 30-40% lower than in those without the mutation."
-    },
-    {
-      "keyword": "CYP2C19",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "clopidogrel",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Clopidogrel is an antiplatelet medication that blocks the ADP receptor on platelets, reducing their ability to aggregate and form clots, and is used in the treatment and prevention of thrombotic events."
-        },
-        {
-          "keyword": "inhibition",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
-        }
-      ],
-      "duplicate": false,
-      "definition": "CYP2C19 is an enzyme that plays a critical role in the metabolic activation of clopidogrel, with reduced function variants associated with lower levels of clopidogrel metabolites and diminished platelet inhibition."
+      "definition": "Milk is a dairy product that is stored at low temperatures to extend shelf life and sometimes treated with preservatives, and is used in various food products and processes, including cheese making, and is a key ingredient in beverages and infant nutrition."
     }
   ],
-  "definition": "Desmethylsertraline is a primary metabolite of sertraline, identified in various human tissues and fluids, and studied for its pharmacokinetics, metabolism, and potential as a human metabolite."
+  "definition": "Desmethylsertraline is a metabolite of the antidepressant drug sertraline, detected in human breast milk, infant serum, and various tissues, with pharmacokinetic studies showing variable concentrations and distribution."
 }

@@ -79,20 +79,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "metabolism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-        },
-        {
-          "keyword": "Activation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Activation is the process of initiating or starting a system, function, or mechanism, often with the aim of optimizing performance or enabling further actions, as seen in V2G system activation, territorial self-government development, or urban restructuring programmes."
-        },
-        {
           "keyword": "acids",
           "depth": 3,
           "children": [],
@@ -100,52 +86,30 @@
           "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
         },
         {
-          "keyword": "chain",
+          "keyword": "mitochondria",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A series of connected objects or entities in a linear sequence, often used to describe physical links or a succession of events or actions."
+          "definition": "Mitochondria are organelles responsible for energy generation in the form of ATP, with roles in cellular respiration, calcium uptake, and regulation of apoptosis."
         },
         {
-          "keyword": "Polyunsaturated",
+          "keyword": "acetyl-CoA",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Polyunsaturated fatty acids, including omega-3 (\u03c93-PUFA) and omega-6 (\u03c96-PUFA), have been shown to influence various health outcomes such as cardiovascular risk, inflammation, and lipid profiles."
+          "definition": "Acetyl-CoA is a key metabolic intermediate, produced from glycolysis or beta-oxidation, that links carbohydrate metabolism to the tricarboxylic acid cycle and is involved in various biosynthetic pathways, including fatty acid and cholesterol synthesis."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
         }
       ],
       "duplicate": false,
-      "definition": "A metabolic process involving the activation and \u03b2-oxidation of fatty acids (even/odd chain, polyunsaturated) as part of lipid metabolism, which is correctly reflected in the regulated expression of genes during the fed to fast transition."
-    },
-    {
-      "keyword": "acid",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "neutralization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
-        },
-        {
-          "keyword": "pH",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
-        },
-        {
-          "keyword": "rate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+      "definition": "\u03b2-oxidation is a metabolic process involving the degradation of fatty acids within mitochondria and peroxisomes, generating acetyl-CoA which enters the tricarboxylic acid cycle to produce ATP"
     }
   ],
-  "definition": "Indeglitazar is a pan-agonist targeting the three-peroxisome proliferator activated receptors (PPAR) that exhibits significant therapeutic effects on both diabetic and fatty liver animal models, with its efficacy potentially limited by its short half-life due to the \u03b2-oxidation of indolepropionic acid."
+  "definition": "Indeglitazar is a pan-agonist targeting the three-peroxisome proliferator activated receptors (PPAR), exhibiting significant therapeutic effects on both diabetic and fatty liver animal models, with its efficacy limited by its short half-life potentially due to the \u03b2-oxidation of indolepropionic acid."
 }

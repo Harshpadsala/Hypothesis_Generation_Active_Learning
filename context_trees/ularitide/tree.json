@@ -3,6 +3,57 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "form",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "packaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Packaging refers to the process of enclosing or protecting products, particularly in the context of industrial devices, food products, and pharmaceuticals, often involving methods such as sterilization, containment, and transportation."
+        },
+        {
+          "keyword": "architecture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Architecture refers to the structural design of buildings, systems, or objects, often integrating various components as exemplified by the SkipXNet architecture for aortic segmentation and the multi-wavelength Brillouin/Erbium fibre laser architecture."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Form refers to the arrangement or structure of an object or system, particularly in the context of packaging, architecture, or biological structures."
+    },
+    {
+      "keyword": "urodilatin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "peptide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
+        },
+        {
+          "keyword": "renal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Renal refers to the kidneys and their functions, including the prediction of acute kidney injury, the role in blood clotting, and the impact of various factors such as diet and medication on kidney health and disease."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Urodilatin is a natriuretic peptide synthesized and secreted by renal cells, acting on a paracrine fashion in the regulation of sodium excretion, and is a unique member of the natriuretic peptide family."
+    },
+    {
       "keyword": "peptide",
       "depth": 2,
       "children": [
@@ -18,7 +69,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A series of connected objects or entities in a linear sequence, often used to describe physical links or a succession of events or actions."
+          "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
         },
         {
           "keyword": "stimulate",
@@ -46,26 +97,26 @@
       "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
     },
     {
-      "keyword": "vasodilatory",
+      "keyword": "vasodilating",
       "depth": 2,
       "children": [
         {
-          "keyword": "vasodilation",
+          "keyword": "vasodilator",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+          "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
         },
         {
-          "keyword": "flow",
+          "keyword": "vessels",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
         }
       ],
       "duplicate": false,
-      "definition": "Vasodilatory refers to the process or mechanism of vasodilation, which is the widening of blood vessels to increase blood flow."
+      "definition": "A vasodilating agent is a substance that induces vasodilation, the widening of blood vessels, which can decrease blood pressure and increase blood flow."
     },
     {
       "keyword": "diuretic",
@@ -95,29 +146,7 @@
       ],
       "duplicate": false,
       "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
-    },
-    {
-      "keyword": "hemodynamic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "flow",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
-        },
-        {
-          "keyword": "pressure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-        }
-      ],
-      "duplicate": false,
-      "definition": "hemodynamic refers to the dynamics of blood flow within the circulatory system, encompassing aspects such as blood pressure, flow rates, and the response of blood vessels to various stimuli."
     }
   ],
-  "definition": "Ularitide is a novel recombinant natriuretic peptide with vasodilatory, diuretic, and natriuretic properties, evaluated for its effects on long-term mortality and early clinical course in patients with acute heart failure."
+  "definition": "Ularitide is a synthetic form of urodilatin, a natriuretic peptide produced in the kidney with vasodilating, natriuretic, and diuretic effects, that offers promise for the management of decompensated heart failure (DHF)."
 }

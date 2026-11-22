@@ -1,13 +1,15 @@
 {
   "keyword": "tick",
-  "definition": "A mark or symbol used to indicate a count or occurrence, such as on masks to denote processing cycles or in various systems for synchronization and timekeeping.",
+  "search_phrase": "tick",
+  "search_forms": [
+    "tick"
+  ],
+  "definition": "Tick refers to a marking system used to indicate the number of times a mask has been processed and the type of cycle/equipment it was processed in.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "count",
-    "occurrence",
-    "cycles",
-    "synchronization",
-    "timekeeping"
-  ]
+    "processing",
+    "cycle/equipment"
+  ],
+  "fix": "07 few-shot retry"
 }

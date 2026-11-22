@@ -1,7 +1,138 @@
 {
   "keyword": "estrone_sulfate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "sulfate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microbiology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microbiology is the study of microorganisms, their physiology, genetics, and ecology."
+        },
+        {
+          "keyword": "concrete",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concrete is a material used in construction, exemplified by its application in building structures such as stadiums, bridges, and reinforced concrete boxes."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        },
+        {
+          "keyword": "flux",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flux refers to the flow or transfer of something, such as energy, particles, or information, from one place to another or within a system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfate is involved in various biological processes and environmental studies, including sediment microbiology, concrete design, solar radiation management, and metabolic flux-based experiments."
+    },
+    {
+      "keyword": "transporters",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Transporters are proteins that facilitate the movement of substances across cell membranes, including drug transporters, ion channels, and organic anion transporters."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "estrogen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "density",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
+        },
+        {
+          "keyword": "health",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Health encompasses physical, mental, and social well-being, and is influenced by social determinants and intersecting trauma, violence, substance use, and pain, particularly among marginalized populations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Estrogen is a steroid hormone that plays a critical role in the development and regulation of the female reproductive system and secondary sexual characteristics, and is involved in various physiological processes including bone density maintenance, cardiovascular health, and immune system modulation."
+    },
+    {
+      "keyword": "aromatase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "estrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Estrogen is a steroid hormone that plays a critical role in the development and regulation of the female reproductive system and secondary sexual characteristics, and is involved in various physiological processes including bone density maintenance, cardiovascular health, and immune system modulation."
+        },
+        {
+          "keyword": "testosterone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Testosterone is a steroid hormone with a core structure of cyclo-pentenophenanthrene ring, which forms the C-19 ring when a 19th carbon atom is added, and the C-21 pregnane ring when a two-carbon lateral chain is added."
+        },
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aromatase is an enzyme that catalyzes the conversion of androgens to estrogens, specifically by producing estradiol from testosterone in granulosa cells stimulated by follicle-stimulating hormone (FSH) and subsequently inducing androgen production in theca cells via luteinizing hormone (LH)."
+    }
+  ],
+  "definition": "Estrone sulfate is a metabolic product of conjugated equine estrogen and a substrate for organic anion transporters, involved in estrogen metabolism and recognized for its role in estrogen-dependent diseases."
 }

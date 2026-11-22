@@ -1,13 +1,16 @@
 {
   "keyword": "solabegron",
-  "definition": "Solabegron is a beta-3 adrenergic receptor agonist used in the pharmacological treatment of overactive bladder, demonstrated to stimulate cAMP accumulation in human beta3-AR expressing cells and to evoke bladder relaxation and increased micturition reflex threshold in dogs.",
+  "search_phrase": "solabegron",
+  "search_forms": [
+    "solabegron"
+  ],
+  "definition": "Solabegron is a selective beta3-adrenergic receptor agonist under investigation for the treatment of overactive bladder.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "agonist",
-    "cAMP",
-    "activity",
-    "cells",
-    "EC50"
-  ]
+    "receptor",
+    "bladder",
+    "agonist"
+  ],
+  "fix": "07 few-shot retry"
 }

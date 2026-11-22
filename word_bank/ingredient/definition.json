@@ -1,10 +1,17 @@
 {
   "keyword": "ingredient",
-  "definition": "An element or component that is part of a larger whole, especially in the context of manufacturing, cooking, or biological systems, and is essential for the structure, function, or taste of the final product.",
+  "search_phrase": "ingredient",
+  "search_forms": [
+    "ingredient"
+  ],
+  "definition": "Ingredient is a component that is part of a larger whole, especially in the context of food or chemical mixtures, used in the creation of products or compounds.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "function",
-    "taste"
-  ]
+    "food",
+    "mixtures",
+    "products",
+    "compounds"
+  ],
+  "fix": "07 few-shot retry"
 }

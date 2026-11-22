@@ -1,13 +1,18 @@
 {
   "keyword": "(TKI)",
-  "definition": "Tyrosine kinase inhibitors (TKI) are effective in the treatment of chronic myeloid leukemia, showing better outcomes when used early in the chronic phase and associated with improved event-free survival rates.",
+  "search_phrase": "TKI",
+  "search_forms": [
+    "(TKI)",
+    "TKI"
+  ],
+  "definition": "Tyrosine-kinase inhibitors (TKIs) are used to treat patients with various cancers, including CML, NSCLC, and GISTs, and are associated with resistance mechanisms, adverse effects, and the need for novel inhibitors.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitors",
-    "leukemia",
-    "response",
-    "rates",
-    "treatment"
+    "cancer",
+    "resistance",
+    "EGFR",
+    "ALK"
   ]
 }

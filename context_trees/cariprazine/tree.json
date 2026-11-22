@@ -50,29 +50,29 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
           "keyword": "agonist",
           "depth": 3,
           "children": [],
           "duplicate": true,
           "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
-        },
-        {
-          "keyword": "aripiprazole",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Aripiprazole is effective and safe for the treatment of youth with schizophrenia, with no significant difference in clinical efficacy and adverse reactions compared to Risperidone, and it is associated with the lowest rates of hyperprolactinaemia among second-generation antipsychotics."
-        },
-        {
-          "keyword": "affinity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
         }
       ],
       "duplicate": false,
-      "definition": "Cariprazine and other compounds are dopamine D3-preferring D3/D2 receptor partial agonists, displaying a mechanism of action similar to aripiprazole but with more robust D3 antagonist-partial agonist affinity."
+      "definition": "D3-preferring refers to a dopamine D3 receptor partial agonist with preferential activity over D2 receptors."
     },
     {
       "keyword": "agonist",
@@ -89,7 +89,7 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],

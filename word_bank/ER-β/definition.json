@@ -1,11 +1,17 @@
 {
   "keyword": "ER-\u03b2",
-  "definition": "ER-\u03b2 is a subtype of estrogen receptor that is expressed in human Salivary mucoepidermoid carcinoma cells, with its expression levels varying between benign and highly metastatic cells, potentially influencing the development and metastasis of these carcinomas.",
+  "search_phrase": "ER-\u03b2",
+  "search_forms": [
+    "ER-\u03b2"
+  ],
+  "definition": "ER-\u03b2 is one of the two isoforms of estrogen receptors, expressed in normal mammary gland and involved in pathological processes such as breast cancer, with its expression considered a crucial biomarker and target for anti-estrogen therapy.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "receptor",
-    "carcinoma",
-    "metastasis"
+    "receptors",
+    "gland",
+    "cancer",
+    "therapy"
   ]
 }

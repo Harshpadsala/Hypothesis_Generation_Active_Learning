@@ -1,11 +1,15 @@
 {
   "keyword": "hypothesis",
-  "definition": "A proposed explanation or supposition set forth for testing or investigation, as observed in various scientific studies and experiments.",
+  "search_phrase": "hypothesis",
+  "search_forms": [
+    "hypothesis"
+  ],
+  "definition": "hypothesis is a proposed explanation made as a starting point for further investigation",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "testing",
-    "investigation",
-    "supposition"
-  ]
+    "explanation",
+    "investigation"
+  ],
+  "fix": "07 few-shot retry"
 }

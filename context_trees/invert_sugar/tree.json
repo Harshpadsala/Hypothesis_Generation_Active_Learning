@@ -1,7 +1,201 @@
 {
   "keyword": "invert_sugar",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "sucrose",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A disaccharide is a carbohydrate composed of two monosaccharide molecules linked by a glycosidic bond."
+        },
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        },
+        {
+          "keyword": "fructose",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fructose is a monosaccharide that serves as a primary sugar in many plants and is involved in various biological processes, including being a predominant component in total soluble sugar, a substrate in glucose uptake following Michaelis\u2013Menten kinetics, and a component in the production of EPS and nanocrystals."
+        },
+        {
+          "keyword": "metabolic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolic refers to the biochemical processes that occur within a living organism to maintain life, including the processes of energy production, nutrient assimilation, and waste elimination."
+        },
+        {
+          "keyword": "cryopreservation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryopreservation is the process of preserving biological material at ultra-low temperatures, typically using liquid nitrogen, to maintain viability and integrity for future use."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sucrose is a disaccharide composed of glucose and fructose, utilized in various biological processes and medical applications, including as a substrate in metabolic studies, a component in cryopreservation solutions, and a sweetener in food."
+    },
+    {
+      "keyword": "fructose",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monosaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+        },
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+        },
+        {
+          "keyword": "kinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinetics refers to the study of rates of chemical processes, including the rates of reaction and the mechanisms by which reactions occur, as well as the motion and behavior of particles."
+        },
+        {
+          "keyword": "EPS",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "EPS refers to a contractual agreement in Colombia that includes health-promoting entities, offering various levels of care and covering mostly low-complexity care and catastrophic illness."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fructose is a monosaccharide that serves as a primary sugar in many plants and is involved in various biological processes, including being a predominant component in total soluble sugar, a substrate in glucose uptake following Michaelis\u2013Menten kinetics, and a component in the production of EPS and nanocrystals."
+    },
+    {
+      "keyword": "glucose",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monosaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+        },
+        {
+          "keyword": "EPS",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "EPS refers to a contractual agreement in Colombia that includes health-promoting entities, offering various levels of care and covering mostly low-complexity care and catastrophic illness."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+    },
+    {
+      "keyword": "fermentation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "gases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gases are various substances that can exist in a gaseous state at room temperature and play roles in physiological processes, environmental studies, and industrial applications."
+        },
+        {
+          "keyword": "alcohol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alcohol is a substance that, when ingested, can lead to conditions such as cirrhosis of the liver, and is associated with various health risks including hypertension, cardiovascular diseases, and is a contributing factor to criminal activities such as rape."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fermentation is a metabolic process that converts sugar to acids, gases, or alcohol in the absence of oxygen, often appreciated in the context of aging wine or leavening bread."
+    },
+    {
+      "keyword": "ethanol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "level",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The speed of propagation of level sets in solutions to Fisher-KPP reaction-diffusion equations with fractional diffusion is exponential in time, independent of space direction."
+        },
+        {
+          "keyword": "solvent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ethanol is a chemical compound that is monitored for its absorption in infrared detection, used in medical settings to measure blood alcohol levels, and is a solvent in various biological and chemical extraction processes."
+    }
+  ],
+  "definition": "Invert sugar is a sweetener used in various medical and food applications, known for its role in promoting fetal growth, its use in honey adulteration detection, and its production through the enzymatic hydrolysis of sucrose by invertase."
 }

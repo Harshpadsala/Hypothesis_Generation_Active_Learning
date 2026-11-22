@@ -3,70 +3,185 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "metabolite",
+      "keyword": "acid",
       "depth": 2,
       "children": [
         {
-          "keyword": "metabolism",
+          "keyword": "neutralization",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
         },
         {
-          "keyword": "substance",
+          "keyword": "pH",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
         },
         {
-          "keyword": "reactions",
+          "keyword": "rate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
-        },
-        {
-          "keyword": "energy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
         }
       ],
       "duplicate": false,
-      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
     },
     {
-      "keyword": "(AUC)",
+      "keyword": "cholesterol",
       "depth": 2,
       "children": [
         {
-          "keyword": "curve",
+          "keyword": "lipid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A curve is a geometric shape that can represent a road's bend, a breast's inward curve, or a river's meandering path, typically characterized by a continuous and smooth line that deviates from a straight path."
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
         },
         {
-          "keyword": "accuracy",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "membranes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
         }
       ],
       "duplicate": false,
-      "definition": "The area under the curve (AUC) is a measure used in various medical studies to evaluate the performance of diagnostic tests, with higher values indicating better diagnostic accuracy."
+      "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+    },
+    {
+      "keyword": "digestion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "food",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        },
+        {
+          "keyword": "down",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "down refers to a reduction in elevation, a decrease in level, or a movement towards a lower position or ground level"
+        },
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Digestion is the biological process by which the body breaks down food into smaller components for absorption and energy production."
+    },
+    {
+      "keyword": "cirrhosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        },
+        {
+          "keyword": "fibrosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "encephalopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Encephalopathy is a neurological disorder characterized by liver failure and hepatic encephalopathy, often associated with portal hypertension and portocaval shunts."
+        },
+        {
+          "keyword": "carcinoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cirrhosis is a pathological condition of the liver characterized by the formation of liver fibrosis and architectural changes leading to decreased liver function, often associated with portal hypertension and complications such as hepatic encephalopathy and hepatocellular carcinoma."
+    },
+    {
+      "keyword": "hepatitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hepatitis is a serious medical condition necessitating more effective treatment, characterized by chronic liver disease and associated with various viral infections such as hepatitis A, B, and C."
     }
   ],
-  "definition": "Taurocholic_acid is a metabolite with an area under the curve (AUC) greater than 0.75, indicating significant alteration in the serum metabolome of patients with new-onset diabetes mellitus."
+  "definition": "Taurocholic acid is a bile acid that is involved in the digestion of fats and cholesterol, and its levels are altered in conditions such as bile acid malabsorption (BAM), liver cirrhosis, and hepatitis."
 }

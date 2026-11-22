@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "deaminase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A deaminase is an enzyme that functions to remove an amino group from a molecule, often resulting in the conversion of amino acids to their corresponding keto acids."
+    },
+    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -46,85 +89,6 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "HSV-1",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "virus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A biological agent that can infect organisms and cause disease, often studied through models of transmission dynamics, detection methods, and impacts on health systems"
-        },
-        {
-          "keyword": "herpes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Herpes refers to a viral infection that can cause recurrent skin and mucous membrane lesions, including herpes zoster and herpes simplex virus."
-        },
-        {
-          "keyword": "reactivation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Reactivation is the process of making something active again, such as the latent varicella-zoster virus causing herpes zoster, the reactivation of drug-resistant bacteria by imprinted hydrogels, the reactivation of HIV latency by chalcone analogues, or the reactivation of large buildings for urban regeneration."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        }
-      ],
-      "duplicate": false,
-      "definition": "HSV-1 is a virus that has been associated with various conditions including herpes simplex labialis and genital herpes, and has been studied for its effects on immune response, reactivation rates, and potential treatments."
-    },
-    {
-      "keyword": "replication",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "viruses",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Viruses are infectious agents that can cause a variety of diseases, including respiratory, hepatic, and neurological disorders, and are known to be transmitted through various means such as blood transfusions, sexual contact, and contaminated food or water."
-        },
-        {
-          "keyword": "mutation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
-        },
-        {
-          "keyword": "matrix",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
-        },
-        {
-          "keyword": "layer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Layer represents a structural level within various contexts, such as social dynamics, biological tissue organization, or technological design, that signifies a distinct stratum or stage."
-        },
-        {
-          "keyword": "filters",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Filters are mechanisms or processes that selectively allow certain elements to pass through while blocking others, often used in various contexts such as air and water purification, signal processing, and biological systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
-    },
-    {
       "keyword": "antiviral",
       "depth": 2,
       "children": [
@@ -166,7 +130,72 @@
       ],
       "duplicate": false,
       "definition": "Antiviral refers to treatments or substances that inhibit the growth or replication of viruses, often used in the context of medications for viral infections."
+    },
+    {
+      "keyword": "HSV-1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "herpes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Herpes refers to a viral infection that can cause recurrent skin and mucous membrane lesions, including herpes zoster and herpes simplex virus."
+        },
+        {
+          "keyword": "reactivation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactivation is the process of making something active again, such as the latent varicella-zoster virus causing herpes zoster, the reactivation of drug-resistant bacteria by imprinted hydrogels, the reactivation of HIV latency by chalcone analogues, or the reactivation of large buildings for urban regeneration."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HSV-1 is a virus that has been associated with various conditions including herpes simplex labialis and genital herpes, and has been studied for its effects on immune response, reactivation rates, and potential treatments."
+    },
+    {
+      "keyword": "HSV-2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "meningitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Meningitis is an inflammation of the meninges, which covers the brain and spinal cord."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HSV-2 is a virus associated with genital infections and has been linked to an increased risk of cervical cancer, particularly among women over the age of 60, and is a major sexually transmitted infection in sub-Saharan prisons, contributing to the spread of HIV."
     }
   ],
-  "definition": "Tetrahydrodeoxyuridine is a potent inhibitor of HSV-1 replication that, when combined with other antiviral agents, significantly increases their anti-viral activity."
+  "definition": "Tetrahydrodeoxyuridine is a deoxycytidine deaminase inhibitor that potentiates the antiviral activity of other compounds against HSV-1 and HSV-2 by decreasing dCTP:dTTP levels."
 }

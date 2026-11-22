@@ -10,7 +10,7 @@
           "keyword": "inflammation",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
         },
         {
@@ -111,90 +111,47 @@
       "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
     },
     {
-      "keyword": "uveitis",
+      "keyword": "ophthalmic",
       "depth": 2,
       "children": [
         {
-          "keyword": "inflammation",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "iris",
+          "keyword": "eye",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The iris is a diaphragm used in a novel circumferential actuation technique to induce volumetric change in a deformable silicone cavity for jet fluid expulsion and positive thrust, and is also a component in an adaptive Helmholtz resonator's variable cross-sectional neck controlled by a motor and microphones."
+          "definition": "The eye is a sensory organ responsible for vision."
         },
         {
-          "keyword": "body",
+          "keyword": "vision",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+          "definition": "Vision is the ability to see and interpret the environment, including the use of visual aids and techniques for enhancing or transmitting visual information."
         },
         {
-          "keyword": "choroid",
+          "keyword": "medical",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The choroid is a layer of the eye containing blood vessels that supply oxygen and nutrients to the retina, and is involved in the regulation of axial length in response to myopic defocus."
+          "definition": "Medical refers to the design and application of technologies and systems for healthcare, including wireless communication standards in medical industries, digital twin medical microrobots, tele-operation in medical robotics, microgrid control in healthcare facilities, and medical applications of smart materials and actuators."
         },
         {
-          "keyword": "hyperemia",
+          "keyword": "surgery",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hyperemia refers to the condition of increased blood flow to different tissues, often resulting in redness and elevated temperature."
+          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
+        },
+        {
+          "keyword": "lenses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lenses are optical components assembled into an optical bench, positioned by alignment structures for controlling light in various applications such as microendoscopic imaging, spectrometry, and thermal imaging."
         }
       ],
       "duplicate": false,
-      "definition": "Uveitis is an inflammation of the uveal tract, which includes the iris, ciliary body, and choroid, often presenting with symptoms such as conjunctival hyperemia, corneal abrasion/ulcer, hyphema, and uveitis, and can be associated with systemic diseases and ocular manifestations like retinal detachment and sclera rupture."
-    },
-    {
-      "keyword": "inflammation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        },
-        {
-          "keyword": "flow",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
-        },
-        {
-          "keyword": "permeability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
-        },
-        {
-          "keyword": "infiltration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Infiltration refers to the process by which tumor-associated neutrophils enter and affect tumor biology, as well as the penetration of unauthorized messages into networks and the movement of substances or organisms into a particular space or structure."
-        },
-        {
-          "keyword": "redness",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Redness is a symptom associated with various conditions and responses, including ideological indoctrination, medication effects, ocular irritation, and physiological responses such as inflammation and dry eye syndrome."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+      "definition": "Ophthalmic pertains to the eye or vision, particularly in medical contexts such as ophthalmic surgery, lenses, and drug delivery."
     }
   ],
   "definition": "Rimexolone is a potent anti-inflammatory corticosteroid indicated for postsurgical inflammation and uveitis, with a lower potential for elevating intraocular pressure compared to other ophthalmic steroids."

@@ -1,7 +1,173 @@
 {
   "keyword": "gibberellic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "hormone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "circulates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "circulates refers to the movement or flow of substances, such as blood, plasma, or information, within a system or across a space"
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "regulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulate is the process of controlling or maintaining the rate or speed of a process, activity, or mechanism, often through the use of rules, standards, or mechanisms."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+    },
+    {
+      "keyword": "growth",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "expansion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
+        },
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+        },
+        {
+          "keyword": "solutions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+    },
+    {
+      "keyword": "development",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "progress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progress refers to the advancement or development towards a goal, as evidenced by the multitude of developments across various fields including clinical trials supporting PSMA PET scan for prostate cancer, mathematical function extensions, tuberculosis control improvements, quantum gate demonstrations, RFID security advancements, coupled-oscillator array design, free space quantum channel establishment, and MIMO radar system enhancements for drone detection."
+        },
+        {
+          "keyword": "advancement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advancement refers to the progressive development and improvement of technologies, methodologies, and systems, particularly through the application of predictive control (PC) based methods in electric drive and power electronic, and the establishment of explicit models for system behavior prediction."
+        },
+        {
+          "keyword": "contexts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contexts refer to various settings or environments in which specific processes, phenomena, or activities occur, influencing their characteristics, outcomes, or interpretations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+    },
+    {
+      "keyword": "germination",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "seed",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Seed is a plant's single opportunity for movement and plays a crucial role in plant fitness, species distribution, and biodiversity patterns."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "imbibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imbibition is a process involving the absorption of fluid by a porous material, leading to an increase in volume, often associated with changes in wettability and fluid dynamics within porous media."
+        },
+        {
+          "keyword": "division",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Division refers to the process of splitting or categorizing into parts, as exemplified by the categorization of wavelengths in wavelength division multiplexing and the subdivision of flux space vector hexagons into smaller sectors for controller optimization."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Germination refers to the process by which a seed begins to grow into a new plant, involving stages such as seed dormancy, imbibition, and cell division, leading to the emergence of the radicle."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    }
+  ],
+  "definition": "Gibberellic acid is a plant hormone that controls plant growth and development, influences seed germination, and interacts with other hormones like abscisic acid and osmotic stress."
 }

@@ -1,13 +1,15 @@
 {
   "keyword": "(PD-1)",
-  "definition": "PD-1 is a co-stimulatory molecule encoded by the PDCD-1 gene, associated with immune responses, tolerance, and implicated in the pathogenesis of autoimmune diseases, chronic infections, and cancers, and is a target for immune checkpoint inhibitor therapies.",
+  "search_phrase": "PD-1",
+  "search_forms": [
+    "(PD-1)",
+    "PD-1"
+  ],
+  "definition": "PD-1 is a receptor on T cells that, when bound to its ligand PD-L1 on tumor cells, inhibits the anti-tumor immune response, targeted by immune checkpoint blockade therapies for cancer treatment.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "molecule",
-    "gene",
-    "responses",
-    "tolerance",
-    "diseases"
+    "blockade",
+    "cells"
   ]
 }

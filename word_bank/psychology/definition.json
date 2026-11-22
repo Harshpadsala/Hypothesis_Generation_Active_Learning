@@ -1,9 +1,18 @@
 {
   "keyword": "psychology",
-  "definition": "The scientific study of mental processes and behavior",
+  "search_phrase": "psychology",
+  "search_forms": [
+    "psychology"
+  ],
+  "definition": "Psychology is the scientific study of the mind and behavior, encompassing various aspects such as perception, cognition, emotion, personality, and interpersonal relationships.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "behavior"
-  ]
+    "mind",
+    "behavior",
+    "cognition",
+    "emotion",
+    "personality"
+  ],
+  "fix": "07 few-shot retry"
 }

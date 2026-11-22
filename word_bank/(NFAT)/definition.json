@@ -1,12 +1,14 @@
 {
   "keyword": "(NFAT)",
-  "definition": "NFAT is a transcription factor whose activity is decreased by low-dose cyclosporine A treatment in ulcerative colitis, correlating with inhibition of GM-CSF gene expression and reduced inflammation.",
+  "search_phrase": "NFAT",
+  "search_forms": [
+    "(NFAT)",
+    "NFAT"
+  ],
+  "definition": "NFAT is a transcription factor that, upon dephosphorylation by calcineurin, translocates from the cytoplasm to the nucleus, activating gene expression.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "activity",
-    "colitis",
-    "expression",
-    "inflammation"
+    "calcineurin"
   ]
 }

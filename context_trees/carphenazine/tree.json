@@ -3,76 +3,83 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "medication",
+      "keyword": "phenothiazine",
       "depth": 2,
       "children": [
         {
-          "keyword": "substances",
+          "keyword": "medications",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
         },
         {
-          "keyword": "administered",
+          "keyword": "susceptibility",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Administered is the action of delivering or applying something, often in a formal or official capacity, such as a vaccine, medication, or treatment protocol."
+          "definition": "Susceptibility is the tendency or predisposition to be affected by a particular condition, influence, or attack, such as faults in MPSoC manufacturing, plant modelling errors, cyberattacks, EMI, or environmental factors."
         },
         {
-          "keyword": "treat",
+          "keyword": "photosensitizer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+          "definition": "A photosensitizer is a compound that, upon activation by light, produces reactive oxygen species for therapeutic applications such as photodynamic therapy."
         },
         {
-          "keyword": "disease",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "oral",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Oral refers to the administration of medication by mouth, as opposed to other routes such as intravenous or topical."
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
         }
       ],
       "duplicate": false,
-      "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+      "definition": "Phenothiazine is a compound used in the synthesis of antipsychotic medications and has applications in anticancer agents, antifungal susceptibility, and as a photosensitizer in photodynamic therapy."
     },
     {
-      "keyword": "schizophrenia",
+      "keyword": "antipsychotic",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorder",
+          "keyword": "schizophrenia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+          "definition": "Schizophrenia is a mental disorder characterized by disruptions in thought processes, perceptions, emotional responsiveness, and social behavior, often involving symptoms such as delusions, hallucinations, and cognitive impairments."
         },
         {
-          "keyword": "hallucinations",
+          "keyword": "symptoms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hallucinations are perceptual experiences that occur in the absence of an external stimulus, often characterized by vivid sensory perceptions such as hearing voices or seeing visions, as seen in conditions like schizophrenia, Parkinson's disease, and postpartum psychosis."
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
         },
         {
-          "keyword": "impairments",
+          "keyword": "medications",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+        },
+        {
+          "keyword": "behavior",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Impairments refer to various forms of functional limitations, activity restrictions, and participation restrictions resulting from health conditions, environmental, and personal factors, leading to hindered full and effective societal participation on an equal basis with others."
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        },
+        {
+          "keyword": "cavefish",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cavefish, specifically the Mexican tetra (Astyanax mexicanus), are morphotypes with cave-dwelling and riverine surface-dwelling populations, used as a model system for studying genetic variation in metabolic adaptation."
         }
       ],
       "duplicate": false,
-      "definition": "Schizophrenia is a mental disorder characterized by disruptions in thought processes, perceptions, emotional responsiveness, and social behavior, often involving symptoms such as delusions, hallucinations, and cognitive impairments."
+      "definition": "Antipsychotic medications are primarily used to treat schizophrenia, particularly targeting positive symptoms, and are also associated with treatment of other mental disorders, with implications for various physiological and behavioral outcomes."
     },
     {
       "keyword": "mood",
@@ -162,5 +169,5 @@
       "definition": "Hostility refers to feelings of anger, aggression, or opposition, often resulting in confrontational or antagonistic behavior, as observed in various contexts such as interpersonal relationships, medical conditions like dementia, and societal issues like racism."
     }
   ],
-  "definition": "Carphenazine is a medication that was found to be superior to chlorpromazine in ability to influence mood, physical and mental activity, degree of hostility and tension in the treatment of chronic schizophrenia."
+  "definition": "Carphenazine is a phenothiazine antipsychotic drug that was found to be superior to chlorpromazine in influencing mood, physical and mental activity, degree of hostility, and tension in patients stubbornly resistant to treatment."
 }

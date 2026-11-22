@@ -1,11 +1,15 @@
 {
   "keyword": "subject",
-  "definition": "The focus of study, research, or discussion in various documents.",
+  "search_phrase": "subject",
+  "search_forms": [
+    "subject"
+  ],
+  "definition": "The subject of this research is novel \u2018Bridge to Terabithia\u2019 by Katherine Paterson and the object of this research is relative clause in novel \u2018Bridge to Terabithia\u2019 by Katherine Paterson.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "study",
-    "research",
-    "discussion"
-  ]
+    "novel",
+    "clause"
+  ],
+  "fix": "07 few-shot retry"
 }

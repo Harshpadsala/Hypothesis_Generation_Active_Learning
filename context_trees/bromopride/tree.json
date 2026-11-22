@@ -17,7 +17,7 @@
           "keyword": "motility",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Motility refers to the capability of cells, especially spermatozoa, to move or exhibit locomotion, which is crucial for processes such as fertilization."
         },
         {
@@ -61,56 +61,113 @@
       "definition": "Antiemetic refers to drugs used to prevent or alleviate nausea and vomiting."
     },
     {
-      "keyword": "motility",
+      "keyword": "pharmacokinetics",
       "depth": 2,
       "children": [
         {
-          "keyword": "locomotion",
+          "keyword": "absorption",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Locomotion refers to the movement from one place to another, often involving complex mechanisms and control systems, as seen in various contexts such as robotic locomotion in pipelines and human gait analysis."
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
         }
       ],
       "duplicate": false,
-      "definition": "Motility refers to the capability of cells, especially spermatozoa, to move or exhibit locomotion, which is crucial for processes such as fertilization."
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
     },
     {
-      "keyword": "emesis",
+      "keyword": "chromatography",
       "depth": 2,
       "children": [
         {
-          "keyword": "nausea",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Nausea is a symptom characterized by an unpleasant sensation often preceded by dizziness, typically leading to vomiting, and is commonly experienced in various medical conditions and as a side effect of treatments."
-        },
-        {
-          "keyword": "contents",
+          "keyword": "separation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The paper structures its contents by introducing preliminary notions of algebraic graph theory and lemmas, followed by the problem statement."
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
         },
         {
-          "keyword": "expulsion",
+          "keyword": "mixture",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Expulsion refers to the act of forcibly ejecting or removing something, such as stones from the body, bile ducts, or unwanted elements from a system."
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
         },
         {
-          "keyword": "disturbances",
+          "keyword": "phase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disturbances refer to various disruptions or irregularities that affect systems, processes, or measurements, often requiring correction or mitigation."
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
         }
       ],
       "duplicate": false,
-      "definition": "Emesis refers to the involuntary, forceful expulsion of stomach contents through the mouth, often associated with conditions such as nausea, upper body pain, and gastrointestinal disturbances."
+      "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+    },
+    {
+      "keyword": "anti-cholinesterase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "inhibit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'inhibit' refers to actions or mechanisms that restrict, delay, or prevent certain processes or behaviors, such as the use of detailed models in optimisation due to capacity limitations and computational time, the prevention of premature convergence in algorithms through chaos mechanism, the reduction of air leakage in suction technology, the restraint of corporate investment due to high development costs, the suppression of electromagnetic wave propagation in structures, the adjustment of state variables to minimize errors, and the control of vibration in engineering."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "(AChE)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AChE refers to acetylcholinesterase, an enzyme that hydrolyzes acetylcholine, playing a crucial role in cholinergic neurotransmission and being a target for therapeutic agents in various diseases."
+        },
+        {
+          "keyword": "(BChE)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Butyrylcholinesterase (BChE) is an alpha-glycoprotein synthesized in the liver, with serum levels correlated with disease activity in cancer patients, and found in higher quantities in Alzheimer plaques than in non-demented brains, potentially playing a role in the pathology of Alzheimer's disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-cholinesterase refers to substances that inhibit the activity of cholinesterase enzymes, such as acetylcholinesterase (AChE) and butyrylcholinesterase (BChE), which are involved in the breakdown of acetylcholine."
     }
   ],
-  "definition": "Bromopride is a prokinetic and antiemetic drug used to treat nausea and vomiting, characterized by its ability to stimulate gastrointestinal motility and its use in various clinical settings including chemotherapy-induced emesis."
+  "definition": "Bromopride is a prokinetic and antiemetic drug used to treat nausea and vomiting, with pharmacokinetic properties measurable by reversed-phase high-performance liquid chromatography and known to produce anti-cholinesterase effects at certain doses."
 }

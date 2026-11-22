@@ -1,7 +1,94 @@
 {
   "keyword": "r,s-warfarin_alcohol",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "warfarin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        },
+        {
+          "keyword": "poison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Poison is a substance or agent that can cause harm or death, used in various contexts such as network security vulnerabilities, medical conditions, and chemical reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Warfarin is an anticoagulant medication used to prevent and treat thrombosis and is also an effective rat poison, with its mechanism involving the inhibition of vitamin K-dependent coagulation factors."
+    },
+    {
+      "keyword": "metabolite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+    },
+    {
+      "keyword": "clearance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Clearance refers to the process of removing or reducing accumulations, such as waste, stock, or pathological entities, through various mechanisms including physiological, operational, and immune system-mediated pathways."
+    }
+  ],
+  "definition": "r,s-warfarin alcohol is a major warfarin metabolite whose renal clearance mechanism is examined in healthy subjects."
 }

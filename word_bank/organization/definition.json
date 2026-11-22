@@ -1,11 +1,16 @@
 {
   "keyword": "organization",
-  "definition": "An entity structured for a specific purpose, often involving a group of people working together systematically for a common goal, as demonstrated in various contexts such as academic institutions, research groups, and professional associations.",
+  "search_phrase": "organization",
+  "search_forms": [
+    "organization"
+  ],
+  "definition": "Organization refers to the structured arrangement of elements within an entity, including its management, operational systems, and hierarchical setup.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "institutions",
-    "groups",
-    "associations"
-  ]
+    "management",
+    "systems",
+    "setup"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,7 +1,166 @@
 {
   "keyword": "cholic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "synthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+    },
+    {
+      "keyword": "function",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+    },
+    {
+      "keyword": "CYP7A1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cholesterol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+        },
+        {
+          "keyword": "alpha-hydroxylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "alpha-hydroxylase is an enzyme, specifically 1 alpha-hydroxylase (CYP27B1), involved in the conversion of 25-hydroxyvitamin D to its active form, 1,25-dihydroxyvitamin D, in the kidneys."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CYP7A1 is cholesterol 7 alpha-hydroxylase, the rate-limiting enzyme in the conversion of cholesterol to bile acids in the liver."
+    },
+    {
+      "keyword": "CYP8B1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "12\u03b1-hydroxylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "12\u03b1-hydroxylase is an enzyme that catalyzes the hydroxylation of cholesterol at the 12\u03b1 position, playing a key role in the bile acid synthesis pathway and controlling the ratio of cholic acid to chenodeoxycholic acid in bile."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "receptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+        },
+        {
+          "keyword": "FXR",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "FXR, also known as the farnesoid X receptor, is a nuclear receptor activated by bile acids, involved in lipid and glucose metabolism, and has therapeutic implications for liver diseases such as PBC and NASH."
+        },
+        {
+          "keyword": "PXR",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PXR, also known as the pregnane X receptor, is a nuclear receptor activated by a diverse array of lipophilic chemicals, including xenobiotics and endogenous substances, that regulates the expression of cytochromes P450, conjugating enzymes, and transporters involved in the metabolism and elimination of these potentially harmful chemicals from the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CYP8B1 is a gene encoding sterol 12\u03b1-hydroxylase, an enzyme involved in bile acid synthesis and regulated by nuclear receptors such as FXR and PXR."
+    }
+  ],
+  "definition": "Cholic acid is a bile acid that can be used as a substrate in enzyme crystallography, showing complex interactions with enzymes such as BSH, and is involved in bile acid synthesis and regulation, with effects on liver function, bile acid metabolism, and potentially influencing the microbiota-host crosstalk related to blood pressure regulation."
 }

@@ -3,26 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "MAPK",
+      "keyword": "kinase",
       "depth": 2,
       "children": [
         {
-          "keyword": "kinases",
+          "keyword": "phosphorylation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Kinases are a family of serine/threonine kinases that produce multiple cellular responses, including changes in cell-cycle control, DNA repair, apoptosis, autophagy, and telomere maintenance, as well as pathways involving RNA processing and modulation of energy metabolism, especially when human mutations in key components of this signaling cascade cause genome instability and cancer."
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
         },
         {
-          "keyword": "kinase",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         }
       ],
       "duplicate": false,
-      "definition": "MAPK is a signaling pathway that includes mitogen-activated protein kinases, which are involved in various cellular processes such as proliferation, differentiation, angiogenesis, metabolism, mobility, and invasion."
+      "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
     },
     {
       "keyword": "inhibitor",
@@ -97,48 +104,48 @@
       "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
     },
     {
-      "keyword": "(ARDS)",
+      "keyword": "syndrome",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorder",
+          "keyword": "condition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
         },
         {
-          "keyword": "onset",
+          "keyword": "symptoms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Onset refers to the initial occurrence or development of a particular event, condition, or phase in various contexts such as diseases, technological implementations, or natural processes."
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
         },
         {
-          "keyword": "damage",
+          "keyword": "signs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+          "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
         },
         {
-          "keyword": "hypoxemia",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hypoxemia is a condition characterized by low blood oxygen levels, often associated with severe pneumonia, respiratory distress, and requiring oxygen therapy, particularly in cases like portal-venous congestion and acute respiratory distress syndrome."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "edema",
+          "keyword": "abnormality",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Edema is a condition characterized by an excess accumulation of fluid in the interstitial spaces of tissues or within body cavities, leading to swelling, which can be observed in various organs and systems such as the lungs, brain, and skin."
+          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
         }
       ],
       "duplicate": false,
-      "definition": "ARDS is a severe clinical disorder characterized by its acute onset, diffuse alveolar damage, intractable hypoxemia, and non-cardiogenic pulmonary edema."
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
     }
   ],
-  "definition": "Dilmapimod is a potent p38 mitogen-activated protein kinase (MAPK) inhibitor investigated for its anti-inflammatory effects in non-head injury trauma patients at risk for developing acute respiratory distress syndrome (ARDS)."
+  "definition": "Dilmapimod is a potent p38 mitogen-activated protein kinase (MAPK) inhibitor investigated for its anti-inflammatory effect in non-head injury trauma patients at risk for developing acute respiratory distress syndrome (ARDS)."
 }

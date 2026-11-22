@@ -1,13 +1,15 @@
 {
   "keyword": "message",
-  "definition": "A communication conveyed to inform, instruct, or influence the recipient, often in a clear and efficient manner.",
+  "search_phrase": "message",
+  "search_forms": [
+    "message"
+  ],
+  "definition": "Message conveys information or instructions, often used in the context of communication systems or data transmission.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "communication",
-    "inform",
-    "instruct",
-    "influence",
-    "clear"
-  ]
+    "information",
+    "transmission"
+  ],
+  "fix": "07 few-shot retry"
 }

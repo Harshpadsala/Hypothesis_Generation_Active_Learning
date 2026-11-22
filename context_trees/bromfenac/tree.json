@@ -7,6 +7,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
           "keyword": "diagnose",
           "depth": 3,
           "children": [],
@@ -14,25 +21,18 @@
           "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         },
         {
-          "keyword": "cure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
-        },
-        {
-          "keyword": "mitigate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mitigate refers to the action of reducing the severity, seriousness, or painfulness of something; to make less severe or less problematic."
-        },
-        {
           "keyword": "treat",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
         },
         {
           "keyword": "prevent",
@@ -43,50 +43,36 @@
         }
       ],
       "duplicate": false,
-      "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
     },
     {
       "keyword": "solution",
       "depth": 2,
       "children": [
         {
-          "keyword": "military",
+          "keyword": "method",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The military is involved in various applications such as telecommunication systems, computers, space stations, aircraft, ships, and also in providing war supplies like arms, ammunition, and uniforms."
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
-          "keyword": "Holocaust",
+          "keyword": "problem-solving",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Holocaust is a multidimensional historical event involving various perspectives such as journalists, reporters, photographers, managers, clerks, police officers, physicians, health professionals, politicians, and immigrants, and its implications in medical education and cultural understanding."
+          "definition": "Problem-solving is a cognitive process that involves identifying, analyzing, and resolving problems through a series of steps, often including defining the problem, generating potential solutions, evaluating and selecting the best solution, and implementing and monitoring the chosen solution."
         },
         {
-          "keyword": "intervention",
+          "keyword": "situation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Intervention is a process or action taken to prevent, manage, or ameliorate a particular situation or condition, typically without direct human involvement."
-        },
-        {
-          "keyword": "gap",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Gap refers to a variety of situations including a promising solution for optical detection in networks, a discrepancy in musical achievements, a knowledge disparity in sepsis, a deficiency in clinical trials for certain medications, a lack of research in rural amputation, a power efficiency issue in TSCH MAC layer, and a deficiency in understanding the role of bystander responses in cancer."
-        },
-        {
-          "keyword": "outcomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
+          "definition": "Situation refers to a set of conditions or circumstances at a particular time, often used to describe a specific context or environment in which an event or action occurs."
         }
       ],
       "duplicate": false,
-      "definition": "A method or answer to a problem, such as the military protecting Jews in Hungary during the Holocaust, the SFWH intervention addressing gender gap in wellness outcomes for women living with HIV, the use of UWB antennas with band reject filters to avoid interference, and the restoration of Arctic reflectivity using hollow glass microspheres to combat climate change."
+      "definition": "Solution refers to a method or means of solving a problem or dealing with a difficult situation, as demonstrated by various instances of problem-solving in historical, scientific, and social contexts."
     },
     {
       "keyword": "edema",

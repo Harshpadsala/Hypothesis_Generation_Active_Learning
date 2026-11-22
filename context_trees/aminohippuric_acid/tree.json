@@ -1,7 +1,101 @@
 {
   "keyword": "aminohippuric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "flow",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+        },
+        {
+          "keyword": "transmission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transmission refers to the process of conveying or transferring something, such as signals, information, or pathogens, from one place to another or from one entity to another."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+    },
+    {
+      "keyword": "rate",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+    },
+    {
+      "keyword": "infusion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
+        },
+        {
+          "keyword": "gradual",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gradual refers to a process that occurs or develops slowly over time."
+        },
+        {
+          "keyword": "treatments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+        },
+        {
+          "keyword": "engineering",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Engineering is a discipline that involves the application of scientific and mathematical principles for the design, analysis, and construction of complex systems, structures, and processes, often with a focus on practicality and efficiency."
+        },
+        {
+          "keyword": "science",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Science is the systematic study of the structure and behavior of the physical and natural world through observation and experimentation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infusion is the process of introducing a substance into a system or organism typically through a controlled and gradual delivery, often used in medical treatments, environmental engineering, and material science."
+    },
+    {
+      "keyword": "clearance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "efficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Clearance refers to the process of removing or reducing accumulations, such as waste, stock, or pathological entities, through various mechanisms including physiological, operational, and immune system-mediated pathways."
+    }
+  ],
+  "definition": "p-aminohippuric acid is used for measuring renal plasma flow and glomerular filtration rate through infusion and clearance techniques."
 }

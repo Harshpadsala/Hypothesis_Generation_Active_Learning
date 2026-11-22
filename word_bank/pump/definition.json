@@ -1,11 +1,17 @@
 {
   "keyword": "pump",
-  "definition": "A device that mechanically moves fluids or gases, typically used to transfer liquids or circulate fluids within a system",
+  "search_phrase": "pump",
+  "search_forms": [
+    "pump"
+  ],
+  "definition": "Pump is a mechanical device used to move fluids or gases by mechanical action, often involving a reciprocating or rotary mechanism to create flow.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "fluid",
-    "mechanical",
-    "transfer"
-  ]
+    "device",
+    "fluids",
+    "gases",
+    "mechanism"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,13 +1,17 @@
 {
   "keyword": "stabilize",
-  "definition": "To maintain steady or constant conditions, functions, or states, often through control or adjustment, especially in the context of systems, networks, or processes.",
+  "search_phrase": "stabilize",
+  "search_forms": [
+    "stabilize"
+  ],
+  "definition": "Stabilize refers to the process of making something steady, consistent, or less susceptible to change, often through various measures or techniques to enhance efficiency, performance, or longevity in different contexts such as networks, experiments, or systems.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "consumption",
-    "lifetime",
-    "error",
-    "solitons",
-    "rate"
-  ]
+    "networks",
+    "efficiency",
+    "performance",
+    "systems"
+  ],
+  "fix": "07 few-shot retry"
 }

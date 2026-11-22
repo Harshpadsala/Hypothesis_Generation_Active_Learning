@@ -1,12 +1,17 @@
 {
   "keyword": "bevirimat",
-  "definition": "Bevirimat is a maturation inhibitor that targets the junction between the capsid protein CA and spacer peptide 1 (SP1), forming a binding site for so-called 'maturation inhibitors' and delaying proteolysis of the CA-SP1 junction, which induces aberrant maturation.",
+  "search_phrase": "bevirimat",
+  "search_forms": [
+    "bevirimat"
+  ],
+  "definition": "Bevirimat is a first-in-class maturation inhibitor that blocks the final cleavage of the capsid protein and spacer peptide 1 (CA-SP1) intermediate during HIV-1 maturation, leading to the production of immature and non-infectious virus particles.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "inhibitor",
-    "junction",
-    "proteolysis",
-    "maturation"
+    "inhibitors",
+    "HIV-1",
+    "protein",
+    "cleavage",
+    "polyprotein"
   ]
 }

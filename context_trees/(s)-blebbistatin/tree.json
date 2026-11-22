@@ -1,7 +1,165 @@
 {
   "keyword": "(s)-blebbistatin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "diseases",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "electroencephalography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electroencephalography is a technique that measures electrical activity in the brain."
+        },
+        {
+          "keyword": "phonocardiography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phonocardiography is a non-invasive diagnostic tool used to assess cardiac function by recording and analyzing heart sounds and murmurs, often in conjunction with other methods such as electrocardiography and echocardiography."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+    },
+    {
+      "keyword": "analogs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
+        },
+        {
+          "keyword": "chemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemistry is the study of the composition, structure, properties, and reactions of substances, particularly as they relate to biological and environmental processes."
+        },
+        {
+          "keyword": "physics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physics is the branch of science concerned with the nature and properties of matter and energy, encompassing the formulation, testing, and validation of theories about the fundamental forces and particles of the universe, as well as their interactions, often utilizing mathematical models and experimental data."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Analogs are substances or entities that are similar or comparable to another, often used in various scientific contexts such as pharmacology, chemistry, and physics to describe compounds or phenomena with similar properties or functions."
+    },
+    {
+      "keyword": "potency",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gonadotropins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gonadotropins are hormones that stimulate the gonads, including luteinizing hormone and follicle-stimulating hormone, and are involved in the regulation of the reproductive axis."
+        },
+        {
+          "keyword": "preparation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+        },
+        {
+          "keyword": "doses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "(MIC)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "(MIC) is the minimal inhibitory concentration, the lowest concentration of an antimicrobial that will inhibit the visible growth of a microorganism after overnight incubation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Potency refers to the effectiveness or strength of a substance, method, or system in achieving its intended effect, as demonstrated through various applications such as gonadotropin measurement, anesthesia potency, antimicrobial activity, and optimization of engineering designs."
+    }
+  ],
+  "definition": "(S)-Blebbistatin is a micromolar myosin II ATPase inhibitor extensively used in research for studying motility-based diseases and identifying analogs with enhanced potency."
 }

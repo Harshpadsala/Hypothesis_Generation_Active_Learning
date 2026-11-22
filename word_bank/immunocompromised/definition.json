@@ -1,13 +1,17 @@
 {
   "keyword": "immunocompromised",
-  "definition": "Refers to individuals with a weakened immune system, often due to factors such as HIV infection, chemotherapy, or immunosuppressive medications, making them more susceptible to infections and certain diseases.",
+  "search_phrase": "immunocompromised",
+  "search_forms": [
+    "immunocompromised"
+  ],
+  "definition": "Immunocompromised refers to individuals with weakened immune systems, often due to factors such as HIV infection, chemotherapy, or organ transplantation, making them more susceptible to infections and certain diseases.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "infection",
     "chemotherapy",
-    "medications",
-    "susceptible",
+    "transplantation",
     "infections"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

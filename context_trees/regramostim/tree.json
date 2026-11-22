@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "modifier",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
+        },
+        {
+          "keyword": "controller",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Controller refers to an entity or mechanism that exercises authority, regulates processes, or influences outcomes in various contexts, including governance, technology, and biological systems."
+        },
+        {
+          "keyword": "formula",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formula refers to a mathematical expression used to represent relationships among variables, as seen in the context of magnetic nanoparticles deposition, wireless network authentication security, and various other scientific and medical applications."
+        },
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "potential refers to the capacity or possibility for something to happen or be developed in the future, as demonstrated in various applications and studies across different fields."
+        },
+        {
+          "keyword": "squares",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Geometrically, squares refer to a shape with four equal straight sides and four right angles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A modifier is an element that adjusts, alters, or influences a system, process, or characteristic, often to improve performance, stability, or accuracy."
+    },
+    {
       "keyword": "glycosylated",
       "depth": 2,
       "children": [
@@ -32,142 +75,27 @@
       "definition": "Glycosylated refers to proteins or other biological molecules that have been chemically modified by the addition of sugar moieties."
     },
     {
-      "keyword": "GM-CSF",
+      "keyword": "stimulation",
       "depth": 2,
       "children": [
         {
-          "keyword": "cytokine",
+          "keyword": "attacks",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
         },
         {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "immunomodulatory",
+          "keyword": "middleware",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Immunomodulatory refers to the capacity to modify or regulate one or more biosynthetic pathways or cellular processes within the immune system, as evidenced by studies on substances like Centella asiatica, spermidine, selgantolimod, and teriflunomide."
-        },
-        {
-          "keyword": "granulocyte",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A granulocyte is a type of white blood cell characterized by the presence of granules in its cytoplasm, including neutrophils, basophils, and eosinophils, and their immediate precursors."
-        },
-        {
-          "keyword": "macrophage",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A cell type involved in immune response, inflammation, and tissue repair, characterized by its ability to phagocytose pathogens and present antigens, and its role in various diseases and conditions."
+          "definition": "Middleware is a software layer that facilitates communication, data exchange, and management services among disparate applications, systems, or components, often in distributed computing environments."
         }
       ],
       "duplicate": false,
-      "definition": "GM-CSF is a cytokine that is involved in the differentiation of hematopoietic cells and has immunomodulatory effects, including the stimulation of granulocyte and macrophage proliferation."
-    },
-    {
-      "keyword": "cells",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "electropermeabilization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
-        },
-        {
-          "keyword": "spindle",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
-        },
-        {
-          "keyword": "chromosomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
-        },
-        {
-          "keyword": "centrosomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-    },
-    {
-      "keyword": "mobilize",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "diversity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diversity refers to the variety and variability of elements within a particular system, including species richness, genetic variation, and different responses or behaviors under varying conditions."
-        },
-        {
-          "keyword": "mobilization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mobilization is the process of enabling movement or the relocation of resources, systems, or individuals to meet specific objectives or respond to needs, often involving strategic planning, resource allocation, and logistical coordination."
-        },
-        {
-          "keyword": "development",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
-        },
-        {
-          "keyword": "optimization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Optimization refers to the process of making the best or most effective use of a situation, resource, or system, often involving the transformation of the Chinese state into a machinery of economic optimization and capitalization during the reform era, distinct from Maoist state logic."
-        }
-      ],
-      "duplicate": false,
-      "definition": "mobilize is to initiate or facilitate movement or action, particularly in the contexts of genetic diversity preservation, legal mobilization, technological development, cellular processes, or network resource optimization."
-    },
-    {
-      "keyword": "blood",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+      "definition": "Stimulation refers to a process involving the initiation, recognition, and co-stimulation processes to detect and respond to denial of service attacks in web services, particularly at the service-oriented middleware layer."
     }
   ],
-  "definition": "Rearchostim is a glycosylated form of granulocyte-macrophage colony-stimulating factor (GM-CSF) derived from Chinese hamster ovary cells, used to mobilize granulocyte-macrophage colony-forming units into peripheral blood."
+  "definition": "regramostim is a glycosylated biologic response modifier derived from Chinese hamster ovary cells, used in clinical settings for hematopoietic stimulation."
 }

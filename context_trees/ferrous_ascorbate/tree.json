@@ -1,7 +1,144 @@
 {
   "keyword": "ferrous_ascorbate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "anemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+    },
+    {
+      "keyword": "hemoglobin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hemoglobin is a protein in red blood cells that carries oxygen from the lungs to the body's tissues and returns carbon dioxide from the tissues to the lungs."
+    },
+    {
+      "keyword": "ferritin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "iron",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Iron is a ferromagnetic material used in various applications such as electrical arc furnaces in steel production, components in photonic crystal structures for optical communication, and as a medium in magnetic sensors like magnetometers."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "anaemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anaemia is a condition characterized by a deficiency in red blood cells or hemoglobin, leading to symptoms such as fatigue and weakness."
+        },
+        {
+          "keyword": "stores",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stores are designated areas for the storage of goods, such as provisions, equipment, or other materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ferritin is a ubiquitous intracellular protein that stores iron and releases it in a controlled fashion, used as an indirect marker of total body iron stores and a diagnostic marker for iron deficiency anaemia."
+    },
+    {
+      "keyword": "supplements",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vitamins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vitamins are essential nutrients that are often obtained through diet or supplements, necessary for various body functions."
+        },
+        {
+          "keyword": "minerals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Minerals are naturally occurring, inorganic, solid substances with a specific chemical composition and distinct physical properties, found in geological formations and used in various applications such as in the production of goods, energy, and as nutritional elements."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "herbs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Herbs are used in various traditional and modern medicinal practices, including Ayurveda and Chinese Traditional Medicine, for their pharmacological properties and as components in treatments such as herbal decoctions, supplements, and injections."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Supplements are products consumed to enhance or maintain health, typically including vitamins, minerals, amino acids, and herbs."
+    }
+  ],
+  "definition": "Ferrous ascorbate is used in clinical studies to improve hemoglobin levels and treat iron deficiency anemia, with varying efficacy and safety profiles compared to other iron supplements."
 }

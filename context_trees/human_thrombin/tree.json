@@ -1,7 +1,129 @@
 {
   "keyword": "human_thrombin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "protease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cleavage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleavage refers to the process of cutting or splitting something, particularly in the context of materials science, biology, and medicine, where it denotes the separation of a substance into parts or the breaking of bonds within a molecule."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
+        },
+        {
+          "keyword": "OPA1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "OPA1 is a mitochondrial protein that plays a fundamental role in the fusion of the inner membrane, organization of mitochondrial cristae, and apoptosis, and is associated with autosomal dominant optic atrophy when mutated."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protease is an enzyme that cleaves peptide bonds within proteins, as demonstrated by its role in the cleavage of insulin-like growth factor-binding protein (IGFBP)-3 and its involvement in the processing of the mitochondrial fusion protein OPA1."
+    },
+    {
+      "keyword": "cascade",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stages",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stages refer to distinct sequential phases or levels within a process, such as in mechanical pulping, CKD management, or electronic system development."
+        },
+        {
+          "keyword": "operations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operations refer to the various processes and actions involved in the functioning and management of systems, including the monitoring, control, and manipulation of entities such as nanoparticles, lasers, and chemicals."
+        },
+        {
+          "keyword": "approach",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An approach is a methodical way of addressing a problem or conducting research, often involving specific theoretical or practical frameworks."
+        },
+        {
+          "keyword": "hierarchical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hierarchical refers to systems or structures organized in a ranked or tiered manner, often involving multiple levels of authority or complexity, as seen in various contexts such as academic environments, social dynamics, and biological systems."
+        },
+        {
+          "keyword": "manner",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Manner refers to the specific pattern or process of convergence or variation, such as the convergence of spectral shift functions or the variation of resonant frequencies in antennas."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cascade refers to a sequential arrangement or series of stages, processes, or operations, often used to describe a methodological approach or a structure where elements are linked in a hierarchical or progressive manner."
+    },
+    {
+      "keyword": "sealant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hemostatic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hemostatic refers to the physiological process that stops bleeding and maintains blood within a damaged blood vessel. This process involves the formation of a platelet plug and blood coagulation to prevent blood loss."
+        },
+        {
+          "keyword": "spinal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The spinal keyword refers to the central nervous system, specifically the spinal cord, which is a key structure in the transmission of neural signals and is involved in various medical conditions, treatments, and research."
+        },
+        {
+          "keyword": "fissure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fissure is a narrow opening or line of breakage, often a crack or crevice, in a surface or structure."
+        },
+        {
+          "keyword": "prosthetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A prosthetic is a device designed to replace a missing body part, restoring functionality and appearance, often requiring enhanced control capabilities and functional design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A substance applied to surfaces to prevent fluid or gas leakage, specifically utilized in medical and dental applications including hemostatic dressings, spinal sealants, and as a component in fissure sealants and prosthetic devices."
+    }
+  ],
+  "definition": "Human thrombin is a serine protease involved in the coagulation cascade, used in the preparation of fibrin sealants and as a tool in molecular biology for the cleavage of fusion proteins and the activation of recombinant factors."
 }

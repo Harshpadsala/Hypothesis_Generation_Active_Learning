@@ -3,99 +3,92 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "analog",
+      "keyword": "hormone",
       "depth": 2,
       "children": [
         {
-          "keyword": "representation",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
         },
         {
-          "keyword": "similar",
+          "keyword": "circulates",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+          "definition": "circulates refers to the movement or flow of substances, such as blood, plasma, or information, within a system or across a space"
         },
         {
-          "keyword": "choices",
+          "keyword": "organs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "regulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulate is the process of controlling or maintaining the rate or speed of a process, activity, or mechanism, often through the use of rules, standards, or mechanisms."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
         }
       ],
       "duplicate": false,
-      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+      "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
     },
     {
-      "keyword": "therapy",
+      "keyword": "endogenous",
       "depth": 2,
       "children": [
         {
-          "keyword": "cryotherapy",
+          "keyword": "internal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+          "definition": "Internal refers to processes, structures, or conditions within the body or an organ, often used in the context of internal medicine or pathology."
         },
         {
-          "keyword": "vasoconstriction",
+          "keyword": "substances",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
         }
       ],
       "duplicate": false,
-      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+      "definition": "Endogenous refers to processes, substances, or activities that originate from within an organism, tissue, or cell."
     },
     {
-      "keyword": "age-management",
+      "keyword": "IGF-1",
       "depth": 2,
       "children": [
         {
-          "keyword": "therapy",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
-        },
-        {
-          "keyword": "effects",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "function",
+          "keyword": "pathway",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "hormone",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
-        },
-        {
-          "keyword": "dehydroepiandrosterone",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dehydroepiandrosterone is a steroid hormone that serves as a precursor to both androgen and estrogen, involved in various physiological processes including stress response and immune modulation."
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
         }
       ],
       "duplicate": false,
-      "definition": "Age-management refers to strategies and interventions aimed at maintaining or improving health, function, and productivity in older individuals, often focusing on hormone replacement therapy and immune-modulatory effects to counteract the decline associated with aging."
+      "definition": "IGF-1 is a hormone involved in cell growth and development, particularly associated with the regulation of the insulin-like growth factor-1 receptor pathway and implicated in various physiological processes and diseases."
     }
   ],
-  "definition": "Sermorelin is a GH-releasing hormone analog used for growth hormone replacement therapy (GHRT) in age-management, particularly as a safe alternative to human growth hormone."
+  "definition": "Sermorelin is a GH-releasing factor used as a safe alternative mechanism for increasing endogenous growth hormone levels, serving as a surrogate marker for GH in humans."
 }

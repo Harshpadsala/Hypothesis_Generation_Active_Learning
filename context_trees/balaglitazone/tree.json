@@ -1,6 +1,173 @@
 {
   "keyword": "balaglitazone",
   "depth": 1,
-  "children": [],
-  "definition": null
+  "children": [
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "PPAR\u03b3",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "adipocyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An adipocyte is a cell specialized for storing fat, characterized by a large lipid droplet, and plays a role in energy storage, hormone secretion, and metabolic regulation."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "adipogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adipogenesis refers to the process of cell differentiation by which preadipocytes become mature adipocytes, characterized by hypertrophy and hyperplasia."
+        },
+        {
+          "keyword": "macrophage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Macrophage is a cell type involved in the immune response and inflammation, characterized by its role in phagocytosis and secretion of cytokines."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PPAR\u03b3 is a nuclear receptor essential for adipocyte development and the maintenance of the alternatively polarized macrophage phenotype, acting as a ligand-activated transcription factor that controls the expression of genes involved in lipid metabolism."
+    },
+    {
+      "keyword": "glucose-lowering",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        },
+        {
+          "keyword": "diabetes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glucose-lowering refers to the therapeutic strategies and agents used to reduce blood glucose levels in conditions such as diabetes mellitus."
+    },
+    {
+      "keyword": "diabetes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    }
+  ],
+  "definition": "A partial agonist of PPAR\u03b3, balaglitazone, used in the BALLET study, was compared with pioglitazone for its glucose-lowering effects and safety in individuals with type 2 diabetes on stable insulin therapy."
 }

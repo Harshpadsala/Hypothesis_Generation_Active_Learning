@@ -1,7 +1,130 @@
 {
   "keyword": "adefovir_dipivoxil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "HIV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "Virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "measures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measures refer to the evaluation of various performance indicators such as gain values, phase shifts, conversion efficiencies, and thermal measures in different systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+    },
+    {
+      "keyword": "load",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "driver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A person who operates a vehicle, such as a bus driver or taxi driver, or a component that controls the operation of a system, such as a driver in an electronic circuit."
+        },
+        {
+          "keyword": "debt",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Debt is a financial obligation that is owed or due, often resulting in a liability or economic burden until repaid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "load refers to the act of carrying or supporting something, often with effort, as exemplified by truck drivers wrestling with heavy loads or the burden of debt in corporate acquisitions."
+    },
+    {
+      "keyword": "function",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+    }
+  ],
+  "definition": "Adefovir dipivoxil is an antiviral drug used in the treatment of chronic hepatitis B and HIV infections, showing efficacy in reducing viral load and improving liver function."
 }

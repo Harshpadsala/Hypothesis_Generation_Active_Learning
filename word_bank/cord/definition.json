@@ -1,13 +1,15 @@
 {
   "keyword": "cord",
-  "definition": "A flexible, long, thin, and sometimes tough strand used for tying, binding, or supporting objects, or as a metaphorical connection or link, in various contexts from securing objects to representing connections in literature and technology.",
+  "search_phrase": "cord",
+  "search_forms": [
+    "cord"
+  ],
+  "definition": "cord refers to a structure that can be found in various contexts such as umbilical cord, intestinal submucosal lymphoid tissue, and is involved in processes like hibernation of cells and transportation of materials.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "tie",
-    "bind",
-    "support",
-    "literature",
-    "technology"
-  ]
+    "tissue",
+    "transportation"
+  ],
+  "fix": "07 few-shot retry"
 }

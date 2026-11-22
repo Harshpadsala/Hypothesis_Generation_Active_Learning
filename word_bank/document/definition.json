@@ -1,11 +1,17 @@
 {
   "keyword": "document",
-  "definition": "A record or piece of written, printed, or electronic matter that provides information or evidence or serves as an official record.",
+  "search_phrase": "document",
+  "search_forms": [
+    "document"
+  ],
+  "definition": "Document is used to record and present research findings, data, and methodologies in various scientific and technical fields.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "information",
-    "evidence",
-    "record"
-  ]
+    "research",
+    "findings",
+    "data",
+    "methodologies"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,0 +1,18 @@
+{
+  "keyword": "diluent",
+  "search_phrase": "diluent",
+  "search_forms": [
+    "diluent"
+  ],
+  "definition": "Diluent is a substance used to dilute other substances, as evidenced by its use in various experimental protocols and procedures to adjust concentrations or volumes for analysis, incubation, and processing.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "substance",
+    "concentration",
+    "volume",
+    "analysis",
+    "incubation"
+  ],
+  "fix": "07 few-shot retry"
+}

@@ -1,13 +1,17 @@
 {
   "keyword": "\u03bc-opioid",
-  "definition": "\u03bc-opioid refers to a receptor agonist that modulates the amplitude of currents and the percentage inhibition of PS-induced currents upon co-application with DAMGO in cells co-expressing the \u00b5-opioid receptor.",
+  "search_phrase": "\u03bc-opioid",
+  "search_forms": [
+    "\u03bc-opioid"
+  ],
+  "definition": "\u03bc-opioid refers to a class of receptors that are activated by endogenous opioids and certain exogenous opioids, playing a significant role in analgesia, reward, and addiction.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "agonist",
-    "currents",
-    "DAMGO",
-    "receptor",
-    "inhibition"
-  ]
+    "receptors",
+    "analgesia",
+    "reward",
+    "addiction"
+  ],
+  "fix": "07 few-shot retry"
 }

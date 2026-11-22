@@ -3,65 +3,130 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "adequacy",
+      "keyword": "3-methoxy-4,5-methylenedioxyamphetamine",
       "depth": 2,
       "children": [
         {
-          "keyword": "validation",
+          "keyword": "metabolite",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Validation is the process of confirming the accuracy, quality, and reliability of findings, methods, or products through empirical evidence and logical reasoning."
+          "duplicate": true,
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
         },
         {
-          "keyword": "confirmation",
+          "keyword": "myristicin",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Confirmation is the act of proving or verifying the truth or validity of something, often through empirical evidence or logical reasoning."
+          "duplicate": true,
+          "definition": "Myristicin is a major component of essential oils from various plants, including nutmeg (Myristica fragrans), and is known for its presence in phenylpropanoid compounds, with significant roles in antioxidant, antibacterial, and potential antitumor activities."
         },
         {
-          "keyword": "intakes",
+          "keyword": "liver",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Intakes refer to the process of consuming or taking in substances, such as food, liquids, or medication, typically managed by a web-based version control system for tracking and comparing data across different versions."
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
         },
         {
-          "keyword": "migration",
+          "keyword": "hallucinogenic",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Migration refers to the movement of people from rural to urban areas, often due to factors like urbanization, industrialization, and changes in agricultural labor availability, typically associated with cultural shifts and increased curiosity in different cultures."
+          "duplicate": true,
+          "definition": "Hallucinogenic refers to substances or drugs that induce hallucinations, altering perceptions and sensory experiences, often leading to visual or auditory distortions."
         },
         {
-          "keyword": "carriers",
+          "keyword": "amphetamine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Carriers are entities that transport or convey something, such as genetic material, signals, or substances, often without symptoms or detection, and can include vectors for diseases, components in communication systems, or elements in physical and biological processes."
+          "definition": "Amphetamine is a central nervous system stimulant that is used in the treatment of attention deficit hyperactivity disorder and has been associated with cardiac complications when abused, structurally related to cathinone and cathine found in khat, and implicated in the development of certain cancers and neurological effects."
         }
       ],
       "duplicate": false,
-      "definition": "Adequacy refers to the sufficient quality, quantity, or extent required for a particular purpose, often evaluated through statistical analysis, experimental validation, or comparison with established standards or models."
+      "definition": "3-methoxy-4,5-methylenedioxyamphetamine is a metabolite of myristicin that is produced by rat liver and has hallucinogenic actions in man."
     },
     {
-      "keyword": "intake",
+      "keyword": "myristicin",
       "depth": 2,
       "children": [
         {
-          "keyword": "food",
+          "keyword": "phenylpropanoids",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+          "definition": "Phenylpropanoids are the major components identified in the essential oils of plant species, representing significant percentages of the chemical composition, and are involved in plant protection against biotic and abiotic stresses, as well as in human health benefits."
         },
         {
-          "keyword": "liquid",
+          "keyword": "antioxidant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Liquid refers to a state of matter that flows freely and conforms to the shape of its container, often used in contexts such as biological environments, chemical reactions, and technological applications."
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "antitumor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antitumor refers to agents or mechanisms that inhibit tumor growth or induce tumor cell death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Myristicin is a major component of essential oils from various plants, including nutmeg (Myristica fragrans), and is known for its presence in phenylpropanoid compounds, with significant roles in antioxidant, antibacterial, and potential antitumor activities."
+    },
+    {
+      "keyword": "hallucinogenic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hallucinogenic refers to substances or drugs that induce hallucinations, altering perceptions and sensory experiences, often leading to visual or auditory distortions."
+    },
+    {
+      "keyword": "metabolite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
         },
         {
           "keyword": "energy",
@@ -71,102 +136,38 @@
           "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
         },
         {
-          "keyword": "systems",
+          "keyword": "growth",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "substances",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
         }
       ],
       "duplicate": false,
-      "definition": "Intake is the process of consuming food or liquid, as well as the measurement of energy intake in biological systems or the intake of substances in industrial processes."
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
     },
     {
-      "keyword": "mycotoxins",
+      "keyword": "profile",
       "depth": 2,
       "children": [
         {
-          "keyword": "toxic",
+          "keyword": "attributes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Toxic refers to substances or conditions that are harmful, poisonous, or damaging to living organisms, often causing adverse effects or death."
+          "definition": "Attributes refer to the inherent or designed characteristics, such as performance, efficiency, and design specifications, that define the functionality, suitability, and effectiveness of various devices, systems, or biological entities."
         },
         {
-          "keyword": "fungi",
+          "keyword": "achievements",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
-        },
-        {
-          "keyword": "issues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Issues are concerns or problems that require attention or resolution in various scientific, medical, and social contexts."
-        },
-        {
-          "keyword": "agriculture",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Agriculture is the practice of cultivating the soil, growing crops, and raising livestock for food, fiber, medicinal plants, and other products used to sustain and enhance human life."
+          "definition": "Achievements refer to significant accomplishments or successful results, often in the context of research, development, or progress in various fields."
         }
       ],
       "duplicate": false,
-      "definition": "Mycotoxins are toxic compounds produced by certain types of mold fungi, known to cause health issues in humans and animals, and are implicated in various diseases and economic losses in agriculture."
-    },
-    {
-      "keyword": "networks",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "applications",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
-        },
-        {
-          "keyword": "tissues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
-        },
-        {
-          "keyword": "technologies",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "microstructure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microstructure refers to the structure, composition, and arrangement of materials at the microscopic scale, including the formation of nonwoven microfibers in polypropylene nonwoven fabric and the analysis of grain size and recrystallization in metal alloys."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
+      "definition": "profile is a detailed description or characteristic representation of an individual, situation, or concept, often used to assess or highlight specific attributes or achievements."
     }
   ],
-  "definition": "mmda is a measure used to assess micronutrient density adequacy and complementary food energy intake in children, and also a method for synthesis of mycotoxins and a control system in traffic light networks."
+  "definition": "3-methoxy-4,5-methylenedioxyamphetamine (MMDA) is a metabolite of myristicin, known for its hallucinogenic effects and pharmacological profile distinct from MDMA, MDE, and MDOH."
 }

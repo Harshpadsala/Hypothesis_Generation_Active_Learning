@@ -32,6 +32,71 @@
       "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
     },
     {
+      "keyword": "response",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "effectiveness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effectiveness is the capacity of a method, treatment, or system to produce a desired or intended result, as demonstrated through experimental results, simulations, or comparative analysis in various contexts such as medical treatments, technological advancements, and educational interventions."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+    },
+    {
+      "keyword": "norepinephrine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "noradrenaline",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Noradrenaline is a neurotransmitter that diminishes the CL intensity of a Si-CD-HCO3\u2212-H2O2-CTAB system and is involved in the modulation of vasopressor response, sympathetic nervous system activity, and the biosynthesis of catecholamines."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Norepinephrine is a neurotransmitter and hormone associated with the body's stress response, involved in emotional reactions to stress, and can lead to depression when chronically released."
+    },
+    {
       "keyword": "hypertension",
       "depth": 2,
       "children": [
@@ -54,48 +119,27 @@
       "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
     },
     {
-      "keyword": "reabsorption",
+      "keyword": "rings",
       "depth": 2,
       "children": [
         {
-          "keyword": "cataracts",
+          "keyword": "jewelry",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cataracts refer to opacifications of the lens in the eye, which can lead to visual impairment and are commonly associated with aging, systemic diseases, and environmental factors."
+          "definition": "Jewelry refers to decorative items worn for personal adornment, which can include a variety of materials such as metals, gemstones, and sometimes organic materials, and is often used to signify cultural, social, or personal identity."
         },
         {
-          "keyword": "glutamate",
+          "keyword": "infrastructure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
-        },
-        {
-          "keyword": "kidney",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The kidney is a vital organ responsible for filtering waste products from the blood and regulating electrolyte balance, blood pressure, and fluid balance in the body."
-        },
-        {
-          "keyword": "urine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
-        },
-        {
-          "keyword": "calcium",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Calcium is a chemical element that plays a critical role in bone formation, muscle function, and various cellular processes, including the regulation of intracellular signaling pathways and ion channel activity."
+          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
         }
       ],
       "duplicate": false,
-      "definition": "The process of tubular reabsorption of essential elements, such as calcium, iron, copper, zinc, magnesium, manganese, and potassium, particularly associated with the development of hypermature cataracts in dogs and the reabsorption of glutamate in the kidney."
+      "definition": "Rings are circular formations or series, often used in various contexts such as jewelry, road infrastructure, biological structures, and system components."
     }
   ],
-  "definition": "Methyclothiazide is a thiazide diuretic used in the treatment of hypertension and mild cases of diabetes insipidus, characterized by its ability to lower blood pressure and its influence on renal reabsorption of glucose."
+  "definition": "Methyclothiazide is a thiazide diuretic that inhibits the contractile response induced by norepinephrine in aortic rings from spontaneously hypertensive rats and is used in combination therapy to manage hypertension, without significantly altering heart rate or body weight."
 }

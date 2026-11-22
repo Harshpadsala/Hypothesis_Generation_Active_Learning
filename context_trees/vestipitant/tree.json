@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,15 +19,36 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "(PONV)",
       "depth": 2,
       "children": [
+        {
+          "keyword": "postoperative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Postoperative refers to the period following a surgical procedure, where the focus is on recovery and management of potential complications such as infection, bleeding, and pain."
+        },
+        {
+          "keyword": "nausea",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nausea is a symptom characterized by an unpleasant sensation often preceded by dizziness, typically leading to vomiting, and is commonly experienced in various medical conditions and as a side effect of treatments."
+        },
         {
           "keyword": "vomiting",
           "depth": 3,
@@ -43,37 +57,124 @@
           "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
         },
         {
-          "keyword": "antagonist",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
-        },
-        {
-          "keyword": "ondansetron",
+          "keyword": "anaesthesia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ondansetron is a 5-HT3 receptor antagonist used to treat nausea and vomiting, with applications in various clinical settings including postoperative care, pregnancy, and as an antiemetic during radiotherapy."
+          "definition": "Anaesthesia is the administration of drugs to induce a controlled, partial or complete state of unconsciousness for medical purposes, often to alleviate pain during surgery or other invasive procedures."
         },
         {
-          "keyword": "dexamethasone",
+          "keyword": "surgery",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dexamethasone is a potent, long-acting glucocorticoid extensively used in the perioperative setting and for its analgesic and anti-inflammatory benefits."
-        },
-        {
-          "keyword": "metoclopramide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metoclopramide is a medication used to prevent nausea and vomiting, stimulate gastric emptying, and treat delayed gastric emptying, often in the context of chemotherapy or postoperative care."
+          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
         }
       ],
       "duplicate": false,
-      "definition": "Postoperative nausea and vomiting (PONV) is a common complication in operational patients, influenced by factors such as anesthesia type, gender, and health status, and can be effectively prevented using 5-HT3 receptor antagonists, ondansetron combined with dexamethasone or metoclopramide, and tramadol preemptive analgesia."
+      "definition": "Postoperative nausea and vomiting (PONV) is a common complication following surgery and anaesthesia, often hindering ambulatory surgery implementation and affecting patient recovery and satisfaction."
+    },
+    {
+      "keyword": "anxiety",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "range",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Range refers to a span of values extending from a minimum to a maximum, as used in various contexts such as the range of flagella conformations affecting cell movement, the range of microwave frequencies for antenna design, the range of video resolutions influencing QoE, the range of expression frequencies in blood cells, the range of factors affecting dividend policy, the range of ages for new organization members, the range of continuous ups or downs impacting stock earnings, and the range of temperatures affecting anaerobic reactor performance."
+        },
+        {
+          "keyword": "safety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+        },
+        {
+          "keyword": "issues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Issues are concerns or problems that require attention or resolution in various scientific, medical, and social contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+    },
+    {
+      "keyword": "depression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sadness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sadness is a general emotional state characterized by feelings of discomfort, sorrow, or distress, often associated with loss, disappointment, or despair, and can influence various physiological and psychological responses."
+        },
+        {
+          "keyword": "interest",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+    },
+    {
+      "keyword": "tinnitus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "loss",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Loss refers to a general concept that encompasses various phenomena such as energy loss, reduction in power, decrease in efficiency, and the diminishing of coherence or phase in different systems, including biological, physical, and informational contexts."
+        },
+        {
+          "keyword": "vertigo",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vertigo is a symptom characterized by a sensation of spinning or dizziness, often associated with conditions like Meniere\u2019s disease, characterized by intermittent episodes of vertigo, sensorineural hearing loss, tinnitus, and aural pressure."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tinnitus is a condition characterized by the perception of noise or ringing in the ears, often associated with symptoms such as hearing loss at high and low frequencies, short-term memory loss, and in some cases, vertigo and nausea."
     }
   ],
-  "definition": "Vestipitant is a potent and selective neurokinin 1 (NK-1) receptor antagonist under clinical evaluation for the treatment of postoperative nausea and vomiting (PONV)."
+  "definition": "Vestipitant is a potent and selective neurokinin 1 (NK-1) receptor antagonist investigated for the treatment of post-operative nausea and vomiting (PONV), anxiety, depression, and chronic tinnitus."
 }

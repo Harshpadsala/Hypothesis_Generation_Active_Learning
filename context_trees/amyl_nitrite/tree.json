@@ -1,7 +1,87 @@
 {
   "keyword": "amyl_nitrite",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "vasodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+    },
+    {
+      "keyword": "pectoris",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        },
+        {
+          "keyword": "obesity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Obesity is a condition characterized by excess adipose deposition below the skin layer and in abdominal cavities, often associated with health problems such as diabetes, high blood pressure, respiratory ailments, and more."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Angina pectoris, a condition characterized by chest pain due to reduced blood flow to the heart, often associated with coronary artery disease and risk factors such as obesity."
+    },
+    {
+      "keyword": "euphoriant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "happiness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Happiness is a subjective judgment about one's quality of life, influenced by environmental factors, and considered an important goal of medical education, supporting each learner's development as a person and professional."
+        },
+        {
+          "keyword": "excitement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excitement is a state of heightened enthusiasm and eagerness, often associated with positive anticipation or the experience of novel and unexpected findings in various contexts such as scientific research, medical treatments, and personal endeavors."
+        },
+        {
+          "keyword": "use",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "use refers to the application of superconducting quantum interference devices (SQUID) as accelerometers in electronic interferometry for acceleration measurement"
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A euphoriant is a substance that induces a state of happiness or excitement, often used recreationally or as a treatment for certain conditions."
+    }
+  ],
+  "definition": "Amyl nitrite is a vasodilator used in the treatment of angina pectoris and recreationally as a euphoriant, enhancer of musical appreciation, and aphrodisiac."
 }

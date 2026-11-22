@@ -1,13 +1,15 @@
 {
   "keyword": "levoleucovorin",
-  "definition": "Levoleucovorin is a stereoisomer of leucovorin, used primarily in pediatric patients but also in combination chemotherapy with fluorouracil for the palliative treatment of advanced metastatic colorectal cancer, and cannot be substituted in a one-to-one ratio with leucovorin due to differing dosing requirements.",
+  "search_phrase": "levoleucovorin",
+  "search_forms": [
+    "levoleucovorin"
+  ],
+  "definition": "levoleucovorin is a folate-based prodrug used in combination chemotherapy with fluorouracil (5-FU) for the palliative treatment of advanced metastatic colorectal cancer.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "fluorouracil",
-    "pediatric",
-    "cancer",
+    "prodrug",
     "chemotherapy",
-    "dosing"
+    "(5-FU)"
   ]
 }

@@ -1,13 +1,15 @@
 {
   "keyword": "heptabarbital",
-  "definition": "Heptabarbital is a lipophilic barbiturate that, when infused intravenously, induces a loss of righting reflex in rats, with serum and cerebrospinal fluid concentrations at pharmacological endpoints being comparable regardless of infusion duration, demonstrating the absence of acute tolerance and no interference from metabolites.",
+  "search_phrase": "heptabarbital",
+  "search_forms": [
+    "heptabarbital"
+  ],
+  "definition": "Heptabarbital is a barbiturate that, when pretreated with, does not affect prothrombin complex activity before warfarin administration and does not affect the apparent first\u2010order rate constant for prothrombin complex activity degradation, with the decreased response to warfarin during barbiturate administration attributed solely to the inductive effect of the barbiturate on the warfarin\u2010metabolizing enzyme system.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "barbiturate",
-    "infusion",
-    "reflex",
-    "fluid",
-    "pharmacokinetics"
+    "activity",
+    "warfarin"
   ]
 }

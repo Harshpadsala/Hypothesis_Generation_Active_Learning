@@ -1,10 +1,17 @@
 {
   "keyword": "birth",
-  "definition": "The emergence or coming into existence of something, particularly in the context of new developments, discoveries, or processes.",
+  "search_phrase": "birth",
+  "search_forms": [
+    "birth"
+  ],
+  "definition": "Birth refers to the emergence or coming into existence of various entities, events, or phenomena as described across multiple evidence entries.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "development",
-    "discovery"
-  ]
+    "emergence",
+    "entities",
+    "events",
+    "phenomena"
+  ],
+  "fix": "07 few-shot retry"
 }

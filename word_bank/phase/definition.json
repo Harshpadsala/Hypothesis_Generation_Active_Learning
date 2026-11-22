@@ -1,9 +1,16 @@
 {
   "keyword": "phase",
-  "definition": "A distinct period or stage in a process, series, or sequence of events, often marked by specific characteristics or developments.",
+  "search_phrase": "phase",
+  "search_forms": [
+    "phase"
+  ],
+  "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "development"
-  ]
+    "period",
+    "stages",
+    "events"
+  ],
+  "fix": "07 few-shot retry"
 }

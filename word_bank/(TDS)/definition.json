@@ -1,13 +1,18 @@
 {
   "keyword": "(TDS)",
-  "definition": "Total dissolved solids (TDS) refer to the combined content of all inorganic and organic substances contained in a liquid in molecular, ionized, or dissolved form and are typically measured in milligrams per liter (mg/L).",
+  "search_phrase": "TDS",
+  "search_forms": [
+    "(TDS)",
+    "TDS"
+  ],
+  "definition": "TDS refers to Total Dissolved Solids, a measure of the combined content of all inorganic and organic substances contained in a liquid in molecular, ionized, or dissolved form, typically used to assess water quality.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "solids",
-    "mg/L",
-    "substances",
-    "ionized",
-    "dissolved"
+    "Solids",
+    "quality",
+    "parameters",
+    "conductivity",
+    "salinity"
   ]
 }

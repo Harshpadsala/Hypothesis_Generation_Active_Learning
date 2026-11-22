@@ -1,13 +1,15 @@
 {
   "keyword": "brivudine",
-  "definition": "Brivudine is an antiviral drug that undergoes microbial metabolism, which can result in drug activation, inactivation, or toxicity, similar to other drugs like sulfasalazine and L-dopa.",
+  "search_phrase": "brivudine",
+  "search_forms": [
+    "brivudine"
+  ],
+  "definition": "Brivudine is an antiviral drug that inhibits viral DNA polymerases by being incorporated into viral DNA, thus blocking viral replication.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "drug",
-    "metabolism",
-    "activation",
-    "inactivation",
-    "toxicity"
+    "analog",
+    "inhibitor"
   ]
 }

@@ -1,7 +1,180 @@
 {
   "keyword": "gamma-hydroxybutyric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "produced",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stabilization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stabilization refers to the process of making something stable, often involving the use of external fixation systems, mechanical oscillators, or thermal insulation techniques to maintain a desired state or condition."
+        },
+        {
+          "keyword": "wormholes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Wormholes are theoretical structures in spacetime that connect disparate points, potentially allowing for shortcuts through space, and are also observed as physical defects in materials such as carbonate rocks and wood, or as pathways for fluid flow in reservoir engineering."
+        },
+        {
+          "keyword": "entanglement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Entanglement refers to the complex interconnections and interactions within systems, such as the intertwining of functionality in signal processing for motion control, the intertwining of legal and social issues in multifocal TB cases, the entwining of current paths or couplings in chip electrical contexts, and the entanglement of functionality in inductance loop development for inclusive technologies."
+        },
+        {
+          "keyword": "solutions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "produced refers to the generation or creation of various processes, items, and solutions through specified methods or conditions."
+    },
+    {
+      "keyword": "neurotransmitter",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "impulses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrical impulses in biological systems and semiconductor devices, characterized by their frequency-based signal transmission rather than voltage, influencing muscle contraction and neural activity."
+        },
+        {
+          "keyword": "synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are the junctions between neurons where neurotransmitters are released to propagate nerve signals, characterized by their role in neurotransmission, their involvement in various physiological processes such as learning and memory, and their susceptibility to disruption by neurotoxins like neonicotinoids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+    },
+    {
+      "keyword": "GABA",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "spectroscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+        },
+        {
+          "keyword": "depressant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A depressant is a substance that inhibits certain physiological and psychological functions, often resulting in sedation, reduced central nervous system activity, and impaired reasoning, memory, perception, balance, coordination, and potentially leading to respiratory depression."
+        },
+        {
+          "keyword": "relaxant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaxant refers to agents that induce relaxation, often used in medical procedures to reduce muscle tension or as a means to alleviate anxiety before surgery."
+        }
+      ],
+      "duplicate": false,
+      "definition": "GABA is the principal inhibitory neurotransmitter in the human brain, measurable with magnetic resonance spectroscopy, and has varying effects on cortical levels across the lifespan, with structural analogs tested for CNS depressant and muscle relaxant activities."
+    },
+    {
+      "keyword": "anesthetic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "insensitivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insensitivity refers to a general characteristic where a system, process, or response lacks responsiveness or is unaffected by certain conditions or stimuli."
+        },
+        {
+          "keyword": "pain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
+    }
+  ],
+  "definition": "Gamma-hydroxybutyric acid (GHB) is an endogenously produced short-chain carboxylic acid naturally present within mammalian species, with trace amounts produced in various tissues, including the brain, where it functions as both a precursor and a metabolite of the major inhibitory neurotransmitter \u03b3-aminobutyric acid (GABA), and is used medicinally as an anesthetic, treatment for narcolepsy, cataplexy, alcohol withdrawal syndrome, and alcohol dependence, and is also known for its illicit use."
 }

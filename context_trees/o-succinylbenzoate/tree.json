@@ -3,95 +3,101 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "phylloquinone",
+      "keyword": "pathway",
       "depth": 2,
       "children": [
         {
-          "keyword": "K1",
+          "keyword": "route",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "K1 refers to a variety of contexts including vitamin K1 deficiency, a parameter in lithography (k1 factor), a class in sensor-based SOM management, and a genotype in parasitology."
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
         },
         {
-          "keyword": "transport",
+          "keyword": "direction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
         },
         {
-          "keyword": "coagulation",
+          "keyword": "action",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Coagulation is a biological process involving the transformation of blood from a liquid to a gel, forming a blood clot, which is crucial in stopping bleeding after vascular injury."
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
         },
         {
-          "keyword": "metabolism",
+          "keyword": "sharing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
         }
       ],
       "duplicate": false,
-      "definition": "Phylloquinone, also known as vitamin K1, is a compound present in all photosynthetic plants serving as a cofactor for Photosystem I-mediated electron transport and synthesized by microorganisms, with a role in blood coagulation and bone metabolism."
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
     },
     {
-      "keyword": "precursor",
+      "keyword": "(MK)",
       "depth": 2,
       "children": [
         {
-          "keyword": "algorithm",
+          "keyword": "Mann\u2013Kendall",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
+          "definition": "Mann\u2013Kendall is a statistical test used to detect trends in climatic and hydrological variables, including rainfall, temperature, streamflow, and evapotranspiration, by aggregating and analyzing the signs of differences in values between data measured at different points in time."
         },
         {
-          "keyword": "methods",
+          "keyword": "trend",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+          "definition": "Trend is a general pattern of change over time, often indicating a direction or tendency, such as an increase or decrease in a particular variable or phenomenon."
         },
         {
-          "keyword": "method",
+          "keyword": "variables",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Variables include experimental parameters such as size, distance, and fabrication roughness, which are analyzed in simulations and studies to determine effects on resonance frequencies, transmittance characteristics, coupling efficiencies, and bending/scattering losses."
         },
         {
-          "keyword": "TD(\u03bb)",
+          "keyword": "rainfall",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
-        },
-        {
-          "keyword": "filter",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+          "definition": "Rainfall is the precipitation of water from the atmosphere to the Earth's surface, which is essential for agriculture, ecosystems, and water supply."
         }
       ],
       "duplicate": false,
-      "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+      "definition": "MK is a statistical test used to detect trends in climate variables, specifically rainfall, over time."
     },
     {
-      "keyword": "isochorismate",
+      "keyword": "chorismate",
       "depth": 2,
       "children": [
         {
-          "keyword": "acid",
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "acids",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
         },
         {
           "keyword": "synthase",
@@ -102,66 +108,80 @@
         }
       ],
       "duplicate": false,
-      "definition": "Isochorismate is a compound that serves as the first enzymatic step in the biosynthesis of salicylic acid (SA) in plants, catalyzed by isochorismate synthase."
+      "definition": "Chorismate is an intermediate in the shikimate pathway that leads to the biosynthesis of aromatic amino acids and other compounds, and is the precursor to isochorismate synthase in plants."
     },
     {
-      "keyword": "cytosol",
+      "keyword": "naphthoquinone",
       "depth": 2,
       "children": [
         {
-          "keyword": "pyruvate",
+          "keyword": "henna",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pyruvate is a key intermediate in several metabolic pathways, including glycolysis and the citric acid cycle."
+          "definition": "Henna, known scientifically as Lawsonia inermis, is a plant commonly used as a natural dye for hair and skin, recognized in traditional medicine systems."
         },
         {
-          "keyword": "acid",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
-        {
-          "keyword": "acids",
+          "keyword": "lawsone",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+          "definition": "lawsone is a red-orange pigment extracted from Lawsonia inermis leaves, used in traditional henna dyeing and with potential bioactive properties including anti-inflammatory, antifungal, and antidiabetic effects, as well as being a component in various studies for its chemical interactions and biological activities."
+        },
+        {
+          "keyword": "dermatitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dermatitis is a chronic inflammatory skin disease characterized by T helper 2 cell (Th2)-shifted abnormal immunity, skin barrier impairment, and pruritus."
+        },
+        {
+          "keyword": "antimalarial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antimalarial refers to drugs used to prevent or treat malaria, a disease caused by Plasmodium parasites transmitted through the bite of infected Anopheles mosquitoes."
+        },
+        {
+          "keyword": "anticancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticancer refers to treatments or agents that inhibit the growth of cancer cells or induce their death."
         }
       ],
       "duplicate": false,
-      "definition": "The cytosol is the liquid matrix inside cells where various biochemical processes occur, including the conversion of pyruvate to lactic acid and the accumulation of fatty acids, which may have toxic consequences for cells."
+      "definition": "A naphthoquinone is a chemical compound that has been identified as an active agent in henna causing skin branding due to contact dermatitis, and has been isolated from plants and used in various studies for its antimalarial, anticancer, and antioxidant properties."
     },
     {
-      "keyword": "apparatus",
+      "keyword": "MenE",
       "depth": 2,
       "children": [
         {
-          "keyword": "scientific",
+          "keyword": "family",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Scientific refers to activities, methods, and studies that are characterized by the systematic pursuit of knowledge and understanding through empirical research, experimentation, and analysis across various fields such as physics, chemistry, biology, and medicine."
+          "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
         },
         {
-          "keyword": "medical",
+          "keyword": "Arabidopsis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medical refers to the design and application of technologies and systems for healthcare, including wireless communication standards in medical industries, digital twin medical microrobots, tele-operation in medical robotics, microgrid control in healthcare facilities, and medical applications of smart materials and actuators."
+          "definition": "Arabidopsis is a model organism used in plant biology research, particularly for studying molecular functions and biogenesis of plant organelles, stress responses, and developmental processes."
         },
         {
-          "keyword": "technical",
+          "keyword": "GenBank\u2122",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Technical refers to methods, procedures, or specific aspects related to the practical application of scientific and engineering principles in various fields."
+          "definition": "GenBank\u2122 is a database providing access to a large collection of genetic sequences, including those used for constructing plasmid vectors and identifying proteins."
         }
       ],
       "duplicate": false,
-      "definition": "An instrument or device used for a specific purpose, particularly in scientific, medical, or technical contexts."
+      "definition": "MenE refers to a large gene family comprising the Arabidopsis homologues of the eubacterial MenB, MenA, MenG, and is available under specific GenBank\u2122 accession numbers."
     }
   ],
-  "definition": "O-succinylbenzoate is a precursor in the biosynthesis of phylloquinone, synthesized from isochorismate and involved in the electron transport chain, localized in the cytosol and linked to the development of the photosynthetic apparatus."
+  "definition": "o-succinylbenzoate is a precursor in the biosynthesis of menaquinone (MK) and is involved in the shikimate pathway, synthesized via the o-succinylbenzoate (OSB) pathway in bacteria and the OSB-coenzyme A synthase pathway in Mycobacterium tuberculosis, and is also a precursor in the synthesis of hypericin and naphthoquinone."
 }

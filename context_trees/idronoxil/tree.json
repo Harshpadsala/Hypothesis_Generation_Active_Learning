@@ -3,16 +3,9 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "radiosensitizer",
+      "keyword": "oxidase",
       "depth": 2,
       "children": [
-        {
-          "keyword": "radiation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
-        },
         {
           "keyword": "cells",
           "depth": 3,
@@ -21,58 +14,22 @@
           "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "doses",
+          "keyword": "Nox1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
+          "definition": "Nox1 is an isoform of NADPH oxidase that, when inhibited, substantially blocks O2\u00b7\u2212 production induced by OXO in cultured CASMCs and exhibits distinct features in its response to angiotensin II, highlighting its unique role in oxidase-associated regulatory proteins and enzyme activity."
         },
         {
-          "keyword": "control",
+          "keyword": "pathologies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
-        },
-        {
-          "keyword": "effects",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+          "definition": "Pathologies are conditions or diseases that can affect various systems or structures, often leading to dysfunction or abnormalities, as observed in diverse biomedical contexts such as cancer types, reinforcement corrosion in concrete structures, and various other health-related issues."
         }
       ],
       "duplicate": false,
-      "definition": "A radiosensitizer is a substance that sensitizes cells to the lethal effects of ionizing radiation, allowing the use of lower radiation doses for equivalent cancer control while minimizing adverse effects to normal tissues."
-    },
-    {
-      "keyword": "ENOX2",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "oxidase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Oxidase is an enzyme activity initially thought exclusive to phagocytes of the immune system, but discovered in vascular smooth muscle cells, which has since been identified as a homolog of phagocyte NADPH Oxidase called Nox1, with a family of Nox enzymes investigated for their roles in vascular pathologies."
-        },
-        {
-          "keyword": "apoptosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
-        },
-        {
-          "keyword": "cytotoxicity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
-        }
-      ],
-      "duplicate": false,
-      "definition": "ENOX2, also known as tumor-associated NADH oxidase (tNOX), is a growth-related protein expressed in transformed cells, correlating with malignant phenotype, and is a target of certain compounds inducing apoptosis and cytotoxicity."
+      "definition": "Oxidase is an enzyme activity initially thought exclusive to phagocytes of the immune system, but discovered in vascular smooth muscle cells, which has since been identified as a homolog of phagocyte NADPH Oxidase called Nox1, with a family of Nox enzymes investigated for their roles in vascular pathologies."
     },
     {
       "keyword": "apoptosis",
@@ -111,34 +68,99 @@
       "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
     },
     {
-      "keyword": "microenvironment",
+      "keyword": "radio-sensitization",
       "depth": 2,
       "children": [
         {
-          "keyword": "cytokines",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
         },
         {
-          "keyword": "interactions",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "matrix",
+          "keyword": "nanoparticles",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+          "definition": "Nanoparticles are small particles used in various applications, including drug delivery, diagnostics, and material science, characterized by their ability to cross biological barriers and interact with biological systems."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         }
       ],
       "duplicate": false,
-      "definition": "The microenvironment refers to the immediate physical and biochemical surroundings of cells, including factors such as cytokines, cellular interactions, and extracellular matrix components, which influence cellular functions and behaviors."
+      "definition": "Radio-sensitization refers to the enhancement of the sensitivity of cancer cells to radiation therapy, often achieved through the use of certain drugs or nanoparticles."
+    },
+    {
+      "keyword": "ENOX2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oxidase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Oxidase is an enzyme activity initially thought exclusive to phagocytes of the immune system, but discovered in vascular smooth muscle cells, which has since been identified as a homolog of phagocyte NADPH Oxidase called Nox1, with a family of Nox enzymes investigated for their roles in vascular pathologies."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ENOX2 (tNOX), also known as tumor-associated nicotinamide adenine dinucleotide oxidase, is a growth-related protein expressed in transformed cells, essential for cancer cell growth, and serves as a terminal oxidase in plasma membrane electron transport chains."
+    },
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
     }
   ],
-  "definition": "Idronoxil (NOX66) is a radiosensitizer that targets ENOX2, an enzyme expressed on cancer cells, to promote apoptosis and modulate the immune microenvironment, particularly in non-small cell lung cancer (NSCLC) and metastatic prostate cancer (mCRPC)."
+  "definition": "Idronoxil (NOX66) is an inhibitor of external NADH oxidase type 2 with downstream pro-apoptotic actions including radio-sensitization, used in combination with LuPSMA-617 to enhance treatment responses in men with metastatic progressive disease."
 }

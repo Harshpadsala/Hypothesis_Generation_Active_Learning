@@ -1,11 +1,16 @@
 {
   "keyword": "psychostimulant",
-  "definition": "A class of drugs that includes substances like methamphetamine and MDMA, known for their stimulating effects on the central nervous system and potential for abuse.",
+  "search_phrase": "psychostimulant",
+  "search_forms": [
+    "psychostimulant"
+  ],
+  "definition": "Psychostimulant is a class of drugs that enhance brain activity, often used in the treatment of ADHD and other disorders.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "methamphetamine",
-    "MDMA",
-    "abuse"
-  ]
+    "drugs",
+    "ADHD",
+    "activity"
+  ],
+  "fix": "07 few-shot retry"
 }

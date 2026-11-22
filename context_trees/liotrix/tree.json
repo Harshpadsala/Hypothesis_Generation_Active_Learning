@@ -39,120 +39,77 @@
       "definition": "Synthetic refers to artificially created or produced substances, such as synthetic porcine secretin, synthetic medium, synthetic peptides, synthetic antioxidants, and synthetic impedance shunt circuits."
     },
     {
-      "keyword": "glucocorticoid",
+      "keyword": "hormone",
       "depth": 2,
       "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "circulates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "circulates refers to the movement or flow of substances, such as blood, plasma, or information, within a system or across a space"
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "regulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulate is the process of controlling or maintaining the rate or speed of a process, activity, or mechanism, often through the use of rules, standards, or mechanisms."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+    },
+    {
+      "keyword": "hypothyroidism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gland",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
         {
           "keyword": "hormone",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
-        },
-        {
-          "keyword": "anti-inflammatory",
-          "depth": 3,
-          "children": [],
           "duplicate": true,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "insufficiency",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Insufficiency refers to a lack or inadequacy in various contexts such as resource availability, system performance, or material properties."
-        },
-        {
-          "keyword": "asthma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
-        },
-        {
-          "keyword": "administration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
         }
       ],
       "duplicate": false,
-      "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
-    },
-    {
-      "keyword": "anti-inflammatory",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "inflammation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "cytokines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
-        },
-        {
-          "keyword": "pro-inflammatory",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pro-inflammatory refers to processes, substances, or conditions that promote inflammation, characterized by increased levels of pro-inflammatory cytokines such as TNF-\u03b1, IL-1\u03b2, IL-6, and IL-18."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
-    },
-    {
-      "keyword": "immunosuppressive",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        },
-        {
-          "keyword": "corticosteroids",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Corticosteroids are used in the treatment of various conditions, including severe asthma, pericarditis, BOOP, and inflammatory myopathy, often with the goal of reducing inflammation and suppressing immune responses, but they can also cause side effects such as weight gain and suppress the synthesis of certain fatty acids."
-        },
-        {
-          "keyword": "patients",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
-        },
-        {
-          "keyword": "autoinfection",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Autoinfection is a process where parasites, such as Strongyloides stercoralis, transform larvae into infective forms within the host's gastrointestinal tract, leading to perpetuation of the infection without external exposure and potentially causing hyperinfection, especially in immunocompromised individuals."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Immunosuppressive drugs, especially corticosteroids and agents used in transplanted patients, can increase the rate of autoinfection to the point where it proves fatal, making cells immortal but without function."
+      "definition": "Hypothyroidism is a condition characterized by an underactive thyroid gland, leading to decreased levels of thyroid hormones and symptoms such as fatigue, weight gain, and cold intolerance."
     }
   ],
-  "definition": "liotrix is a synthetic glucocorticoid used for its anti-inflammatory and immunosuppressive effects."
+  "definition": "liotrix is a synthetic thyroid hormone used in the treatment of hypothyroidism."
 }

@@ -1,12 +1,16 @@
 {
   "keyword": "(FAS)",
-  "definition": "FAS is associated with increased expression in viral myocarditis and decreased expression following atorvastatin treatment, indicating the inhibition effect of atorvastatin on cardiomyocyte apoptosis.",
+  "search_phrase": "FAS",
+  "search_forms": [
+    "(FAS)",
+    "FAS"
+  ],
+  "definition": "FAS is an enzyme involved in the synthesis of long-chain fatty acids, playing a crucial role in lipid metabolism and potentially influencing the development and progression of various diseases.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "synthetase",
-    "apoptosis",
-    "myocarditis",
-    "atorvastatin"
+    "synthase",
+    "acids",
+    "metabolism"
   ]
 }

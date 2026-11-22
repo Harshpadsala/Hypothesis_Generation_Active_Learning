@@ -3,16 +3,81 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antagonist",
+      "keyword": "bradykinin",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "peptide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
         },
+        {
+          "keyword": "vasodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "endothelium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The endothelium is a thin layer of cells that lines the interior surface of blood vessels and lymphatic vessels, playing a crucial role in vascular tone regulation, barrier function, and interaction with leukocytes."
+        },
+        {
+          "keyword": "oxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bradykinin is a peptide that mediates various physiological processes, including vasodilation and inflammation, and its effects can be modulated by factors such as endothelial presence and nitric oxide synthesis."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
         {
           "keyword": "opposition",
           "depth": 3,
@@ -26,62 +91,47 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "edema",
+      "keyword": "injury",
       "depth": 2,
       "children": [
         {
-          "keyword": "accumulation",
+          "keyword": "harm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Accumulation is the process of gathering or collecting data, information, or substances over time, often leading to a point where it can be analyzed or utilized."
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
         },
         {
-          "keyword": "swelling",
+          "keyword": "damage",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Swelling refers to an increase in size or volume of a body part or tissue, often due to accumulation of fluid, inflammation, or other pathological processes."
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
         },
         {
-          "keyword": "spaces",
+          "keyword": "attention",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Spaces are defined as areas where various activities, such as foraging, burrowing, and medical assessments, take place, often characterized by constraints that affect interactions like whisker deployment in mammals or the movement of medical instruments."
+          "definition": "Attention is a cognitive process that involves the selective concentration on a specific aspect of information while ignoring other perceivable information. It is crucial for various mental functions and is often associated with conditions like attention deficit disorder."
         }
       ],
       "duplicate": false,
-      "definition": "Edema is a condition characterized by an excess accumulation of fluid in the interstitial spaces of tissues or within body cavities, leading to swelling, which can be observed in various organs and systems such as the lungs, brain, and skin."
-    },
-    {
-      "keyword": "hemorrhage",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "bleeding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bleeding refers to the escape of blood from the circulatory system through a wound or ruptured blood vessel, as well as the excessive or abnormal loss of blood, which can be a symptom of various medical conditions or result from surgical procedures."
-        },
-        {
-          "keyword": "loss",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Loss refers to a general concept that encompasses various phenomena such as energy loss, reduction in power, decrease in efficiency, and the diminishing of coherence or phase in different systems, including biological, physical, and informational contexts."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Hemorrhage is a condition characterized by excessive bleeding, either internally or externally, often resulting from injury, disease, or other medical complications, and can lead to significant health risks such as stroke or organ failure."
+      "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
     }
   ],
-  "definition": "Anatibant is a B2 receptor antagonist used in preclinical studies to investigate its effects on brain edema formation after subarachnoid hemorrhage."
+  "definition": "Anatibant is a non-peptide bradykinin B2 receptor antagonist evaluated for the treatment of patients with traumatic brain injury."
 }

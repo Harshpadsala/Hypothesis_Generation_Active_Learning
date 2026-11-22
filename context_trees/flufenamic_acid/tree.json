@@ -1,7 +1,144 @@
 {
   "keyword": "flufenamic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "cyclooxygenase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "prostaglandins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prostaglandins are involved in the formation of proteases that degrade part of the follicular wall during ovulation and are regulated in the control of ovulation, corpus luteum function, and parturition."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cyclooxygenase is an enzyme that plays a key role in the inflammatory process and is involved in the synthesis of prostaglandins, with implications for inflammation and various diseases."
+    },
+    {
+      "keyword": "conductance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vapor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vapor refers to the gaseous phase of a substance, typically observed during processes such as vapor pressure measurement, vapor deposition, and vapor phase cryopreservation."
+        },
+        {
+          "keyword": "loss",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Loss refers to a general concept that encompasses various phenomena such as energy loss, reduction in power, decrease in efficiency, and the diminishing of coherence or phase in different systems, including biological, physical, and informational contexts."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conductance refers to the ease with which an electric current or, in the context of biology, a substance such as water vapor or ions, can pass through a medium, often influenced by factors such as temperature, pressure, and the medium's structure."
+    },
+    {
+      "keyword": "transport",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "goods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Goods are manufactured items that are frequently subject to becoming outdated by newer designs before reaching their useful life span, reflecting a modern trend towards shorter life cycles for cheaper products."
+        },
+        {
+          "keyword": "people",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "People are involved in the usage of timber trees as traditional medicines by local tribes in Papua, the development of materials for shock wave mitigation, the interest in liquid crystal displays, the concern for environmental protection, the study of periodic functions, the investigation of homogenization theory, the impact of noise pollution on health, the design of hierarchical structures for tribological performance, and the resonance of microcirculation channels with low-frequency sound waves."
+        },
+        {
+          "keyword": "information",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Information is data or details that can be used to gain knowledge or make decisions."
+        },
+        {
+          "keyword": "networks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
+        },
+        {
+          "keyword": "logistics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Logistics refers to the detailed coordination of a complex operation involving many people, facilities, or supplies, particularly in the context of transportation, warehousing, and delivery of goods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+    }
+  ],
+  "definition": "Flufenamic acid is a nonsteroidal anti-inflammatory drug that inhibits various cellular processes such as cyclooxygenase activity, calcium-activated non-specific cationic conductance, and sulfate transport in the liver."
 }

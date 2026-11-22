@@ -1,13 +1,17 @@
 {
   "keyword": "phosphoaspartate",
-  "definition": "Phosphoaspartate is a phosphorylated intermediate in bacterial two-component regulation, where its stability and half-life are crucial for signal transmission, potentially influenced by the stability of its phosphoaspartate bond.",
+  "search_phrase": "phosphoaspartate",
+  "search_forms": [
+    "phosphoaspartate"
+  ],
+  "definition": "Phosphoaspartate is an intermediate in the phosphorylation process, characterized by the presence of a phosphoaspartate bond, which is involved in the stabilization of phosphorylated states in proteins such as Rio2 and Fcp1/Scp1.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "regulation",
-    "phosphotransfer",
-    "phosphohydrolysis",
-    "autophosphorylation",
-    "histidine"
+    "phosphorylation",
+    "phosphotransferase",
+    "hydrolase",
+    "motif",
+    "bond"
   ]
 }

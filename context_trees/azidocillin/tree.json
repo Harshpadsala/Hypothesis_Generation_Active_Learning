@@ -61,99 +61,106 @@
       "definition": "The specific area in San Francisco known as the 'painted ladies' houses' has one of the greatest concentrations of these houses, particularly visible from Alamo Square."
     },
     {
-      "keyword": "microorganisms",
+      "keyword": "serum",
       "depth": 2,
       "children": [
         {
-          "keyword": "technique",
+          "keyword": "blood",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Technique is a method or procedure applied to accomplish a specific task or achieve a particular goal in various contexts such as surgery, research, or analysis."
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
         },
         {
-          "keyword": "ODT",
+          "keyword": "clotting",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "ODT is a 3D quantitative phase imaging method that measures 3D refractive index distributions of a sample, providing quantitative structural and biochemical information."
+          "definition": "clotting is the process of blood coagulation used to stop bleeding when a blood vessel is broken, and impaired in hereditary genetic disorders like hemophilia."
         },
         {
-          "keyword": "resistance",
+          "keyword": "tests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+    },
+    {
+      "keyword": "susceptibility",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "faults",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Faults refer to inaccuracies, malfunctions, or deviations from the intended or correct operation, often necessitating repair or recalibration, particularly in instruments like aneroid sphygmomanometers and electronic components."
+        },
+        {
+          "keyword": "MPSoC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "MPSoC refers to a multiprocessor system-on-a-chip architecture that integrates multiple processing elements for executing parallel tasks, often utilizing reconfigurable options and optimized for specific application requirements."
+        },
+        {
+          "keyword": "errors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Errors refer to the recognition and correction of mistakes or inaccuracies in various contexts, including medical practice, data analysis, and historical documentation."
+        },
+        {
+          "keyword": "cyberattacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyberattacks are security threats that target various industries and systems, including finance, healthcare, IoT devices, wireless communication networks, and critical infrastructure, often aiming to compromise sensitive data or disrupt operations."
+        },
+        {
+          "keyword": "EMI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electromagnetic interference (EMI) filters are designed for specific frequencies to achieve desired steady-state dynamical behavior in converters and controllers, and high actuation voltage in devices like DEs may cause EMI."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Susceptibility is the tendency or predisposition to be affected by a particular condition, influence, or attack, such as faults in MPSoC manufacturing, plant modelling errors, cyberattacks, EMI, or environmental factors."
+    },
+    {
+      "keyword": "penicillin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
         },
         {
-          "keyword": "diffusion",
+          "keyword": "samples",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diffusion refers to the process by which substances, such as riboflavin in corneal cross-linking, spread from areas of higher concentration to areas of lower concentration, both before and during UVA treatment."
+          "definition": "Samples are discrete observations or measurements collected for analysis, such as urine samples in medical studies, or data samples used in simulations and control systems."
         },
         {
-          "keyword": "infections",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-    },
-    {
-      "keyword": "enterococci",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "vancomycin-resistant",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Vancomycin-resistant refers to strains of bacteria, particularly Enterococcus faecium and Staphylococcus aureus, that have developed resistance to the antibiotic vancomycin, rendering it ineffective for treatment."
-        },
-        {
-          "keyword": "flora",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Flora refers to the plant life occurring in a particular region or time, generally the naturally occurring or indigenous plants."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Enterococci are bacterial strains that can cause infections, are resistant to certain antibiotics like vancomycin, and are significant in the context of hospital-acquired infections and intestinal flora changes."
-    },
-    {
-      "keyword": "allergy",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        },
-        {
-          "keyword": "hypersensitivity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hypersensitivity refers to an exaggerated immune response to a particular antigen or allergen, leading to various allergic reactions and conditions such as hypersensitivity pneumonitis, drug-induced hypersensitivity reactions, and allergic reactions to environmental factors."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Allergy is a state of altered reactivity in the immune system, often characterized by hypersensitivity to specific allergens."
+      "definition": "Penicillin is a compound used in the treatment of bacterial infections, characterized by its use in capturing biological samples and its significant role in the history of antibiotic development."
     }
   ],
-  "definition": "Azidocillin is an antibiotic that achieves sufficient serum concentrations to inhibit most strains of microorganisms isolated from orofacial infections and demonstrates susceptibility in enterococci, with cross-reactivity observed in penicillin allergy tests."
+  "definition": "Azidocillin is an antibiotic used in preoperative and postoperative care, with systemic serum concentrations higher than dental alveolar serum concentrations, and it has been studied for its therapeutic effects and bacterial susceptibility in various conditions such as impacted molar removal, otitis media, and respiratory infections."
 }

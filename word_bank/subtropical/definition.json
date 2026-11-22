@@ -1,11 +1,17 @@
 {
   "keyword": "subtropical",
-  "definition": "A geographical region characterized by warm temperatures and high humidity, typically found between the tropics and temperate zones, often associated with specific ecological, agricultural, and climatic patterns.",
+  "search_phrase": "subtropical",
+  "search_forms": [
+    "subtropical"
+  ],
+  "definition": "Subtropical refers to regions of the Earth that lie between the tropics and the temperate zones, typically characterized by warm to hot summers and mild winters.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "region",
-    "patterns",
-    "zone"
-  ]
+    "Earth",
+    "regions",
+    "tropics",
+    "zones"
+  ],
+  "fix": "07 few-shot retry"
 }

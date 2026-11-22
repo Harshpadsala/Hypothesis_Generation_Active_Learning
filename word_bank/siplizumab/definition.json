@@ -1,12 +1,16 @@
 {
   "keyword": "siplizumab",
-  "definition": "siplizumab is a humanized IgG1\u03ba class monoclonal antibody that binds to the CD2 receptor on human T- and NK-cells.",
+  "search_phrase": "siplizumab",
+  "search_forms": [
+    "siplizumab"
+  ],
+  "definition": "siplizumab is a humanized anti-CD2 monoclonal antibody used in conditioning regimens for hematopoietic cell transplantation and tolerance induction, with a noted incidence of EBV-induced B-cell lymphoproliferative disease in patients.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "IgG1\u03ba",
-    "CD2",
-    "T-cells",
-    "NK-cells"
+    "antibody",
+    "receptor",
+    "malignancies",
+    "disease"
   ]
 }

@@ -11,7 +11,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An individual involved in a study, program, or activity, often contributing data or experiences for analysis or collaboration."
+          "definition": "Participant refers to individuals involved in various activities, studies, or systems, such as clinical trials, drone tracking, insurance purchasing, or educational programs, often contributing data, experiences, or outcomes relevant to the research or process."
         },
         {
           "keyword": "association",
@@ -36,79 +36,72 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "object",
+          "keyword": "transformer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that can be identified, such as a physical item, concept, or event, which is the focus of study or discussion."
+          "definition": "Transformer is a device that converts electrical energy from one form to another, typically used in applications such as powering washing machines or facilitating communication in AI chatbots like ChatGPT."
         },
         {
-          "keyword": "service",
+          "keyword": "waveguides",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Service is a function or activity offered for payment or as a public utility, such as the operation of spacecraft, high-power laser calibration, or judicial jury duty, which involves specific performance requirements, safety assurance, and control design."
+          "definition": "Waveguides are structures used to guide electromagnetic waves, optical fibers, or acoustic waves, with applications in telecommunications, sensing, and integrated circuits."
         },
         {
-          "keyword": "sale",
+          "keyword": "technologies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sale is the act of transferring ownership of goods, services, or property, typically involving a transaction between a buyer and a seller."
-        },
-        {
-          "keyword": "exchange",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Exchange is the process involving the reciprocal giving and receiving of items, information, or services between parties."
+          "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
         }
       ],
       "duplicate": false,
-      "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+      "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
     },
     {
       "keyword": "concept",
       "depth": 2,
       "children": [
         {
-          "keyword": "theory",
+          "keyword": "studies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Theory refers to a proposed framework for constructing a new cavity laser based on waveguide cavity theory, involving coaxial-off grating and plane grating for spectral branch selection."
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
         },
         {
-          "keyword": "method",
+          "keyword": "UAVs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Unmanned Aerial Vehicles (UAVs), also known as drones, are utilized in various applications including military operations, environmental monitoring, rescue missions, and target search, often employing technologies like radio frequency identification (RFID), the Internet of Things (IoT), and autonomous flight control systems."
         },
         {
-          "keyword": "procedure",
+          "keyword": "hormone",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A methodical process or series of actions conducted to achieve a specific end, often utilized in medical and technical contexts such as surgical operations, data processing, or experimental setups."
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
         },
         {
-          "keyword": "instances",
+          "keyword": "status",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Instances are specific occurrences or examples used to illustrate a general concept, behavior, or outcome, often within a particular context or study."
+          "definition": "The concept of 'status' refers to the current condition or state of various systems, structures, or elements, including their relationships, roles, and the effects of their interactions, as well as their performance or operational metrics."
         },
         {
-          "keyword": "observations",
+          "keyword": "cultures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Observations confirm that the isolation obtained when a signal is transmitted only on the in-phase channel is higher than on the quadrature channel."
+          "definition": "Cultures refer to the cultivation of young tomato plants in a controlled environment, such as a glasshouse, using various concentrations of nutrients and under different atmospheric conditions including ambient and CO2-enriched air."
         }
       ],
       "duplicate": false,
-      "definition": "A general idea or understanding that serves as the basis for a theory, method, or procedure, often derived from specific instances or observations."
+      "definition": "Concept refers to the foundational idea or theory that underpins various studies and discussions across different domains, including the understanding of asthma, the use of UAVs as a Service, the role of follicle-stimulating hormone in reproductive sciences, the semiotic status of things in traditional cultures, the design of bridge coupler structures, the taxation of capital gains, the simulation hypothesis, and the baby lung concept in ARDS."
     },
     {
       "keyword": "company",
@@ -119,14 +112,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity structured for a specific purpose, often involving a group of people working together systematically for a common goal, as demonstrated in various contexts such as academic institutions, research groups, and professional associations."
+          "definition": "Organization refers to the structured arrangement of elements within an entity, including its management, operational systems, and hierarchical setup."
         },
         {
           "keyword": "commercial",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Relating to or involved in commerce or trade, specifically activities, properties, or transactions associated with the buying and selling of goods and services."
+          "definition": "Commercial refers to activities related to the production, purchase, or sale of goods and services for profit."
         },
         {
           "keyword": "industrial",
@@ -140,7 +133,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A person engaged in a specific occupation, especially one requiring sustained specialized training, skill, and knowledge."
+          "definition": "Professional refers to individuals engaged in a specific occupation, especially one requiring advanced training and formal education, often involving specialized knowledge and skills."
         },
         {
           "keyword": "activity",

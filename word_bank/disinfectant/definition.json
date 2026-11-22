@@ -1,13 +1,17 @@
 {
   "keyword": "disinfectant",
-  "definition": "A substance used to kill bacteria, viruses, and other microorganisms on surfaces, equipment, and materials to prevent infection and maintain hygiene.",
+  "search_phrase": "disinfectant",
+  "search_forms": [
+    "disinfectant"
+  ],
+  "definition": "Disinfectant is a chemical or physical agent used to eliminate or reduce harmful microorganisms on inanimate objects and surfaces to a level that is not harmful to health.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "bacteria",
-    "viruses",
+    "agent",
     "microorganisms",
-    "surfaces",
-    "equipment"
-  ]
+    "objects",
+    "surfaces"
+  ],
+  "fix": "07 few-shot retry"
 }

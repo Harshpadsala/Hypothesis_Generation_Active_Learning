@@ -36,22 +36,22 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
           "keyword": "cycles",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "cycles refer to repeated or periodic events or processes, such as menstrual cycles, cycles of fertility treatments, or the cyclical nature of certain biological or environmental phenomena"
-        },
-        {
-          "keyword": "bifurcation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bifurcation refers to the splitting of a structure into two parts, as observed in various contexts such as arterial bifurcation, modeling of nonlinear systems, and the splitting of RFID TAGs communication paths."
         }
       ],
       "duplicate": false,
-      "definition": "A point around which periodic solutions or limit cycles of a dynamical system can bifurcate, often associated with stability and the structure of solutions."
+      "definition": "Center refers to a fixed point or region around which certain dynamical systems, such as differential equations or Hamiltonian systems, exhibit specific behaviors like limit cycle bifurcations or stability."
     },
     {
       "keyword": "site",
@@ -69,7 +69,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An instrument or device used for a specific purpose, particularly in scientific, medical, or technical contexts."
+          "definition": "Apparatus is a general term for devices or equipment used for a specific purpose, often in scientific experiments or medical procedures."
         },
         {
           "keyword": "insulation",
@@ -89,7 +89,7 @@
           "keyword": "systems",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         }
       ],

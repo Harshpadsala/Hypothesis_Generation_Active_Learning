@@ -1,13 +1,16 @@
 {
   "keyword": "formula",
-  "definition": "A mathematical expression that defines a relationship between variables, specifically used for calculating estimates, describing physical properties, or representing relationships in biological processes.",
+  "search_phrase": "formula",
+  "search_forms": [
+    "formula"
+  ],
+  "definition": "Formula refers to a mathematical expression used to represent relationships among variables, as seen in the context of magnetic nanoparticles deposition, wireless network authentication security, and various other scientific and medical applications.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "expression",
-    "variables",
-    "relationship",
-    "calculating",
-    "estimates"
-  ]
+    "nanoparticles",
+    "authentication",
+    "expression"
+  ],
+  "fix": "07 few-shot retry"
 }

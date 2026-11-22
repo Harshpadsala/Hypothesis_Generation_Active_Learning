@@ -1,7 +1,151 @@
 {
   "keyword": "phthalic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "metabolite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+    },
+    {
+      "keyword": "esters",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "carbon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carbon is a chemical element that is a fundamental component of organic compounds and is involved in various biological, environmental, and technological processes, including its role in neurological conditions, its presence in compounds like carbon monoxide and carbon dioxide, and its use in materials like carbon nanotubes and solid oxide fuel cells."
+        },
+        {
+          "keyword": "oxygen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Esters are compounds characterized by a functional group consisting of a carbon atom bonded to an oxygen atom and another oxygen atom bonded to a carbon atom (C-O-C), typically derived from an acid and an alcohol."
+    },
+    {
+      "keyword": "plasticizer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "plasticity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasticity refers to the ability of materials, systems, or organisms to undergo deformation or adaptation without breaking, and to recover or adapt their structure or function in response to changes in their environment or conditions."
+        },
+        {
+          "keyword": "fluidity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fluidity refers to the ease with which molecules move through a liquid or semi-liquid medium, influencing processes such as water permeation in glaciers, membrane fluidity in cells, and traffic flow in urban areas."
+        },
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "blends",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blends are a combination or mixture of different elements, substances, or components, often used to enhance performance, functionality, or compatibility."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A plasticizer is a substance used to increase the plasticity or fluidity of a material, acting as a softening agent and improving flexibility in polymer blends."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "disruptor",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "A disruptor is an agent or process that interrupts or alters the normal function or stability of a system, such as endocrine disruptors affecting hormonal systems or protocol disruptors in multiparty communication."
+    }
+  ],
+  "definition": "Phthalic acid is a metabolite of phthalic acid esters (PAEs) and a plasticizer used in the production of various plastic products, known for its role in lipid metabolism alteration and potential endocrine disruption."
 }

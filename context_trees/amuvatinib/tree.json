@@ -46,16 +46,9 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "c-KIT",
+      "keyword": "AXL",
       "depth": 2,
       "children": [
-        {
-          "keyword": "proto-oncogene",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A proto-oncogene is a gene that can become an oncogene due to mutations or increased expression, leading to the promotion of cell growth and proliferation, often associated with cancer."
-        },
         {
           "keyword": "kinase",
           "depth": 3,
@@ -64,108 +57,108 @@
           "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
-          "keyword": "receptor",
+          "keyword": "Cabozantinib",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Cabozantinib is a multiple receptor tyrosine kinase inhibitor targeting MET (c-MET), VEGFR2, RET, AXL, KIT and TIE-2, used in the treatment of various cancers including metastatic renal cell carcinoma, medullary thyroid cancer, and hepatocellular carcinoma."
         },
         {
-          "keyword": "proliferation",
+          "keyword": "carcinoma",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
         },
         {
-          "keyword": "differentiation",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "c-KIT is a proto-oncogene that encodes for a tyrosine kinase receptor, implicated in various cellular processes including cell proliferation, differentiation, and survival, and is associated with certain types of cancer and stem cell functions."
+      "definition": "AXL refers to a receptor tyrosine kinase targeted by Cabozantinib in renal cell carcinoma and implicated in various cancers and inflammatory responses."
     },
     {
-      "keyword": "Axl",
+      "keyword": "EMT",
       "depth": 2,
       "children": [
         {
-          "keyword": "kinase",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
-        },
-        {
-          "keyword": "family",
+          "keyword": "invasion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
+          "definition": "Invasion refers to the unwanted entry or spread of harmful entities such as pathogens, substances, or unauthorized access into a system, environment, or organism, often leading to negative consequences such as disease, contamination, or privacy breaches."
         },
         {
-          "keyword": "Tyro3",
+          "keyword": "metastasis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tyro3 is a receptor tyrosine kinase that forms part of the TAM (Tyro3, AXL, and Mertk) family of receptor tyrosine kinases, involved in spermatogenesis, immunoregulation, and phagocytosis."
+          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
         },
         {
-          "keyword": "Mer",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mer is a measure used in digital video broadcasting to assess tradeoffs between Modulation Error Rate and Power Spectral Density, and in channel equalization for terrestrial digital television to improve signal conditions."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "phenotypes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenotypes refer to observable characteristics of an organism, which result from the interaction of its genotype with the environment."
         }
       ],
       "duplicate": false,
-      "definition": "Axl is a receptor tyrosine kinase, part of the TAM family, which includes Tyro3 and Mer, and is implicated in cell growth, survival, and clearance of debris, with elevated levels found in multiple sclerosis lesions and associated with neurodegenerative diseases."
+      "definition": "Epithelial-mesenchymal transition (EMT) is a process implicated in tumor invasion and metastasis, characterized by epithelial cells undergoing molecular changes to acquire mesenchymal phenotypes, mediated by EMT-inducing transcription factors."
     },
     {
-      "keyword": "PDGFR\u03b1",
+      "keyword": "BCSC",
       "depth": 2,
       "children": [
         {
-          "keyword": "receptor",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "cancers",
+          "keyword": "Chemoresistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cancers are a group of diseases characterized by uncontrolled cell growth and the potential to invade or spread to other parts of the body, often evaluated in terms of their incidence, types, and associated risk factors."
+          "definition": "Chemoresistance is the phenomenon where cancer cells develop resistance to chemotherapy drugs, leading to reduced effectiveness of treatment, tumor recurrence, and metastasis."
         },
         {
-          "keyword": "niche",
+          "keyword": "recurrence",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A niche is a specialized, specific area or segment where certain mechanisms, devices, or concepts find their unique application or competitive advantage."
+          "definition": "Recurrence is the repeated occurrence of a particular event or condition, as seen in various contexts such as disease outbreaks, chemical reactions, and system failures."
         },
         {
-          "keyword": "myelination",
+          "keyword": "Metastasis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Myelination is the process of forming a myelin sheath around nerve fibers, enhancing nerve conductance, and is crucial for proper brain function and development."
-        },
-        {
-          "keyword": "signaling",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+          "definition": "Metastasis is the spread of cancer cells from the primary tumor site to distant organs, identified as independent risk factors affecting patient prognosis such as age, pathology classification, lymph node metastasis, and distant metastasis in multivariate analysis."
         }
       ],
       "duplicate": false,
-      "definition": "PDGFR\u03b1 is a receptor implicated in aberrant signaling within a subset of hepatocellular cancers and is associated with the regulation of stem cell fate and myelination, as well as being a target for mutation analysis in GISTs."
+      "definition": "BCSC refers to a subset of cancer cells with enriched capacity to generate breast tumors, implicated in driving chemoresistance, cancer recurrence, and metastasis."
     },
     {
       "keyword": "Rad51",
@@ -211,5 +204,5 @@
       "definition": "Rad51 is a protein involved in DNA repair by homologous recombination, forming nucleoprotein filaments around single-stranded DNA overhangs at double-strand breaks, essential for the repair process and colocalizing with homologous recombination proteins like BRCA1."
     }
   ],
-  "definition": "Amuvatinib is a kinase inhibitor with activity against c-KIT, Axl, PDGFR\u03b1, and Rad51, showing potential antineoplastic activity and effects on EMT and BCSC characteristics in various cancer cell lines."
+  "definition": "Amuvatinib is a multi-targeted tyrosine kinase inhibitor that selectively kills cells exposed to glucose starvation and has potential antineoplastic activity, particularly through the inhibition of AXL, which is involved in EMT induction and BCSC self-renewal, and through its activity against c-Kit, PDGFR\u03b1, and Rad51, which are associated with DNA repair and resistance to DNA-damaging agents."
 }

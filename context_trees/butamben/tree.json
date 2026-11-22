@@ -24,7 +24,7 @@
           "keyword": "pain",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
         },
         {
@@ -37,6 +37,135 @@
       ],
       "duplicate": false,
       "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
+    },
+    {
+      "keyword": "suspensions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "particles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Particles are small localized objects of matter that are often involved in physical processes, such as being visible in a thundercloud as projectiles, forming ice particles around mud, being used in scientific experiments to visualize flow patterns, and being components of chemical compounds and structures."
+        },
+        {
+          "keyword": "medium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medium refers to a level of intensity or quantity, often used to describe the concentration of a substance or the scale of an object or event."
+        },
+        {
+          "keyword": "experimental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experimental refers to investigations and demonstrations conducted under controlled conditions to test hypotheses, validate theories, or explore new concepts."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Suspensions are preparations of cells or particles dispersed in a liquid medium, often used for experimental purposes or therapeutic applications."
+    },
+    {
+      "keyword": "pain",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "physical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physical pertains to the tangible, material aspects of existence, often involving the study of forces, motion, and the properties of matter, as well as the application of mechanical principles in biological processes and systems."
+        },
+        {
+          "keyword": "emotional",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Emotional refers to feelings, emotions, or affective states, particularly as they relate to psychological processes, social interactions, and responses to stimuli."
+        },
+        {
+          "keyword": "psychological",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Psychological refers to aspects related to the mind or mental processes, including perception, cognition, emotion, and behavior."
+        },
+        {
+          "keyword": "harm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+        },
+        {
+          "keyword": "illness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Illness is a condition that affects the body, causing discomfort, dysfunction, or disease, often characterized by symptoms that are not precisely clear at each moment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
+    },
+    {
+      "keyword": "inhibition",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coefficient",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coefficient refers to a numerical value representing the ratio of change in one quantity caused by a one-unit change of another quantity, often used in statistical analysis, mathematical models, and scientific experiments."
+        },
+        {
+          "keyword": "collusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Collusion refers to secret or illegal cooperation or conspiracy, especially in order to deceive or defraud others, as seen in various contexts such as academic peer reviewing, market manipulation, and government and industry interactions."
+        },
+        {
+          "keyword": "debt",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Debt is a financial obligation that is owed or due, often resulting in a liability or economic burden until repaid."
+        },
+        {
+          "keyword": "authority",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authority refers to the power or right to give orders, make decisions, and enforce obedience, often exercised by individuals in positions of governance or control."
+        },
+        {
+          "keyword": "change",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Change refers to a process involving alterations in state, condition, or magnitude, as observed in various scientific and technical contexts such as fluid dynamics, quantum systems, and structural modifications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
     },
     {
       "keyword": "systems",
@@ -73,122 +202,7 @@
       ],
       "duplicate": false,
       "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-    },
-    {
-      "keyword": "analgesic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "relief",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Relief refers to the alleviation of distress, pain, or difficulty, often through the provision of services or solutions in various contexts such as disaster response, healthcare, and technology."
-        },
-        {
-          "keyword": "substance",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
-        },
-        {
-          "keyword": "formulations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Formulations refer to different methodologies and structures applied in various biomedical and pharmaceutical contexts, such as embedding pixel-wise contextual attention mechanisms in neural networks, creating lipid nanoparticle formulations for siRNA delivery, establishing methods for tracking performance, and developing cosmetic formulations for hair growth."
-        },
-        {
-          "keyword": "management",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
-    },
-    {
-      "keyword": "duration",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "time",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
-        },
-        {
-          "keyword": "interval",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interval refers to a span of time or space between two points, as used in various scientific and technical contexts to describe ranges, frequencies, or separations."
-        },
-        {
-          "keyword": "period",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "period is a span of time during which specific events, conditions, or processes are observed or measured, often used in contexts such as interval reverse nearest neighbor queries, fabrication tolerance studies, and recalibration of positioning area models."
-        },
-        {
-          "keyword": "cell",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
-        },
-        {
-          "keyword": "value",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Value refers to the recognized significance and impact of the internet of things (IoT) and its applications in various domains, as well as the potential of blockchain technology in enhancing IoT security."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Duration refers to the length of time that an event, process, or period lasts, as evidenced by various instances ranging from the lifespan of materials under specific conditions, the operational time of space missions, the time required for medical procedures, to the time span of historical events and policies."
-    },
-    {
-      "keyword": "Cetacaine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "anesthetic",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
-        },
-        {
-          "keyword": "benzocaine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Benzocaine is a widely used local anesthetic that can cause methemoglobinemia and is involved in various medical applications such as topical anesthesia, anti-inflammatory treatments, and as a component in pharmaceutical formulations."
-        },
-        {
-          "keyword": "tetracaine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tetracaine is an ester local anesthetic indicated for spinal anesthesia in neonates, infants, and young children, and is used topically in ocular procedures."
-        },
-        {
-          "keyword": "methemoglobinemia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Methemoglobinemia is a condition characterized by elevated levels of methemoglobin, which is an oxidized form of hemoglobin that cannot bind oxygen effectively, leading to reduced oxygen delivery to tissues."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cetacaine is a topical anesthetic spray containing a combination of benzocaine and tetracaine, used for numbing oral and pharyngeal tissues prior to procedures, which can cause methemoglobinemia."
     }
   ],
-  "definition": "Butamben is a topical local anesthetic used in lipid-based drug delivery systems (DDS) for its analgesic properties with a duration measured in weeks, and is a component of Cetacaine."
+  "definition": "Butamben is a local anesthetic used in epidural suspensions for long-term selective suppression of dorsal root pain signal transmission and in ointments for the treatment of skin pain."
 }

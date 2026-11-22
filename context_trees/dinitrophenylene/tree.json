@@ -3,62 +3,40 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "dimeric",
+      "keyword": "dinitrophenyl",
       "depth": 2,
       "children": [
         {
-          "keyword": "subunits",
+          "keyword": "probes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Subunits are integral components in various systems, including computing networks, where they enable a one-way division of a large system into independent subunits, and in biological contexts, they represent the main receptors for extracellular matrix and are involved in muscle function and ciliary systems."
+          "definition": "Probes are utilized in various contexts to investigate, analyze, or monitor different systems, conditions, or phenomena, such as construction forces, molecular binding, communication protocols, and economic variables."
+        },
+        {
+          "keyword": "sulfide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sulfide refers to a class of compounds containing sulfur atoms, typically found in minerals and used in various industrial applications, including as a component in steel micro-alloying and in the study of biological signaling molecules."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "metalloproteinases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Matrix metalloproteinases are fundamental to the normal development of animals and key regulators for the remodeling and repair of the skeleton, involved in cleaving antagonists of the BMP subfamily of transforming growth factor \u03b2 signaling molecules."
         }
       ],
       "duplicate": false,
-      "definition": "Refers to a molecular structure composed of two identical or similar subunits."
-    },
-    {
-      "keyword": "alpha-BuTX",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "alpha-Bungarotoxin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "alpha-Bungarotoxin is a high affinity agonist ligand of nicotinic acetylcholine receptors, used to study the distribution and function of these receptors in various biological systems."
-        },
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "cysteines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cysteines are amino acids that form disulfide bonds, crucial for the structural stability and function of proteins, as indicated by their involvement in protein prenylation, redox reactions, and as sites for post-translational modifications such as alkylation and iTRAQ labeling."
-        },
-        {
-          "keyword": "arginine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Arginine is involved in the phosphorylation of phospholamban (PLN) in heart muscle cells, influencing calcium cycling and myocardial performance, and is associated with genetic mutations linked to dilated cardiomyopathy."
-        },
-        {
-          "keyword": "affinity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "alpha-Bungarotoxin (alpha-BuTX) is a high-affinity binding protein for the nicotinic acetylcholine receptor (AChR) of most species, primarily interacting with sequences around the two cysteines at positions 192 and 193 of the alpha-subunit, and also with other sequences of the alpha-subunit and adjacent gamma- or epsilon- and delta-subunits, while retaining antigenic activity even after modification of certain arginine residues."
+      "definition": "dinitrophenyl is a chemical group used in various biochemical assays and experiments, including the modification of fluorescent probes for hydrogen sulfide sensing, the study of protein oxidation, and the characterization of matrix metalloproteinases."
     },
     {
       "keyword": "cross-linkage",
@@ -83,7 +61,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "To maintain steady or constant conditions, functions, or states, often through control or adjustment, especially in the context of systems, networks, or processes."
+          "definition": "Stabilize refers to the process of making something steady, consistent, or less susceptible to change, often through various measures or techniques to enhance efficiency, performance, or longevity in different contexts such as networks, experiments, or systems."
         },
         {
           "keyword": "interactions",
@@ -97,63 +75,99 @@
       "definition": "cross-linkage is a process involving the formation of chemical bonds between different molecules, often used to stabilize structures or create specific biochemical interactions"
     },
     {
-      "keyword": "lethality",
+      "keyword": "alpha-BuTX",
       "depth": 2,
       "children": [
         {
-          "keyword": "death",
+          "keyword": "alpha-bungarotoxin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+          "definition": "alpha-bungarotoxin is a toxin that binds specifically to nicotinic acetylcholine receptors, particularly those containing the alpha7 subunit, and is used as a tool to study receptor distribution and function."
         },
         {
-          "keyword": "conditions",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "treatments",
+          "keyword": "acetylcholine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+          "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
         },
         {
-          "keyword": "substances",
+          "keyword": "antibodies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "gravis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gravis is associated with severe forms of cholera, myasthenia gravis, and other conditions, often requiring high-dose steroids or specific treatments."
         }
       ],
       "duplicate": false,
-      "definition": "Lethality refers to the capacity of certain conditions, treatments, or substances to cause death, as observed in various biological and medical contexts."
+      "definition": "alpha-BuTX is a toxin that binds with high affinity to nicotinic acetylcholine receptors, inhibiting acetylcholine binding and function, and is used in assays to detect blocking-type anti-acetylcholine receptor antibodies, particularly in the context of myasthenia gravis."
     },
     {
-      "keyword": "activity",
+      "keyword": "dimeric",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "subunits",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
-        },
-        {
-          "keyword": "goal",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Subunits are integral components in various systems, including computing networks, where they enable a one-way division of a large system into independent subunits, and in biological contexts, they represent the main receptors for extracellular matrix and are involved in muscle function and ciliary systems."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "Dimeric refers to a molecular structure consisting of two similar or identical subunits linked together."
+    },
+    {
+      "keyword": "intermolecular",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "bridges",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bridges are structures that connect two points over an obstacle such as a body of water or a valley, facilitating transportation and connectivity."
+        },
+        {
+          "keyword": "folding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Folding refers to the complex chaotic behaviors exhibited by forced oscillators at the edge of chaos, including folding loci, spiral dynamics, and tight compressing dynamics, as observed through high-dimensional Poincar\u00e9 maps and coordinate transformations."
+        },
+        {
+          "keyword": "contacts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contacts refer to interactions between individuals, which can be social, professional, or medical, and are essential for various processes such as disease transmission, healthcare delivery, and communication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intermolecular interactions refer to interactions occurring between different molecules, as evidenced by stabilization of hydrogels through non-covalent intermolecular interactions, formation of salt bridges within protein dimers, and the role of intermolecular contacts in protein folding and function."
     }
   ],
-  "definition": "Dinitrophenylene refers to a dimeric form of alpha-BuTX that arises from intermolecular cross-linkage through a dinitrophenylene group, retaining residual lethality and binding activity."
+  "definition": "Dinitrophenylene refers to a dinitrophenyl group used in the intermolecular cross-linkage of alpha-BuTX, forming a homogeneous and dimeric form."
 }

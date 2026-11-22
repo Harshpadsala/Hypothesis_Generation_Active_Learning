@@ -79,6 +79,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
           "keyword": "group",
           "depth": 3,
           "children": [],
@@ -86,11 +93,11 @@
           "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
         },
         {
-          "keyword": "compounds",
+          "keyword": "molecule",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         },
         {
           "keyword": "dioxide",
@@ -101,7 +108,7 @@
         }
       ],
       "duplicate": false,
-      "definition": "Decomposition of a carboxyl group, typically from organic compounds, resulting in the release of carbon dioxide."
+      "definition": "Decarboxylation is a chemical reaction that removes a carboxyl group from an organic molecule, releasing carbon dioxide"
     },
     {
       "keyword": "reduction",
@@ -154,7 +161,7 @@
           "keyword": "compounds",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
         },
         {

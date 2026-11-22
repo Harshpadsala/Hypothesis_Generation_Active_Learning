@@ -1,10 +1,14 @@
 {
   "keyword": "cation",
-  "definition": "A positively charged ion, typically found in biological systems and involved in various cellular processes such as signaling and enzyme function.",
+  "search_phrase": "cation",
+  "search_forms": [
+    "cation"
+  ],
+  "definition": "Cation is a positively charged ion, which is crucial in various biological and chemical processes.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "ion",
-    "biological"
-  ]
+    "ion"
+  ],
+  "fix": "07 few-shot retry"
 }

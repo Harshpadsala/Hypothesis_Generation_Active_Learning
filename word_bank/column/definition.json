@@ -1,13 +1,16 @@
 {
   "keyword": "column",
-  "definition": "A structural element that extends vertically from a building or between buildings, often used to support weight above or to divide space within a structure.",
+  "search_phrase": "column",
+  "search_forms": [
+    "column"
+  ],
+  "definition": "Column is used in various contexts, including as a structural element in architecture, a unit of organization in databases, and a component in scientific experiments and data analysis.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "vertical",
-    "building",
-    "support",
-    "weight",
-    "divide"
-  ]
+    "organization",
+    "experiment",
+    "analysis"
+  ],
+  "fix": "07 few-shot retry"
 }

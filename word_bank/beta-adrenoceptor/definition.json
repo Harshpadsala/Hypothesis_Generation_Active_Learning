@@ -1,13 +1,17 @@
 {
   "keyword": "beta-adrenoceptor",
-  "definition": "A receptor subtype that mediates various physiological responses, including cardiac inotropy, vascular tone, and glycerol release from fat cells, and is targeted by certain antihypertensive and antiasthma medications.",
+  "search_phrase": "beta-adrenoceptor",
+  "search_forms": [
+    "beta-adrenoceptor"
+  ],
+  "definition": "beta-adrenoceptor mediates vasodilation and cardiac inotropy through its interaction with G-proteins and adenylate cyclase.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "vasodilation",
     "inotropy",
-    "tone",
-    "release",
-    "cells",
-    "medications"
-  ]
+    "G-proteins",
+    "cyclase"
+  ],
+  "fix": "07 few-shot retry"
 }

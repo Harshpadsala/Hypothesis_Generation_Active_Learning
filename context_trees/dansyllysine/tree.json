@@ -3,162 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "probe",
+      "keyword": "fluorophore",
       "depth": 2,
       "children": [
         {
-          "keyword": "measurements",
+          "keyword": "fluorescence",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Measurements refer to the quantitative assessment of physical quantities, properties, or dimensions, typically using instruments or standardized procedures, to obtain objective data for analysis or comparison."
+          "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
         },
         {
-          "keyword": "observations",
+          "keyword": "emission",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Observations confirm that the isolation obtained when a signal is transmitted only on the in-phase channel is higher than on the quadrature channel."
+          "definition": "Emission is the release or discharge of energy, particles, or waves, especially as a product of a particular process or activity."
         },
         {
-          "keyword": "data",
+          "keyword": "wavelength",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
+          "definition": "Wavelength is a physical property of light or other electromagnetic radiation related to the distance between successive peaks or troughs, used in various contexts such as laser treatment, flagella identification, vacuum spectrometry, and HPLC analysis."
+        },
+        {
+          "keyword": "excitation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excitation refers to the process of stimulating a system or substance to a higher energy state, often involving the spread of excitation over physiological systems such as the heart, or the use of computers to simulate and visualize system responses."
+        },
+        {
+          "keyword": "lines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various technologies and biological structures, 'lines' refer to specific configurations such as transmission lines, coplanar waveguides, and microstrip lines, which are integral components in microwave engineering and medical imaging techniques."
         }
       ],
       "duplicate": false,
-      "definition": "A probe is a method or device used to investigate, examine, or test by taking measurements or observations, often to gather specific data or information"
-    },
-    {
-      "keyword": "engineering",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "design",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
-        },
-        {
-          "keyword": "analysis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
-        },
-        {
-          "keyword": "construction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Construction is the process of building structures, such as bridges, using specific methods like biophysical larval dispersal models, waveguide construction, and the development of economic enterprise budgets for converting waste biomass into biochar."
-        },
-        {
-          "keyword": "principles",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Principles refer to fundamental truths or propositions that serve as the foundation for a system of belief or behavior, as applied in various contexts such as scientific reporting, operating procedures, mathematical theorems, and educational methodologies."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Engineering is a discipline that involves the application of scientific and mathematical principles for the design, analysis, and construction of complex systems, structures, and processes, often with a focus on practicality and efficiency."
-    },
-    {
-      "keyword": "spectroscopy",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "radiation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
-        },
-        {
-          "keyword": "interaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
-        },
-        {
-          "keyword": "identification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
-        },
-        {
-          "keyword": "quantification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Quantification is the process of measuring and analyzing numerical values to determine the quantity, extent, or volume of a variable or phenomenon."
-        },
-        {
-          "keyword": "substances",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
-    },
-    {
-      "keyword": "domains",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "engineering",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Engineering is a discipline that involves the application of scientific and mathematical principles for the design, analysis, and construction of complex systems, structures, and processes, often with a focus on practicality and efficiency."
-        },
-        {
-          "keyword": "ecology",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ecology is a scientific study that investigates the relationships between organisms and their environment, including the impact of human activities on natural systems."
-        },
-        {
-          "keyword": "finance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Finance is a field that involves the management, creation, and study of money, banking, investment, credit, assets, and liabilities and includes specific financial instruments and markets such as the capital market."
-        },
-        {
-          "keyword": "audit",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An audit is a systematic examination and evaluation of records or activities to ensure accuracy, compliance with standards, and improvement in processes or outcomes."
-        },
-        {
-          "keyword": "theory",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Theory refers to a proposed framework for constructing a new cavity laser based on waveguide cavity theory, involving coaxial-off grating and plane grating for spectral branch selection."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Domains refer to distinct areas of study or application, such as engineering, ecology, finance, and medical research, where systemic risk and behavioral theory are explored, or where specific techniques like wavelet transform denoising and integrated curriculum planning are applied."
+      "definition": "A fluorophore is a fluorescent chemical compound that can re-emit light when excited by a specific wavelength, used in various biomedical applications such as tagging proteins for imaging, measuring glucose levels, and detecting biomarkers."
     },
     {
       "keyword": "decay",
@@ -168,7 +53,7 @@
           "keyword": "lines",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "In the context of various technologies and biological structures, 'lines' refer to specific configurations such as transmission lines, coplanar waveguides, and microstrip lines, which are integral components in microwave engineering and medical imaging techniques."
         },
         {
@@ -202,7 +87,65 @@
       ],
       "duplicate": false,
       "definition": "Decay refers to the gradual deterioration or decomposition of materials, systems, or structures over time, often necessitating interventions such as refactoring in software or medical treatments to restore functionality or health."
+    },
+    {
+      "keyword": "solvent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "extraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+        },
+        {
+          "keyword": "dielectric",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dielectric is a material characterized by its ability to be polarized by an electric field, often used in the context of its dielectric constant, which is related to its water content and affects navigability, safety in navigation tasks, and various other applications such as in microfluidic platforms, photovoltaic properties, and electrical insulation."
+        },
+        {
+          "keyword": "hydroponics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydroponics is a method of growing plants in water, not soil, using mineral nutrient solutions, often discussed in the context of plant culture techniques and nutrient mixes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+    },
+    {
+      "keyword": "kinase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phosphorylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
     }
   ],
-  "definition": "Dansyllysine is a fluorescent probe used in protein engineering and analogue phase resolved spectroscopy to study protein structures and dynamics."
+  "definition": "Dansyllysine is a model fluorophore exhibiting a monoexponential decay with solvent dependency, used to study the structural states of creatine kinase."
 }

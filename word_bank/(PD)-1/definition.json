@@ -1,13 +1,16 @@
 {
   "keyword": "(PD)-1",
-  "definition": "(PD)-1 is an inhibitory receptor that belongs to the costimulatory molecule 28(CD28)/cytotoxic lymphocyte associated antigen(CTLA-4) family, playing a pivotal role in maintaining the immunosuppressive microenvironment.",
+  "search_phrase": "(PD)-1",
+  "search_forms": [
+    "(PD)-1",
+    "PD-1"
+  ],
+  "definition": "(PD)-1 is an immune checkpoint inhibitor that binds to its receptor PD-1 expressed by T cells and other immune cells to regulate immune responses, ultimately preventing exacerbated activation and autoimmunity, and is often overexpressed in tumors correlating with poor prognosis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "receptor",
-    "molecule",
-    "CD28",
-    "CTLA-4",
-    "microenvironment"
+    "inhibitor",
+    "PD-1",
+    "receptor"
   ]
 }

@@ -35,6 +35,8 @@ Tip: set MAX_BATCHES_THIS_RUN = 1 for a first run to see batch timing.
 Author: Harsh Padsala
 Created: 2026-10-07
 Updated: 2026-10-07 (defaults set for a first one batch test run, verification off)
+Updated: 2026-11-01 (keyword_pattern: \b only on a side that starts or ends
+with a letter, digit or _, so keywords like "(ABCD1)" can match)
 """
 
 import os
@@ -130,6 +132,31 @@ def split_keyword(keyword):
     return [t for t in re.split(TOKEN_SPLIT_REGEX, keyword.lower()) if t]
 
 
+def keyword_pattern(keyword):
+    """
+    Regex matching `keyword` as a whole word, used by the abstract
+    search here and by the chunk and context window matching downstream.
+
+    CHANGE (2026-11-01): was \b<keyword>\b everywhere. \b needs a letter,
+    digit or _ on one side, so before "(" (normally preceded by a space)
+    it never matches and "(ABCD1)" was never found. \b is now added only
+    on a side where the keyword starts or ends with a letter, digit or _.
+    Unchanged for every keyword that starts and ends with one.
+
+    Parameters
+    ----------
+    keyword : str
+
+    Returns
+    -------
+    str
+    """
+    word_char = re.compile(r"\w", re.ASCII)
+    start = r"\b" if word_char.match(keyword[0]) else ""
+    end = r"\b" if word_char.match(keyword[-1]) else ""
+    return start + re.escape(keyword) + end
+
+
 def regex_doc_ids(con, keyword, works_table):
     """
     Ground truth, same search as get_matching_abstracts: regex over every abstract.
@@ -146,7 +173,7 @@ def regex_doc_ids(con, keyword, works_table):
     numpy.ndarray
         doc_ids, sorted.
     """
-    pattern = rf"\b{re.escape(keyword)}\b"
+    pattern = keyword_pattern(keyword)  # CHANGE (2026-11-01): was rf"\b{re.escape(keyword)}\b"
     ids = con.execute(
         f"SELECT doc_id FROM {works_table} WHERE regexp_matches(abstract, ?, 'i')", [pattern]
     ).fetchnumpy()["doc_id"]
@@ -183,7 +210,7 @@ def index_doc_ids(con, keyword, works_table):
 
     unique_tokens = sorted(set(tokens))
     marks = ",".join("?" * len(unique_tokens))
-    pattern = rf"\b{re.escape(keyword)}\b"
+    pattern = keyword_pattern(keyword)  # CHANGE (2026-11-01): was rf"\b{re.escape(keyword)}\b"
     ids = con.execute(
         f"""
         WITH candidates AS (

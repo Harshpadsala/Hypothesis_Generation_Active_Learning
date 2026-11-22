@@ -1,7 +1,122 @@
 {
   "keyword": "bacteriochlorophyll_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "pigment",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "melanin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Melanin is a pigment produced by melanocytes in the skin, responsible for skin color, and implicated in various skin conditions and disorders, including melanoma, albinism, and pigmentation changes due to environmental factors."
+        },
+        {
+          "keyword": "carotenoids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carotenoids are pigments found in various fruits and vegetables, including sweet bell peppers and carrots, that are responsible for their characteristic colors and have nutritional and health benefits, such as acting as antioxidants and precursors to vitamin A."
+        },
+        {
+          "keyword": "chlorophyll",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chlorophyll is a pigment involved in photosynthesis, characterized by its role in absorbing light and its presence in various biological processes and products, including plant leaves, photosynthetic microbial fuel cells, and as a component of green algae and cyanobacteria."
+        },
+        {
+          "keyword": "pumping",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pumping refers to the process of moving fluids or gases by mechanical action, often involving the use of a pump, and is essential in various biological and mechanical systems such as the circulation of blood, operation of pumps in industrial settings, and generation of low-frequency sounds in audio processing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pigment refers to substances that impart color to various materials, such as skin, plants, and artworks, and play roles in biological processes like photosynthesis and vision."
+    },
+    {
+      "keyword": "bacteria",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "single-celled",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "algorithms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+    },
+    {
+      "keyword": "photosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        },
+        {
+          "keyword": "dioxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dioxide refers to a chemical compound consisting of two oxygen atoms bonded to another element, commonly carbon, as seen in carbon dioxide (CO2) and silicon dioxide (SiO2)."
+        },
+        {
+          "keyword": "water",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Water is a vital resource utilized in various applications such as household appliances, agriculture, and industrial processes, characterized by its role in reducing torque ripples in motor-drive systems, contributing to hygiene, economic activities, and being a critical component in environmental and agricultural management."
+        },
+        {
+          "keyword": "oxygen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Photosynthesis is a biological process in which plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy in the form of glucose or other sugars, using carbon dioxide and water, and releasing oxygen as a byproduct."
+    }
+  ],
+  "definition": "Bacteriochlorophyll a is a photosynthetic pigment found in certain bacteria, including those that perform aerobic anoxygenic photosynthesis and are capable of using a variety of organic compounds as carbon sources."
 }

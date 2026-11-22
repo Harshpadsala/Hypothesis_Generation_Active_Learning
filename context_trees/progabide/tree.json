@@ -36,43 +36,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "receptors",
+          "keyword": "GABA",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "GABA is the principal inhibitory neurotransmitter in the human brain, measurable with magnetic resonance spectroscopy, and has varying effects on cortical levels across the lifespan, with structural analogs tested for CNS depressant and muscle relaxant activities."
         },
         {
-          "keyword": "excitability",
+          "keyword": "agonist",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Excitability refers to the readiness of neurons to respond to stimuli, characterized by changes in membrane potential and synaptic transmission, which can be modulated by various factors such as ion channel expression, neurotransmitter activity, and pharmacological agents."
+          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
         },
         {
-          "keyword": "sedation",
+          "keyword": "seizures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
         },
         {
-          "keyword": "anxiolysis",
+          "keyword": "anxiety",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anxiolysis refers to the reduction of anxiety, often achieved through pharmacological means such as the administration of benzodiazepines or other anxiolytic agents."
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
         },
         {
-          "keyword": "relaxation",
+          "keyword": "spasticity",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Relaxation refers to the process or state of being free from tension or anxiety, often sought through various activities or environments."
+          "duplicate": true,
+          "definition": "Spasticity is a stretch reflex disorder characterized by an abnormal increase in muscle resistance that is dependent on passive stretch speed, potentially interfering with daily activities, movement, speech, and associated with muscle pain and discomfort."
         }
       ],
       "duplicate": false,
-      "definition": "A GABA-agonist is a compound that activates GABA_A receptors, often used to modulate neuronal excitability and exhibiting effects such as sedation, anxiolysis, and muscle relaxation."
+      "definition": "A GABA-agonist is a compound that activates GABA receptors, enhancing the inhibitory effects of GABA in the central nervous system."
     },
     {
       "keyword": "epilepsy",
@@ -82,7 +82,7 @@
           "keyword": "seizures",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
         },
         {
@@ -126,7 +126,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A spontaneous, involuntary response to a stimulus, often as a defensive or protective mechanism"
+          "definition": "Reflex refers to an involuntary and nearly instantaneous movement in response to a stimulus, which is mediated by the nervous system."
         },
         {
           "keyword": "resistance",

@@ -7,11 +7,18 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "enzyme",
+          "keyword": "amylase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+          "definition": "Amylase is an essential enzyme that hydrolyzes starch stored in the endosperm during germination of cereal grains and is involved in the breakdown of starch and glycogen."
+        },
+        {
+          "keyword": "linkages",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Linkages refer to the connections or relationships between different entities, such as genes, proteins, or environmental factors, and their effects on health outcomes, processes, or systems."
         },
         {
           "keyword": "starch",
@@ -21,29 +28,22 @@
           "definition": "Starch is a polysaccharide that serves as a fundamental energy source in the body, being more readily converted into usable energy compared to fats, with a caloric content of four calories per gram."
         },
         {
-          "keyword": "maltose",
+          "keyword": "\u03b2-maltose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Maltose is a disaccharide composed of two glucose units linked by an alpha-1,4 glycosidic bond, often involved in biochemical processes such as fermentation and glucose measurement."
+          "definition": "\u03b2-maltose is a disaccharide formed by the enzymatic action of \u03b2-amylase on starch, producing \u03b2-maltose and \u03b2-limit dextrins as end products."
         },
         {
-          "keyword": "germination",
+          "keyword": "dextrins",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Germination refers to the process by which a seed begins to grow into a new plant, involving stages such as seed dormancy, imbibition, and cell division, leading to the emergence of the radicle."
-        },
-        {
-          "keyword": "oxide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+          "definition": "Dextrins are branched glucose polymers resulting from the action of \u03b1-amylase on starch, resistant to further hydrolysis by brush border exo-hydrolases, and comprising a significant portion of the unfermentable residual extract in fermentable sugars."
         }
       ],
       "duplicate": false,
-      "definition": "\u03b2-amylase is an enzyme that catalyzes the hydrolysis of starch into maltose, as indicated by its increased activity in maize seed germination treatments involving exogenous glucose, fructose, and nitric oxide donors."
+      "definition": "\u03b2-amylase is an exo-acting amylase, cleaving \u03b1-1, 4 linkages sequentially from the non-reducing end of starch, producing \u03b2-maltose and \u03b2-limit dextrins as end products, and is widely distributed in higher plants and some bacteria."
     },
     {
       "keyword": "starch",

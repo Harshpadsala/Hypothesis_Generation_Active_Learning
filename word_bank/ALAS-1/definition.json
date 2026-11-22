@@ -1,11 +1,16 @@
 {
   "keyword": "ALAS-1",
-  "definition": "ALAS-1 is a rate-limiting enzyme in the heme biosynthesis pathway, primarily involved in the synthesis of 5-aminolevulinate.",
+  "search_phrase": "ALAS-1",
+  "search_forms": [
+    "ALAS-1"
+  ],
+  "definition": "ALAS-1 is a rate-limiting enzyme in hepatic heme biosynthesis that is regulated by the peroxisome proliferator-activated receptor \u03b3 coactivator 1\u03b1 (PGC-1\u03b1) and is involved in the induction of drug/steroid metabolizing enzymes.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "enzyme",
     "biosynthesis",
-    "synthase"
+    "PGC-1\u03b1",
+    "vectors"
   ]
 }

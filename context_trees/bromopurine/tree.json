@@ -3,9 +3,139 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "tracer",
+      "keyword": "activity",
       "depth": 2,
       "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+    },
+    {
+      "keyword": "azaserine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "glutamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamine is the most abundant amino acid in humans and serves as a major transporter of amino-nitrogen between cells and an important fuel source for rapidly dividing cells such as cells of the immune and gastrointestinal systems."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "O-GlcNAcylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "O-GlcNAcylation is a dynamic and reversible post-translational modification controlled by the enzymes O-GlcNAc transferase (OGT) and O-GlcNAcase (OGA), which add and remove O-GlcNAc to serine or threonine residues, respectively, and is associated with various cellular functions and pathological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Azaserine is a chemical compound that inhibits glutamine synthetase, leading to increased glutamate and glutamine levels, and is involved in the hexosamine pathway affecting protein O-GlcNAcylation and Wnt/\u03b2-catenin signaling, with implications in cancer development and glucose metabolism."
+    },
+    {
+      "keyword": "180",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epinephrine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Epinephrine is a medicinal agent used for intubation, anesthesia, cardiopulmonary resuscitation, and as a neurotransmitter modulator in various physiological and pathological processes."
+        },
+        {
+          "keyword": "photostimulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Photostimulation refers to the activation of neurons using light, typically through optogenetic methods, to study neuronal function and circuitry."
+        }
+      ],
+      "duplicate": false,
+      "definition": "180 refers to the duration in seconds after which epinephrine did not alter unpotentiated or potentiated -dF/dt during the first phase post-photostimulation."
+    },
+    {
+      "keyword": "carcinoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+    },
+    {
+      "keyword": "6-bromopurine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pyrimidine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pyrimidine is a heterocyclic aromatic organic compound that forms the basis of the nucleobases thymine, cytosine, and uracil in DNA and RNA, and is essential for the synthesis of purine and pyrimidine nucleotides."
+        },
+        {
+          "keyword": "2\u2032-deoxynucleoside",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2\u2032-deoxynucleoside is a nucleotide component of DNA characterized by the absence of a 2\u2032 hydroxyl group on the sugar moiety."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
         {
           "keyword": "imaging",
           "depth": 3,
@@ -14,132 +144,16 @@
           "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
         },
         {
-          "keyword": "studies",
+          "keyword": "floxuridine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+          "definition": "Floxuridine is a chemotherapeutic agent used for hepatic artery infusion in the treatment of metastatic liver tumors, often in combination with other drugs such as floxuridine and gemcitabine/oxaliplatin."
         }
       ],
       "duplicate": false,
-      "definition": "A tracer is a substance used to follow the path of a process, to measure the rate of a reaction, or to detect the presence of a particular substance, often used in medical imaging and environmental studies."
-    },
-    {
-      "keyword": "brain",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cognition",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cognition refers to the mental processes involved in gaining knowledge and comprehension, including thinking, knowing, remembering, judging, and problem-solving. These processes are essential for planning and decision-making."
-        },
-        {
-          "keyword": "consciousness",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Consciousness refers to the state of being aware of and able to think, perceive, and experience one's surroundings and oneself, often discussed in relation to various dimensions such as environmental sustainability, health consciousness, and technological applications."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
-    },
-    {
-      "keyword": "Mrp1",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cassette",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A cassette is a device or container used for recording or storing various types of data, such as audio, video, or semiconductor processing, often involving a sequential or layered structure."
-        },
-        {
-          "keyword": "exporter",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An exporter is a process or entity that facilitates the transfer of data or goods, such as IP flow information, from one system (exporter) to another (collector), or in the context of goods, the exportation of products like coffee, palm oil, or pharmaceuticals from a country."
-        },
-        {
-          "keyword": "secretion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Mrp1 is an ATP-driven folate exporter, a member of the ATP binding cassette (ABC) transporter superfamily, involved in the adaptation to folate deficiency, and associated with the regulation of insulin secretion and drug resistance."
-    },
-    {
-      "keyword": "radiosynthesis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "purity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Purity refers to the degree to which a substance or system is free from contaminants or impurities, often quantified in terms of concentration or purity levels in various contexts such as pharmaceuticals, genetics, and signal processing."
-        },
-        {
-          "keyword": "yield",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "yield refers to the outcome or return of an investment, effort, or production, often quantified in terms of crops, profits, or other measurable results."
-        },
-        {
-          "keyword": "radiolabeling",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Radiolabeling is a technique used to track or measure biological processes, often involving the incorporation of radioactive isotopes into molecules for detection and quantification in biological systems."
-        },
-        {
-          "keyword": "compounds",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Radiosynthesis is the chemical process of producing radioactive compounds, typically for use in medical imaging or therapy."
-    },
-    {
-      "keyword": "methyl-6-bromopurine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "tracer",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A tracer is a substance used to follow the path of a process, to measure the rate of a reaction, or to detect the presence of a particular substance, often used in medical imaging and environmental studies."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "methyl-6-bromopurine is a PET tracer used to measure brain Mrp1 function."
+      "definition": "6-bromopurine is a halogenated pyrimidine 2\u2032-deoxynucleoside derivative that can be used in the synthesis of radiolabeled compounds for PET imaging, as demonstrated by its use in obtaining 1.75 mg/g of 5-fluorouracil-2\u2032-deoxyriboside (floxuridine) and other related compounds."
     }
   ],
-  "definition": "7-[11C]methyl-6-bromopurine, a PET tracer to measure brain Mrp1 function: radiosynthesis and first PET evaluation in mice"
+  "definition": "6-bromopurine and 6-iodopurine each enhanced the carcinostatic activity of azaserine in a test system employing ascites cell forms of sarcoma 180 and Ehrlich carcinoma, a property previously demonstrated for 6-chloropurine."
 }

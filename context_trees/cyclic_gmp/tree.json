@@ -1,7 +1,173 @@
 {
   "keyword": "cyclic_gmp",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "kinase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phosphorylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+    },
+    {
+      "keyword": "oxide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "oxygen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+        },
+        {
+          "keyword": "semiconductors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Semiconductors are materials used in electronic devices, such as charge-coupled devices and thin-film transistors, that exhibit controlled conduction of electricity."
+        },
+        {
+          "keyword": "deposition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deposition refers to the geological process where sediments, soil, and rocks are added to a landform, as well as the process in atomic layer deposition where thin films are created on substrates."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+    },
+    {
+      "keyword": "GMP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Problem",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problem is a situation or issue that requires attention, analysis, or resolution, often leading to debate or difficulty in finding a solution."
+        },
+        {
+          "keyword": "Optimization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Optimization is the systematic improvement of design, performance, or efficiency in various fields through systematic enhancement."
+        },
+        {
+          "keyword": "Relaxations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaxations refer to the process by which a nuclear 'spin' returns to thermal equilibrium after absorbing RF energy, characterized by time constants T1 and T2, and include endothelium-dependent and -independent relaxations in vascular tissues."
+        },
+        {
+          "keyword": "Input",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Input refers to the initial data or stimulus provided to a system, process, or analysis, which is then transformed or processed to produce an output or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Generalized Moment Problem (GMP) is an optimization framework used to obtain the optimal control input from candidate sequences, solving a hierarchical sequence of semidefinite relaxations to approximate the minima and minimizer."
+    },
+    {
+      "keyword": "cyclase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(cAMP)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cAMP is a nucleotide that serves as a second messenger in various signaling pathways, elevated by adenylyl cyclase, and involved in processes such as protein kinase A activation, gene transcription, and metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adenylyl cyclase is an enzyme that converts adenosine triphosphate (ATP) to cyclic adenosine monophosphate (cAMP), a second messenger mediating a range of cellular activities."
+    },
+    {
+      "keyword": "phosphodiesterase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "hydrolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+        },
+        {
+          "keyword": "cAMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate (cAMP) is the first identified second messenger, playing a fundamental role in the cellular response to hormones and neurotransmitters."
+        },
+        {
+          "keyword": "cGMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphodiesterase is an enzyme that catalyzes the hydrolysis of cyclic nucleotides, such as cAMP and cGMP, thereby regulating intracellular levels of these messengers."
+    }
+  ],
+  "definition": "Cyclic GMP-dependent protein kinases are key mediators of the nitric oxide/cyclic guanosine monophosphate (cGMP) signaling pathway that regulates biological functions as diverse as smooth muscle contraction, cardiac function, and axon guidance."
 }

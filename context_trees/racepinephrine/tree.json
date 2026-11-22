@@ -11,7 +11,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "intubation",
@@ -46,33 +46,69 @@
       "definition": "Epinephrine is a medicinal agent used for intubation, anesthesia, cardiopulmonary resuscitation, and as a neurotransmitter modulator in various physiological and pathological processes."
     },
     {
-      "keyword": "racemic",
+      "keyword": "lidocaine",
       "depth": 2,
       "children": [
         {
-          "keyword": "chiral",
+          "keyword": "anesthetic",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Chiral refers to molecules that have non-superimposable mirror images, often existing in two forms known as enantiomers, which can have different biological activities and interactions."
+          "duplicate": true,
+          "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
         },
         {
-          "keyword": "enantiomers",
+          "keyword": "medication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enantiomers are stereoisomers that are mirror images of each other and cannot be superimposed, often exhibiting different biological activities."
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
         },
         {
-          "keyword": "activity",
+          "keyword": "fibrillation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+        },
+        {
+          "keyword": "neuropathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuropathy is a condition that affects the nerves, often associated with diabetes, leading to symptoms such as numbness, tingling, and pain, and can result in complications like foot ulcers and infections."
         }
       ],
       "duplicate": false,
-      "definition": "Racemic refers to a mixture of equal parts of two enantiomers of a chiral molecule, exhibiting no net optical activity."
+      "definition": "Lidocaine is a local anesthetic and antiarrhythmic medication of the class Ib type, used in various medical procedures and conditions, including as a local anesthetic in dental and neurosurgical procedures, in the treatment of ventricular fibrillation, and in managing HIV-associated peripheral neuropathy."
+    },
+    {
+      "keyword": "tetracaine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anesthetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
+        },
+        {
+          "keyword": "anesthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tetracaine is an ester local anesthetic indicated for spinal anesthesia in neonates, infants, and young children, and is used topically in ocular procedures."
     },
     {
       "keyword": "anesthetic",
@@ -103,7 +139,7 @@
           "keyword": "procedures",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
         }
       ],
@@ -111,77 +147,41 @@
       "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
     },
     {
-      "keyword": "croup",
+      "keyword": "bronchiolitis",
       "depth": 2,
       "children": [
         {
-          "keyword": "inflammation",
+          "keyword": "(RSV)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+          "definition": "RSV is a major cause of bronchiolitis and pneumonia in children and the elderly, and is a common etiology of respiratory tract infections, especially in infants under 3 years old, with two antigenically different subtypes, A and B."
         },
         {
-          "keyword": "larynx",
+          "keyword": "narrowing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The larynx is an organ involved in breathing, sound production, and protecting the trachea against food aspiration, as indicated by its role in phonation, swallowing, and its susceptibility to conditions like cancer, foreign body obstruction, and infections."
+          "definition": "Narrowing refers to the process of reducing the size, scope, or range of something, often to improve efficiency, focus, or accuracy, as seen in various applications such as reducing the scan pulse width in electronic systems, optimizing control strategies, or minimizing the input options in control protocols."
         },
         {
-          "keyword": "trachea",
+          "keyword": "wheezing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The trachea is a tube forming part of the airway through which air passes to and from the lungs."
+          "definition": "Wheezing is a respiratory symptom characterized by a high-pitched whistling sound produced during breathing, often associated with viral infections, asthma, and other respiratory conditions."
         },
         {
-          "keyword": "bronchi",
+          "keyword": "asthma",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The bronchi are the primary air passages that extend from the trachea into the lungs, where they branch into smaller bronchioles, and are accompanied by small branches of the pulmonary artery."
-        },
-        {
-          "keyword": "cough",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
         }
       ],
       "duplicate": false,
-      "definition": "Croup is a condition characterized by inflammation of the larynx, trachea, and bronchi, typically presenting with a barking cough and stridor, and can be associated with viral infections such as parainfluenza."
-    },
-    {
-      "keyword": "children",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "offspring",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Offspring refers to the progeny or descendants produced by organisms, either through sexual or asexual reproduction."
-        },
-        {
-          "keyword": "birth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The emergence or coming into existence of something, particularly in the context of new developments, discoveries, or processes."
-        },
-        {
-          "keyword": "adolescence",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Adolescence is a developmental stage following childhood and preceding adulthood, characterized by significant physical, psychological, and social changes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Children are the offspring of parents, typically from birth to adolescence."
+      "definition": "Bronchiolitis is a leading cause of infant hospitalization, primarily caused by respiratory syncytial virus (RSV), characterized by bronchial narrowing and often resulting in wheezing, with many children subsequently diagnosed as asthmatic."
     }
   ],
-  "definition": "Racepinephrine is a topical anesthetic solution component used in the treatment of croup in children, which includes lidocaine, epinephrine (as racepinephrine), and tetracaine."
+  "definition": "Racepinephrine is a topical anesthetic solution component used in the treatment of bronchiolitis, which includes lidocaine, epinephrine, and tetracaine."
 }

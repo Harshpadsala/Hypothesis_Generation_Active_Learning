@@ -1,10 +1,16 @@
 {
   "keyword": "compensator",
-  "definition": "A device or mechanism designed to adjust, correct, or counterbalance another system or process, often to maintain stability or achieve a desired performance, such as in dynamic positioning, reactive power compensation, or motion compensation.",
+  "search_phrase": "compensator",
+  "search_forms": [
+    "compensator"
+  ],
+  "definition": "Compensator is a device or mechanism used to adjust, correct, or counteract a deficiency or imbalance, often in systems or processes to achieve stability or desired performance.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "positioning",
-    "compensation"
-  ]
+    "stability",
+    "adjustment",
+    "performance"
+  ],
+  "fix": "07 few-shot retry"
 }

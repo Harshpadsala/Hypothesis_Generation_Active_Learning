@@ -3,6 +3,64 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "dendrimer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "macromolecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Macromolecule is a large molecule composed of thousands of covalently bonded atoms, typically forming complex structures such as proteins, nucleic acids, carbohydrates, or lipids."
+        },
+        {
+          "keyword": "monodispersion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monodispersion refers to the uniform distribution of particles, such as soot, proteins, or nanoparticles, in a solution, leading to a consistent size and shape across the sample."
+        },
+        {
+          "keyword": "non-immunogenicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "non-immunogenicity is a characteristic of certain biomaterials, cells, and delivery systems that prevents immune response or rejection, often associated with biocompatibility, biodegradability, and low toxicity."
+        },
+        {
+          "keyword": "biodegradability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biodegradability refers to the capability of materials, such as polymers and composites, to decompose into simpler, non-toxic substances through the action of living organisms, typically microbes, under suitable environmental conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dendrimer is a hyperbranched and three-dimensional macromolecule with properties of monodispersion, non-immunogenicity, low cytotoxicity, and biodegradability, extensively explored for drug delivery and biomedical applications."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+    },
+    {
       "keyword": "SARS-CoV-2",
       "depth": 2,
       "children": [
@@ -46,128 +104,84 @@
       "definition": "SARS-CoV-2 is responsible for COVID-19, a disease with varying severity, and is transmitted through infectious droplets and aerosols."
     },
     {
-      "keyword": "products",
+      "keyword": "vitro",
       "depth": 2,
       "children": [
         {
-          "keyword": "manufactured",
+          "keyword": "environment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Manufactured items are those that are produced or processed in an industrial or mechanical way, often involving specific numerical characteristics measured by unknown parameters."
+          "definition": "The environment encompasses various scientific and technological contexts including molecular information processing, supramolecular structures in cell nuclei, electromagnetic wave diffraction in slot-coupled systems, magnetic field considerations in astrophysics, and the design of SQUID systems in different settings."
         },
         {
-          "keyword": "extracted",
+          "keyword": "experiments",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Extracted is the process of isolating elements in the tail of a market distribution by subtracting a normal distribution, thereby identifying long-tail events."
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
         },
         {
-          "keyword": "sale",
+          "keyword": "tube",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sale is the act of transferring ownership of goods, services, or property, typically involving a transaction between a buyer and a seller."
+          "definition": "tube is a cylindrical structure used in various contexts such as hypersurfaces in quaternionic projective space, components in electrical circuits, and containers for biological samples."
+        },
+        {
+          "keyword": "dish",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dish is a flat container used for serving or holding food, as depicted in various cultural and culinary contexts."
         }
       ],
       "duplicate": false,
-      "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
+      "definition": "vitro refers to experiments conducted in a controlled artificial environment outside a living organism, typically in a test tube or petri dish."
     },
     {
-      "keyword": "infection",
+      "keyword": "EC50",
       "depth": 2,
       "children": [
         {
-          "keyword": "microorganisms",
+          "keyword": "concentration",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
         },
         {
-          "keyword": "disease",
+          "keyword": "drug",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
         },
         {
-          "keyword": "multiplication",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Multiplication refers to the process of increasing in number or quantity, as observed in various biological and physical contexts such as cell multiplication, swarm operation, and wave growth."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "exposure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exposure refers to the act of making something known or accessible, particularly in the context of revealing or showcasing the language of a minority, the risk of disease transmission, the potential for cheating in peer-to-peer systems, or the interaction of substances or information with a system or environment."
+        },
+        {
+          "keyword": "potency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Potency refers to the effectiveness or strength of a substance, method, or system in achieving its intended effect, as demonstrated through various applications such as gonadotropin measurement, anesthesia potency, antimicrobial activity, and optimization of engineering designs."
         }
       ],
       "duplicate": false,
-      "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
-    },
-    {
-      "keyword": "genome",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "DNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
-        },
-        {
-          "keyword": "sequences",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sequences refer to ordered lists of elements or events, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
-        },
-        {
-          "keyword": "organism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that exhibits the characteristics of life, such as growth, reproduction, functional activity, and continuous change preceding death."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The genome is a complete set of nucleic acid sequences for an organism, encoded as DNA, which includes all the information required to build and maintain that organism."
-    },
-    {
-      "keyword": "lung",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "respiration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
-        },
-        {
-          "keyword": "exchange",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Exchange is the process involving the reciprocal giving and receiving of items, information, or services between parties."
-        },
-        {
-          "keyword": "pneumonia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        }
-      ],
-      "duplicate": false,
-      "definition": "The lung is an organ involved in respiration, where gas exchange occurs, and is susceptible to diseases such as pneumonia and lung cancer, and is a focus of research in various medical conditions and treatments."
+      "definition": "EC50 is the concentration of a drug that induces a response halfway between the baseline and the maximum after a specified exposure time, commonly used to describe the potency of a substance."
     }
   ],
-  "definition": "Astodrimer is a compound used in nasal barrier products that inhibits SARS-CoV-2 infection of primary human airway epithelial cultures and significantly reduces viral genome copies and infectious virus in the lung and trachea."
+  "definition": "Astodrimer sodium, a dendrimer with broad spectrum antimicrobial activity, including against enveloped viruses, inhibits replication of SARS-CoV-2 in vitro, demonstrating antiviral activity with EC50 values ranging from 0.002 to 0.037 mg/mL in Vero E6 and Calu-3 cells."
 }

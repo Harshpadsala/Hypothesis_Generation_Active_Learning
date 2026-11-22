@@ -63,10 +63,24 @@
     {
       "keyword": "(HMOs)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "plans",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plans are comprehensive arrangements or strategies formulated to achieve specific objectives, such as in healthcare for treatment delivery, surgical procedures, or patient care coordination."
+        },
+        {
+          "keyword": "capitation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Capitation is a payment arrangement for health care service providers where they receive a set amount per patient enrolled over a specified period, regardless of the number or nature of services provided, often used in managed care and HMO settings."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "Health maintenance organizations (HMOs) are prepaid health plans that provide comprehensive health benefits and are financed under a capitation arrangement."
     },
     {
       "keyword": "peptidoglycan",

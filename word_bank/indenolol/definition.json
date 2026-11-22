@@ -1,12 +1,17 @@
 {
   "keyword": "indenolol",
-  "definition": "Indenolol is a beta-adrenergic receptor antagonist with both beta 1-adrenoceptor blocking and beta 2-adrenoceptor agonist properties, used as an antihypertensive agent.",
+  "search_phrase": "indenolol",
+  "search_forms": [
+    "indenolol"
+  ],
+  "definition": "Indenolol is a beta-adrenergic blocking agent with antihypertensive properties, used to reduce blood pressure without significantly affecting bronchoconstriction.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "antagonist",
+    "agent",
     "antihypertensive",
-    "blocking",
-    "agonist"
-  ]
+    "pressure",
+    "bronchoconstriction"
+  ],
+  "fix": "07 few-shot retry"
 }

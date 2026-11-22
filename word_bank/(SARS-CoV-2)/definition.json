@@ -1,11 +1,18 @@
 {
   "keyword": "(SARS-CoV-2)",
-  "definition": "(SARS-CoV-2) is a severe acute respiratory syndrome coronavirus that caused a global pandemic, affecting millions of people worldwide.",
+  "search_phrase": "SARS-CoV-2",
+  "search_forms": [
+    "(SARS-CoV-2)",
+    "SARS-CoV-2"
+  ],
+  "definition": "SARS-CoV-2 is a novel strain of coronavirus that causes severe acute respiratory syndrome and was declared a global pandemic by WHO, known for its efficient replication in host cells and immune evasion, leading to increased virulence and disease outcome.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "coronavirus",
     "syndrome",
-    "pandemic"
+    "pandemic",
+    "replication",
+    "evasion"
   ]
 }

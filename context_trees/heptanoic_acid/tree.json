@@ -1,7 +1,151 @@
 {
   "keyword": "heptanoic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "super-statins",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "statins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Statins are cholesterol-lowering medications that include substances such as fat and cholesterol, used in the treatment of atherosclerosis, and have been proven effective against atherosclerotic diseases."
+        },
+        {
+          "keyword": "core",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The core is the central or most important part of something, functioning as a base or foundation."
+        },
+        {
+          "keyword": "chain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
+        },
+        {
+          "keyword": "LDL-lowering",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "LDL-lowering refers to the therapeutic strategies and pharmacological interventions aimed at reducing low-density lipoprotein cholesterol levels in the blood to mitigate cardiovascular risk."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Super-statins are a mature class of marketed drugs that consist of structurally refined derivatives of fungal metabolites, featuring a heterocyclic core attached to a chiral dihydroxycarboxylic side chain, and are known for their LDL-lowering efficacy."
+    },
+    {
+      "keyword": "spectrometry",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+    },
+    {
+      "keyword": "microextraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fiber",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fiber is a dietary component that contributes to digestive health and possesses antioxidant properties, found in plant-based foods and not digestible by human enzymes."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "(GC-MS)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "GC-MS is a technique used for the identification and quantification of chemical compounds through the combination of gas chromatography and mass spectrometry."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Microextraction is a technique involving the extraction of volatile or semi-volatile compounds from a sample using a solid phase microextraction fiber followed by analysis with gas chromatography-mass spectrometry (GC-MS)."
+    },
+    {
+      "keyword": "HPLC",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemistry is the study of the composition, structure, properties, and reactions of substances, particularly as they relate to biological and environmental processes."
+        },
+        {
+          "keyword": "technique",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technique is a method or procedure applied to accomplish a specific task or achieve a particular goal in various contexts such as surgery, research, or analysis."
+        },
+        {
+          "keyword": "separating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separating refers to the process of dividing or distinguishing elements, as observed in the use of polarization maintaining fiber to differentiate strain from temperature, the analysis of ultrafine particle exposure in various bicycle lane settings, and the separation of DNA strands by an aptamer in the presence of OTA."
+        },
+        {
+          "keyword": "identifying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identifying is the process of recognizing, determining, or establishing the nature or characteristics of something, often used in the context of research, diagnostics, or analysis."
+        },
+        {
+          "keyword": "quantifying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantifying is the process of measuring and evaluating specific characteristics or quantities in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HPLC is a technique in analytical chemistry used for separating, identifying, and quantifying compounds in a mixture, utilizing shared instruments like plate readers, centrifuges, and HPLC systems."
+    }
+  ],
+  "definition": "Heptanoic acid is a medium-chain fatty acid used in the synthesis of super-statins and detected in various biological and environmental samples."
 }

@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "region",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chromosome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "chromosome is a structure containing DNA and associated proteins, found in cells, that carries genetic information and is involved in processes such as chromosomal abnormalities detection, gene mapping, and inheritance patterns."
+        },
+        {
+          "keyword": "Disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disease is characterized by its stability criteria in terms of the basic reproduction number, with a condition that if the basic reproduction number is less than or equal to 1, it is a necessary and sufficient condition for the global stability of the disease-free equilibrium."
+        },
+        {
+          "keyword": "genome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The genome is a complete set of nucleic acid sequences for an organism, encoded as DNA, which includes all the information required to build and maintain that organism."
+        },
+        {
+          "keyword": "10q",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "10q is a chromosomal region associated with various genetic conditions and diseases, including Alzheimer's Disease, colorectal cancer, and familial polyposis, as well as being implicated in chromosomal aberrations in glioblastoma and other cancers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A large (>60-Mb) region on chromosome 10q that segregates with Alzheimer Disease (AD)."
+    },
+    {
       "keyword": "antibody",
       "depth": 2,
       "children": [
@@ -68,47 +104,47 @@
       "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
     },
     {
-      "keyword": "dose-escalation",
+      "keyword": "escalation",
       "depth": 2,
       "children": [
         {
-          "keyword": "trial",
+          "keyword": "intensity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A trial is a methodological approach involving testing, experimentation, or evaluation to determine the efficacy, safety, or functionality of a concept, product, or process in various contexts such as medical research, engineering, or legal proceedings."
+          "definition": "Intensity refers to the degree or magnitude of a particular phenomenon, often measured in terms of concentration, strength, or vigor, and can be applied across various contexts such as medical conditions, environmental factors, or performance metrics."
         },
         {
-          "keyword": "drug",
+          "keyword": "magnitude",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+          "definition": "Magnitude refers to a measure of size, extent, quantity, or importance, often used to describe the scale or impact of an event, object, or concept."
         },
         {
-          "keyword": "treatment",
+          "keyword": "severity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+          "definition": "Severity refers to the intensity or seriousness of a condition, event, or phenomenon, often used to describe the impact or consequences on health, economic, or environmental aspects."
         },
         {
-          "keyword": "safety",
+          "keyword": "manufacturing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Safety refers to the condition of being protected from or unlikely to cause danger, risk, or injury, and encompasses measures and protocols to prevent accidents, ensure secure operations, and protect individuals or systems from harm."
+          "definition": "Manufacturing is the process of converting raw materials into finished goods through various industrial processes, often involving the use of machinery and labor."
         },
         {
-          "keyword": "tolerability",
+          "keyword": "quality",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tolerability is the capacity of a system, process, or substance to function effectively despite experiencing disturbances, faults, or variations, maintaining its performance and safety standards."
+          "definition": "quality refers to the standard or level of excellence associated with a particular process, product, or service, often evaluated through feedback, measurements, or comparisons."
         }
       ],
       "duplicate": false,
-      "definition": "Dose-escalation is a clinical trial method involving sequential increases in the dose of a drug or treatment to evaluate safety, tolerability, and efficacy, typically starting with a low dose and gradually increasing to higher doses in different cohorts."
+      "definition": "Escalation is the process of increasing intensity, magnitude, or severity, often observed in drug manufacturing yield and quality, regulatory enforcement, communication demands, and various scientific and medical procedures."
     },
     {
       "keyword": "cancer",
@@ -140,5 +176,5 @@
       "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
     }
   ],
-  "definition": "Sibrotuzumab is a clinically-trialed antibody targeting fibroblast activation protein, used in Phase I dose-escalation studies for patients with advanced or metastatic fibroblast activation protein-positive cancer."
+  "definition": "sibrotuzumab is a complementarity-determining region grafted humanized antibody directed against human fibroblast activation protein (FAP), used in Phase I dose escalation studies for patients with cancers epidemiologically known to be FAP positive."
 }

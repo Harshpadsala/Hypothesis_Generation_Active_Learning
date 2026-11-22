@@ -7,11 +7,18 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "peptidase",
+          "keyword": "peptidase-4",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Peptidase is an enzyme that cleaves peptide bonds within proteins, as indicated by its inhibition of Bid cleavage activity and its role in the digestion of miraculin and degradation of various peptides."
+          "definition": "Dipeptidyl peptidase-4 is an enzyme targeted by specific inhibitors used in the treatment of type 2 diabetes, associated with anti-inflammatory and anti-oxidant pleiotropic effects."
+        },
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
         },
         {
           "keyword": "peptide-1",
@@ -21,29 +28,15 @@
           "definition": "Peptide-1 is associated with increased resistance in 52145-\u0394mgrB when exposed to human neutrophil peptide-1 and enhanced survival following exposure to \u03b2-defensins."
         },
         {
-          "keyword": "GLP-1",
+          "keyword": "hormones",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "GLP-1 is a glucagon-like peptide that reduces postprandial hyperglycemia and induces weight loss by stimulating insulin secretion from \u03b2 cells, inhibiting glucagon secretion from \u03b1 cells, and causing satiety."
-        },
-        {
-          "keyword": "hormone",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
-        },
-        {
-          "keyword": "control",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
         }
       ],
       "duplicate": false,
-      "definition": "DPP-4 is a dipeptidyl peptidase that inhibits the degradation of glucagon-like peptide-1 (GLP-1), leading to increased GLP-1 levels in circulation and enhanced incretin hormone effect, thereby improving glucose control."
+      "definition": "DPP-4 is an enzyme that plays a crucial role in glucose metabolism by inhibiting the rapid degradation of incretin hormones, thereby lengthening their physiological actions and reducing glucose concentrations in patients with type 2 diabetes mellitus."
     },
     {
       "keyword": "mellitus",
@@ -176,7 +169,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": null
+          "definition": "Malfunction refers to a failure or improper operation of a system, device, or process, often requiring investigation or intervention to restore functionality."
         }
       ],
       "duplicate": false,

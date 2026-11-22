@@ -3,120 +3,135 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "metabolite",
+      "keyword": "chaperone",
       "depth": 2,
       "children": [
         {
-          "keyword": "metabolism",
+          "keyword": "folding",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "duplicate": true,
+          "definition": "Folding refers to the complex chaotic behaviors exhibited by forced oscillators at the edge of chaos, including folding loci, spiral dynamics, and tight compressing dynamics, as observed through high-dimensional Poincar\u00e9 maps and coordinate transformations."
         },
         {
-          "keyword": "substance",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "reactions",
+          "keyword": "transport",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
-        },
-        {
-          "keyword": "energy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
         }
       ],
       "duplicate": false,
-      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+      "definition": "A chaperone is a protein that assists in the correct folding of other proteins, particularly under stress conditions or in the presence of misfolded proteins, and is involved in processes such as ER stress response, vesicle transport, and immune system function."
     },
     {
-      "keyword": "(AUC)",
+      "keyword": "stress",
       "depth": 2,
       "children": [
         {
-          "keyword": "curve",
+          "keyword": "response",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A curve is a geometric shape that can represent a road's bend, a breast's inward curve, or a river's meandering path, typically characterized by a continuous and smooth line that deviates from a straight path."
+          "duplicate": true,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "accuracy",
+          "keyword": "stimuli",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
         }
       ],
       "duplicate": false,
-      "definition": "The area under the curve (AUC) is a measure used in various medical studies to evaluate the performance of diagnostic tests, with higher values indicating better diagnostic accuracy."
+      "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
     },
     {
-      "keyword": "metabolome",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "definition": null
-    },
-    {
-      "keyword": "mellitus",
+      "keyword": "folding",
       "depth": 2,
       "children": [
         {
-          "keyword": "sugar",
+          "keyword": "oscillations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+          "definition": "Oscillations refer to periodic fluctuations or variations in a system, which can manifest as changes in amplitude, frequency, or phase, often described in contexts such as electrical signals, biological rhythms, or traffic patterns."
         },
         {
-          "keyword": "production",
+          "keyword": "oscillators",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+          "definition": "Oscillators are systems that exhibit periodic motion or fluctuations, often used to model biological rhythms, circadian clocks, and various physical phenomena."
         },
         {
-          "keyword": "resistance",
+          "keyword": "chaos",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+          "definition": "Chaos refers to the unpredictable and complex behavior in deterministic systems that is highly sensitive to initial conditions, often leading to a lack of order and difficulty in prediction, as exemplified in various scientific, social, and technological contexts."
         },
         {
-          "keyword": "ulcers",
+          "keyword": "maps",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ulcers are open sores or lesions that develop when the skin or mucous membranes are eroded away, often due to prolonged pressure or underlying disease, and can be found in various locations such as the stomach, intestines, and extremities."
+          "definition": "Maps are graphical representations used to depict spatial relationships, processes, or data points, often utilized in various scientific and technical fields for analysis, visualization, and communication of complex information."
         },
         {
-          "keyword": "retinopathy",
+          "keyword": "transformations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+          "definition": "Transformations refer to the changes in composition and phase of electrodes during electrochemical cycling of lithium-ion batteries, the evolution of legal and jurisprudential developments observed by Justice Blackmun, the alterations in the properties and behavior of substances in food, the modifications in the nitrogen cycle in the Chesapeake Bay, and the adjustments in the properties of materials and systems in various scientific and technological contexts."
         }
       ],
       "duplicate": false,
-      "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+      "definition": "Folding refers to the complex chaotic behaviors exhibited by forced oscillators at the edge of chaos, including folding loci, spiral dynamics, and tight compressing dynamics, as observed through high-dimensional Poincar\u00e9 maps and coordinate transformations."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
     }
   ],
-  "definition": "Tauroursodeoxycholic_acid is a metabolite with an area under the curve (AUC) greater than 0.75, indicating significant alteration in the serum metabolome of patients with new-onset diabetes mellitus."
+  "definition": "Tauroursodeoxycholic acid is a hydrophilic bile acid containing taurine conjugated with ursodeoxycholic acid, used as a chemical chaperone to alleviate endoplasmic reticulum stress and improve the folding of proteins, with applications in treating retinal degenerative diseases, bile duct ligation models, and as a potential therapeutic agent in amyotrophic lateral sclerosis."
 }

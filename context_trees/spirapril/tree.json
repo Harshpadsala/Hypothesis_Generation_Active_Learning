@@ -72,43 +72,43 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "inhibitor",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-        },
-        {
-          "keyword": "pharmacokinetics",
+          "keyword": "prodrug",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+          "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
         },
         {
-          "keyword": "activity",
+          "keyword": "metabolite",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
         },
         {
-          "keyword": "pressure",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-        },
-        {
-          "keyword": "flow",
+          "keyword": "resorption",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+          "definition": "Resorption is a biological process involving the breakdown and absorption of substances, such as bone matrix, teeth, or calcified structures, often mediated by cells like osteoclasts, and can be influenced by factors like inflammation, medications, or mechanical stress."
+        },
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
         }
       ],
       "duplicate": false,
-      "definition": "Spiraprilat is the active metabolite of the angiotensin-converting enzyme inhibitor spirapril, characterized by its pharmacokinetics and effects on plasma converting enzyme activity, pulmonary capillary wedge pressure, and brachial blood flow in patients with severe congestive heart failure."
+      "definition": "Spiraprilat is the active metabolite of spirapril, which is a prodrug with a resorption of about 50%. It reaches maximal plasma concentration within 2-3 hours after oral administration and undergoes renal and hepatic elimination."
     }
   ],
   "definition": "Spirapril is an angiotensin-converting enzyme (ACE) inhibitor that is converted to its active form, spiraprilat, and is used for its antihypertensive effects."

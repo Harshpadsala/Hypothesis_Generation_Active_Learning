@@ -97,7 +97,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A demarcation line separating distinct political or geographical areas, as evidenced by historical border disputes, establishment of political regions like Northern Ireland, and the division of territories in treaties."
+          "definition": "Boundary delineates geopolitical borders, such as those inherited by the U.S. from the Republic of Texas, disputed between Mexico and Texas, and established for Northern Ireland by Britain's Government of Ireland Act of 1920."
         },
         {
           "keyword": "exterior",
@@ -118,7 +118,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that can be identified, such as a physical item, concept, or event, which is the focus of study or discussion."
+          "definition": "Object is an entity that can be identified and is often the focus of study or interaction within various contexts, such as research, technology, or daily activities."
         }
       ],
       "duplicate": false,
@@ -127,10 +127,38 @@
     {
       "keyword": "(TAS-102)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "trifluridine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Trifluridine is an antiviral thymidine analogue used to treat viral infections affecting the ocular surface and combined with tipiracil in a treatment regimen for metastatic colorectal cancer."
+        },
+        {
+          "keyword": "tipiracil",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tipiracil is a thymidine phosphorylase inhibitor used in combination with trifluridine, approved for the treatment of metastatic colorectal cancer and associated with severe side effects such as myelosuppression, anemia, and neutropenia."
+        },
+        {
+          "keyword": "anticancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticancer refers to treatments or agents that inhibit the growth of cancer cells or induce their death."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "TAS-102 is a combination drug of anticancer trifluridine and tipiracil hydrochloride, used for the treatment of refractory metastatic colorectal cancer."
     },
     {
       "keyword": "cancer",

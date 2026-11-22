@@ -40,84 +40,70 @@
       "definition": "Motility refers to the capability of cells, especially spermatozoa, to move or exhibit locomotion, which is crucial for processes such as fertilization."
     },
     {
-      "keyword": "ileus",
+      "keyword": "pressure",
       "depth": 2,
       "children": [
         {
-          "keyword": "movement",
+          "keyword": "dynamics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Movement refers to the change in position or posture of an object or entity, often involving the allocation of resources and the calculation of movement costs in response to various metrics, as well as the optimization of processes and the study of physical or abstract changes in position."
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
         },
         {
-          "keyword": "distension",
+          "keyword": "stress",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Distension refers to the stretching or expansion of an organ or tissue, often associated with symptoms such as abdominal pain, bloating, and altered bowel habits."
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
         },
         {
-          "keyword": "vomiting",
+          "keyword": "congestion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
         },
         {
-          "keyword": "movements",
+          "keyword": "infrastructure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Movements refer to the dynamic actions or changes in position or posture, often involving the coordination of various body parts, as observed in ocular sonography for vitreoretinal diseases, or in the context of superconducting coils' stability."
+          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
         }
       ],
       "duplicate": false,
-      "definition": "Ileus refers to a condition characterized by a lack of intestinal movement, often resulting in postoperative ileus, which is a temporary paralysis of a portion of the intestine that can cause abdominal distension, vomiting, and absence of bowel movements."
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
     },
     {
-      "keyword": "propulsion",
+      "keyword": "vasodilation",
       "depth": 2,
       "children": [
         {
-          "keyword": "flagella",
+          "keyword": "oxide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flagella are slender, thread-like structures that protrude from the cell body of certain bacteria, algae, and eukaryotic cells, used for locomotion and, in some cases, sensory functions."
+          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
         },
         {
-          "keyword": "vehicles",
+          "keyword": "peroxide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vehicles are integral components used in various applications such as unmanned aerial vehicles (UAVs) for rescue, environmental monitoring, and target search, as well as connected and automated vehicles (CAVs) for improving traffic operation efficiency and forming CAV platoons to enhance energy efficiency and reduce travel time."
-        },
-        {
-          "keyword": "UAVs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Unmanned Aerial Vehicles (UAVs), also known as drones, are utilized in various applications including military operations, environmental monitoring, rescue missions, and target search, often employing technologies like radio frequency identification (RFID), the Internet of Things (IoT), and autonomous flight control systems."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "drones",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drones are unmanned aerial vehicles used for various applications, including material transportation, pesticide spraying, structure inspection, and more, with recent developments in commercialization and military use."
+          "definition": "Peroxide is a chemical used in various biomedical applications, including as an antimicrobial agent, in tissue staining, in the study of microcirculatory systems, and in the bleaching of materials, often in combination with other substances or catalysts."
         }
       ],
       "duplicate": false,
-      "definition": "Propulsion refers to the action or process of driving or pushing forward, as exemplified by the use of rotating flagella for movement in certain motile bacteria, the application of sudden force or propulsion in various contexts, and the operation of vehicles and devices such as UAVs, track systems, and drones."
+      "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
     }
   ],
-  "definition": "Ulimorelin is a ghrelin receptor agonist that has been studied for its effects on accelerating recovery of gastrointestinal motility following partial bowel resection, with mechanisms potentially involving the induction of coordinated propulsion in the stomach and small bowel."
+  "definition": "Ulimorelin (TZP101) is a ghrelin receptor agonist that stimulates intestinal motility, but also reduces blood pressure in rodents and humans and dilates blood vessels, proposed as a treatment for intestinal motility disorders."
 }

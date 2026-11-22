@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "protein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+    },
+    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -82,57 +125,6 @@
       "definition": "Multiple myeloma is a type of blood cancer characterized by excessive proliferation of plasma cells, associated with elevated levels of circulating proteasomes and specific cytogenetic abnormalities."
     },
     {
-      "keyword": "pomalidomide",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "imide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Imide is a chemical group characterized by a five-membered ring containing two nitrogen atoms and three carbon atoms, typically found in compounds such as imide-based ionic liquids, polymer electrolytes, and various synthesized materials."
-        },
-        {
-          "keyword": "myeloma",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Multiple myeloma is a type of blood cancer characterized by excessive proliferation of plasma cells, associated with elevated levels of circulating proteasomes and specific cytogenetic abnormalities."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pomalidomide is an FDA-approved immunomodulatory imide drug (IMiDs) effectively used in the treatment of multiple myeloma."
-    },
-    {
-      "keyword": "dexamethasone",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "glucocorticoid",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
-        },
-        {
-          "keyword": "analgesic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
-        },
-        {
-          "keyword": "anti-inflammatory",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Dexamethasone is a potent, long-acting glucocorticoid extensively used in the perioperative setting and for its analgesic and anti-inflammatory benefits."
-    },
-    {
       "keyword": "synergy",
       "depth": 2,
       "children": [
@@ -160,7 +152,29 @@
       ],
       "duplicate": false,
       "definition": "Synergy refers to the interaction or cooperation of multiple elements in a system that results in outcomes greater than the sum of their individual effects, often observed in various biological, chemical, physical, and social systems."
+    },
+    {
+      "keyword": "pomalidomide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "imide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imide is a chemical group characterized by a five-membered ring containing two nitrogen atoms and three carbon atoms, typically found in compounds such as imide-based ionic liquids, polymer electrolytes, and various synthesized materials."
+        },
+        {
+          "keyword": "myeloma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Multiple myeloma is a type of blood cancer characterized by excessive proliferation of plasma cells, associated with elevated levels of circulating proteasomes and specific cytogenetic abnormalities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pomalidomide is an FDA-approved immunomodulatory imide drug (IMiDs) effectively used in the treatment of multiple myeloma."
     }
   ],
-  "definition": "Filanesib is a kinesin spindle protein inhibitor with clinical activity in monotherapy for heavily pretreated multiple myeloma patients and demonstrates synergy with pomalidomide and dexamethasone."
+  "definition": "Filanesib (ARRY-520) is a highly selective inhibitor of kinesin spindle protein, demonstrating clinical activity in heavily pretreated multiple myeloma patients and showing potential synergy with standard anti-myeloma agents."
 }

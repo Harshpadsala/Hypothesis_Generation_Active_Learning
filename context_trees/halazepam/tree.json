@@ -24,7 +24,7 @@
           "keyword": "sedative",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
         },
         {
@@ -44,6 +44,78 @@
       ],
       "duplicate": false,
       "definition": "Benzodiazepine is a class of psychoactive drugs that includes medications with anxiolytic, sedative, hypnotic, and anticonvulsant properties, often used for treating anxiety, insomnia, and seizure disorders."
+    },
+    {
+      "keyword": "sedative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Haldol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Haldol is an antipsychotic medication, specifically a typical antipsychotic, used in the treatment of schizophrenia and other psychotic disorders, known for its potential to lower the seizure threshold and induce seizures, hyperthermia, and neuroleptic malignant syndrome."
+        },
+        {
+          "keyword": "Lorazepam",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lorazepam is a medication used for its anxiolytic, sedative, and anticonvulsant properties, often administered intravenously or intramuscularly for conditions such as anxiety, insomnia, and seizures."
+        },
+        {
+          "keyword": "hydrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrate refers to the process of adding water or the state of being saturated with water, as used in various contexts such as materials science and biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+    },
+    {
+      "keyword": "antianxiety",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "medications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+        },
+        {
+          "keyword": "benzodiazepines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Benzodiazepines are pharmacological agents used to treat conditions such as anxiety, insomnia, and seizures, often by enhancing the inhibitory pathways through their activity on the GABAA receptor complex."
+        },
+        {
+          "keyword": "buspirone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Buspirone is an anxiolytic medication used to relieve tension, often compared with benzodiazepines, and is used in the treatment of anxiety disorders."
+        },
+        {
+          "keyword": "antidepressants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antidepressants are psychotropic drugs that work in vertebrates by interfering with serotonergic mechanisms, often used to treat depression, and can influence behaviors and cognitive functions."
+        },
+        {
+          "keyword": "antipsychotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antipsychotics are medications used off-label to treat aggression and irritability, including mood stabilizers, antidepressants, and other atypical antipsychotics, with variable patient response."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antianxiety medications are drugs used to treat anxiety and anxiety disorders, including benzodiazepines, buspirone, various antidepressants, and antipsychotics."
     },
     {
       "keyword": "anticonvulsant",
@@ -68,63 +140,48 @@
       "definition": "Anticonvulsant refers to a drug used to prevent or treat seizures by stabilizing nerve cell activity in the brain."
     },
     {
-      "keyword": "desmethyldiazepam",
+      "keyword": "chlordiazepoxide",
       "depth": 2,
       "children": [
         {
-          "keyword": "metabolite",
+          "keyword": "benzodiazepine",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+          "duplicate": true,
+          "definition": "Benzodiazepine is a class of psychoactive drugs that includes medications with anxiolytic, sedative, hypnotic, and anticonvulsant properties, often used for treating anxiety, insomnia, and seizure disorders."
         },
         {
-          "keyword": "diazepam",
+          "keyword": "long-acting",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diazepam is a benzodiazepine used for its sedative effects, often administered intravenously or intranasally for rapid onset, and utilized in various medical conditions including as a premedication for anesthesia, management of anxiety, and treatment of seizures."
+          "definition": "Long-acting refers to compounds and processes designed to function or release over an extended period, such as long-acting contraceptives, fertilizers, and pharmaceuticals with prolonged effects."
         },
         {
-          "keyword": "half-life",
+          "keyword": "anxiety",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "half-life refers to the time required for a substance to reduce to half its initial amount, as observed in various contexts such as drug elimination, radioactive decay, and economic adjustments to shocks."
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
         },
         {
-          "keyword": "concentration",
+          "keyword": "insomnia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+          "definition": "Insomnia is characterized by symptoms such as fatigue, anxiety, depression, and difficulty in falling or staying asleep, often impacting the quality of life of patients."
+        },
+        {
+          "keyword": "withdrawal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Withdrawal is the process or action of removing or extracting something, often used in various contexts such as drug cessation, system decommissioning, or material separation."
         }
       ],
       "duplicate": false,
-      "definition": "Desmethyldiazepam is a major active metabolite of diazepam, extensively metabolized with a long half-life, accumulating in blood to higher concentrations than the parent compound."
-    },
-    {
-      "keyword": "metabolism",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "conversion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
-        },
-        {
-          "keyword": "elimination",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+      "definition": "chlordiazepoxide is a long-acting benzodiazepine used for the treatment of anxiety, insomnia, and alcohol withdrawal symptoms, with a preference in cases of compromised liver function."
     }
   ],
-  "definition": "Halazepam is a benzodiazepine derivative with anticonvulsant properties and efficacy against acute psychotic symptoms, metabolized rapidly to desmethyldiazepam as the principal metabolite, and used in clinical settings to improve anxiety conditions."
+  "definition": "Halazepam is a benzodiazepine derivative with sedative and antianxiety effects, molecularly similar to chlordiazepoxide and diazepam, showing less toxicity and potent anticonvulsant activity."
 }

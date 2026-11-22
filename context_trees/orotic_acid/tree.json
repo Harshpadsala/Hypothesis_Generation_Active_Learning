@@ -1,7 +1,152 @@
 {
   "keyword": "orotic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "biosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+    },
+    {
+      "keyword": "uracil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Uracil is a nucleotide that is incorporated into RNA and is involved in the coding of amino acids, as demonstrated by experiments where poly-uracil (UUU) in cell-free mixtures produces a long chain of a single amino acid."
+    },
+    {
+      "keyword": "uridine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleoside",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A nucleoside is a base sugar linked by a phosphate group, serving as a building block for nucleotides."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Uridine is a nucleoside that serves as a fundamental component in RNA and is involved in the synthesis of RNA and DNA, as well as in various metabolic processes."
+    },
+    {
+      "keyword": "orotidine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "orotidine-5'-monophosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A compound catalyzed by the enzyme orotidine-5'-monophosphate decarboxylase (ODCase) to convert orotidine-5'-monophosphate to UMP, involved in the de novo pyrimidine biosynthetic pathway."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "decarboxylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "De carboxylase is an enzyme that catalyzes the removal of a carboxyl group from organic molecules, specifically exemplified by glutamic acid decarboxylase and ornithine decarboxylase."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Orotidine 5\u2019-monophosphate, a metabolite in the pyrimidine biosynthetic pathway derived from carbamoyl phosphate, and a substrate for orotidine-5'-monophosphate decarboxylase."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    }
+  ],
+  "definition": "Orotic acid is a precursor for pyrimidine nucleotide biosynthesis, used in diagnostic tests for urea cycle disorders, and studied for its effects on liver function and cardiac health."
 }

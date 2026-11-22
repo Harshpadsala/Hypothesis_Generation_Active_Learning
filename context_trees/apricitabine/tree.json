@@ -3,9 +3,16 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "analog",
+      "keyword": "analogue",
       "depth": 2,
       "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
         {
           "keyword": "representation",
           "depth": 3,
@@ -21,15 +28,22 @@
           "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
         },
         {
-          "keyword": "choices",
+          "keyword": "equivalent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
         }
       ],
       "duplicate": false,
-      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
     },
     {
       "keyword": "inhibitor",
@@ -60,7 +74,7 @@
           "keyword": "resistance",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
@@ -75,23 +89,9 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "virus",
+      "keyword": "HIV",
       "depth": 2,
       "children": [
-        {
-          "keyword": "agent",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
-        },
-        {
-          "keyword": "infect",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Infect is the process by which disease-causing agents, such as viruses, bacteria, or parasites, enter and multiply within a host organism, potentially causing harm."
-        },
         {
           "keyword": "disease",
           "depth": 3,
@@ -100,23 +100,102 @@
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "organisms",
+          "keyword": "Virus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
         },
         {
-          "keyword": "dynamics",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "measures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measures refer to the evaluation of various performance indicators such as gain values, phase shifts, conversion efficiencies, and thermal measures in different systems and processes."
         }
       ],
       "duplicate": false,
-      "definition": "A biological agent that can infect organisms and cause disease, often studied through models of transmission dynamics, detection methods, and impacts on health systems"
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+    },
+    {
+      "keyword": "resistance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blur",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blur refers to a visual or auditory phenomenon where details become indistinct or unclear, often due to factors such as image blocking, speech rate, or environmental conditions."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+        },
+        {
+          "keyword": "distortion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Distortion refers to the alteration or deformation of an object or image, as seen in various contexts such as image processing, explosive effects on glass, protein conformation, customer experience, and physical systems in nature."
+        },
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+        },
+        {
+          "keyword": "overhead",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Overhead refers to the additional burden or cost associated with certain activities or processes, such as the noise from jets affecting survey responses at an airport testing site, the additional computational and communication overhead in IKEv2 protocols, the cost of running an anodizing process with an overhead conveyor, and the overhead in ESD protection for ICs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+    },
+    {
+      "keyword": "NRTIs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+        },
+        {
+          "keyword": "transcriptase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcriptase is an enzyme that synthesizes RNA from a DNA template, a process essential in the replication of viruses and the expression of genes."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NRTIs are nucleoside analogue inhibitors of the retroviral reverse transcriptase, used as a component in highly active antiretroviral therapy (HAART) regimens for HIV-1 treatment, often in combination with other drug classes such as protease inhibitors (PIs) or nonnucleoside reverse transcriptase inhibitors (NNRTIs)."
     }
   ],
-  "definition": "Apricitabine is a novel deoxycytidine analog reverse transcriptase inhibitor in development for the treatment of human immunodeficiency virus infection."
+  "definition": "Apricitabine is a novel deoxycytidine analogue reverse transcriptase inhibitor with clinical efficacy against both wild-type and drug-resistant HIV, showing substantial in vitro activity against HIV-1 containing mutations associated with resistance to other NRTIs."
 }

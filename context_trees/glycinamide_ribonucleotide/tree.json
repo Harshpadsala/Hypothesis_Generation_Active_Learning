@@ -1,7 +1,108 @@
 {
   "keyword": "glycinamide_ribonucleotide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "biosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+    },
+    {
+      "keyword": "synthetase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "tRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "tRNA is involved in protein synthesis, acting by competitively inhibiting isoleucyl tRNA synthetase to prevent incorporation of the amino acid isoleucine into growing polypeptide chains, and is essential for the translation process as it carries specific amino acids to the ribosome."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthetase is an enzyme that catalyzes the attachment of an amino acid to a tRNA molecule during protein synthesis."
+    },
+    {
+      "keyword": "formyltransferase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "tRNA is involved in protein synthesis, acting by competitively inhibiting isoleucyl tRNA synthetase to prevent incorporation of the amino acid isoleucine into growing polypeptide chains, and is essential for the translation process as it carries specific amino acids to the ribosome."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "biosynthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Formyltransferase is an enzyme involved in the formylation of tRNA and purine synthesis, playing specific roles in de novo purine biosynthesis and antifolate drug action."
+    }
+  ],
+  "definition": "Glycinamide ribonucleotide is a compound involved in the de novo purine biosynthetic pathway, catalyzed by glycinamide ribonucleotide synthetase, and is a substrate for glycinamide ribonucleotide formyltransferase."
 }

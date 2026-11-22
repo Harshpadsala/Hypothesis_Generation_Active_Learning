@@ -18,7 +18,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A calcium channel blocker used in the treatment of hypertension and angina, and studied for its effects on various physiological parameters and interactions with other medications."
+          "definition": "Amlodipine is a calcium channel blocker used in the treatment of hypertension and angina."
         },
         {
           "keyword": "nitrendipine",
@@ -43,13 +43,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -62,10 +55,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "channels",
@@ -83,7 +83,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A predistorter is a model used to invert the effects of power amplifiers, particularly in communication devices, to reconstruct an amplified version of the input signal and reduce interference in adjacent channels."
+          "definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
         },
         {
           "keyword": "spectroscopy",

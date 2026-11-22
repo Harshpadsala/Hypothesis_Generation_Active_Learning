@@ -1,7 +1,123 @@
 {
   "keyword": "chorionic_gonadotropin_(human)",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "gonadotropin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "gonads",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gonads are the reproductive organs that develop from the mesonephric arteries and are responsible for producing gametes and sex hormones, with variations in origin and function across different species."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "ovulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ovulation is the process in the menstrual cycle where a mature ovarian follicle releases an egg, leading to potential fertilization and reproduction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gonadotropin is a hormone that stimulates the gonads, playing a critical role in reproductive processes such as follicular development and ovulation."
+    },
+    {
+      "keyword": "human",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sapiens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Homo sapiens is a species that has developed complex social behaviors and has a history of innovation, as exemplified by the cultivation of pineapple plantations and the creation of detailed historical accounts such as 'Sapiens: a Brief History of Humankind'."
+        },
+        {
+          "keyword": "species",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "species is a category used in biological taxonomy to classify and name groups of organisms sharing common characteristics"
+        }
+      ],
+      "duplicate": false,
+      "definition": "human refers to Homo sapiens, a species known for its ability to perceive, process information, and react to stimuli, often involving complex reasoning and teleological evaluation."
+    },
+    {
+      "keyword": "subunit",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A subunit is a distinct functional or structural component of a larger complex, often essential for the complex's viability or function, as exemplified by the pol-is subunit in DNA replication and the Elongator complex in yeast."
+    },
+    {
+      "keyword": "correlation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "measure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measure is the act of determining the size, amount, degree, or extent of something using standard units, scales, or specific methods for quantification."
+        },
+        {
+          "keyword": "variables",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variables include experimental parameters such as size, distance, and fabrication roughness, which are analyzed in simulations and studies to determine effects on resonance frequencies, transmittance characteristics, coupling efficiencies, and bending/scattering losses."
+        },
+        {
+          "keyword": "together",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Together refers to the simultaneous combination or occurrence of multiple concepts or entities in a joint manner."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Correlation refers to a statistical measure indicating the extent to which two or more variables fluctuate together."
+    }
+  ],
+  "definition": "Chorionic gonadotropin (human) is characterized by a positive correlation between its beta subunit and free beta subunit in human serum during normal pregnancy."
 }

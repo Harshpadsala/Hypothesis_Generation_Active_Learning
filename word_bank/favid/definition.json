@@ -1,10 +1,15 @@
 {
   "keyword": "favid",
-  "definition": "FavId is a therapeutic agent used in idiotype immunotherapy for treating certain types of lymphomas, involving the administration along with GM-CSF.",
+  "search_phrase": "favid",
+  "search_forms": [
+    "favid"
+  ],
+  "definition": "Favid is a recombinant antibody used in idiotype immunotherapy studies, particularly in the treatment of B cell malignancies.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "antibody",
     "immunotherapy",
-    "GM-CSF"
+    "malignancies"
   ]
 }

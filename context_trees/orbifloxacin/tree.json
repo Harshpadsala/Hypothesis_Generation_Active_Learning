@@ -25,7 +25,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A device that mechanically moves fluids or gases, typically used to transfer liquids or circulate fluids within a system"
+          "definition": "Pump is a mechanical device used to move fluids or gases by mechanical action, often involving a reciprocating or rotary mechanism to create flow."
         }
       ],
       "duplicate": false,
@@ -90,7 +90,7 @@
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "(QRDR) refers to the quinolone resistance-determining region, a specific area within certain bacterial genes where mutations contribute to antibiotic resistance."
+          "definition": "QRDR refers to the quinolone resistance-determining region, a sequence within gyrA and parC genes associated with fluoroquinolone resistance in bacterial isolates."
         }
       ],
       "duplicate": false,
@@ -108,22 +108,22 @@
           "definition": "A large (>60-Mb) region on chromosome 10q that segregates with Alzheimer Disease (AD)."
         },
         {
-          "keyword": "mutations",
+          "keyword": "gyrA",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+          "duplicate": true,
+          "definition": "gyrA is a gene encoding the GyrA subunit of DNA gyrase, associated with fluoroquinolone resistance through point mutations in its quinolone resistance determining region (QRDR)."
         },
         {
-          "keyword": "genes",
+          "keyword": "parC",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Genes are represented as binary sequences in computational models, which are converted into decimal variables according to specific constraints for further analysis."
+          "definition": "parC is a cytoskeletal structure that assembles dynamically and localizes at cell centers or poles, interacting with ParB proteins and a centromere-like DNA element to mediate positional effects during cell division."
         }
       ],
       "duplicate": false,
-      "definition": "(QRDR) refers to the quinolone resistance-determining region, a specific area within certain bacterial genes where mutations contribute to antibiotic resistance."
+      "definition": "QRDR refers to the quinolone resistance-determining region, a sequence within gyrA and parC genes associated with fluoroquinolone resistance in bacterial isolates."
     },
     {
       "keyword": "mutation",

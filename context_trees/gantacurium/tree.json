@@ -3,105 +3,134 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "blocker",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "RFID",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Radio frequency identification (RFID) is a technology used for tracking purposes that employs radio waves for identification without the need for contact, and is utilized in various sectors including supply chain management, waste management, and healthcare."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "authentication",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "tag",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tag is a label or marker used in various contexts such as cloning detection, circuit modeling, and variable identification in systems."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
-      "keyword": "non-depolarizing",
+      "keyword": "acting",
       "depth": 2,
       "children": [
-        {
-          "keyword": "agent",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
-        },
-        {
-          "keyword": "acetylcholine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
-        },
-        {
-          "keyword": "junction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A point where two or more things meet or intersect, often used to describe specific locations or interfaces in various contexts such as transportation, biology, and physics."
-        },
-        {
-          "keyword": "anesthesia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Non-depolarizing refers to a type of neuromuscular blocking agent that reversibly inhibits acetylcholine at the neuromuscular junction without causing depolarization, used in anesthesia to induce muscle relaxation."
-    },
-    {
-      "keyword": "cysteine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "acid",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
-        {
-          "keyword": "bonds",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
-        },
-        {
-          "keyword": "folding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Folding refers to the complex chaotic behaviors exhibited by forced oscillators at the edge of chaos, including folding loci, spiral dynamics, and tight compressing dynamics, as observed through high-dimensional Poincar\u00e9 maps and coordinate transformations."
-        },
         {
           "keyword": "function",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "role",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'role' refers to the function or contribution of a particular element within a system, process, or context, as exemplified by its involvement in mathematical proofs, communication protocols, control problems, and various scientific analyses."
+        },
+        {
+          "keyword": "professional",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Professional refers to individuals engaged in a specific occupation, especially one requiring advanced training and formal education, often involving specialized knowledge and skills."
+        },
+        {
+          "keyword": "official",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "official is designated or recognized by authority; sanctioned or formally accepted"
         }
       ],
       "duplicate": false,
-      "definition": "Cysteine is an amino acid that is incorporated into proteins, often stabilized by disulfide bonds, and used in various biological processes and applications such as protein folding, enzyme function, and as a component in certain mediums."
+      "definition": "Acting refers to performing a function or role, especially in a professional or official capacity."
+    },
+    {
+      "keyword": "degraded",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "deterioration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Degraded refers to the state of having been worn down, weakened, or damaged, often used to describe environments, materials, or biological processes that have undergone deterioration."
+    },
+    {
+      "keyword": "L-cysteine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "glutathione",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "N-acetyl-L-cysteine is an amino acid derivative containing a thiol group, acting as a precursor of L-cysteine and glutathione, and used as an antioxidant to elevate glutathione levels and counteract oxidative stress."
     },
     {
       "keyword": "adduction",
@@ -112,7 +141,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A structural part of the body, such as an arm or leg, used for movement and supporting the body weight."
+          "definition": "Limb refers to the structural elements of the body such as arms and legs that are essential for movement and support."
         },
         {
           "keyword": "midline",
@@ -126,12 +155,12 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A point around which periodic solutions or limit cycles of a dynamical system can bifurcate, often associated with stability and the structure of solutions."
+          "definition": "Center refers to a fixed point or region around which certain dynamical systems, such as differential equations or Hamiltonian systems, exhibit specific behaviors like limit cycle bifurcations or stability."
         }
       ],
       "duplicate": false,
       "definition": "Adduction is the movement of bringing a limb or other body part toward the body's midline or center."
     }
   ],
-  "definition": "Gantacurium is a rapid and ultra-short-acting non-depolarizing neuromuscular blocker that is inactivated by the adduction of non-essential amino acid cysteine to its molecule."
+  "definition": "Gantacurium is an ultra-short-acting neuromuscular blocking agent that is chemically degraded in vitro by rapid adduction of L-cysteine, retaining its ultra-short acting characteristics without histaminoid properties."
 }

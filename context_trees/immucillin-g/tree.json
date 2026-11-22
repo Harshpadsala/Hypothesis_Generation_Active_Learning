@@ -3,33 +3,26 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "analog",
+      "keyword": "phosphorylase",
       "depth": 2,
       "children": [
         {
-          "keyword": "representation",
+          "keyword": "glucose-1-phosphate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+          "definition": "Glucose-1-phosphate is a metabolite involved in glycolysis and the tricarboxylic acid (TCA) cycle, and is produced from glucose-6-phosphate by the enzyme phosphoglucose isomerase."
         },
         {
-          "keyword": "similar",
+          "keyword": "glycogen",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
-        },
-        {
-          "keyword": "choices",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
+          "definition": "Glycogen is a polysaccharide that serves as a secondary long-term energy storage source in animal and fungal cells, primarily found in the liver and muscle tissues, and is involved in glucose metabolism."
         }
       ],
       "duplicate": false,
-      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+      "definition": "Phosphorylase is an enzyme that catalyzes the phosphorolytic cleavage of glycogen into glucose-1-phosphate, typically involved in glycogen metabolism."
     },
     {
       "keyword": "inhibitor",
@@ -97,56 +90,84 @@
       "definition": "Plasmodium falciparum is a protozoan parasite that infects nearly one-third of the world's population and causes malaria."
     },
     {
-      "keyword": "phosphorylase",
+      "keyword": "hypoxanthine",
       "depth": 2,
       "children": [
         {
-          "keyword": "glucose-1-phosphate",
+          "keyword": "purine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glucose-1-phosphate is a metabolite involved in glycolysis and the tricarboxylic acid (TCA) cycle, and is produced from glucose-6-phosphate by the enzyme phosphoglucose isomerase."
+          "definition": "Purine is a heterocyclic aromatic organic compound that forms the building blocks of DNA and RNA, and is involved in various metabolic pathways, including purine nucleotide degradation and synthesis."
         },
         {
-          "keyword": "glycogen",
+          "keyword": "metabolism",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glycogen is a polysaccharide that serves as a secondary long-term energy storage source in animal and fungal cells, primarily found in the liver and muscle tissues, and is involved in glucose metabolism."
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "phosphoribosyltransferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphoribosyltransferase is an enzyme involved in purine salvage by catalyzing the incorporation of adenine and phosphoribosyl pyrophosphate to provide adenylate nucleotide, key in purine salvage pathways and associated with conditions such as Lesch-Nyhan syndrome and gout."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
         }
       ],
       "duplicate": false,
-      "definition": "Phosphorylase is an enzyme that catalyzes the phosphorolytic cleavage of glycogen into glucose-1-phosphate, typically involved in glycogen metabolism."
+      "definition": "Hypoxanthine is a purine derivative involved in purine metabolism, acting as a precursor to hypoxanthine-guanine phosphoribosyltransferase and playing a role in the salvage pathway of purine nucleotides."
     },
     {
-      "keyword": "administration",
+      "keyword": "salvage",
       "depth": 2,
       "children": [
         {
-          "keyword": "hosting",
+          "keyword": "surgery",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
+          "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
         },
         {
-          "keyword": "performance",
+          "keyword": "function",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         },
         {
-          "keyword": "security",
+          "keyword": "value",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+          "definition": "Value refers to the recognized significance and impact of the internet of things (IoT) and its applications in various domains, as well as the potential of blockchain technology in enhancing IoT security."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         }
       ],
       "duplicate": false,
-      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+      "definition": "Salvage refers to a medical or technical intervention aimed at preserving or restoring function, structure, or value, often after damage or disease, particularly in the context of surgery, treatment failure, or environmental damage."
     }
   ],
-  "definition": "Immucillin-G is a transition state analog inhibitor of Plasmodium falciparum purine nucleoside phosphorylase (PfPNP), which can clear P. falciparum infections in an Aotus primate malaria model through oral administration."
+  "definition": "immucillin-g is a purine nucleoside phosphorylase (PNP) inhibitor that blocks purine salvage and shows clinical potential for treatment for the malaria parasite Plasmodium falciparum, a purine auxotroph requiring hypoxanthine for purine nucleotide synthesis."
 }

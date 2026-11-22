@@ -1,7 +1,166 @@
 {
   "keyword": "telotristat_ethyl",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ethyl",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hydrocarbon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hydrocarbon is a compound consisting entirely of hydrogen and carbon, typically found in fossil fuels and used as a source of energy or chemical feedstock."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "solvent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ethyl refers to a hydrocarbon group with the formula C2H5, commonly found in organic compounds and used in various chemical reactions and as a solvent."
+    },
+    {
+      "keyword": "hydroxylase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "tyrosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tyrosine is a key amino acid involved in various biological processes, including as a component of proteins, a precursor for neurotransmitters, and a target for tyrosine kinase inhibitors in cancer treatment."
+        },
+        {
+          "keyword": "(DOPA)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DOPA is dihydroxyphenylalanine, a central neurotransmitter and precursor to catecholamines, involved in melanogenesis and affected by dopaminergic pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "hydroxylase is an enzyme responsible for catalyzing the conversion of amino acids, such as tyrosine to dihydroxyphenylalanine (DOPA) in the biosynthesis of catecholamine neurotransmitters/hormones."
+    },
+    {
+      "keyword": "biosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+    },
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    },
+    {
+      "keyword": "analogs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
+        },
+        {
+          "keyword": "chemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemistry is the study of the composition, structure, properties, and reactions of substances, particularly as they relate to biological and environmental processes."
+        },
+        {
+          "keyword": "physics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physics is the branch of science concerned with the nature and properties of matter and energy, encompassing the formulation, testing, and validation of theories about the fundamental forces and particles of the universe, as well as their interactions, often utilizing mathematical models and experimental data."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Analogs are substances or entities that are similar or comparable to another, often used in various scientific contexts such as pharmacology, chemistry, and physics to describe compounds or phenomena with similar properties or functions."
+    }
+  ],
+  "definition": "Telotristat ethyl is a novel oral inhibitor of tryptophan hydroxylase, the rate-limiting enzyme in serotonin biosynthesis, used for the treatment of carcinoid syndrome, particularly in cases refractory to somatostatin analogs."
 }

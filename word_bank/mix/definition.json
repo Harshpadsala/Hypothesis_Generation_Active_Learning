@@ -1,9 +1,15 @@
 {
   "keyword": "mix",
-  "definition": "A combination or amalgamation of different substances, elements, or factors, often used in various contexts such as nutrition, electronics, and medical diagnostics.",
+  "search_phrase": "mix",
+  "search_forms": [
+    "mix"
+  ],
+  "definition": "Mix refers to the combination or blending of different elements, substances, or methods, as utilized in various contexts such as food preparation, scientific experiments, and technological processes.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "substances"
-  ]
+    "combination",
+    "blending"
+  ],
+  "fix": "07 few-shot retry"
 }

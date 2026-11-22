@@ -11,7 +11,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "approval",
@@ -61,33 +61,47 @@
       "definition": "Lipophilic refers to substances that have an affinity for lipids, dissolving in or being soluble by fats rather than water, often characterized by their ability to integrate with lipid membranes or form lipid-based structures."
     },
     {
-      "keyword": "complex",
+      "keyword": "inhibitor",
       "depth": 2,
       "children": [
         {
-          "keyword": "interconnected",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interconnected refers to systems or structures where components are linked or related in a way that allows for interaction, influence, or dependency among them, as seen in various contexts such as materials science, biology, ecology, and social networks."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
-          "keyword": "interdependent",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interdependent refers to entities or processes that rely on each other to function or exist, as demonstrated in various contexts such as GFEM for dynamic fracture simulation, selective laser melting in additive manufacturing, and the interplay of factors in preeclampsia, Alzheimer's disease-related miRNAs, and the financial characteristics of economic units."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "behavior",
+          "keyword": "etching",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
         }
       ],
       "duplicate": false,
-      "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
       "keyword": "administration",
@@ -119,5 +133,5 @@
       "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
     }
   ],
-  "definition": "Gimatecan is a seven-position modified lipophilic camptothecin developed for rapid cellular uptake and accumulation, forming a stable TopoI-DNA-drug ternary complex, with a favorable therapeutic index in preclinical tumor models and suitable for oral administration."
+  "definition": "Gimatecan is a novel lipophilic camptothecin derivative with a favorable pharmacological profile, characterized by enhanced anti-tumor activity and stability, suitable for oral administration and prolonged treatment schedules."
 }

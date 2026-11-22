@@ -31,7 +31,7 @@
           "keyword": "suppression",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
         }
       ],
@@ -39,9 +39,30 @@
       "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
     },
     {
-      "keyword": "allergy",
+      "keyword": "allergies",
       "depth": 2,
       "children": [
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "Fc\u03b5RI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fc\u03b5RI is a high-affinity Immunoglobulin E receptor involved in allergic reactions and anaphylaxis."
+        },
         {
           "keyword": "response",
           "depth": 3,
@@ -50,110 +71,59 @@
           "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "hypersensitivity",
+          "keyword": "issues",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hypersensitivity refers to an exaggerated immune response to a particular antigen or allergen, leading to various allergic reactions and conditions such as hypersensitivity pneumonitis, drug-induced hypersensitivity reactions, and allergic reactions to environmental factors."
+          "definition": "Issues are concerns or problems that require attention or resolution in various scientific, medical, and social contexts."
         }
       ],
       "duplicate": false,
-      "definition": "Allergy is a state of altered reactivity in the immune system, often characterized by hypersensitivity to specific allergens."
+      "definition": "Allergies are immune responses that result from the aggregation of antigens and IgE antibodies bound to cell-surface receptors, Fc\u03b5RI, often leading to symptoms such as respiratory issues, skin reactions, and gastrointestinal distress."
     },
     {
-      "keyword": "haemophilia",
+      "keyword": "disease",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorder",
+          "keyword": "hypertension",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
         },
         {
-          "keyword": "inherited",
+          "keyword": "tuberculosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inherited refers to characteristics, properties, or conditions that are passed down from predecessors, often genetically or through learned behavior, and are present in subsequent generations or systems."
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
         }
       ],
       "duplicate": false,
-      "definition": "Haemophilia is an inherited bleeding disorder characterized by deficient coagulation factor levels, leading to prolonged bleeding."
-    },
-    {
-      "keyword": "inhibitors",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzymes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "suppression",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
-    },
-    {
-      "keyword": "suppression",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "networks",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
-        },
-        {
-          "keyword": "demethylation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Demethylation is a biochemical process involving the removal of methyl groups from DNA, typically at CpG sites, which can lead to reactivation of silenced genes and affect gene expression."
-        },
-        {
-          "keyword": "retransmissions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Retransmissions refer to the process of sending data packets again in wireless communication networks to ensure successful data delivery, often used in protocols to handle errors, packet loss, and network congestion."
-        },
-        {
-          "keyword": "protocols",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protocols are systematic procedures or sets of rules designed to guide actions, particularly in healthcare, drug testing, fabrication, and user networks, ensuring standardized practices and outcomes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
     }
   ],
-  "definition": "Fluprednisolone is a long-acting corticosteroid used in the treatment of allergies and suppression of inhibitors in haemophilia A."
+  "definition": "Fluprednisolone is a long-acting corticosteroid used in the treatment of allergies and the suppression of inhibitors in haemophilia A, and has been associated with the production of polycystic renal disease in newborn rabbits."
 }

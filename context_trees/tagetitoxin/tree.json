@@ -3,128 +3,157 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "RNAP",
+      "keyword": "phytotoxin",
       "depth": 2,
       "children": [
         {
-          "keyword": "polymerase",
+          "keyword": "toxic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Polymerase is a molecular motor protein that copies DNA into RNA during transcription, as revealed by optical tweezers studies."
+          "definition": "Toxic refers to substances or conditions that are harmful, poisonous, or damaging to living organisms, often causing adverse effects or death."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "plants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plants are utilized by the Mambruk bird for nesting material, with 32 species from 25 families identified, predominantly woody plants, climb plants, herbs, shrubs, and various parts like leaves, twigs, and branches."
+        },
+        {
+          "keyword": "fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phytotoxin is a toxic compound produced by certain plants, fungi, or bacteria that can harm or kill other organisms."
+    },
+    {
+      "keyword": "tagetis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tagetitoxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Tagetitoxin is a phytotoxin produced by Pseudomonas syringae pv. tagetis that inhibits chloroplast development and is resistant to alpha-amanitin but sensitive to tagetitoxin."
+        },
+        {
+          "keyword": "chlorosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chlorosis is a condition characterized by the yellowing of leaf tissue due to chlorophyll degradation, often associated with nutrient deficiencies, particularly iron, and can be a symptom of various plant diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pseudomonas syringae pv. tagetis is a phytopathogenic bacterium that produces the phytotoxin tagetitoxin, causing apical chlorosis in plants of the Asteraceae family and in artificial culture."
+    },
+    {
+      "keyword": "development",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "progress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progress refers to the advancement or development towards a goal, as evidenced by the multitude of developments across various fields including clinical trials supporting PSMA PET scan for prostate cancer, mathematical function extensions, tuberculosis control improvements, quantum gate demonstrations, RFID security advancements, coupled-oscillator array design, free space quantum channel establishment, and MIMO radar system enhancements for drone detection."
+        },
+        {
+          "keyword": "advancement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advancement refers to the progressive development and improvement of technologies, methodologies, and systems, particularly through the application of predictive control (PC) based methods in electric drive and power electronic, and the establishment of explicit models for system behavior prediction."
+        },
+        {
+          "keyword": "contexts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contexts refer to various settings or environments in which specific processes, phenomena, or activities occur, influencing their characteristics, outcomes, or interpretations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+    },
+    {
+      "keyword": "alpha-amanitin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "II",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A type-II compensator implemented with a capacitor and resistor in the loop filter for a voltage-to-duty-cycle controller."
+        },
+        {
+          "keyword": "liver",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "phalloides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amanita phalloides, commonly known as the death cap mushroom, contains amatoxins and phallotoxins that inhibit mRNA synthesis, particularly in the liver and kidneys, and is responsible for the majority of fatal mushroom poisonings."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Alpha-amanitin is a potent inhibitor of RNA polymerase II, known to produce deleterious effects on the liver and kidneys, and is produced by the Amanita phalloides mushroom."
+    },
+    {
+      "keyword": "polymerase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "motor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Motor refers to the components and systems responsible for generating mechanical power in vehicles and machinery, including engines and electric motors."
         },
         {
           "keyword": "transcription",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
-        },
-        {
-          "keyword": "complex",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
-        },
-        {
-          "keyword": "site",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
         }
       ],
       "duplicate": false,
-      "definition": "RNA polymerase (RNAP) is a multisubunit enzyme consisting of an exchangeable \u03c2 subunit and a core enzyme, involved in transcription initiation, unwinding DNA to form an RNAP-promoter open complex, and selecting a transcription start site."
-    },
-    {
-      "keyword": "transcription",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "RNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
-        },
-        {
-          "keyword": "expression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
-        },
-        {
-          "keyword": "DNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
-    },
-    {
-      "keyword": "elongation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-        },
-        {
-          "keyword": "shaping",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Shaping refers to the process of influencing the development, structure, or function of various systems, including biological, ecological, and technological, through various interventions or environmental factors."
-        },
-        {
-          "keyword": "processing",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Elongation is the process of increasing length or extending in a particular direction, observed in various biological, physical, and technological contexts such as cell growth, plasma shaping, and signal processing."
-    },
-    {
-      "keyword": "pausing",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "halt",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "halt is the action or process of stopping or preventing something from continuing"
-        },
-        {
-          "keyword": "interruption",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interruption refers to a temporary halt or break in a process, activity, or sequence, often with implications for subsequent events or outcomes."
-        },
-        {
-          "keyword": "adjust",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Adjust refers to the process of adapting or modifying something to fit a new situation, such as adjusting PID parameters online for CNC machine servo systems, altering lip color with makeup, or modifying policies to capture the middle ground in political contexts."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pausing is a temporary halt or interruption in an ongoing process, activity, or function, often to assess, adjust, or prevent further action."
+      "definition": "Polymerase is a molecular motor protein that copies DNA into RNA during transcription, as revealed by optical tweezers studies."
     }
   ],
-  "definition": "Tagetitoxin is a third antibiotic known to target bacterial RNA polymerase (RNAP), inhibiting transcription by slowing the rate of RNAP elongation and promoting pausing."
+  "definition": "Tagetitoxin is a phytotoxin produced by Pseudomonas syringae pv. tagetis that inhibits chloroplast development and is resistant to alpha-amanitin but sensitive to tagetitoxin."
 }

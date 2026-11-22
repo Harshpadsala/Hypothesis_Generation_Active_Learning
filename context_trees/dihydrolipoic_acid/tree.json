@@ -1,7 +1,109 @@
 {
   "keyword": "dihydrolipoic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "couple",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "partnership",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Partnership is a social institution where interaction between public authorities and business entities occurs for the effective provision of public benefits, regulated by an agreement where each seeks its own interests and gains."
+        },
+        {
+          "keyword": "intimate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intimate representation of a singular human being in historical events through intertextual references."
+        }
+      ],
+      "duplicate": false,
+      "definition": "couple refers to two individuals in a romantic or intimate partnership."
+    },
+    {
+      "keyword": "antioxidant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radicals are mathematical objects used in radical technology for modeling complex automated systems, with principles of intellectualization including diverse goal setting, necessary information, and system redundancy."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "donation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Donation is the transfer of assets or property without receiving goods, services, or other consideration in return."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    }
+  ],
+  "definition": "Dihydrolipoic acid (DHLA) is the reduced form of lipoic acid (LA), which is an eight-carbon compound containing two sulfur atoms in a dithiolane ring structure, rapidly absorbed and taken up by cells, where it is reduced to form a redox couple with LA, functioning as a potent antioxidant and playing a significant role in cellular carbohydrate metabolism."
 }

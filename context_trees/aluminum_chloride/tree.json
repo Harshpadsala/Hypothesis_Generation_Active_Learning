@@ -1,7 +1,187 @@
 {
   "keyword": "aluminum_chloride",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "chloride",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "equilibrium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equilibrium refers to a state of balance or stability, often involving equal forces or influences, where there is no net change over time, as seen in various biological, chemical, physical, and economic systems."
+        },
+        {
+          "keyword": "Na+",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Na+ is involved in various biological processes including ion transport, enzyme activity, and as a component of cellular structures."
+        },
+        {
+          "keyword": "Cl\u2212",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cl\u2212 is a chloride ion that functions as a plasma membrane protein bestrophin, which is implicated in physiological conditions and is associated with the human bestrophin-1 gene linked to macular degeneration."
+        },
+        {
+          "keyword": "clearance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clearance refers to the process of removing or reducing accumulations, such as waste, stock, or pathological entities, through various mechanisms including physiological, operational, and immune system-mediated pathways."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chloride is involved in establishing Gibbs-Donnan equilibrium, where the product of the concentrations of Na+ and Cl\u2212 ions is constant across a membrane, and is a component in various biological and chemical processes such as mucociliary clearance, antifungal activity, and the synthesis of ionic compounds."
+    },
+    {
+      "keyword": "status",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "state",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
+        },
+        {
+          "keyword": "relationship",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relationship is a connection or association between entities, concepts, or variables, often characterized by a specific functional, spatial, or causal interaction."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "operational",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Operational refers to the practical implementation and functioning of systems, procedures, or activities, often emphasizing efficiency, effectiveness, and adherence to established guidelines or protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The concept of 'status' refers to the current condition or state of various systems, structures, or elements, including their relationships, roles, and the effects of their interactions, as well as their performance or operational metrics."
+    },
+    {
+      "keyword": "erythrocytes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "falciparum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasmodium falciparum is a protozoan parasite that infects nearly one-third of the world's population and causes malaria."
+        },
+        {
+          "keyword": "segmentation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Segmentation refers to the process of dividing a whole into parts for analysis, such as in medical imaging, geographical analysis, or electrical engineering."
+        },
+        {
+          "keyword": "tomography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tomography is a general imaging technique that creates detailed cross-sectional images of the body for medical diagnosis, often used to evaluate vitreoretinal diseases, spinal structures, and detect abnormalities such as tumors or aneurysms."
+        },
+        {
+          "keyword": "morphology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Morphology is the study of the form, structure, and configuration of objects or systems, often used to describe the shape and structure of biological entities or physical phenomena."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Erythrocytes are cells that, when infected by Plasmodium falciparum, exhibit dramatic changes in morphology during egress as studied through segmentation of electron and soft X-ray tomography reconstructions."
+    },
+    {
+      "keyword": "reductase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "glutathione",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reductase is an enzyme that catalyzes the reduction of molecules, as indicated by its involvement in the reduction of glutathione and the inhibition of dihydrofolate reductase, affecting glutathione levels and DNA synthesis."
+    },
+    {
+      "keyword": "glutathione",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antioxidant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "detoxification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
+    }
+  ],
+  "definition": "Aluminum chloride is a chemical compound used in various studies to investigate its effects on pathophysiological features, antioxidative status, and its role in treatments and experimental models."
 }

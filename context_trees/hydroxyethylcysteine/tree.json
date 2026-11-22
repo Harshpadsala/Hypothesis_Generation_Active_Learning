@@ -46,6 +46,56 @@
       "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
     },
     {
+      "keyword": "HPLC",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemistry is the study of the composition, structure, properties, and reactions of substances, particularly as they relate to biological and environmental processes."
+        },
+        {
+          "keyword": "technique",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technique is a method or procedure applied to accomplish a specific task or achieve a particular goal in various contexts such as surgery, research, or analysis."
+        },
+        {
+          "keyword": "separating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separating refers to the process of dividing or distinguishing elements, as observed in the use of polarization maintaining fiber to differentiate strain from temperature, the analysis of ultrafine particle exposure in various bicycle lane settings, and the separation of DNA strands by an aptamer in the presence of OTA."
+        },
+        {
+          "keyword": "identifying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identifying is the process of recognizing, determining, or establishing the nature or characteristics of something, often used in the context of research, diagnostics, or analysis."
+        },
+        {
+          "keyword": "quantifying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantifying is the process of measuring and evaluating specific characteristics or quantities in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HPLC is a technique in analytical chemistry used for separating, identifying, and quantifying compounds in a mixture, utilizing shared instruments like plate readers, centrifuges, and HPLC systems."
+    },
+    {
+      "keyword": "spectrometry",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+    },
+    {
       "keyword": "excretion",
       "depth": 2,
       "children": [
@@ -73,129 +123,7 @@
       ],
       "duplicate": false,
       "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
-    },
-    {
-      "keyword": "glutathione",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antioxidant",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
-        },
-        {
-          "keyword": "inflammation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "detoxification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
-    },
-    {
-      "keyword": "degradation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "level",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The speed of propagation of level sets in solutions to Fisher-KPP reaction-diffusion equations with fractional diffusion is exponential in time, independent of space direction."
-        },
-        {
-          "keyword": "gain",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
-        },
-        {
-          "keyword": "confinement",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Confinement refers to the restriction of movement or activity within a defined space, often used in contexts such as livestock operations, automotive systems, and various biological and physical processes."
-        },
-        {
-          "keyword": "parameters",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
-        },
-        {
-          "keyword": "stabilization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stabilization refers to the process of making something stable, often involving the use of external fixation systems, mechanical oscillators, or thermal insulation techniques to maintain a desired state or condition."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
-    },
-    {
-      "keyword": "N-acetyl",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cysteine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cysteine is an amino acid that is incorporated into proteins, often stabilized by disulfide bonds, and used in various biological processes and applications such as protein folding, enzyme function, and as a component in certain mediums."
-        },
-        {
-          "keyword": "pathway",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
-        },
-        {
-          "keyword": "species",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "species is a category used in biological taxonomy to classify and name groups of organisms sharing common characteristics"
-        },
-        {
-          "keyword": "HSCs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hematopoietic stem cells (HSCs) are the progenitors that generate blood cells throughout life, with current research focusing on their generation in embryos."
-        },
-        {
-          "keyword": "carinii",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pneumocystis carinii, an opportunistic pathogen commonly associated with pneumonia in immunocompromised individuals, particularly those with HIV/AIDS."
-        }
-      ],
-      "duplicate": false,
-      "definition": "N-acetyl cysteine is involved in the modulation of fibrotic effects through the TGF-\u03b2 pathway, inducing oxidative stress and activating HSCs via the ROS pathway, and is a component of the medium used for the cultivation of Pneumocystis carinii."
     }
   ],
-  "definition": "Hydroxyethylcysteine is identified as a metabolite, specifically N-acetyl-S-2-carboxy-2-hydroxyethylcysteine, among the urinary excretion products of alkylated glutathione degradation."
+  "definition": "Hydroxyethylcysteine is a metabolite identified by comparison with well-characterized standards by HPLC and by mass spectrometry, found in urinary excretion products."
 }

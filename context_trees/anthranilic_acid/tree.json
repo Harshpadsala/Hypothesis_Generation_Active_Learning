@@ -1,7 +1,194 @@
 {
   "keyword": "anthranilic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "metabolite",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+    },
+    {
+      "keyword": "tryptophan",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "neurotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotherapy is a treatment approach that involves the use of EEG output to help individuals learn to affect their brain frequencies, often associated with biofeedback techniques, and has been documented for treating various conditions including ADHD."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tryptophan is an essential amino acid that is a precursor to serotonin, a neurotransmitter, and is involved in various metabolic pathways, including the kynurenine pathway relevant to neurotherapy."
+    },
+    {
+      "keyword": "pathway",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "route",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Route is a method or course of action followed to achieve a particular end, such as the development of improved wire adhesion tests or the identification of risk factors associated with HCV infection."
+        },
+        {
+          "keyword": "direction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "direction refers to the path or course along which something moves or points, especially when considering the movement of vessels in ice-infested waters or the orientation of components in engineering designs"
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "achieving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achieving refers to the process of successfully reaching a desired goal or result, often involving strategic planning and execution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+    },
+    {
+      "keyword": "activator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biochemical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biochemical refers to the branch of science that explores the chemical processes and substances within and related to living organisms, as evidenced by studies on the biochemical compositions of gallstones, DNA replication in cancer cells, and the effects of biochemical markers on various diseases."
+        },
+        {
+          "keyword": "signaling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An activator is a substance or factor that initiates or promotes a particular process or activity, often used in the context of biochemical reactions or cellular signaling pathways."
+    },
+    {
+      "keyword": "derivatives",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "sugars",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugars are organic compounds that include simple sugars like glucose and complex carbohydrates, which are metabolized by the body for energy, and are known to influence various physiological processes and are a component of many foods and pharmaceuticals."
+        },
+        {
+          "keyword": "strength",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strength refers to the capacity of a system, component, or substance to withstand or exert force, pressure, or stress without yielding or breaking."
+        },
+        {
+          "keyword": "bands",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of finance and music, 'bands' refer to groups of investors or musicians who manage funds or create music collaboratively, often dividing profits or contributions among members."
+        },
+        {
+          "keyword": "orange",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Orange is the color associated with various biomedical and technical contexts, including the activation of contact system proteins, the color-coding of data in research studies, the color of vehicles in traffic analysis, and the color of components in medical studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Derivatives are modifications introduced to obtain characteristics such as current-voltage relationships, isotropic velocity distribution functions, and are used in various contexts including pharmaceuticals, genetic research, and material science."
+    }
+  ],
+  "definition": "Anthranilic acid is a metabolite of tryptophan, involved in the kynurenine pathway, and has been studied in the context of various diseases and conditions, including its role as a precursor in the synthesis of other compounds and its potential as a pharmaceutical agent."
 }

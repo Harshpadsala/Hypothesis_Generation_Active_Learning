@@ -1,7 +1,145 @@
 {
   "keyword": "iron_saccharate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "saccharate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "supplement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A method for sharing and managing data using the conventional cipher algorithm on lightweight devices in various circumstances is implemented as a supplement to IEEE 802.1Q standard, providing a data sharing function to supplement the insufficient capacity of lightweight device networks."
+        },
+        {
+          "keyword": "patients",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
+        },
+        {
+          "keyword": "complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Saccharate is a compound used in medical treatments as an iron supplement, particularly in dialysis patients and as a component in various iron complexes."
+    },
+    {
+      "keyword": "intravenous",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+        },
+        {
+          "keyword": "vein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A vein is a conduit for blood in the body, often associated with the transport of nutrients and removal of waste, and can be involved in medical procedures such as suturing or injection."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intravenous refers to the administration of substances directly into a vein."
+    },
+    {
+      "keyword": "anemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+    },
+    {
+      "keyword": "normocytic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+        },
+        {
+          "keyword": "hemoglobin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hemoglobin is a protein in red blood cells that carries oxygen from the lungs to the body's tissues and returns carbon dioxide from the tissues to the lungs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Normocytic anemia is characterized by a normal mean corpuscular volume and mean corpuscular hemoglobin concentration, typically presenting with a hemoglobin level within the reference range."
+    },
+    {
+      "keyword": "normochromic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+        },
+        {
+          "keyword": "normocytic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Normocytic anemia is characterized by a normal mean corpuscular volume and mean corpuscular hemoglobin concentration, typically presenting with a hemoglobin level within the reference range."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Normochromic anemia is characterized by normal cell color and normal cell size."
+    }
+  ],
+  "definition": "Iron saccharate is a form of intravenous iron used to treat iron deficiency anemia, which may respond to intravenous administration, often resulting in normocytic and normochromic anemia with modified red blood cell morphology."
 }

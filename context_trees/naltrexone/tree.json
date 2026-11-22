@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,36 +19,58 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "\u03bc-opioid",
       "depth": 2,
       "children": [
         {
-          "keyword": "agonist",
+          "keyword": "receptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
         },
         {
-          "keyword": "currents",
+          "keyword": "analgesia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Currents refer to the flow of charged particles, typically electrons, through a conductor or medium, often characterized by their direction, velocity, and magnitude."
+          "definition": "Analgesia refers to the therapeutic relief of pain without loss of consciousness."
         },
         {
-          "keyword": "DAMGO",
+          "keyword": "reward",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "DAMGO is a synthetic peptide ligand with excellent mu-opioid receptor specificity used in functional and receptor binding assays."
+          "definition": "Reward is a stimulus or benefit given in response to an action or behavior, often used to reinforce or encourage that behavior."
         },
+        {
+          "keyword": "addiction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Addiction is a persistent pattern of behaviors that is typically characterized by an overwhelming desire or compulsion to engage in a specific activity or consume a substance, often leading to negative consequences and requiring significant psychological or physiological dependence."
+        }
+      ],
+      "duplicate": false,
+      "definition": "\u03bc-opioid refers to a class of receptors that are activated by endogenous opioids and certain exogenous opioids, playing a significant role in analgesia, reward, and addiction."
+    },
+    {
+      "keyword": "\u03ba-opioid",
+      "depth": 2,
+      "children": [
         {
           "keyword": "receptor",
           "depth": 3,
@@ -64,58 +79,22 @@
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "inhibition",
+          "keyword": "agonists",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+          "definition": "Agonists are compounds that bind to and activate specific receptors, mimicking the action of naturally occurring substances to produce a biological response."
+        },
+        {
+          "keyword": "action",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
         }
       ],
       "duplicate": false,
-      "definition": "\u03bc-opioid refers to a receptor agonist that modulates the amplitude of currents and the percentage inhibition of PS-induced currents upon co-application with DAMGO in cells co-expressing the \u00b5-opioid receptor."
-    },
-    {
-      "keyword": "\u03ba-opioid",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "agonist",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
-        },
-        {
-          "keyword": "pruritus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pruritus is a sensation of itching that can be associated with various conditions, including allergic reactions, chronic diseases, and as a side effect of certain medications."
-        },
-        {
-          "keyword": "patients",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
-        },
-        {
-          "keyword": "treatment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
-        },
-        {
-          "keyword": "therapy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
-        }
-      ],
-      "duplicate": false,
-      "definition": "\u03ba-opioid agonists, such as cnalfurafine, are associated with improvement in patients with pruritus, potentially more so than placebo, although results are variable."
+      "definition": "A receptor that is selectively activated by \u03ba-opioid agonists, influencing various physiological and pathological processes."
     }
   ],
   "definition": "Naltrexone is a reversible competitive antagonist at \u03bc-opioid and \u03ba-opioid receptors, approved for opioid and alcohol use disorders."

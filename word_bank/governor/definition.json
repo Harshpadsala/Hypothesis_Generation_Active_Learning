@@ -1,12 +1,17 @@
 {
   "keyword": "governor",
-  "definition": "A position of authority or control, often in a governmental or organizational context, responsible for overseeing and making decisions, as evidenced by historical legislative roles, leadership in various sectors, and involvement in specific projects or locations.",
+  "search_phrase": "governor",
+  "search_forms": [
+    "governor"
+  ],
+  "definition": "governor is an official authority or administrative head of a region, colony, or organization.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "authority",
-    "control",
-    "governmental",
-    "organizational"
-  ]
+    "head",
+    "region",
+    "colony",
+    "organization"
+  ],
+  "fix": "07 few-shot retry"
 }

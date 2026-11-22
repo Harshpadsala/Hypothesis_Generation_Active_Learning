@@ -81,58 +81,7 @@
       ],
       "duplicate": false,
       "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
-    },
-    {
-      "keyword": "hypertension",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "pressure",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-        },
-        {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        }
-      ],
-      "duplicate": false,
-      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
-    },
-    {
-      "keyword": "eclampsia",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hypertension",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
-        },
-        {
-          "keyword": "proteinuria",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Proteinuria is observed in 75% of patients with available data and does not differ significantly between patients with hypoalbuminemia and those with albumin > 30 g/L, indicating protein loss as a possible biomarker of local and systemic inflammation worthwhile to evaluate disease severity in COVID-19."
-        },
-        {
-          "keyword": "seizures",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Eclampsia is a severe complication of pregnancy characterized by the presence of hypertension and either proteinuria or other systemic disturbance, often accompanied by seizures."
     }
   ],
-  "definition": "Cryptenamine, a mixture of veratrum alkaloids, induces hypotension by acting upon sensory hypotensive receptors and is used in the management of severe hypertension, including eclampsia, often in combination with other agents like hydralazine."
+  "definition": "Cryptenamine, a mixture of veratrum alkaloids, induces physiological hypotension by acting upon sensory hypotensive receptors."
 }

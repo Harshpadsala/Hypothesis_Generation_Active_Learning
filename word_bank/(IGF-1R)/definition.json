@@ -1,13 +1,18 @@
 {
   "keyword": "(IGF-1R)",
-  "definition": "IGF-1R is a receptor involved in the proliferation, survival, and differentiation of various cell types and is implicated in the occurrence and development of multiple types of malignancies, potentially serving as a predictive biomarker for radiosensitivity in certain cancers.",
+  "search_phrase": "IGF-1R",
+  "search_forms": [
+    "(IGF-1R)",
+    "IGF-1R"
+  ],
+  "definition": "IGF-1R is a transmembrane receptor tyrosine kinase that mediates insulin-like growth factor I (IGF-1) and IGF-2 signaling, involved in cellular processes such as proliferation, survival, and mitogenesis, and implicated in cancer development and acquired resistance to therapies.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "kinase",
     "receptor",
-    "proliferation",
-    "survival",
-    "differentiation",
-    "malignancies"
+    "IGF-1",
+    "IGF-2",
+    "signaling"
   ]
 }

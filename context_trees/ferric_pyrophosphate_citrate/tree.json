@@ -1,7 +1,159 @@
 {
   "keyword": "ferric_pyrophosphate_citrate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "hemodialysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "circuit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A path or network through which an electric current flows, used in various contexts such as legal circuits, musical performances, medical procedures, and semiconductor manufacturing."
+        },
+        {
+          "keyword": "kidney",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The kidney is a vital organ responsible for filtering waste products from the blood and regulating electrolyte balance, blood pressure, and fluid balance in the body."
+        },
+        {
+          "keyword": "purification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
+        },
+        {
+          "keyword": "motors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Motors are mechanical devices that convert energy into motion, used in various applications such as electrical machines, sound generating systems, vehicle components, and temperature control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hemodialysis is a medical application that uses an extracorporeal circuit and an artificial kidney to replace kidney function, involving blood purification and reinjection into the patient, often utilizing stepper motors for blood pump control."
+    },
+    {
+      "keyword": "concentration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "density",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
+        },
+        {
+          "keyword": "biomarkers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biomarkers are measurable indicators of the severity or presence of a disease, used for diagnosis, prognosis, and monitoring treatment response."
+        }
+      ],
+      "duplicate": false,
+      "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+    },
+    {
+      "keyword": "supplementation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "materials",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "materials are studied in the context of parabolic distributed parameter systems with space-dependent thermal conductivity, focusing on the problems of state feedback and observer-based output feedback for fixed-time stabilisation, inspired by the heat conduction process of rods with nonhomogenous materials and irregularly shaped domains"
+        },
+        {
+          "keyword": "information",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Information is data or details that can be used to gain knowledge or make decisions."
+        },
+        {
+          "keyword": "features",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Features refer to the characteristics revealed through spectroscopy, photometry, polarization, and solutions in various scientific contexts, including non-zero torsion gravitational fields, Dirac equation solutions, and DBE oscillator behavior."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Supplementation is the act of adding additional materials, information, or features to enhance or complete an existing system, process, or structure."
+    },
+    {
+      "keyword": "agents",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+    }
+  ],
+  "definition": "Ferric pyrophosphate citrate is a unique form of iron therapy indicated to maintain iron balance and hemoglobin concentration in adult hemodialysis patients, reducing the need for supplemental intravenous iron use and erythropoiesis-stimulating agents, while improving quality of life and reducing hospitalizations and deaths."
 }

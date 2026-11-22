@@ -1,7 +1,208 @@
 {
   "keyword": "farnesyl_thiopyrophosphate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "farnesyl",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pyrophosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pyrophosphate is a chemical compound that plays a role in various biological processes, including as a byproduct of ATP hydrolysis and as a substrate in certain enzymatic reactions."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "prenylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prenylation is a post-translational modification involving the attachment of hydrophobic isoprenoid groups, such as farnesyl or geranylgeranyl, to proteins, which is essential for their proper localization and function within the cell."
+        },
+        {
+          "keyword": "sterols",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sterols are structural and functional components of eukaryotic cell membranes, universally present in large amounts in eukaryotic plasma membranes and absent in prokaryotic membranes, with unique properties in increasing lipid order while maintaining fluidity and diffusion rates."
+        },
+        {
+          "keyword": "ubiquinones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ubiquinones are partially inserted within the channel, typically sitting lower and distributed around the hydrophilic 'kink', with their headgroups not ligated to required proton-donor ligands for reduction, observed across various species and states of complex I."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Farnesyl refers to a 15-carbon isoprenoid compound that is a key intermediate in the mevalonate pathway, used for the prenylation of proteins and involved in the synthesis of sterols, ubiquinones, dolichols, and some hemes."
+    },
+    {
+      "keyword": "thiopyrophosphate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bioisostere",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A bioisostere is a compound or functional group that can mimic the biological properties of another compound, often used in medicinal chemistry to improve drug properties such as solubility, stability, or reduce toxicity."
+        },
+        {
+          "keyword": "thiophosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thiophosphate is identified as the linkage in a phosphoenzyme formed during the catalysis of B. cereus phosphatidyl-inositol-specific phospholipase C, characterized by its chemical lability and resistance to dephosphorylation, with the phosphate likely linked to Cys119."
+        },
+        {
+          "keyword": "pyrophosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pyrophosphate is a chemical compound that plays a role in various biological processes, including as a byproduct of ATP hydrolysis and as a substrate in certain enzymatic reactions."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "prenyltransferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prenyltransferase is an enzyme that catalyzes the transfer of prenyl groups to proteins, involved in processes such as vitamin K synthesis, HMG CoA reductase regulation, and the posttranslational lipidation of Rho GTPases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thiopyrophosphate is a bioisostere of pyrophosphate, where the pyrophosphate moiety is replaced with a thiophosphate group, as demonstrated by the synthesis of thioanalogues of isopentenyl pyrophosphate (IPP) and farnesyl thiopyrophosphate (FsPP), which are involved in immune responses and prenyltransferase reactions."
+    },
+    {
+      "keyword": "prenyltransferases",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "superfamily",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Superfamily is a taxonomic rank in biological classification that is above family and below order, representing a group of related families."
+        },
+        {
+          "keyword": "groups",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, 'groups' refer to collections of entities that share common characteristics or are organized for a specific purpose, such as constituent groups of a publication, numerical flux functions, research groups, sensor node coalitions, and user groups in communication networks."
+        },
+        {
+          "keyword": "acceptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acceptors are entities that receive or take up substances, such as phosphate acceptors in bioenergetics, lipoprotein acceptors in reverse cholesterol transport, or electron acceptors in redox reactions."
+        },
+        {
+          "keyword": "chlorophylls",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chlorophylls are pigments involved in photosynthesis, whose levels and ratios can indicate photosynthetic performance and are affected by environmental factors such as water supply and pollution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Prenyltransferases are integral membrane enzymes belonging to the UbiA superfamily that catalyze the covalent attachment of isoprenoid groups to aromatic acceptors, generating a diverse range of molecules including ubiquinones, chlorophylls, hemes, vitamin E, and vitamin K."
+    },
+    {
+      "keyword": "site",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "apparatus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apparatus is a general term for devices or equipment used for a specific purpose, often in scientific experiments or medical procedures."
+        },
+        {
+          "keyword": "insulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulation refers to materials and methods used to prevent the transfer of heat, sound, or electricity, commonly applied in construction, electronics, and environmental control to enhance energy efficiency and safety."
+        },
+        {
+          "keyword": "network",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
+    },
+    {
+      "keyword": "crystallized",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "state",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "lattice",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lattice refers to a structured array or grid used in various contexts such as path planning algorithms, wind speed measurement structures, and material characterization."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Crystallized refers to a solid state of a substance where the constituents are arranged in a highly ordered microscopic structure, forming a crystal lattice that extends in all directions."
+    }
+  ],
+  "definition": "Farnesyl thiopyrophosphate is a molecule bound to the active site of prenyltransferases in crystallized structures, playing a role in the understanding of prenyltransferase reactions."
 }

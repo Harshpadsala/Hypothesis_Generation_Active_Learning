@@ -1,11 +1,16 @@
 {
   "keyword": "line",
-  "definition": "A straight path or a boundary that is used in various contexts such as defining the trajectory of objects, boundaries in data analysis, and connections in communication protocols.",
+  "search_phrase": "line",
+  "search_forms": [
+    "line"
+  ],
+  "definition": "line refers to a straight path or boundary that is used in various contexts such as data analysis, quantum communication, and historical road segmentation.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "trajectory",
     "analysis",
-    "protocols"
-  ]
+    "communication",
+    "segmentation"
+  ],
+  "fix": "07 few-shot retry"
 }

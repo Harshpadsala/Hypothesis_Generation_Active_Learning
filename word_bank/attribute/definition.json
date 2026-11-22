@@ -1,10 +1,14 @@
 {
   "keyword": "attribute",
-  "definition": "An inherent or typical distinguishing feature belonging to a person, place, or thing.",
+  "search_phrase": "attribute",
+  "search_forms": [
+    "attribute"
+  ],
+  "definition": "Attribute refers to a characteristic common to all members of a class, rather than a specific value for an instance.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "feature",
-    "thing"
-  ]
+    "class"
+  ],
+  "fix": "07 few-shot retry"
 }

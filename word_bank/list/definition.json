@@ -1,12 +1,17 @@
 {
   "keyword": "list",
-  "definition": "A compilation of items, such as technologies, research challenges, parameters, or musical numbers, systematically organized for reference or consideration.",
+  "search_phrase": "list",
+  "search_forms": [
+    "list"
+  ],
+  "definition": "List refers to a compilation of items, information, or entities that are often organized for reference, analysis, or communication purposes.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "technologies",
-    "challenges",
-    "parameters",
-    "numbers"
-  ]
+    "compilation",
+    "items",
+    "information",
+    "entities"
+  ],
+  "fix": "07 few-shot retry"
 }

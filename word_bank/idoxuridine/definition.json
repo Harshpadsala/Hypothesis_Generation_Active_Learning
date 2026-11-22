@@ -1,11 +1,15 @@
 {
   "keyword": "idoxuridine",
-  "definition": "Iodo-2\u2032-deoxyuridine, a thymidine analog used as an antiviral drug, particularly effective in treating herpes simplex virus infections and indicated for ocular use.",
+  "search_phrase": "idoxuridine",
+  "search_forms": [
+    "idoxuridine"
+  ],
+  "definition": "Idoxuridine is an antiviral drug used in the treatment of herpes simplex virus infections.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "analog",
-    "drug",
+    "antiviral",
     "virus"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

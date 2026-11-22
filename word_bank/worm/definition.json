@@ -1,13 +1,18 @@
 {
   "keyword": "worm",
-  "definition": "A cylindrical parasitic organism that can cause infestations in humans and animals, often leading to health issues and requiring medical treatment.",
+  "search_phrase": "worm",
+  "search_forms": [
+    "worm"
+  ],
+  "definition": "Worm is a slender, elongated, soft-bodied invertebrate typically found in soil or aquatic environments, often used in both natural and processed forms like ply wood, veneer, and ply-board, and can be affected by defects such as knots and delaminations.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "parasitic",
-    "organism",
-    "infestations",
-    "issues",
-    "treatment"
-  ]
+    "invertebrate",
+    "soil",
+    "environments",
+    "wood",
+    "veneer"
+  ],
+  "fix": "07 few-shot retry"
 }

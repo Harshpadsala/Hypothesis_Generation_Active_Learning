@@ -1,7 +1,159 @@
 {
   "keyword": "nicotinamide_mononucleotide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "mononucleotide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mononucleotide refers to a single nucleotide molecule that serves as the basic building block of nucleic acids and is involved in various biological processes such as DNA replication and energy transfer."
+    },
+    {
+      "keyword": "NAD+",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transferase is an enzyme that catalyzes the transfer of specific functional groups from one molecule to another."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NAD+ is a critical redox cofactor involved in enzyme activities such as ADP ribosyl transferase activation after chemotherapy in cancer patients and is essential for processes like alcohol oxidation and aldehyde or ketone reduction."
+    },
+    {
+      "keyword": "adenylyltransferase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "NMN",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "NMN is nicotinamide mononucleotide, a precursor of nicotinamide adenine dinucleotide (NAD+), involved in various biological processes including NAD+ synthesis, immune response modulation, and potential therapeutic applications for aging and disease."
+        },
+        {
+          "keyword": "NAD+",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "NAD+ is a critical redox cofactor involved in enzyme activities such as ADP ribosyl transferase activation after chemotherapy in cancer patients and is essential for processes like alcohol oxidation and aldehyde or ketone reduction."
+        },
+        {
+          "keyword": "ATP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adenylyltransferase catalyzes the condensation of NMN with ATP to generate NAD+."
+    },
+    {
+      "keyword": "neuroprotection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+        },
+        {
+          "keyword": "degeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
+        },
+        {
+          "keyword": "stroke",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "sclerosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sclerosis is a pathological condition characterized by the hardening and loss of elasticity of tissue, often affecting the brain and spinal cord in multiple sclerosis, and the joints in osteoarthritis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neuroprotection refers to mechanisms and strategies that guard against or mitigate neuronal injury or degeneration, often explored in the context of diseases like stroke, Parkinson's disease, and multiple sclerosis."
+    },
+    {
+      "keyword": "neovascularization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "angiogenesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
+        },
+        {
+          "keyword": "(VEGF)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "VEGF expression can be detected in regenerated nerves, with increased positive expression peaking at 4 weeks post-surgery, especially enhanced in the ultrashortwave therapy group compared to BMSC and DMEM groups, indicating its role in promoting Schwann cell differentiation and proliferation, and providing increased blood supply for nerve regeneration."
+        },
+        {
+          "keyword": "disc",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A disc is used in various biomedical and technological applications, including prosthetic devices, energy generation, and data storage systems, as well as in the context of fault-tolerant control systems and magnetic resonance imaging."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neovascularization refers to the formation of new blood vessels, typically in the context of pathological angiogenesis associated with diseases such as retinopathy, intervertebral disc degeneration, and choroidal neovascularization."
+    }
+  ],
+  "definition": "Nicotinamide mononucleotide is a precursor of nicotinamide adenine dinucleotide (NAD+) and is involved in the NAD+ salvage pathway, with roles in neuroprotection, neovascularization, and mitochondrial function."
 }

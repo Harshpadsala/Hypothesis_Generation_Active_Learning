@@ -1,7 +1,145 @@
 {
   "keyword": "uridine_diphosphate_glucose",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "sugar",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "crystalline",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Crystalline refers to a structured, solid state of matter characterized by a well-ordered arrangement of atoms or molecules, often resulting in a rigid and fixed shape."
+        },
+        {
+          "keyword": "sweetener",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A sweetener is a substance used to impart sweetness, often employed as a sugar substitute in foods and beverages, with various types including artificial sweeteners like aspartame and sucralose, and natural alternatives like stevia."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+    },
+    {
+      "keyword": "donor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Donor refers to an individual or entity that provides something, such as blood, organs, or tissues, for transplantation or medical use."
+    },
+    {
+      "keyword": "glycosylation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugars",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugars are organic compounds that include simple sugars like glucose and complex carbohydrates, which are metabolized by the body for energy, and are known to influence various physiological processes and are a component of many foods and pharmaceuticals."
+        },
+        {
+          "keyword": "apparatus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apparatus is a general term for devices or equipment used for a specific purpose, often in scientific experiments or medical procedures."
+        },
+        {
+          "keyword": "reticulum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The reticulum is a cellular organelle involved in protein synthesis and modification, particularly in the context of calcium cycling through the sarcoplasmic reticulum and overall regulation of cardiac function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycosylation is a biochemical process involving the addition of sugar molecules to proteins, affecting their function and localization, associated with various pathologies in humans and diverse biological systems."
+    },
+    {
+      "keyword": "synthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+    },
+    {
+      "keyword": "glucose-1-phosphate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycolysis is a metabolic pathway that involves the breakdown of glucose to produce energy, ATP, and metabolic intermediates, and is linked to various physiological processes and conditions such as neuronal function, cancer metabolism, and energy production in red blood cells."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
+        },
+        {
+          "keyword": "isomerase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isomerase is an enzyme that catalyzes the isomerization of molecules, including the conversion of glucose-6-phosphate to fructose-6-phosphate by glucose phosphate isomerase and the isomerization of double bonds in unsaturated fatty acids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glucose-1-phosphate is a metabolite involved in glycolysis and the tricarboxylic acid (TCA) cycle, and is produced from glucose-6-phosphate by the enzyme phosphoglucose isomerase."
+    }
+  ],
+  "definition": "Uridine diphosphate glucose is a nucleotide sugar involved in glycosylation processes and serves as a glucose donor in the synthesis of glycoproteins and polysaccharides."
 }

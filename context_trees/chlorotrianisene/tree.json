@@ -3,92 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "(BMD)",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "density",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
-        },
-        {
-          "keyword": "osteoporosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
-        },
-        {
-          "keyword": "absorptiometry",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Absorptiometry is a technique used to measure the extent of biofilm removal from water tubes using ultrasound pulses, assess levels of metals in blood and urine, and evaluate bone mineral density in various medical conditions."
-        },
-        {
-          "keyword": "glucocorticoid",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
-        },
-        {
-          "keyword": "osteoprotegerin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "osteoprotegerin is a soluble member of the tumor necrosis factor receptor family that acts as a decoy receptor for receptor activator of nuclear factor \u03baB ligand (RANKL), inhibiting osteoclastogenesis and osteoclast activity, and is involved in bone remodeling and potentially in the regulation of vascular calcification and inflammation-related processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bone mineral density (BMD) is a measure of the amount of minerals (mainly calcium) in a specific volume of bone, used as an indicator of bone strength and osteoporosis risk."
-    },
-    {
-      "keyword": "osteoporosis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "deterioration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Deterioration refers to a decline in function, condition, or quality, often observed in various contexts such as physical health, system performance, or material integrity."
-        },
-        {
-          "keyword": "fractures",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fractures are breaks or cracks in bones or other rigid structures such as teeth or ceramics, often resulting from trauma, disease, or repetitive stress."
-        },
-        {
-          "keyword": "matrix",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
-        },
-        {
-          "keyword": "model",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A functional model and a complete unitary invariant for a pure tetrablock contraction are constructed, with fundamental operators playing a significant role."
-        },
-        {
-          "keyword": "pattern",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pattern refers to a consistent and repeatable arrangement or sequence, such as an A-line or B-line pattern observed in ultrasound diagnostics, a synchronized formation in multi-agent systems, or a specific switching sequence in electronic control systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Osteoporosis is a frequent bone disease without typical early symptoms but with serious complications such as low-energy bone fractures."
-    },
-    {
       "keyword": "estrogen",
       "depth": 2,
       "children": [
@@ -103,7 +17,7 @@
           "keyword": "density",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
         },
         {
@@ -118,27 +32,70 @@
       "definition": "Estrogen is a steroid hormone that plays a critical role in the development and regulation of the female reproductive system and secondary sexual characteristics, and is involved in various physiological processes including bone density maintenance, cardiovascular health, and immune system modulation."
     },
     {
-      "keyword": "oophorectomy",
+      "keyword": "gonadotropin-inhibiting",
       "depth": 2,
       "children": [
         {
-          "keyword": "procedure",
+          "keyword": "(RFRP-3)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A methodical process or series of actions conducted to achieve a specific end, often utilized in medical and technical contexts such as surgical operations, data processing, or experimental setups."
+          "definition": "RFRP-3, also known as the mammalian ortholog of avian gonadotropin-inhibitory hormone (GnIH), is a neuropeptide that inhibits gonadotropin-releasing hormone (GnRH) secretion and has a role in the regulation of reproduction, with evidence suggesting an orexigenic action in males and a detrimental impact on metabolic homeostasis when NPFF1R signaling is absent."
         },
         {
-          "keyword": "ovaries",
+          "keyword": "melatonin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ovaries are organs that undergo hormonal changes causing rapid physical development during puberty in females, are involved in the menstrual cycle, and can develop conditions such as polycystic ovary disease (PCOD) and ovarian cancer."
+          "definition": "Melatonin is a hormone synthesized and secreted principally by the pineal gland at night under normal environmental conditions, regulating day and night rhythms, inhibiting tumor development, and regulating immunity."
         }
       ],
       "duplicate": false,
-      "definition": "Oophorectomy is a surgical procedure involving the removal of one or both ovaries."
+      "definition": "Gonadotropin-inhibiting refers to substances that suppress gonadotropin-induced ovulation and function through mechanisms involving melatonin and RF-amide-related peptide-3 (RFRP-3), which is part of the arginine phenylalanine-amide related peptide (RFRP) family and influences reproductive seasonality in seasonal breeding species."
+    },
+    {
+      "keyword": "anti-oestrogen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "counteracts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Counteracts refers to the action of offsetting or neutralizing an effect, influence, or force"
+        },
+        {
+          "keyword": "oestrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oestrogen is a steroid hormone that plays a critical role in the regulation of the menstrual cycle and reproductive system, as well as in the growth and progression of breast and endometrial cancers, mediated by oestrogen receptors."
+        },
+        {
+          "keyword": "therapies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapies encompass the use of stem cells for cardiac diseases, optimization of cancer therapies through mathematical models, development of novel mathematical models for CML hematopoiesis and TKI treatment, exploration of drug effects on postprandial glucose levels and carotid artery atherosclerosis, and the application of various medical and surgical therapies for conditions such as NOWS, chronic HBV infection, and breast cancer."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "anti-oestrogen is a compound that counteracts the effects of oestrogen, often used in therapies for conditions like breast cancer and psoriatic arthritis."
     }
   ],
-  "definition": "Chlorotrianisene inhibits bone loss, delays the atrophy of uterus induced by oophorectomy, and has protective effects on bone similar to other estrogen preparations."
+  "definition": "Chlorotrianisene is a synthetic, nonsteroidal estrogen analogue that inhibits pituitary gonadotropin without exhibiting estrogenic, progestogenic, or androgenic activity, and is used to suppress testosterone in patients."
 }

@@ -1,11 +1,17 @@
 {
   "keyword": "carotuximab",
-  "definition": "Carotuximab is a humanized monoclonal antibody that potently inhibits CD105-mediated signaling, originally developed for clinical use as an anti-angiogenic agent.",
+  "search_phrase": "carotuximab",
+  "search_forms": [
+    "carotuximab"
+  ],
+  "definition": "Carotuximab is a monoclonal antibody that targets endoglin, an essential angiogenic target highly expressed on proliferating endothelium and both tumor vessels and tumor cells, with potential to complement VEGFR tyrosine kinase inhibitors in the treatment of soft tissue sarcoma and liver diseases.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "antibody",
-    "signaling",
-    "agent"
+    "endoglin",
+    "angiogenesis",
+    "VEGFR",
+    "inhibitors"
   ]
 }

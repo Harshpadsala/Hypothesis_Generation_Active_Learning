@@ -1,7 +1,79 @@
 {
   "keyword": "etiprednol_dicloacetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "corticosteroid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "cortisol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cortisol is a steroid hormone produced in the human body by the adrenal gland in response to elevated levels of stress, with normal levels ranging from 6-23 microgram per deciliter."
+        },
+        {
+          "keyword": "glucocorticoid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
+        },
+        {
+          "keyword": "suppression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
+    },
+    {
+      "keyword": "17\u03b1-dichloroacetyl",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pharmacophore",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A pharmacophore represents the spatial arrangement of functional groups in a molecule necessary to mediate a biological effect, often used in ligand-based drug design and virtual screening."
+        },
+        {
+          "keyword": "molecular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Molecular refers to the basic unit of a chemical element or compound, playing a critical role in biological processes, disease mechanisms, and technological applications such as molecular diagnostics, drug design, and genetic analysis."
+        },
+        {
+          "keyword": "softness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Softness refers to the quality of being easily deformed or yielding under pressure, often used to describe the physical characteristics of materials, tissues, or surfaces, and is associated with flexibility, malleability, and a lack of hardness."
+        },
+        {
+          "keyword": "SCs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SCs refers to a modified shear compression specimen used for microstructural analyses and strain measurements in OFHC copper samples during dynamic loading, exhibiting localization within a flat gage section."
+        }
+      ],
+      "duplicate": false,
+      "definition": "17\u03b1-dichloroacetyl is a unique pharmacophore and source of molecular softness in the design of highly potent SCs."
+    }
+  ],
+  "definition": "Etiprednol dicloacetate is a novel soft corticosteroid designed using the 'inactive metabolite' approach, characterized by a 17\u03b1-dichloroacetyl function that contributes to its softness."
 }

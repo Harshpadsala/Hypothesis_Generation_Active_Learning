@@ -3,129 +3,199 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "damaging",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "harm",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "effects",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "entities",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Entities refer to distinct components, structures, or units such as micro bumps in TSV interposer packages, entities in a three-dimensional finite element mode, or different weights in control design algorithms."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "Damaging refers to actions or processes that cause harm or negative effects to systems, structures, or biological entities."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
-      "keyword": "analog",
+      "keyword": "6-hydroxymethylacylfulvene",
       "depth": 2,
       "children": [
         {
-          "keyword": "representation",
+          "keyword": "analogue",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+          "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
         },
         {
-          "keyword": "similar",
+          "keyword": "cytotoxicity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+          "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
         },
         {
-          "keyword": "choices",
+          "keyword": "tumors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
+          "definition": "Tumors are characterized by uncontrolled cell division and the potential to metastasize, often causing pressure on surrounding tissues such as the stomach."
+        },
+        {
+          "keyword": "index",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "index is an ordered arrangement of items used to identify or locate specific entities or data points."
         }
       ],
       "duplicate": false,
-      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+      "definition": "6-hydroxymethylacylfulvene (MGI-114) is a semisynthetic analogue of the toxin illudin S, a product of the Omphalotus mushroom, that induces cytotoxicity in a variety of solid tumors in vivo and has been shown to be a potent cytotoxic agent with an improved therapeutic index."
     },
     {
-      "keyword": "(TC-NER)",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "cross-linking",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "bonding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bonding refers to the process of forming connections or relationships, either in a biological context such as calcium ion bonding with organic and inorganic molecules, or in various applications like channel bonding in WLANs, or in the context of executive contracts and family ties."
-        },
-        {
-          "keyword": "stability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
-        },
-        {
-          "keyword": "functionality",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Functionality refers to the capacity of a system, component, or process to perform its intended purpose or function, often emphasized in the context of software packages, medical treatments, or biological systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cross-linking refers to the chemical process where two or more molecules are bonded together, often resulting in changes in physical properties such as increased stability or altered functionality, as seen in various biological systems, materials science, and industrial applications."
-    },
-    {
-      "keyword": "breaks",
+      "keyword": "HMAF",
       "depth": 2,
       "children": [
         {
-          "keyword": "operations",
+          "keyword": "fluid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Operations refer to the various processes and actions involved in the functioning and management of systems, including the monitoring, control, and manipulation of entities such as nanoparticles, lasers, and chemicals."
+          "definition": "A fluid-based model is used to describe the evolution of roles of mobile nodes in relation to user behaviors and the optimization of delivery latency versus energy consumption in ICN-based 5G D2D caching strategies."
         },
         {
-          "keyword": "transmission",
+          "keyword": "detection",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transmission refers to the process of conveying or transferring something, such as signals, information, or pathogens, from one place to another or from one entity to another."
+          "definition": "Detection is the identification of quasi-periodic oscillations (QPOs) in the gamma-ray light curve of 3C 454.3, with a dominant period of approximately 47 days, and simultaneous marginal detection in optical light curves."
         },
         {
-          "keyword": "flow",
+          "keyword": "sequences",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+          "definition": "Sequences refer to ordered lists of elements or events, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "breaks refers to a process or action that interrupts continuity, such as in system operations, signal transmission, or data flow."
+      "definition": "HMAF is hyperimmune mouse ascites fluid, a biological product used for immunological detection and mapping of viral protein coding sequences, particularly in the context of viral research and cancer treatment."
+    },
+    {
+      "keyword": "114",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "births",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Births refer to the process of bringing forth offspring from a female organism, typically resulting in the delivery of a newborn."
+        },
+        {
+          "keyword": "indicated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "indicated is the necessity for all mobile robots to spontaneously converge to the desired formation pattern in leaderless formation control problems."
+        },
+        {
+          "keyword": "strategy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strategy is a planned series of actions designed to achieve a particular goal, as demonstrated in various contexts such as numerical solutions, acoustic bandgap formation, Hardy\u2013Rellich inequality proof, treatment strategy for appendicitis, waveguide fabrication, metacognition analysis, and others."
+        },
+        {
+          "keyword": "prevention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevention refers to strategies and measures implemented to avoid, reduce, or mitigate the occurrence, spread, or impact of diseases, accidents, or other adverse events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "114 refers to a volume number in a scientific journal, specifically Journal of Women's Health, where a study on strategies to reduce medically indicated preterm births was published."
+    },
+    {
+      "keyword": "repair",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "maintenance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "maintenance is the process of preserving and maintaining an operational state or condition, often involving regular checks, repairs, and updates to prevent deterioration or failure."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "scan",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Scan is the process of systematically examining or reviewing something in detail, often to gather information or assess its condition, as applied in various medical and technological contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
     }
   ],
-  "definition": "Irofulven is a DNA damaging semi-synthetic analog of Illudin S, characterized by its unique mechanism of action, potential to overcome multi-drug resistance, and induction of DNA interstrand cross-linking and double strand breaks, which is recognized by Transcription-Coupled Nucleotide Excision Repair (TC-NER) pathway."
+  "definition": "Irofulven (6-hydroxymethylacylfulvene, HMAF, MGI 114) is a novel antitumor agent currently undergoing clinical trials in hormone-refractory prostate cancer, demonstrating selective toxicity towards malignant tumors and sensitivity in cells with impaired nucleotide excision repair (NER), particularly those with ERCC2/3 mutations."
 }

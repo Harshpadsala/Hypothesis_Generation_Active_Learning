@@ -1,10 +1,18 @@
 {
   "keyword": "covers",
-  "definition": "Refers to the act of enveloping or encompassing something, often used in contexts such as geographical areas, publications, or products.",
+  "search_phrase": "covers",
+  "search_forms": [
+    "covers"
+  ],
+  "definition": "covers the required frequencies for dual-band WLAN applications with isolation higher than 15dB",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "area",
-    "publication"
-  ]
+    "bandwidth",
+    "isolation",
+    "WLAN",
+    "frequencies",
+    "antennas"
+  ],
+  "fix": "07 few-shot retry"
 }

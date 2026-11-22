@@ -1,7 +1,136 @@
 {
   "keyword": "mycophenolic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "(IMPDH)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dehydrogenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+        },
+        {
+          "keyword": "IMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IMP is involved in the regulation of cAMP, protein kinase B, phosphatidylinositol 3-kinase, and has applications in lithium treatment for bipolar disorder and neurodegenerative diseases, as well as in the construction of 2-variable meromorphic p-adic L-functions and RFQ resonant structures."
+        },
+        {
+          "keyword": "XMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "XMP, or xanthosine 5\u2032-monophosphate, is a substrate for inosine monophosphate dehydrogenase (IMPDH) and is involved in the de novo synthesis of guanine nucleotides by converting inosine monophosphate (IMP) to xanthosine monophosphate (XMP) with the concomitant reduction of NAD+."
+        },
+        {
+          "keyword": "NAD",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "NAD, a coenzyme involved in redox reactions, is synthesized from niacin and plays a major role in energy production in cells, stimulating neurotransmitter production, and is a substrate for PARP-1, with polymorphisms potentially linked to disease susceptibility."
+        },
+        {
+          "keyword": "monophosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate is involved in the suppression of interleukin 1-induced synthesis of matrix metalloproteinases in human uterine cervical fibroblasts and shows strong binding affinity in molecular docking studies on H. pylori inosine 5\u2032-monophosphate dehydrogenase."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IMPDH is an enzyme that catalyzes the oxidation of IMP to XMP with the concomitant reduction of NAD, playing a key role in guanine nucleotide biosynthesis."
+    },
+    {
+      "keyword": "medicine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "diagnosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnosis is the process of identifying the nature of an illness or other problem by examination of the symptoms."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        },
+        {
+          "keyword": "prevention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevention refers to strategies and measures implemented to avoid, reduce, or mitigate the occurrence, spread, or impact of diseases, accidents, or other adverse events."
+        },
+        {
+          "keyword": "knowledge",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Knowledge encompasses understanding of various scientific phenomena, design principles, and material properties across multiple disciplines such as photonics, semiconductors, and materials science."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Medicine is a field that encompasses the application of scientific knowledge, including biology, chemistry, and physics, for the diagnosis, treatment, and prevention of disease."
+    }
+  ],
+  "definition": "Mycophenolic acid is an immunosuppressive agent that inhibits inosine monophosphate dehydrogenase (IMPDH), affecting oocyte meiotic and developmental competences, and is used in conjunction with other immunosuppressants like tacrolimus and prednisone in transplant medicine."
 }

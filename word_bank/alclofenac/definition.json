@@ -1,13 +1,16 @@
 {
   "keyword": "alclofenac",
-  "definition": "Alclofenac is an anti-inflammatory agent that does not display solubilization ability like other NSAIDs in high ionic strength solutions and has a specific interaction with the arylalcanoic acid structure, inhibits ALDO 18\u03b2\u2010glucuronidation, and is effective in reducing menstrual blood loss associated with IUD use.",
+  "search_phrase": "alclofenac",
+  "search_forms": [
+    "alclofenac"
+  ],
+  "definition": "Alclofenac is a non-steroidal anti-inflammatory drug used for its analgesic and anti-inflammatory properties, often compared with other agents like indomethacin and aspirin, and used in the treatment of rheumatoid arthritis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "drug",
+    "analgesic",
     "anti-inflammatory",
-    "solubilization",
-    "acid",
-    "18\u03b2\u2010glucuronidation",
-    "loss"
+    "arthritis"
   ]
 }

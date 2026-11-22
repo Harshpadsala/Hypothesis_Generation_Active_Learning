@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,10 +19,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "pathway",
@@ -93,29 +93,29 @@
           "definition": "Interferes refers to the disruption or disturbance caused by one process or entity to another, affecting the normal function or outcome, as seen in various contexts such as signal interference, material interference during growth, and the interference of substances in biological systems."
         },
         {
-          "keyword": "action",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
-        },
-        {
-          "keyword": "binding",
+          "keyword": "physiological",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Physiological refers to the functions and activities of living organisms, including the body's responses and processes such as metabolism, growth, and adaptation."
         },
         {
-          "keyword": "receptor",
+          "keyword": "biochemical",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Biochemical refers to the branch of science that explores the chemical processes and substances within and related to living organisms, as evidenced by studies on the biochemical compositions of gallstones, DNA replication in cancer cells, and the effects of biochemical markers on various diseases."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         }
       ],
       "duplicate": false,
-      "definition": "An antagonist is a substance that interferes with or inhibits the physiological action of another, often by binding to and blocking a receptor."
+      "definition": "An antagonist is a substance that interferes with or inhibits the physiological or biochemical activity of another, often by binding to and blocking receptors."
     },
     {
       "keyword": "carcinoma",

@@ -1,13 +1,15 @@
 {
   "keyword": "oxyphencyclimine",
-  "definition": "Oxyphencyclimine is an anticholinergic drug that inhibits gastric secretion and is used in the treatment of conditions like duodenal ulcers and gastroesophageal reflux, with effects on intestinal transport, bile salt conjugation, and secretion regulation.",
+  "search_phrase": "oxyphencyclimine",
+  "search_forms": [
+    "oxyphencyclimine"
+  ],
+  "definition": "Oxyphencyclimine is an anticholinergic drug used to inhibit gastric acid secretion.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "anticholinergic",
-    "secretion",
-    "ulcer",
-    "transport",
-    "salts"
-  ]
+    "secretion"
+  ],
+  "fix": "07 few-shot retry"
 }

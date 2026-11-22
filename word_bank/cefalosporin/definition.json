@@ -1,13 +1,16 @@
 {
   "keyword": "cefalosporin",
-  "definition": "Cefalosporin is a class of antibiotics to which certain bacterial strains, including extended-spectrum beta-lactamase producing Escherichia coli, Klebsiella pneumonia, and multi-drug resistant Acinetobacter baumannii, are highly sensitive, particularly when combined with beta-lactamase inhibitors, but resistant to ampicillin and Gentamicin.",
+  "search_phrase": "cefalosporin",
+  "search_forms": [
+    "cefalosporin"
+  ],
+  "definition": "Cefalosporin is a class of beta-lactam antibiotics that includes compounds such as cefazolin and ceftriaxone, which are resistant to beta-lactamase enzymes produced by certain bacteria, and are used to treat a variety of infections including those caused by anaerobic bacteria.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "antibiotics",
+    "cephalosporin",
     "beta-lactamase",
-    "coli",
-    "pneumonia",
-    "baumannii"
+    "bacteria"
   ]
 }

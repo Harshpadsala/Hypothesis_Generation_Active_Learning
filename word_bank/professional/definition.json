@@ -1,11 +1,18 @@
 {
   "keyword": "professional",
-  "definition": "A person engaged in a specific occupation, especially one requiring sustained specialized training, skill, and knowledge.",
+  "search_phrase": "professional",
+  "search_forms": [
+    "professional"
+  ],
+  "definition": "Professional refers to individuals engaged in a specific occupation, especially one requiring advanced training and formal education, often involving specialized knowledge and skills.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "occupation",
     "training",
-    "skill",
-    "knowledge"
-  ]
+    "education",
+    "knowledge",
+    "skills"
+  ],
+  "fix": "07 few-shot retry"
 }

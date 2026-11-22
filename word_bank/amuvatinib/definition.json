@@ -1,13 +1,17 @@
 {
   "keyword": "amuvatinib",
-  "definition": "Amuvatinib is a kinase inhibitor with activity against c-KIT, Axl, PDGFR\u03b1, and Rad51, showing potential antineoplastic activity and effects on EMT and BCSC characteristics in various cancer cell lines.",
+  "search_phrase": "amuvatinib",
+  "search_forms": [
+    "amuvatinib"
+  ],
+  "definition": "Amuvatinib is a multi-targeted tyrosine kinase inhibitor that selectively kills cells exposed to glucose starvation and has potential antineoplastic activity, particularly through the inhibition of AXL, which is involved in EMT induction and BCSC self-renewal, and through its activity against c-Kit, PDGFR\u03b1, and Rad51, which are associated with DNA repair and resistance to DNA-damaging agents.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitor",
-    "c-KIT",
-    "Axl",
-    "PDGFR\u03b1",
+    "AXL",
+    "EMT",
+    "BCSC",
     "Rad51"
   ]
 }

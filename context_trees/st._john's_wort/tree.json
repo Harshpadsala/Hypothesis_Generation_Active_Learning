@@ -1,7 +1,151 @@
 {
   "keyword": "st._john's_wort",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "wort",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "beer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Beer is a fermented beverage produced from cereal grains, primarily used as a raw material in the production of malted cereals for brewing and as a flavor and enzyme source in various industries."
+        },
+        {
+          "keyword": "fermentation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fermentation is a metabolic process that converts sugar to acids, gases, or alcohol in the absence of oxygen, often appreciated in the context of aging wine or leavening bread."
+        },
+        {
+          "keyword": "barley",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Barley is a cereal grain used in agriculture, beneficial for the production of various crops, and a component in brewing, as well as a potential biotemplating material for nanomaterial synthesis."
+        },
+        {
+          "keyword": "rice",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rice is a cereal grain widely cultivated for its edible starchy staple food, used in various culinary preparations such as stews, plate lunches, and as a component in traditional Hawaiian dishes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Wort is a substance used in brewing beer, derived from the fermentation of barley or rice, and also a term associated with various other contexts such as herbal remedies and agricultural products."
+    },
+    {
+      "keyword": "P450",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "xenobiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Xenobiotics are synthetic or natural chemicals, including drugs, pesticides, and other compounds, that are not produced endogenously and can include goitrogenic substances, environmental pollutants, and compounds involved in drug metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+    },
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    }
+  ],
+  "definition": "St. John's wort is an herbal remedy known for its potential interactions with protease inhibitors and its role in inducing cytochrome P450 enzymes, affecting drug metabolism."
 }

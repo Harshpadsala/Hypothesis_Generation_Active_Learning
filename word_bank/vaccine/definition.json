@@ -1,12 +1,16 @@
 {
   "keyword": "vaccine",
-  "definition": "A biological preparation that provides active acquired immunity to a particular disease by stimulating a person's immune response without causing the disease itself.",
+  "search_phrase": "vaccine",
+  "search_forms": [
+    "vaccine"
+  ],
+  "definition": "Vaccine is a biological preparation that provides active acquired immunity to a particular infectious disease by stimulating the body's immune response.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "immunity",
     "preparation",
-    "disease",
-    "response"
-  ]
+    "response",
+    "immunity"
+  ],
+  "fix": "07 few-shot retry"
 }

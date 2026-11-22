@@ -50,44 +50,72 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "time",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "progression",
+          "keyword": "VLDL",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+          "definition": "VLDL refers to very low-density lipoprotein, a type of lipoprotein particle in the blood that transports triglycerides synthesized in the liver to various tissues in the body."
         },
         {
-          "keyword": "efficacy",
+          "keyword": "steatosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Efficacy is the ability to produce a desired or intended result, often demonstrated through simulation or experimental results in various contexts such as control systems, medical treatments, and technological applications."
+          "definition": "Steatosis refers to the accumulation of fat in liver cells, typically associated with conditions such as nonalcoholic fatty liver disease (NAFLD) and characterized by histological features including hepatic steatosis, inflammation, and fibrosis."
         },
         {
-          "keyword": "treatment",
+          "keyword": "fibrosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+          "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
         }
       ],
       "duplicate": false,
-      "definition": "MTTP refers to the median time to progression, a measure of efficacy in cancer treatment indicating the median duration until disease progression is observed."
+      "definition": "MTTP is a microsomal triglyceride transfer protein involved in the assembly of very low-density lipoproteins (VLDL) in the liver and associated with hepatic steatosis and fibrosis."
     },
     {
       "keyword": "(HoFH)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "apheresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apheresis is the procedure used to remove blood from the body, separate or manipulate it in some manner, and then return it to the body."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "HoFH is a rare but life-threatening genetic disorder characterized by complete or near-complete LDLR deficiency, markedly elevated blood low-density lipoprotein cholesterol levels, and premature atherosclerotic cardiovascular disease, typically presenting with minimal response to traditional lipid-lowering therapies."
     },
     {
       "keyword": "mTOR",

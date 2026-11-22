@@ -1,7 +1,16 @@
 {
   "keyword": "phosphonopyruvate",
-  "definition": null,
+  "search_phrase": "phosphonopyruvate",
+  "search_forms": [
+    "phosphonopyruvate"
+  ],
+  "definition": "Phosphonopyruvate is an intermediate in the biosynthetic pathway of phosphonates, catalyzed by enzymes such as phosphoenolpyruvate mutase and phosphonopyruvate decarboxylase.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "pathway",
+    "mutase",
+    "decarboxylase"
+  ],
+  "fix": "07 few-shot retry"
 }

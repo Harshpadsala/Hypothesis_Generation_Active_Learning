@@ -1,9 +1,17 @@
 {
   "keyword": "(AIS)",
-  "definition": "AIS is a scoring system used to evaluate the severity of injuries sustained in road traffic accidents, incorporating both the Abbreviate Injury Score and Injury Severe Score for diagnosis and treatment purposes.",
+  "search_phrase": "AIS",
+  "search_forms": [
+    "(AIS)",
+    "AIS"
+  ],
+  "definition": "AIS refers to adolescent idiopathic scoliosis, a common childhood deformity characterized by a 3D spinal curvature of unknown cause, often leading to back pain and body image discontent.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "Score"
+    "curvature",
+    "cause",
+    "pain",
+    "discontent"
   ]
 }

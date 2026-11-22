@@ -1,0 +1,17 @@
+{
+  "keyword": "Organization",
+  "search_phrase": "Organization",
+  "search_forms": [
+    "Organization"
+  ],
+  "definition": "Organization refers to the structured group of individuals working together towards common goals, often within a business or institutional context, to achieve efficiency in operations and stability in development.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "group",
+    "individuals",
+    "business",
+    "institutional"
+  ],
+  "fix": "07 few-shot retry"
+}

@@ -3,6 +3,49 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "derivative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
+        },
+        {
+          "keyword": "concept",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concept refers to the foundational idea or theory that underpins various studies and discussions across different domains, including the understanding of asthma, the use of UAVs as a Service, the role of follicle-stimulating hormone in reproductive sciences, the semiotic status of things in traditional cultures, the design of bridge coupler structures, the taxation of capital gains, the simulation hypothesis, and the baby lung concept in ARDS."
+        },
+        {
+          "keyword": "originates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Originates is the point or place where something begins, arises, or is derived from."
+        },
+        {
+          "keyword": "on",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "On refers to the contact between a flag and a surface, typically air or wind, causing it to flutter."
+        },
+        {
+          "keyword": "modification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Derivative is a product, concept, or process that originates from or is based on another, often through modification or extension."
+    },
+    {
       "keyword": "methionine",
       "depth": 2,
       "children": [
@@ -25,7 +68,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sulfamonomethoxine (SMM) significantly inhibits soil respiration and affects urease activity in soil, with differential effects in rhizospheric versus non-rhizospheric conditions, and also influences myocardial enzyme activities and cardiac injury markers in heat-stressed mice."
+          "definition": "SMM refers to smooth muscle metaplasia, a process where smooth muscle cells replace other types of tissue, often observed in ovarian endometriosis and characterized by progressive replacement of tissue with smooth muscle cells."
         },
         {
           "keyword": "precursor",
@@ -37,6 +80,28 @@
       ],
       "duplicate": false,
       "definition": "Methionine is an essential amino acid that is involved in the initiation of protein synthesis and is a precursor to S-methyl methionine (SMM), which is used as a DMS precursor in the brewing industry."
+    },
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
     },
     {
       "keyword": "parasites",
@@ -75,113 +140,41 @@
       "definition": "Parasites are organisms that live on or in a host, often causing harm to the host and benefiting from the relationship."
     },
     {
-      "keyword": "vitro",
+      "keyword": "bacteria",
       "depth": 2,
       "children": [
         {
-          "keyword": "environment",
+          "keyword": "single-celled",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The environment encompasses various scientific and technological contexts including molecular information processing, supramolecular structures in cell nuclei, electromagnetic wave diffraction in slot-coupled systems, magnetic field considerations in astrophysics, and the design of SQUID systems in different settings."
+          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
         },
         {
-          "keyword": "experiments",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "tube",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "tube is a cylindrical structure used in various contexts such as hypersurfaces in quaternionic projective space, components in electrical circuits, and containers for biological samples."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "dish",
+          "keyword": "algorithms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A large, expensive apparatus used for viewing sporting events, specifically mentioned as a $100,000 device for watching games at the Rand Institute in Santa Monica."
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
         }
       ],
       "duplicate": false,
-      "definition": "vitro refers to experiments conducted in a controlled artificial environment outside a living organism, typically in a test tube or petri dish."
-    },
-    {
-      "keyword": "vivo",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "organism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that exhibits the characteristics of life, such as growth, reproduction, functional activity, and continuous change preceding death."
-        },
-        {
-          "keyword": "experiments",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Vivo refers to biological processes or experiments conducted within a living organism."
-    },
-    {
-      "keyword": "antiamoebic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "ornidazole",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ornidazole is a synthetic nitroimidazole derivative used in the treatment of infections caused by periodontopathic bacteria and has shown clinical efficacy in patients with active rheumatoid arthritis, well-tolerated with mild and manageable adverse events."
-        },
-        {
-          "keyword": "(PHMB)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "(PHMB) is a chemical compound that, when used in concentrations below 0.5 mg\u00b7L-1, does not significantly influence the hatching rate of zygotes or the metamorphosis rate of nauplii in aquatic organisms, but exhibits moderate toxicity to algae such as Isochrysis galbana and Platymonas subcordiformis, with no significant influence observed at concentrations up to 5 mg\u00b7L-1."
-        },
-        {
-          "keyword": "chlorhexidine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Chlorhexidine is a broad-spectrum antimicrobial agent used in dental practice, recommended for treating oral candidiasis, and employed in various medical applications such as peritoneal lavage, root canal irrigation, and as a disinfectant in surgical procedures."
-        },
-        {
-          "keyword": "voriconazole",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Voriconazole is a triazole antifungal medication used in the treatment of various fungal infections, often in cases where other drugs have proven ineffective."
-        },
-        {
-          "keyword": "hexamidine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hexamidine is an antimicrobial agent used in various concentrations for treating infections, particularly in ophthalmic solutions and as an ingredient in antiseptic formulations."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Antiamoebic refers to agents or treatments that are effective against amoebic infections, particularly Entamoeba histolytica, with a focus on drugs like ornidazole, polyhexamethylene biguanide (PHMB), chlorhexidine, voriconazole, hexamidine, propamidine, and compounds from the azole family."
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
     }
   ],
-  "definition": "Trifluoromethionine is a fluorinated derivative of methionine that is potentially exploitable for development of drugs against amoebiasis and trichomoniasis, and is effective against T. vaginalis and E. histolytica parasites in vitro and in vivo, potentially representing a good lead compound for antiamoebic drugs."
+  "definition": "Trifluoromethionine is a fluorinated derivative of methionine that acts as a prodrug, highly toxic to anaerobic protozoan parasites and bacteria, and is involved in the inhibition of germination and protein synthesis in certain bacteria."
 }

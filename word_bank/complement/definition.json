@@ -1,13 +1,15 @@
 {
   "keyword": "complement",
-  "definition": "A method or system that enhances or completes another, often by filling in gaps or addressing weaknesses",
+  "search_phrase": "complement",
+  "search_forms": [
+    "complement"
+  ],
+  "definition": "Complement refers to the enhancement or completion of something by adding additional elements or features to improve functionality or effectiveness.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "method",
-    "enhance",
-    "complete",
-    "another",
-    "gaps"
-  ]
+    "functionality",
+    "effectiveness"
+  ],
+  "fix": "07 few-shot retry"
 }

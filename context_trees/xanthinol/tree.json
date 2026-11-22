@@ -39,102 +39,9 @@
       "definition": "Vasoactive substances are compounds that affect the contraction and relaxation of blood vessels, playing a crucial role in regulating blood pressure and flow, with nitric oxide being a significant promoter of relaxation."
     },
     {
-      "keyword": "thrombolytic",
+      "keyword": "circulation",
       "depth": 2,
       "children": [
-        {
-          "keyword": "therapy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
-        },
-        {
-          "keyword": "streptokinase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Streptokinase is an enzyme preparation of local action used in the treatment of chronic salpingo-oophoritis and as a thrombolytic agent in various clinical settings, including the dissolution of blood clots in acute myocardial infarction and peripheral venous thrombosis."
-        },
-        {
-          "keyword": "urokinase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Urokinase is a serine protease that, when activated, catalyzes the conversion of plasminogen to plasmin, playing a crucial role in fibrinolysis and tissue remodeling."
-        },
-        {
-          "keyword": "clots",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Clots refer to blood clots, which are aggregates of blood components that can obstruct blood vessels, leading to conditions such as thrombosis, pulmonary embolism, and stroke."
-        },
-        {
-          "keyword": "infarction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Thrombolytic therapy refers to the use of drugs, such as recombinant streptokinase or urokinase, to dissolve blood clots, with the aim of restoring blood flow in cases of acute myocardial infarction or pulmonary thromboembolism."
-    },
-    {
-      "keyword": "anti-platelet",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "aggregation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Aggregation refers to the process of combining multiple elements, data, or entities into a single collective unit, often to simplify analysis or improve efficiency, as seen in the aggregation of archaeological, art historical, and literary evidence for ideal royal women's dress ensembles, or in the modeling of platelet aggregation in medical studies."
-        },
-        {
-          "keyword": "adhesion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Adhesion refers to the ability of tire-road interaction to generate lateral forces, crucial for vehicle stability and control, and is influenced by factors such as road adhesion coefficient and sensor impedance variations."
-        },
-        {
-          "keyword": "disorders",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
-        },
-        {
-          "keyword": "anti-coagulants",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Anti-coagulants are used in medical treatment to prevent or reduce blood clotting, often in conditions such as deep vein thrombosis, pulmonary embolism, and to manage patients at risk of stroke."
-        },
-        {
-          "keyword": "thrombolytics",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Thrombolytics are agents used to dissolve arterial clots but can cause more serious bleeding problems than antiplatelet agents or anticoagulants, and are associated with a brain hemorrhage rate of about 1% despite improving heart attack survival."
-        }
-      ],
-      "duplicate": false,
-      "definition": "anti-platelet refers to mechanisms and agents that inhibit platelet aggregation and adhesion, often used in the prevention and treatment of thrombotic disorders and in conjunction with other therapies such as anti-coagulants and thrombolytics."
-    },
-    {
-      "keyword": "vasodilatory",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "vasodilation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
-        },
         {
           "keyword": "flow",
           "depth": 3,
@@ -144,7 +51,50 @@
         }
       ],
       "duplicate": false,
-      "definition": "Vasodilatory refers to the process or mechanism of vasodilation, which is the widening of blood vessels to increase blood flow."
+      "definition": "Circulation refers to the movement and flow of substances, such as blood or charge, within biological systems or electronic converters."
+    },
+    {
+      "keyword": "surgery",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "manipulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Manipulation involves the act of mathematically representing control signals through manipulation of equations and variables, as well as the physical alteration or adjustment of systems or organisms for various purposes such as experimental studies or therapeutic interventions."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        },
+        {
+          "keyword": "incision",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Incision refers to a surgical cut made in the body for various medical procedures, such as opening the abdomen for surgery or accessing internal organs."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
     },
     {
       "keyword": "healing",
@@ -168,7 +118,7 @@
           "keyword": "adhesion",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Adhesion refers to the ability of tire-road interaction to generate lateral forces, crucial for vehicle stability and control, and is influenced by factors such as road adhesion coefficient and sensor impedance variations."
         },
         {
@@ -188,7 +138,50 @@
       ],
       "duplicate": false,
       "definition": "Healing refers to the biological and physiological processes involved in the repair and regeneration of tissues and organs, including the restoration of normal function after injury or disease."
+    },
+    {
+      "keyword": "complexes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(ICAM)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ICAM is a transmembrane glycoprotein of the immunoglobulin (Ig)-like superfamily, involved in cell adhesion processes and expressed on various cell types including endothelial cells and leukocytes."
+        },
+        {
+          "keyword": "series",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A series is a sequence of related events, processes, or items, often used to describe a set of experiments, operations, or components arranged in a consecutive order."
+        },
+        {
+          "keyword": "C*-algebras",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C*-algebras are non-commutative algebras that can be completed into C*-algebras isomorphic to standard non-commutative tori and are characterized by their unitary groups."
+        },
+        {
+          "keyword": "CW-complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CW-complexes are a type of topological space that are constructed by gluing cells together in a specific manner, often used in algebraic topology to study the properties of spaces."
+        },
+        {
+          "keyword": "channel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A passage or medium through which something is conveyed or transferred, such as a communication channel, a physical channel like a river or a beam, or a conceptual channel like a semiotic status in ritual context."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
     }
   ],
-  "definition": "Xanthinol nicotinate is a compound used in medical therapy that exhibits vasoactive properties, thrombolytic actions, and anti-platelet effects, and is involved in wound healing and blood pressure management."
+  "definition": "Xanthinol nicotinate is a compound used in medical practice for its vasoactive properties, therapeutic effects in blood circulation, and its role in the management of arterial surgery and wound healing."
 }

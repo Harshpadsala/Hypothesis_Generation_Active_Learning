@@ -1,11 +1,16 @@
 {
   "keyword": "neurotoxin",
-  "definition": "A substance that is toxic to the nervous system, often causing damage to neurons and resulting in neurological symptoms or dysfunction.",
+  "search_phrase": "neurotoxin",
+  "search_forms": [
+    "neurotoxin"
+  ],
+  "definition": "Neurotoxin is a substance that is poisonous or damaging to nerve tissue.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "toxic",
-    "neurons",
-    "neurological"
-  ]
+    "substance",
+    "poisonous",
+    "tissue"
+  ],
+  "fix": "07 few-shot retry"
 }

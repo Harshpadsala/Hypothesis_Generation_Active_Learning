@@ -1,11 +1,15 @@
 {
   "keyword": "seletracetam",
-  "definition": "seletracetam is a novel antiepileptic drug that acts as a synaptic vesicle protein 2A (SV2A) ligand, improving paroxysmal dystonia in the dt sz mutant hamster.",
+  "search_phrase": "seletracetam",
+  "search_forms": [
+    "seletracetam"
+  ],
+  "definition": "Seletracetam, an analog of the antiepileptic drug levetiracetam, decreases seizure activity in a number of epilepsy models and binds to the synaptic vesicle protein SV2A with a higher affinity than levetiracetam.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "drug",
-    "ligand",
-    "dystonia"
+    "levetiracetam",
+    "SV2A"
   ]
 }

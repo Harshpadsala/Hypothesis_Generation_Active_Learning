@@ -46,106 +46,142 @@
       "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
     },
     {
-      "keyword": "antagonist",
+      "keyword": "anticonvulsant",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "seizures",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
         },
         {
-          "keyword": "opposition",
+          "keyword": "activity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Anticonvulsant refers to a drug used to prevent or treat seizures by stabilizing nerve cell activity in the brain."
     },
     {
-      "keyword": "diazepam",
+      "keyword": "binding",
       "depth": 2,
       "children": [
         {
-          "keyword": "benzodiazepine",
+          "keyword": "connection",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Benzodiazepine is a class of psychoactive drugs that includes medications with anxiolytic, sedative, hypnotic, and anticonvulsant properties, often used for treating anxiety, insomnia, and seizure disorders."
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
         },
         {
-          "keyword": "sedative",
+          "keyword": "contiguous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+    },
+    {
+      "keyword": "pentobarbital",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "barbiturate",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+          "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
         },
         {
-          "keyword": "intravenous",
+          "keyword": "mRNA",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Intravenous refers to the administration of substances directly into a vein."
+          "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
         },
         {
-          "keyword": "intranasal",
+          "keyword": "anesthesia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Intranasal administration refers to the delivery of substances directly into the nose."
+          "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+        },
+        {
+          "keyword": "hemodynamic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hemodynamic refers to the dynamics of blood flow within the circulatory system, encompassing aspects such as blood pressure, flow rates, and the response of blood vessels to various stimuli."
+        },
+        {
+          "keyword": "respiratory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The respiratory system is involved in gas exchange, primarily oxygen and carbon dioxide, between the body and the environment, and is affected by conditions such as acid rain and ozone formation, which can cause respiratory distress and damage."
         }
       ],
       "duplicate": false,
-      "definition": "Diazepam is a benzodiazepine used for its sedative effects, often administered intravenously or intranasally for rapid onset, and utilized in various medical conditions including as a premedication for anesthesia, management of anxiety, and treatment of seizures."
+      "definition": "Pentobarbital is a barbiturate that, when administered, stabilizes labile mRNAs and is used for anesthesia in various animal models, inducing hypnosis and affecting hemodynamic and respiratory parameters."
     },
     {
-      "keyword": "phenobarbital",
+      "keyword": "epilepsy",
       "depth": 2,
       "children": [
         {
-          "keyword": "epilepsy",
+          "keyword": "seizures",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+          "duplicate": true,
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
         },
         {
-          "keyword": "metabolism",
+          "keyword": "electroencephalogram",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "An electroencephalogram is a recording of the electrical activity in the brain obtained through noninvasive electrodes mounted on the scalp, used to analyze brain states, differentiate seizure types, and assess sleep quality."
         },
         {
-          "keyword": "P450",
+          "keyword": "focal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+          "definition": "Focal is a central point of interest or importance in various contexts, such as in system design, control theory, or optimization problems."
         },
         {
-          "keyword": "interactions",
+          "keyword": "generalized",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+          "definition": "The term 'generalized' is used to describe a broad or widespread application or occurrence, as seen in the generalized application of a method across various materials in laser machining, the generalized approach to defining ictal semiology in epilepsy, the generalized lithostratigraphic division in geology, and the generalized use of a diagnostic tool across different patient groups."
+        },
+        {
+          "keyword": "waves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waves refer to periodic oscillations that transfer energy through space and matter, often characterized by their ability to cause motion or force in objects, such as the undulating motion of ocean waves or the oscillatory nature of sound and light waves."
         }
       ],
       "duplicate": false,
-      "definition": "Phenobarbital is a medication used in the treatment of epilepsy and alcohol withdrawal, and is known to induce cytochrome P450 enzymes, affect drug metabolism, and has been associated with various drug interactions and side effects."
+      "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
     }
   ],
-  "definition": "Metharbital is a barbiturate derivative that exhibits antagonistic properties towards [3H]diazepam binding, reversing enhancement by pentobarbital, and is typified by phenobarbital."
+  "definition": "Metharbital is a barbiturate that reverses the enhancement of [3H]diazepam binding by (\u00b1)-pentobarbital completely and competitively, sharing this 'antagonist' property with other barbiturates like phenobarbital, and is used in the treatment of epilepsy."
 }

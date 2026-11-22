@@ -1,12 +1,17 @@
 {
   "keyword": "propanol-1",
-  "definition": "Propanol-1 is a volatile organic compound used in the purification process involving a gradient elution through a Sepharose CL-4B column and quantified in various studies for its presence in wines and its role in microbial activity.",
+  "search_phrase": "propanol-1",
+  "search_forms": [
+    "propanol-1"
+  ],
+  "definition": "propanol-1 is a solvent used in biochemical purification processes and as a component in antiseptics, with documented effects on microbial metabolism and vitreous humor alcohol concentration.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "compound",
-    "elution",
-    "CL-4B",
-    "activity"
+    "solvent",
+    "purification",
+    "antiseptics",
+    "metabolism",
+    "concentration"
   ]
 }

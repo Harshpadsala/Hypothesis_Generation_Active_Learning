@@ -53,7 +53,7 @@
           "keyword": "enzyme",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
@@ -118,34 +118,63 @@
       "definition": "Biliverdin is a product of heme degradation catalyzed by heme oxygenase, which releases carbon monoxide and iron, and is subsequently converted to bilirubin by biliverdin reductase."
     },
     {
-      "keyword": "release",
+      "keyword": "enzyme",
       "depth": 2,
       "children": [
         {
-          "keyword": "availability",
+          "keyword": "catalyst",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The concept of availability refers to the accessibility and readiness of resources, such as food security in households, efficient optical logic systems, and the feasibility of various technologies and methodologies across different scientific and engineering fields."
+          "definition": "catalyst accelerates or precipitates processes such as the implementation of Convolutional Neural Networks on embedded devices, the selection of optimal edge servers using the Cuckoo search method, and the facilitation of secure transactions in blockchain protocols."
         },
         {
-          "keyword": "provision",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Provision is the act of providing or supplying something, such as services, resources, or information, often within a structured or formal context."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
-          "keyword": "granting",
+          "keyword": "substrate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Granting is the act of officially giving or bestowing something, such as permission, rights, or financial support, often in a formal or ceremonial context."
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         }
       ],
       "duplicate": false,
-      "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+      "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+    },
+    {
+      "keyword": "intermediate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intermediate refers to a state or level that is between two extremes or stages, often used to describe a transitional phase or a point between two distinct conditions."
     }
   ],
-  "definition": "Verdoheme is an intermediate of heme breakdown, identified as the enzymatic product of heme degradation by PhuS, a heme-degrading enzyme in bacteria such as Pseudomonas aeruginosa. It is involved in the heme degradation pathway, which includes hydroxylation and subsequent reactions leading to the release of biliverdin and iron."
+  "definition": "Verdoheme is an intermediate in the heme degradation process, identified through various studies as a reaction product of heme oxidation by heme oxygenases such as Hmx1, CaHmx1, PhuS, and in the coupled oxidation of heme by cytochrome b5 variants. It is characterized by its role in the stepwise breakdown of heme to biliverdin, with its formation being influenced by factors such as the presence of catalase, the use of different electron sources, and the substitution of amino acids in enzyme active sites."
 }

@@ -1,10 +1,15 @@
 {
   "keyword": "rule",
-  "definition": "A guideline or principle that directs behavior or thought, often used to establish standards or norms.",
+  "search_phrase": "rule",
+  "search_forms": [
+    "rule"
+  ],
+  "definition": "Rule refers to a principle or regulation governing conduct, often applied to various contexts such as legal, scientific, or organizational frameworks.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "norms",
-    "behavior"
-  ]
+    "principle",
+    "regulation"
+  ],
+  "fix": "07 few-shot retry"
 }

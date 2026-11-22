@@ -1,12 +1,16 @@
 {
   "keyword": "glasshouse",
-  "definition": "A controlled environment structure used for growing plants, where conditions such as temperature, humidity, and light are regulated, often for experimental purposes or the cultivation of plants not suited to the external climate.",
+  "search_phrase": "glasshouse",
+  "search_forms": [
+    "glasshouse"
+  ],
+  "definition": "Glasshouse refers to a controlled environment structure used for growing plants, often involving experiments on plant physiology, disease resistance, and other agricultural research.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "environment",
-    "conditions",
-    "purposes",
-    "cultivation"
-  ]
+    "physiology",
+    "research"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -46,70 +46,120 @@
       "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
     },
     {
-      "keyword": "osteosarcoma",
+      "keyword": "chemosensitizing",
       "depth": 2,
       "children": [
         {
-          "keyword": "cancer",
+          "keyword": "agents",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
         },
         {
-          "keyword": "chemotherapy",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "resection",
+          "keyword": "apoptosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resection refers to the surgical removal of part of an organ or tissue, often performed to treat disease or injury."
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
         },
         {
-          "keyword": "response",
+          "keyword": "ROS",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "Reactive oxygen species (ROS) play a critical role in the pathogenesis of various diseases during pregnancy and the perinatal period, and are involved in cell stress, cancer driver mutations, and the modulation of immune responses."
+        },
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "potential refers to the capacity or possibility for something to happen or be developed in the future, as demonstrated in various applications and studies across different fields."
         }
       ],
       "duplicate": false,
-      "definition": "Osteosarcoma is the most common primary bone cancer, whose standard treatment includes pre-operative chemotherapy followed by resection, with chemotherapy response used for prognosis and management."
+      "definition": "Chemosensitizing refers to the ability of certain agents to enhance the sensitivity of cancer cells to chemotherapy, often by counteracting specific drug resistance mechanisms."
     },
     {
-      "keyword": "death",
+      "keyword": "immunosuppressive",
       "depth": 2,
       "children": [
         {
-          "keyword": "functions",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+          "duplicate": true,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "cessation",
+          "keyword": "corticosteroids",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cessation is the act or process of stopping or bringing to an end."
+          "definition": "Corticosteroids are used in the treatment of various conditions, including severe asthma, pericarditis, BOOP, and inflammatory myopathy, often with the goal of reducing inflammation and suppressing immune responses, but they can also cause side effects such as weight gain and suppress the synthesis of certain fatty acids."
         },
         {
-          "keyword": "life",
+          "keyword": "patients",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
+          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
+        },
+        {
+          "keyword": "autoinfection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Autoinfection is a process where parasites, such as Strongyloides stercoralis, transform larvae into infective forms within the host's gastrointestinal tract, leading to perpetuation of the infection without external exposure and potentially causing hyperinfection, especially in immunocompromised individuals."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+      "definition": "Immunosuppressive drugs, especially corticosteroids and agents used in transplanted patients, can increase the rate of autoinfection to the point where it proves fatal, making cells immortal but without function."
+    },
+    {
+      "keyword": "proliferation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "generations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "generations refers to distinct periods or iterations in various contexts such as wireless technology compatibility, species interaction modeling, energy evaluations, and research studies on generations of mobile networks and their privacy concerns."
+        },
+        {
+          "keyword": "technologies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
+        },
+        {
+          "keyword": "resources",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resources refer to various entities such as energy, materials, and information utilized in processes or systems, including the fabrication of devices, optimization of communication networks, and provision of healthcare services."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
     }
   ],
-  "definition": "Voacamine is a bisindole alkaloid isolated from the stem bark of Voacanga species, characterized by its ability to induce apoptosis-independent autophagic cell death in human osteosarcoma cells."
+  "definition": "Voacamine is a bisindole alkaloid with chemosensitizing effects on multidrug-resistant cancer cells and potential immunosuppressive activity on T and B cell proliferation."
 }

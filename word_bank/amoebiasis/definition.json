@@ -1,12 +1,16 @@
 {
   "keyword": "amoebiasis",
-  "definition": "A disease caused by the protozoan Entamoeba histolytica, which can lead to dysentery and invasive extraintestinal infection in humans.",
+  "search_phrase": "amoebiasis",
+  "search_forms": [
+    "amoebiasis"
+  ],
+  "definition": "amoebiasis is a disease caused by the protozoan Entamoeba histolytica, often resulting in intestinal and extraintestinal infections.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "disease",
     "histolytica",
-    "protozoan",
-    "dysentery",
-    "infection"
-  ]
+    "protozoan"
+  ],
+  "fix": "07 few-shot retry"
 }

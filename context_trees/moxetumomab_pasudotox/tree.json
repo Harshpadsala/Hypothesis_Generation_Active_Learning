@@ -1,7 +1,122 @@
 {
   "keyword": "moxetumomab_pasudotox",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "immunoconjugate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An immunoconjugate is a molecule composed of an antibody linked to a cytotoxic drug or toxin, designed to specifically target and destroy cancer cells."
+    },
+    {
+      "keyword": "anti-CD22",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "immunotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+        },
+        {
+          "keyword": "immunotoxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunotoxin is a fusion protein created from a fragment of a monoclonal antibody and a fragment of exotoxin from Pseudomonas bacteria, used for targeted cell depletion in various diseases, including cancer and autoimmune disorders."
+        },
+        {
+          "keyword": "malignancies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malignancies refer to various forms of cancer, including hematologic, solid tumors, and malignant neoplasms that can arise in different organs and tissues, often characterized by uncontrolled cell growth and potential to invade or spread to other parts of the body."
+        },
+        {
+          "keyword": "CD22",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "CD22 is a cell surface marker typically expressed on B cells, targeted by certain monoclonal antibodies and antibody-drug conjugates for therapeutic purposes in B-cell malignancies."
+        },
+        {
+          "keyword": "veltuzumab",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "veltuzumab is a humanized anti-CD20 monoclonal antibody that has shown potent activity across various dose levels and dosing schedules, even in heavily treated patients with chronic disease, and is used in combination with other agents targeting different B-cell antigens for the treatment of non-Hodgkin lymphoma (NHL) and relapsed or refractory indolent NHL."
+        }
+      ],
+      "duplicate": false,
+      "definition": "anti-CD22 refers to a targeted immunotherapy and immunotoxin used in the treatment of B-cell malignancies, including B-cell ALL and HCL, characterized by its ability to bind to the CD22 antigen on these cells and deliver cytotoxic agents."
+    },
+    {
+      "keyword": "exotoxin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "toxin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Toxin is a harmful or poisonous substance, typically one produced within living cells or organisms."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "edema",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Edema is a condition characterized by an excess accumulation of fluid in the interstitial spaces of tissues or within body cavities, leading to swelling, which can be observed in various organs and systems such as the lungs, brain, and skin."
+        },
+        {
+          "keyword": "failure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An exotoxin is a potent toxin secreted by bacteria, such as Pseudomonas aeruginosa and Clostridium species, that acts by blocking protein synthesis and can cause massive edema, organ failure, and other systemic effects."
+    }
+  ],
+  "definition": "moxetumomab pasudotox is a recombinant immunoconjugate composed of an anti-CD22 immunoglobulin variable domain genetically fused to a truncated form of Pseudomonas exotoxin, used for targeting B-lineage ALL blasts."
 }

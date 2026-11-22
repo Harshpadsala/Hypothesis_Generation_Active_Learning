@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,15 +19,79 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "neuroprotection",
+      "keyword": "drug",
       "depth": 2,
       "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "neuroprotective",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        },
+        {
+          "keyword": "strategies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strategies refer to systematic plans or methods designed to achieve specific goals, such as reducing aircraft noise transmission below 200 Hz using acoustic metamaterials, ensuring equal current sharing in DC-MG systems, overcoming design difficulties in quasi-optical mode converters, applying cavity mode theory in AND gate design, measuring intra- and interspecific association among predators, managing privacy concerns in cloud computing, developing conservation strategies for marine turtles, designing antennas for communication, investigating optimal control in NCSs, characterizing electrical parameters of guard rings, extending unstable domains in homogeneous cases, reducing aircraft trailing vortices, fabricating gratings with specific properties, investigating quantum effects in laser-driven plasma, enhancing laminar mixing, designing micromachined quadruplet filters, investigating FPVSI control parameters, regularizing speed in control systems, proposing coupled patch antennas, presenting fuzzy-based controllers for DFIG, and researching school gun violence prevention strategies."
+        },
         {
           "keyword": "injury",
           "depth": 3,
@@ -50,102 +107,16 @@
           "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
         },
         {
-          "keyword": "stroke",
+          "keyword": "diseases",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
-        },
-        {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "sclerosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sclerosis is a pathological condition characterized by the hardening and loss of elasticity of tissue, often affecting the brain and spinal cord in multiple sclerosis, and the joints in osteoarthritis."
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
         }
       ],
       "duplicate": false,
-      "definition": "Neuroprotection refers to mechanisms and strategies that guard against or mitigate neuronal injury or degeneration, often explored in the context of diseases like stroke, Parkinson's disease, and multiple sclerosis."
-    },
-    {
-      "keyword": "ischemia",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "supply",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Supply refers to the provision or availability of something needed or required, particularly in the context of resources, goods, or services, often dependent on an external energy source and ceasing when that source is removed."
-        },
-        {
-          "keyword": "tissues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
-        },
-        {
-          "keyword": "damage",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
-        },
-        {
-          "keyword": "death",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
-    },
-    {
-      "keyword": "calcium",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "formation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "signaling",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Calcium is a chemical element that plays a critical role in bone formation, muscle function, and various cellular processes, including the regulation of intracellular signaling pathways and ion channel activity."
+      "definition": "Neuroprotective refers to agents or strategies that safeguard the nervous system against injury or degeneration, often used in the context of neurodegenerative diseases, ischemic events, or exposure to toxins."
     }
   ],
-  "definition": "Talampanel is an AMPA receptor antagonist demonstrated to attenuate brain damage after focal or global cerebral ischemia, with potential neuroprotective effects in rodent stroke models, but exhibiting limitations such as poor solubility, short half-life, and kidney precipitation."
+  "definition": "Talampanel (LY300164) is a potent and selective \u03b1\u2010amino\u20103\u2010hydroxy\u20105\u2010methyl\u20104\u2010isoxazolepropionate (AMPA)\u2010receptor antagonist, considered a potential new antiepileptic drug (AED) with neuroprotective properties."
 }

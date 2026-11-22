@@ -1,7 +1,144 @@
 {
   "keyword": "angiotensin_ii",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ii",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "numeral",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Numeral refers to a symbol or figure representing a number and is used in various contexts such as measurements, calculations, and identifiers."
+        },
+        {
+          "keyword": "sequence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sequence refers to an ordered series of events, processes, or items arranged in a particular order."
+        },
+        {
+          "keyword": "value",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Value refers to the recognized significance and impact of the internet of things (IoT) and its applications in various domains, as well as the potential of blockchain technology in enhancing IoT security."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ii is a Roman numeral representing the second in sequence or value."
+    },
+    {
+      "keyword": "vasoconstriction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        },
+        {
+          "keyword": "wall",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wall is a physical structure that defines boundaries, supports functions, or is used as a reference point in various contexts including navigation, construction, and technology."
+        },
+        {
+          "keyword": "hypoxia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoxia refers to a condition characterized by an inadequate supply of oxygen to tissues, leading to cellular dysfunction and potential organ damage."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+    },
+    {
+      "keyword": "pressure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "congestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
+        },
+        {
+          "keyword": "infrastructure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    }
+  ],
+  "definition": "angiotensin ii is a peptide hormone that causes vasoconstriction and increases blood pressure by binding to angiotensin II type 1 receptors"
 }

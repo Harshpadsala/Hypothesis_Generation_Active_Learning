@@ -3,22 +3,15 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "aptamers",
+      "keyword": "aptamer",
       "depth": 2,
       "children": [
         {
-          "keyword": "synthetic",
+          "keyword": "oligonucleotide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Synthetic refers to artificially created or produced substances, such as synthetic porcine secretin, synthetic medium, synthetic peptides, synthetic antioxidants, and synthetic impedance shunt circuits."
-        },
-        {
-          "keyword": "oligonucleotides",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Oligonucleotides are short DNA or RNA molecules used in genetic research, therapeutics, and diagnostics, including as primers for DNA synthesis, targets for antisense oligonucleotides, and components in DNA nanostructures."
+          "definition": "An oligonucleotide is a synthetic molecule used as a primer in PCR amplification, a probe in hybridization assays, or a component in biosensor technology for detecting specific substances or genetic sequences."
         },
         {
           "keyword": "affinity",
@@ -28,131 +21,131 @@
           "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
         },
         {
-          "keyword": "biosensors",
+          "keyword": "biosensing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Biosensors are devices that utilize a selective bio-recognition of compounds to initiate cellular responses to growth factors and hormones, often employing receptor tyrosine kinases (RTKs) for signal transduction."
+          "definition": "Biosensing refers to the use of biological recognition elements in conjunction with a physicochemical detector to convert a biological response into a quantifiable and analyzable signal."
         },
         {
-          "keyword": "systems",
+          "keyword": "therapeutics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+          "definition": "Therapeutics refers to the use of drugs or other treatments to cure or alleviate symptoms of diseases."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
         }
       ],
       "duplicate": false,
-      "definition": "Aptamers are synthetic single-stranded oligonucleotides that bind to specific target molecules with high affinity, used in biosensors, drug delivery systems, and therapeutic applications."
+      "definition": "An aptamer is a synthetic single-stranded oligonucleotide that binds specifically to a target molecule of interest with high affinity and is utilized in various applications such as biosensing, therapeutics, and molecular imaging."
     },
     {
-      "keyword": "biosensor",
+      "keyword": "DNA",
       "depth": 2,
       "children": [
         {
-          "keyword": "molecules",
+          "keyword": "molecule",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         },
         {
-          "keyword": "analytes",
+          "keyword": "genetic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Analytes are substances measured in biological samples for diagnostic or research purposes."
+          "definition": "Genetic refers to the study and manipulation of genes and their functions, often using techniques such as genetic programming, genetic algorithms, and genetic sequencing to derive models, optimize designs, and analyze genetic variations."
         },
         {
-          "keyword": "immobilization",
+          "keyword": "chromosomes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Immobilization is the act of restricting movement or fixation of an object or body part for therapeutic, experimental, or functional purposes."
-        },
-        {
-          "keyword": "biomolecules",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Biomolecules are functional entities that include proteins, lipids, carbohydrates, and nucleic acids, playing crucial roles in biological processes and structures, and are the source of cholesterol-free, low-calorie foods with health benefits."
-        },
-        {
-          "keyword": "surface",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The exterior boundary or outermost layer of an object or structure, as referenced in various contexts such as lymphocyte infiltration in seminoma tissue, flag placement on the lunar surface during the Apollo 11 mission, and the exterior of buildings and devices."
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
         }
       ],
       "duplicate": false,
-      "definition": "A biosensor is a device that utilizes biological molecules to detect specific biological analytes, often involving the immobilization of biomolecules on a surface and the measurement of a physical change upon analyte binding, such as mass loading causing a phase shift in an electric signal."
+      "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
     },
     {
-      "keyword": "selection",
+      "keyword": "enzymes",
       "depth": 2,
       "children": [
         {
-          "keyword": "processing",
+          "keyword": "catalyze",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+          "definition": "catalyze is to initiate or accelerate a process, development, or change."
         },
         {
-          "keyword": "decision-making",
+          "keyword": "reactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Decision-making is the process of choosing a course of action from among multiple alternatives, often involving real-time information from network-connected physical devices and contributing to various fields such as healthcare, environmental science, and business strategy."
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "things",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, 'things' refer to objects, events, or concepts that are significant within a particular domain, such as the reputation and expectations associated with Dallas, the role of things in traditional culture and rituals, the function of things in scientific research, and the components and processes in technological systems like the Internet of Things."
         }
       ],
       "duplicate": false,
-      "definition": "selection is the process of choosing a particular option or path from a set of possibilities, often based on specific criteria or characteristics, in various contexts such as signal selection, data processing, or decision-making."
+      "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
     },
     {
-      "keyword": "SELEX",
+      "keyword": "techniques",
       "depth": 2,
       "children": [
         {
-          "keyword": "Ligands",
+          "keyword": "sampling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ligands are molecules that bind to specific receptors, often triggering a biological response, such as signal transduction in G-protein-coupled receptors."
+          "definition": "Sampling refers to the process of selecting and examining a subset of a population or data set to infer characteristics of the whole, as demonstrated in various contexts such as artistic themes selection, product testing, and data collection for research."
         },
         {
-          "keyword": "Enrichment",
+          "keyword": "acquisition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enrichment is the process of enhancing or improving a system, substance, or concept, often by adding value, complexity, or functionality."
+          "definition": "Acquisition is the process of obtaining or securing something, such as data, materials, or rights, often involving systematic collection or procurement."
         },
         {
-          "keyword": "Aptamers",
+          "keyword": "Coherence",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Aptamers are synthetic single-stranded oligonucleotides that bind to specific target molecules with high affinity and are used in various biomedical applications, including biosensors, drug delivery systems, and therapeutic agents."
+          "definition": "Coherence is a measure for characterizing linear dependence between two time series, often used in the context of signal processing and time series analysis."
         },
         {
-          "keyword": "DNA",
+          "keyword": "Oscillator",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+          "definition": "An oscillator is a device or system that generates a repetitive waveform or motion, often used in various applications such as radiocommunication systems, biological clocks, and mechanical systems."
         },
         {
-          "keyword": "RNA",
+          "keyword": "topology",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+          "definition": "Topology refers to the arrangement of points, lines, and surfaces in space, including the properties and relations unaffected by continuous deformations such as stretching or bending, and is used in various contexts such as mathematics, physics, and biology to describe the structure and connectivity of systems."
         }
       ],
       "duplicate": false,
-      "definition": "SELEX is a process used to select aptamers with high specificity and affinity for target molecules through iterative rounds of selection and amplification."
+      "definition": "Techniques refer to various methods and procedures used across different medical and scientific contexts, such as sampling methods, data acquisition triggers, surgical correction techniques, and approaches to managing heart failure."
     }
   ],
-  "definition": "L-tyrosinamide is a simple mimic of the amino acid tyrosine, which is recognized and specifically bound by aptamers in various biosensor applications."
+  "definition": "L-tyrosinamide refers to a simple mimic of the amino acid tyrosine, which is essential for the catalytic activity of several enzymes and is targeted by specific DNA aptamers for detection and analysis."
 }

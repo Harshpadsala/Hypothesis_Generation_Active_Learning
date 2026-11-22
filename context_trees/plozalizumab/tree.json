@@ -7,43 +7,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "antibodies",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "antagonists",
+          "keyword": "recruitment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
+          "definition": "Recruitment refers to the process of identifying and enrolling participants for clinical trials or studies, and is a critical function of the Human Resources (HR) department, as well as a strategic advantage for associations in terms of competitive quality."
         },
         {
-          "keyword": "chemotaxis",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemotaxis is the process by which bacteria navigate toward or away from chemical stimuli, involving a network of sensors and motor proteins that detect environmental changes and direct bacterial movement."
-        },
-        {
-          "keyword": "changes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
-        },
-        {
-          "keyword": "fibrosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "anti-CCR2 refers to antibodies and antagonists targeting the C-C chemokine receptor type 2, which are implicated in controlling fibrosis and vascular changes by inhibiting macrophage chemotaxis and activation."
+      "definition": "Anti-CCR2 refers to antibodies that block the chemokine receptor C-C chemokine receptor 2, which are involved in monocyte recruitment and have implications in various inflammatory and pathological conditions."
     },
     {
       "keyword": "antibody",
@@ -66,35 +52,6 @@
       ],
       "duplicate": false,
       "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
-    },
-    {
-      "keyword": "cancer",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-        },
-        {
-          "keyword": "spread",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
-        }
-      ],
-      "duplicate": false,
-      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
     },
     {
       "keyword": "trials",
@@ -126,18 +83,47 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A proposed explanation or supposition set forth for testing or investigation, as observed in various scientific studies and experiments."
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
         },
         {
           "keyword": "method",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         }
       ],
       "duplicate": false,
       "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
     }
   ],
   "definition": "plozalizumab is an anti-CCR2 antibody that proceeds to phase 1 and 2 clinical trials in cancer patients."

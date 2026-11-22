@@ -25,6 +25,35 @@
       "definition": "Cyclodextrin is a compound used in the preparation of inclusion complexes with drugs and other molecules, characterized by its ability to form stable complexes with various substances."
     },
     {
+      "keyword": "excipient",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "bioavailability",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bioavailability refers to the proportion of a drug or substance that enters the systemic circulation when introduced into the body and is thus available for therapeutic effect, as evidenced by studies on drug delivery methods, metabolism, and systemic absorption."
+        },
+        {
+          "keyword": "diluent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diluent is a substance used to dilute other substances, as evidenced by its use in various experimental protocols and procedures to adjust concentrations or volumes for analysis, incubation, and processing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Excipient is a substance formulated alongside the active ingredient of a medication to serve as a carrier or diluent, often enhancing the drug's stability, bioavailability, or taste."
+    },
+    {
       "keyword": "stability",
       "depth": 2,
       "children": [
@@ -54,6 +83,49 @@
       "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
     },
     {
+      "keyword": "dispersion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "variability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variability refers to the inconsistency or fluctuation in measurements, responses, or characteristics across different instances or conditions."
+        },
+        {
+          "keyword": "perfusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Perfusion is the process of delivering blood or other fluid to tissues and organs, often utilized in medical contexts such as organ perfusion, tissue preservation, and drug delivery systems."
+        },
+        {
+          "keyword": "relaying",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaying is the process of transmitting, conveying, or forwarding information, signals, or messages from one entity to another, often involving the transfer of control or the coordination of actions."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "networks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dispersion refers to the spread or distribution of particles, energy, or values, often characterized by the inherent biologic variability in dermal perfusion and oxygen delivery, the spread of UAVs in opportunistic relaying protocols, the distribution of control inputs in nonlinear optimal control problems, the spread of data packets in vehicular networks, and the spread of light in photonic crystal particles."
+    },
+    {
       "keyword": "bioavailability",
       "depth": 2,
       "children": [
@@ -81,79 +153,7 @@
       ],
       "duplicate": false,
       "definition": "Bioavailability refers to the proportion of a drug or substance that enters the systemic circulation when introduced into the body and is thus available for therapeutic effect, as evidenced by studies on drug delivery methods, metabolism, and systemic absorption."
-    },
-    {
-      "keyword": "pharmaceutical",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "development",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
-        },
-        {
-          "keyword": "production",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
-        },
-        {
-          "keyword": "distribution",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
-        },
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        },
-        {
-          "keyword": "medications",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The pharmaceutical sector involves the development, production, and distribution of drugs and medications for therapeutic, preventive, and diagnostic use in healthcare."
-    },
-    {
-      "keyword": "agent",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "transactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Transactions refer to the exchange of goods, services, or financial instruments between parties, often involving the transfer of ownership and the management of expense accountability records."
-        },
-        {
-          "keyword": "management",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
-        },
-        {
-          "keyword": "antigens",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
     }
   ],
-  "definition": "Betadex is a cyclodextrin used in pharmaceutical formulations to enhance the stability and bioavailability of drugs, particularly in the context of inhaled corticosteroids and anti-ulcer agents."
+  "definition": "Betadex is a cyclodextrin used as an excipient in pharmaceutical formulations to enhance the stability, dispersion, and bioavailability of active pharmaceutical ingredients."
 }

@@ -3,6 +3,71 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "antimalarial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "malaria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "Plasmodium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasmodium is a genus of protozoan parasites that causes malaria in humans, infecting nearly one-third of the world's population."
+        },
+        {
+          "keyword": "mosquitoes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mosquitoes are insects that transmit diseases such as dengue, Zika, chikungunya, and West Nile virus, and are targeted for control through methods like Wolbachia introduction and insecticide resistance management."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antimalarial refers to drugs used to prevent or treat malaria, a disease caused by Plasmodium parasites transmitted through the bite of infected Anopheles mosquitoes."
+    },
+    {
+      "keyword": "piperaquine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "protein-bound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-bound refers to molecules, such as amino acids, carbohydrates, or metabolites, that are attached to proteins within a biological system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Piperaquine is an antimalarial drug that is highly protein-bound, with variations in plasma protein contents potentially affecting its pharmacokinetic exposure and clinical outcomes."
+    },
+    {
       "keyword": "derivatives",
       "depth": 2,
       "children": [
@@ -46,70 +111,70 @@
       "definition": "Derivatives are modifications introduced to obtain characteristics such as current-voltage relationships, isotropic velocity distribution functions, and are used in various contexts including pharmaceuticals, genetic research, and material science."
     },
     {
-      "keyword": "(ACT)",
+      "keyword": "repurposing",
       "depth": 2,
       "children": [
         {
-          "keyword": "test",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "test is a procedure for evaluating, demonstrating, or ascertaining the quality, performance, or reliability of something, often used in academic, medical, or technical contexts."
+          "duplicate": true,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "efficacy",
+          "keyword": "timelines",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Efficacy is the ability to produce a desired or intended result, often demonstrated through simulation or experimental results in various contexts such as control systems, medical treatments, and technological applications."
+          "definition": "Timelines refer to specific periods or durations associated with various processes, events, or developments, such as drug development, disease progression, or regulatory approvals."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
         }
       ],
       "duplicate": false,
-      "definition": "ACT is a method used to evaluate asthma control, demonstrated by significant improvement in clinical efficacy and asthma control test scores, and is effective in the management of asthmatic patients."
+      "definition": "Repurposing is the process of finding new uses for existing drugs, particularly in the context of treating diseases such as COVID-19, cancer, or other conditions, to shorten development timelines and reduce costs."
     },
     {
-      "keyword": "(WHO)",
+      "keyword": "docking",
       "depth": 2,
       "children": [
         {
-          "keyword": "state",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         },
         {
-          "keyword": "disease",
+          "keyword": "things",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "In various contexts, 'things' refer to objects, events, or concepts that are significant within a particular domain, such as the reputation and expectations associated with Dallas, the role of things in traditional culture and rituals, the function of things in scientific research, and the components and processes in technological systems like the Internet of Things."
         },
         {
-          "keyword": "changes",
+          "keyword": "program",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
         },
         {
-          "keyword": "stimulations",
+          "keyword": "technology",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Stimulations refer to various external or internal factors that elicit a response or change in a biological, chemical, or physical system, often used in contexts such as medical treatments, environmental responses, or computational models."
-        },
-        {
-          "keyword": "responses",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
         }
       ],
       "duplicate": false,
-      "definition": "(WHO) is an international body that believes sub-healthy state is a critical status between healthy state and disease, characterized by abnormal changes due to bad stimulations without obvious pathological responses."
+      "definition": "Docking refers to the process of connecting or interacting with real signals of living things to achieve interaction with a living body, optimization of the body\u2019s main program, and transfer of the body\u2019s main program, serving as an upgrade substitute for brain\u2013computer interface technology."
     }
   ],
-  "definition": "Artenimol is a derivative of artemisinin used in antimalarial combination therapy (ACT) recommended by the World Health Organization (WHO) to reduce the pace of drug resistance, belonging to the class of artemisinin derivatives."
+  "definition": "Artenimol is an antimalarial agent used in combination therapies, demonstrated effective against falciparum malaria, and has potential repurposing for other diseases such as viral infections and cancer."
 }

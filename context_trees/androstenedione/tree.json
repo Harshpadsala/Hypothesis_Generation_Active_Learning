@@ -111,15 +111,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
           "keyword": "TD(\u03bb)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
         },
         {
           "keyword": "filter",

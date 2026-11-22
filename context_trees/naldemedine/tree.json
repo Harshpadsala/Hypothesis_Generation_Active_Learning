@@ -7,41 +7,27 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "peripheral",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Peripheral refers to external devices, subsystems, or components that interface with a core system, often requiring monitoring, control, or communication for system integrity and functionality."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         },
         {
-          "keyword": "tissues",
+          "keyword": "receptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
-        },
-        {
-          "keyword": "functions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
         }
       ],
       "duplicate": false,
-      "definition": "A drug that acts primarily outside the central nervous system, targeting specific peripheral tissues or functions without significant central nervous system effects."
+      "definition": "Peripherally-acting refers to drugs that target receptors or mechanisms outside the central nervous system to exert their effects."
     },
     {
       "keyword": "antagonist",
       "depth": 2,
       "children": [
-        {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
         {
           "keyword": "opposition",
           "depth": 3,
@@ -55,10 +41,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "constipation",

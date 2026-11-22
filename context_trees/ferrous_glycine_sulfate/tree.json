@@ -1,7 +1,129 @@
 {
   "keyword": "ferrous_glycine_sulfate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "iron",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "furnace",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A furnace is a device used for heating, melting, or processing materials, as evidenced by its use in metalworking, glass production, crystal growth, and chemical synthesis."
+        },
+        {
+          "keyword": "crystal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A crystal is a solid material whose constituents, such as atoms, molecules, or ions, are arranged in a highly ordered structure, forming a crystalline solid."
+        },
+        {
+          "keyword": "magnetometer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A magnetometer is a device used to measure magnetic fields, detect metallic objects, and characterize magnetic properties of materials, often in various applications including airport security screening, magnetic resonance imaging, and navigation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Iron is a ferromagnetic material used in various applications such as electrical arc furnaces in steel production, components in photonic crystal structures for optical communication, and as a medium in magnetic sensors like magnetometers."
+    },
+    {
+      "keyword": "supplement",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "algorithm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
+        },
+        {
+          "keyword": "devices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
+        },
+        {
+          "keyword": "standard",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A standard procedure reserved for high-risk patients with severe aortic valve stenosis, and the use of video laryngoscopy by an experienced provider considered standard of care."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "capacity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Capacity refers to the maximum amount of data transmission, energy storage, or volume that a system, component, or medium can handle or contain, often characterized by metrics such as channel or transmission capacity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A method for sharing and managing data using the conventional cipher algorithm on lightweight devices in various circumstances is implemented as a supplement to IEEE 802.1Q standard, providing a data sharing function to supplement the insufficient capacity of lightweight device networks."
+    },
+    {
+      "keyword": "events",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "discrete",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Discrete refers to distinct or separate parts, stages, or elements, often characterized by clear boundaries or divisions, as observed in various scientific and technical contexts."
+        },
+        {
+          "keyword": "transitions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transitions refer to changes or shifts between different states, phases, or conditions, often involving movement or conversion, as observed in various contexts such as millimeter-wave modules, land use changes, cerebral infarctions, and adaptations to microgravity."
+        },
+        {
+          "keyword": "states",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "switching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Switching refers to the act of changing from one state, condition, or activity to another, as exemplified by various contexts such as MILF members changing groups, the alteration of advisor relationships, the transition from full-time to part-time employment affecting wages, the shift from Japanese-style to Western-style toilets in schools due to elderly mobility issues, Minnie Pearl's frequent references to Grinders Switch, and the change from calcitriol to paricalcitol in hemodialyzed patients."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
+    }
+  ],
+  "definition": "Ferrous glycine sulfate is a form of iron supplement used in the treatment of iron deficiency anemia, with varying incidence rates of adverse events (AEs) compared to other iron supplements."
 }

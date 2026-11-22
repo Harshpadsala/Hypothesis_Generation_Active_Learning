@@ -17,14 +17,14 @@
           "keyword": "products",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
         },
         {
           "keyword": "diabetes",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
         },
         {
@@ -39,106 +39,156 @@
       "definition": "Aminoguanidine is a compound that has been shown to inhibit inducible nitric oxide synthase (iNOS) and ameliorate the effects of advanced glycation end products (AGEs) in various models, including diabetes and ischemia-reperfusion injury."
     },
     {
-      "keyword": "products",
+      "keyword": "AGE-inhibitor",
       "depth": 2,
       "children": [
         {
-          "keyword": "manufactured",
+          "keyword": "end-products",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Manufactured items are those that are produced or processed in an industrial or mechanical way, often involving specific numerical characteristics measured by unknown parameters."
+          "definition": "End-products refer to the final substances produced through various biochemical and metabolic processes, including advanced glycation end-products (AGEs) resulting from the Maillard reaction, metabolic byproducts from microbial fermentation, and molecular modifications such as glycoinositol phospholipids (GIPLs) and receptor interactions with DAMPs."
         },
         {
-          "keyword": "extracted",
+          "keyword": "AGEs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Extracted is the process of isolating elements in the tail of a market distribution by subtracting a normal distribution, thereby identifying long-tail events."
+          "definition": "AGEs are advanced glycation end products formed by the nonenzymatic glycation and oxidation of proteins and lipids, which accumulate in diabetic circulation and tissues and interact with their chief cellular receptor, RAGE, contributing to vascular and immune cell perturbation."
         },
         {
-          "keyword": "sale",
+          "keyword": "glycation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sale is the act of transferring ownership of goods, services, or property, typically involving a transaction between a buyer and a seller."
+          "definition": "Glycation is the nonenzymatic chemical reaction where reducing sugars react with amino groups of proteins, leading to the formation of advanced glycation end products (AGEs) that contribute to various pathological conditions."
+        },
+        {
+          "keyword": "collagen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Collagen is a protein that forms a major part of connective tissues in animals and is involved in the structure, function, and repair of various tissues, including skin, tendons, and bones."
+        },
+        {
+          "keyword": "TGF-\u03b2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TGF-\u03b2 is a secreted protein that belongs to the transforming growth factor-\u03b2 superfamily, playing roles in bone and cartilage development, maintenance and repair, and is implicated in various cellular processes including immune response modulation, fibrosis, and epithelial-mesenchymal transition."
         }
       ],
       "duplicate": false,
-      "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
+      "definition": "An AGE-inhibitor is a compound that prevents or reverses the formation and effects of advanced glycation end-products (AGEs), which are implicated in various age-related diseases."
     },
     {
-      "keyword": "nephropathy",
+      "keyword": "AGE-crosslinks",
       "depth": 2,
       "children": [
         {
-          "keyword": "disease",
+          "keyword": "AGE-derived",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "AGE-derived protein crosslinking of structural proteins contributes to the complications of long-term diabetes such as nephropathy, retinopathy, and neuropathy. AGE-crosslinks have also been implicated in age-related cardiovascular diseases."
         },
         {
-          "keyword": "albuminuria",
+          "keyword": "crosslinking",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Albuminuria is a condition characterized by the presence of albumin in urine, often indicative of kidney damage or disease, and is associated with an increased risk of chronic kidney disease (CKD) and cardiovascular events."
+          "definition": "Crosslinking refers to the chemical process of forming covalent bonds between polymer chains, which can be influenced by factors such as temperature, concentration, and the presence of crosslinking agents, to alter the physical properties of materials like polymers, wood, and proteins."
         },
         {
-          "keyword": "glomerulosclerosis",
+          "keyword": "nephropathy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glomerulosclerosis is a pathological condition characterized by the scarring or hardening of the glomeruli within the kidney, often leading to chronic kidney disease and end-stage renal disease."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Nephropathy refers to kidney disease or damage, often indicated by high levels of albumin in urine and associated with conditions such as diabetic nephropathy and glomerulosclerosis."
-    },
-    {
-      "keyword": "diabetes",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disorder",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
-        },
-        {
-          "keyword": "levels",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
-        },
-        {
-          "keyword": "insulin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+          "definition": "Nephropathy refers to kidney disease or damage, often indicated by high levels of albumin in urine and associated with conditions such as diabetic nephropathy and glomerulosclerosis."
         },
         {
           "keyword": "retinopathy",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
         },
         {
-          "keyword": "diseases",
+          "keyword": "neuropathy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+          "definition": "Neuropathy is a condition that affects the nerves, often associated with diabetes, leading to symptoms such as numbness, tingling, and pain, and can result in complications like foot ulcers and infections."
         }
       ],
       "duplicate": false,
-      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+      "definition": "AGE-crosslinks are protein modifications that contribute to the complications of long-term diabetes and age-related cardiovascular diseases."
+    },
+    {
+      "keyword": "complications",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
+        },
+        {
+          "keyword": "nanosystems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanosystems are advanced platforms used for the detection and treatment of brain cancer, incorporating various nanoparticles like gold nanoparticles, carbon nanotubes, and mesoporous silica nanoparticles, and are designed for targeted therapy and diagnosis."
+        },
+        {
+          "keyword": "robotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Robotics is the interdisciplinary branch of engineering and science that deals with the design, construction, operation, and use of robots, encompassing the mechanical, electronic, and computer technologies required for the movement and control of these machines."
+        },
+        {
+          "keyword": "impacts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'impacts' refers to the various effects and consequences that different factors, actions, or events have on systems, processes, or outcomes, often highlighting the importance of considering these effects in analysis, design, and decision-making."
+        },
+        {
+          "keyword": "sensing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensing is the act of detecting or receiving information through the use of sensory organs or instruments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Complications refer to the various challenges, difficulties, and uncertainties encountered in different scientific and technological contexts, such as in digital circuit applications, magnetic nanosystems, agricultural robotics, climate change impacts, and remote sensing."
+    },
+    {
+      "keyword": "retinopathy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "blindness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blindness refers to a significant loss of vision or complete lack of vision, which can result from various causes including glaucoma, retinal damage, and neurological issues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
     }
   ],
-  "definition": "Pimagedine, also known as aminoguanidine, is a compound that inhibits the production of advanced glycation end products in animal models but failed to prevent the progression of nephropathy in type 1 diabetic patients."
+  "definition": "Pimagedine, also known as aminoguanidine, is a therapeutic agent extensively investigated for its potential to inhibit the formation of advanced glycation end products (AGEs) and reverse existing AGE-crosslinks, with studies demonstrating its effects in animal models and Phase 3 clinical trials, particularly in the context of diabetic complications such as retinopathy and nephropathy."
 }

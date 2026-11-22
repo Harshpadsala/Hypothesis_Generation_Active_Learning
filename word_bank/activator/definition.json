@@ -1,12 +1,15 @@
 {
   "keyword": "activator",
-  "definition": "An agent that initiates or stimulates a process, particularly in biological systems or chemical reactions, often leading to a change in state or function.",
+  "search_phrase": "activator",
+  "search_forms": [
+    "activator"
+  ],
+  "definition": "An activator is a substance or factor that initiates or promotes a particular process or activity, often used in the context of biochemical reactions or cellular signaling pathways.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "systems",
-    "reactions",
-    "initiation",
-    "change"
-  ]
+    "biochemical",
+    "signaling"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,7 +1,151 @@
 {
   "keyword": "voretigene_neparvovec",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "FDA-approved",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "devices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
+        },
+        {
+          "keyword": "therapies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapies encompass the use of stem cells for cardiac diseases, optimization of cancer therapies through mathematical models, development of novel mathematical models for CML hematopoiesis and TKI treatment, exploration of drug effects on postprandial glucose levels and carotid artery atherosclerosis, and the application of various medical and surgical therapies for conditions such as NOWS, chronic HBV infection, and breast cancer."
+        },
+        {
+          "keyword": "authorization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "authorization is the process of obtaining official permission or approval for an action, event, or activity"
+        },
+        {
+          "keyword": "Administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration is the process of managing and overseeing operations, resources, and personnel, often within a specific domain such as healthcare, technology, or organizational management."
+        }
+      ],
+      "duplicate": false,
+      "definition": "FDA-approved refers to drugs, devices, or therapies that have received authorization for use from the U.S. Food and Drug Administration."
+    },
+    {
+      "keyword": "dystrophy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "degeneration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
+        },
+        {
+          "keyword": "wasting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Wasting is a general condition characterized by progressive loss of muscle mass and weakness, often associated with diseases such as celiac disease, myotonic dystrophy, and neurodegenerative disorders."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        },
+        {
+          "keyword": "input",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Input is the act of providing data, resources, or materials for processing or consideration in a system, study, or project."
+        },
+        {
+          "keyword": "imbalance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imbalance refers to an unequal or unequal distribution, often leading to defects or systemic issues across various fields such as composite processing, casting, gating systems, and medical conditions like preeclampsia and pulmonary fibrosis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dystrophy is a condition characterized by degeneration and wasting, often associated with muscular and neuronal disorders, and can also refer to a state of poor nutrition or environmental degradation leading to ecosystem imbalance."
+    },
+    {
+      "keyword": "Luxturna",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "AAV",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AAV is an adeno-associated virus, a type of viral vector utilized in gene therapy for central nervous system diseases and in the technology of autonomous aerial vehicles."
+        },
+        {
+          "keyword": "RPE65",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RPE65 is a retinal pigment epithelium-specific gene encoding a protein required for the production of the visual chromophore 11-cis-retinal in the visual cycle."
+        },
+        {
+          "keyword": "dystrophy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Dystrophy is a condition characterized by degeneration and wasting, often associated with muscular and neuronal disorders, and can also refer to a state of poor nutrition or environmental degradation leading to ecosystem imbalance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Luxturna is a gene therapy approved by the FDA for the treatment of retinal dystrophies associated with mutations in the RPE65 gene, utilizing naturally occurring AAV serotypes."
+    }
+  ],
+  "definition": "Voretigene neparvovec, also known as Luxturna, is an FDA-approved gene therapy for treating patients with biallelic RPE65-mediated inherited retinal dystrophy."
 }

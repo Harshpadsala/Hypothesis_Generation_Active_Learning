@@ -1,12 +1,17 @@
 {
   "keyword": "aminophenazine",
-  "definition": "Aminophenazine refers to a class of chemical compounds characterized by a structure with a phenazine skeleton, which includes a nitrogen-containing aromatic ring, as demonstrated by the isolation of a red pigment P-I with the formula C17H19N3O9 from Ps. aeruginosa, strain No.145.",
+  "search_phrase": "aminophenazine",
+  "search_forms": [
+    "aminophenazine"
+  ],
+  "definition": "Aminophenazine refers to a class of chemical compounds characterized by a phenazine skeleton with an amino group, which exhibit genotoxicity and DNA-damaging activity, as demonstrated in Drosophila melanogaster wing spot and DNA-repair tests.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "compound",
     "phenazine",
-    "pigment",
-    "isolation"
+    "genotoxicity",
+    "DNA-damaging",
+    "test",
+    "melanogaster"
   ]
 }

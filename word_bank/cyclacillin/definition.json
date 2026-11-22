@@ -1,13 +1,17 @@
 {
   "keyword": "cyclacillin",
-  "definition": "Cyclacillin is a semisynthetic aminoalicyclic penicillin with a broad spectrum of activity that eliminates lactobacilli from the gastrointestinal tract of mice without affecting other flora, and is metabolized into 1-Aminocyclohexanecarboxylic acid (ACHC).",
+  "search_phrase": "cyclacillin",
+  "search_forms": [
+    "cyclacillin"
+  ],
+  "definition": "Cyclacillin is an antibiotic with pharmacokinetic properties that decline below the minimal inhibitory concentration within 8 hours after oral dosage, showing inferior antibacterial activity compared to ampicillin, particularly against Neisseria gonorrhoeae, suggesting it is not a promising alternative for single-dose treatment of gonorrhea.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "penicillin",
-    "lactobacilli",
-    "tract",
-    "(ACHC)",
-    "metabolism"
+    "antibiotic",
+    "pharmacokinetics",
+    "concentration",
+    "gonorrhea",
+    "dosage"
   ]
 }

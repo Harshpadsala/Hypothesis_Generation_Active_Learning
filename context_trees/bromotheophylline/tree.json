@@ -50,36 +50,36 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "bronchodilator",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
-        },
-        {
-          "keyword": "acetaminophen",
+          "keyword": "aminosubstituted",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acetaminophen is a medication used for pain relief and fever reduction, often found in combination with other drugs like hydrocodone, and is known for its analgesic and antipyretic properties."
+          "definition": "Aminosubstituted refers to compounds that have an amino group attached to a molecule, typically used in the context of pharmaceutical synthesis and biological activity."
         },
         {
-          "keyword": "propanol-1",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Propanol-1 is a volatile organic compound used in the purification process involving a gradient elution through a Sepharose CL-4B column and quantified in various studies for its presence in wines and its role in microbial activity."
-        },
-        {
-          "keyword": "N-phenylacetamides",
+          "keyword": "bromine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "N-phenylacetamides are compounds synthesized by reacting thienopyrimidin-2-thioxothiazolidin-4-one derivatives with various 2-chloro-N-phenylacetamides, characterized by IR, 1 H NMR, 13 C NMR, and LC\u2013MS spectral analyses, and screened for their in vitro antimicrobial activity."
+          "definition": "Bromine is utilized in aquatic training for its favorable chemical composition effects on the body, particularly in improving microcirculation post-COVID-19, and is a component in the synthesis of certain compounds and in the oxidation process."
+        },
+        {
+          "keyword": "amines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amines are organic compounds characterized by the presence of one or more amine groups (-NH2), which are derivatives of ammonia where one or more hydrogen atoms have been replaced by organic substituents."
+        },
+        {
+          "keyword": "derivatives",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Derivatives are modifications introduced to obtain characteristics such as current-voltage relationships, isotropic velocity distribution functions, and are used in various contexts including pharmaceuticals, genetic research, and material science."
         }
       ],
       "duplicate": false,
-      "definition": "8-bromotheophylline is a compound that, when reacted with different 2/3-chloro-N-phenylacetamides or their propanamide analogs, yields bronchodilator activity in vitro, often used in combination with acetaminophen for the treatment of menstrual pain."
+      "definition": "8-bromotheophylline is a compound that, when reacted with primary amines or piperazine derivatives, forms 8-aminosubstituted derivatives through the replacement of the bromine atom at the 8-position."
     },
     {
       "keyword": "oxide",
@@ -129,65 +129,86 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "compound",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
-        },
-        {
-          "keyword": "elution",
+          "keyword": "solvent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Elution is a process used in various scientific techniques to separate and analyze components, such as in chromatography, where substances are dissolved and passed through a medium to achieve separation based on differential affinities, or in electrochemical machining, where material is removed by controlled electrochemical reactions."
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
         },
         {
-          "keyword": "CL-4B",
+          "keyword": "purification",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A Sepharose CL-4B column is used for immunoaffinity purification of antisera, purification of proteins, and chromatography of various biological molecules."
+          "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
         },
         {
-          "keyword": "activity",
+          "keyword": "antiseptics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "Antiseptics are agents used to reduce or eliminate microbial flora on living tissues, commonly applied in hospitals for skin and mucosa disinfection, but their increased use has led to a rise in bacterial resistance."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
         }
       ],
       "duplicate": false,
-      "definition": "Propanol-1 is a volatile organic compound used in the purification process involving a gradient elution through a Sepharose CL-4B column and quantified in various studies for its presence in wines and its role in microbial activity."
+      "definition": "propanol-1 is a solvent used in biochemical purification processes and as a component in antiseptics, with documented effects on microbial metabolism and vitreous humor alcohol concentration."
     },
     {
-      "keyword": "NMR-spectroscopy",
+      "keyword": "8-bromo-7-(2-hydroxy-2-phenylethyl)theophylline",
       "depth": 2,
       "children": [
         {
-          "keyword": "field",
+          "keyword": "8-bromo",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A designated area of land used for agricultural purposes or a specific area within a broader context, such as a field of study or a field of research."
+          "definition": "8-bromo-cGMP is involved in the modulation of cAMP levels and has effects on various cellular processes such as osteoclast differentiation, PKA activity, and phospholipase D stimulation."
         },
         {
-          "keyword": "waves",
+          "keyword": "theophylline",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Waves refer to periodic oscillations that transfer energy through space and matter, often characterized by their ability to cause motion or force in objects, such as the undulating motion of ocean waves or the oscillatory nature of sound and light waves."
+          "definition": "Theophylline is a bronchodilator used in the treatment of respiratory diseases such as asthma and COPD, and has been studied for its effects on various biological processes including DNA replication, cyclic AMP levels, and as a potential disruptor of irisin dimerization."
         },
         {
-          "keyword": "composition",
+          "keyword": "oxide",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+          "duplicate": true,
+          "definition": "Oxide is a chemical compound consisting of oxygen atoms combined with another element, often exhibiting various properties and applications in different contexts such as in metal-oxide semiconductors, thin film deposition, and fuel cells."
+        },
+        {
+          "keyword": "amines",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Amines are organic compounds characterized by the presence of one or more amine groups (-NH2), which are derivatives of ammonia where one or more hydrogen atoms have been replaced by organic substituents."
+        },
+        {
+          "keyword": "derivatives",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Derivatives are modifications introduced to obtain characteristics such as current-voltage relationships, isotropic velocity distribution functions, and are used in various contexts including pharmaceuticals, genetic research, and material science."
         }
       ],
       "duplicate": false,
-      "definition": "NMR-spectroscopy is a technique used to determine the molecular structure, composition, and physical properties of compounds by observing their interaction with a magnetic field and radio waves."
+      "definition": "8-bromo-7-(2-hydroxy-2-phenylethyl)theophylline is a synthesized compound obtained through the interaction of 8-bromotheophylline with styrene oxide in propanol-1, which undergoes short-time heating with primary amines or piperazine derivatives to replace the bromine atom at the 8-position."
     }
   ],
   "definition": "Bromotheophylline is a bronchodilator compound that undergoes interaction with styrene oxide in propanol-1 to form 8-bromo-7-(2-hydroxy-2-phenylethyl)theophylline, which can be further modified to create 8-aminosubstituted derivatives."

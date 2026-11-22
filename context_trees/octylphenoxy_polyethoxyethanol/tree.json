@@ -1,7 +1,173 @@
 {
   "keyword": "octylphenoxy_polyethoxyethanol",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "surfactant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "surfactant-transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surfactant-transport refers to the modulation of interfacial processes and hydrodynamics, particularly in the context of resolving vascular gas embolism."
+        },
+        {
+          "keyword": "transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer is the act of moving or conveying something from one place to another, as seen in various contexts such as the transfer of power, goods, or knowledge."
+        },
+        {
+          "keyword": "sites",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sites are locations where specific activities, such as construction, robot deployment, or data collection, are carried out."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Surfactant is a substance involved in resolving vascular gas embolism, modulating interfacial processes, and enhancing boiling heat transfer by altering surface energy and providing nucleating sites under subatmospheric pressure conditions."
+    },
+    {
+      "keyword": "extraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "roots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "roots refer to the fundamental basis or origin of various entities, such as baseball clubs, computer systems, and biological processes."
+        },
+        {
+          "keyword": "paresthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paresthesia refers to abnormal sensations such as tingling, prickling, or numbness experienced in various parts of the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+    },
+    {
+      "keyword": "nickel",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "application",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Application refers to the use of Fourier transform for efficient regeneration of multilevel multidimensional signals in designing regenerative transmission systems."
+        },
+        {
+          "keyword": "micromachining",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Micromachining refers to the precise fabrication techniques used to create small structures and devices, often involving surface or bulk micromachining processes, for applications in microelectromechanical systems (MEMS), optics, and other fields requiring miniaturization."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nickel is extensively distributed in the environment, air, water, and soil, and can derive from both natural sources and anthropogenic activity, often used in various industrial applications and as a structural material in micromachining processes."
+    },
+    {
+      "keyword": "manganese",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "thermistors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thermistors are temperature-sensitive resistors used to measure and monitor temperature changes in various applications, including biomedical devices, soil temperature arrays, and sleep studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Manganese is an element considered essential for healthy plant growth and possibly for human health, involved in various biological processes and used in various applications such as contrast agents in medical imaging and in the production of thermistors."
+    },
+    {
+      "keyword": "micromachining",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "sensors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
+        },
+        {
+          "keyword": "pumps",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pumps are devices used for moving fluids or gases by mechanical action, often essential in medical treatments, industrial processes, and water supply systems."
+        },
+        {
+          "keyword": "devices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
+        },
+        {
+          "keyword": "requirements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "requirements are a set of conditions or criteria that must be met or adhered to, often used to specify the necessary parameters, constraints, or standards for a process, system, or project."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Micromachining refers to the precise fabrication techniques used to create small structures and devices, often involving surface or bulk micromachining processes, for applications in microelectromechanical systems (MEMS), optics, and other fields requiring miniaturization."
+    }
+  ],
+  "definition": "Octylphenoxy polyethoxyethanol, a nonionic surfactant, is utilized in cloud point extraction techniques for the preconcentration and determination of nickel and manganese, as well as in Si micromachining to alter etching behavior."
 }

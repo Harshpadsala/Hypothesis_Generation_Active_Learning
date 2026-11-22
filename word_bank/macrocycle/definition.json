@@ -1,13 +1,17 @@
 {
   "keyword": "macrocycle",
-  "definition": "A cyclic compound that functions as a host for guest molecules in supramolecular chemistry, often utilized in the design of hydrogels, cryoprotectants, and sensors.",
+  "search_phrase": "macrocycle",
+  "search_forms": [
+    "macrocycle"
+  ],
+  "definition": "Macrocycle refers to a large, cyclic molecule that can engage in host-guest interactions and is utilized in various biomedical applications such as drug delivery and molecular recognition.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "chemistry",
-    "host",
-    "molecules",
-    "hydrogels",
-    "cryoprotectants"
-  ]
+    "molecule",
+    "interactions",
+    "delivery",
+    "recognition"
+  ],
+  "fix": "07 few-shot retry"
 }

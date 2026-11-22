@@ -14,15 +14,15 @@
           "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
         },
         {
-          "keyword": "hypothalamus",
+          "keyword": "gonadotropins",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The hypothalamus is a brain region involved in regulating various physiological processes including stress response, blood glucose levels, and reproductive functions through interactions with the pituitary gland and other endocrine systems."
+          "definition": "Gonadotropins are hormones that stimulate the gonads, including luteinizing hormone and follicle-stimulating hormone, and are involved in the regulation of the reproductive axis."
         }
       ],
       "duplicate": false,
-      "definition": "GnRH is a hormone involved in the regulation of gonadotropin-releasing hormone receptor expression and the secretion of gonadotropin-releasing hormone in various biological systems, including the reproductive system and the hypothalamus."
+      "definition": "Gonadotropin-releasing hormone (GnRH) is a hormone synthesized by hypothalamic neurons that regulates the synthesis and release of pituitary gonadotropins, which in turn control testicular and ovarian functions."
     },
     {
       "keyword": "ovulation",
@@ -53,7 +53,7 @@
           "keyword": "gonadotropins",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Gonadotropins are hormones that stimulate the gonads, including luteinizing hormone and follicle-stimulating hormone, and are involved in the regulation of the reproductive axis."
         }
       ],

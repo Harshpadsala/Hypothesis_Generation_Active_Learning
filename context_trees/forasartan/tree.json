@@ -3,16 +3,60 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antagonist",
+      "keyword": "angiotensin",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "hormone",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
         },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Angiotensin is a hormone that contracts blood vessels and reduces water excretion through the kidneys, playing a crucial role in blood pressure regulation and involved in the renin-angiotensin system."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
         {
           "keyword": "opposition",
           "depth": 3,
@@ -26,71 +70,64 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
-      "keyword": "II",
+      "keyword": "chronotropic",
       "depth": 2,
       "children": [
         {
-          "keyword": "compensator",
+          "keyword": "rate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A device or mechanism designed to adjust, correct, or counterbalance another system or process, often to maintain stability or achieve a desired performance, such as in dynamic positioning, reactive power compensation, or motion compensation."
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
         },
         {
-          "keyword": "capacitor",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A capacitor is a device that stores and releases electrical energy, typically represented in circuits by a parallel resistor-capacitor configuration, and used in various applications such as energy storage, filtering, and timing."
-        },
-        {
-          "keyword": "resistor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A resistor is a component designed to limit the flow of electrical current in a circuit, characterized by its ability to introduce a known resistance to the flow of electricity."
-        },
-        {
-          "keyword": "controller",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A person or entity that exercises authority, regulates, or manages a system, process, or organization, often influencing strategic decisions and outcomes."
-        },
-        {
-          "keyword": "filter",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "A type-II compensator implemented with a capacitor and resistor in the loop filter for a voltage-to-duty-cycle controller."
+      "definition": "Chronotropic refers to the influence on the rate of the heart's rhythm."
     },
     {
-      "keyword": "rate",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
-    },
-    {
-      "keyword": "calcium",
+      "keyword": "ganglia",
       "depth": 2,
       "children": [
         {
-          "keyword": "formation",
+          "keyword": "bodies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
+          "definition": "Bodies are 3D structures printed using SiC ceramics with improved cure depths and densification without the need for post-infiltration processing."
+        },
+        {
+          "keyword": "synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are the junctions between neurons where neurotransmitters are released to propagate nerve signals, characterized by their role in neurotransmission, their involvement in various physiological processes such as learning and memory, and their susceptibility to disruption by neurotoxins like neonicotinoids."
+        },
+        {
+          "keyword": "cluster",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cluster is a collection of similar items or entities grouped together, such as a group of bacteria causing spoilage in meat or a set of antennas in a distributed experiment."
         },
         {
           "keyword": "function",
@@ -100,52 +137,16 @@
           "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         },
         {
-          "keyword": "signaling",
+          "keyword": "region",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "A large (>60-Mb) region on chromosome 10q that segregates with Alzheimer Disease (AD)."
         }
       ],
       "duplicate": false,
-      "definition": "Calcium is a chemical element that plays a critical role in bone formation, muscle function, and various cellular processes, including the regulation of intracellular signaling pathways and ion channel activity."
-    },
-    {
-      "keyword": "kinase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "phosphorylation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
-        },
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+      "definition": "Ganglia refers to a collection of nerve cell bodies, typically linked by synapses, forming a discrete discrete cluster in the peripheral nervous system and often associated with a specific function or region."
     }
   ],
-  "definition": "Forasartan is an AT1-receptor antagonist that inhibits increases in heart rate stimulated by Ang II, but not by acetylcholine."
+  "definition": "Forasartan is a nonpeptide angiotensin AT1 receptor antagonist that inhibits positive chronotropic responses in canine cardiac sympathetic ganglia, likely through the modulation of the local angiotensin system."
 }

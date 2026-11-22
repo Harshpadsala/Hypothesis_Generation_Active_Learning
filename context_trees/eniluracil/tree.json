@@ -47,7 +47,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "inhibition",
@@ -68,22 +68,15 @@
       "definition": "5-fluorouracil is a chemotherapeutic agent used in various cancer treatments, including in combination with other drugs like oxaliplatin and irinotecan, and is involved in the synthesis of DNA and RNA inhibition."
     },
     {
-      "keyword": "bioavailability",
+      "keyword": "dosing",
       "depth": 2,
       "children": [
         {
-          "keyword": "metabolism",
+          "keyword": "pharmacometrics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-        },
-        {
-          "keyword": "circulation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Circulation refers to the movement and flow of substances, such as blood or charge, within biological systems or electronic converters."
+          "definition": "Pharmacometrics is a discipline that encompasses mathematical and statistical approaches, including quantitative systems pharmacology, physiological-based pharmacokinetics, and compartmental modeling, to yield predictive models and mechanistic insight into the pharmacokinetic/pharmacodynamic (PK/PD) profile of a drug."
         },
         {
           "keyword": "effect",
@@ -91,33 +84,25 @@
           "children": [],
           "duplicate": false,
           "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bioavailability refers to the proportion of a drug or substance that enters the systemic circulation when introduced into the body and is thus available for therapeutic effect, as evidenced by studies on drug delivery methods, metabolism, and systemic absorption."
-    },
-    {
-      "keyword": "cytotoxicity",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "viability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
         },
         {
-          "keyword": "death",
+          "keyword": "designs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+          "definition": "Designs refer to the specific arrangements or plans for creating or making something, often with a focus on functionality, aesthetics, or both, as seen in various contexts such as beadwork patterns, microcredit program structures, and truck platoon communication systems."
+        },
+        {
+          "keyword": "paradigms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paradigms are foundational frameworks or models that guide research, methodology, and interpretation within various scientific and professional fields."
         }
       ],
       "duplicate": false,
-      "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+      "definition": "Dosing is the process of administering the correct amount of a substance at the appropriate times to achieve a therapeutic effect, often involving optimization of trial designs and proposing dosing paradigms to maximize treatment efficacy."
     }
   ],
-  "definition": "Eniluracil is a potent inactivator of dihydropyrimidine dehydrogenase, the major catabolic enzyme for 5-fluorouracil, used to increase the bioavailability and efficacy of 5-FU in cancer treatment."
+  "definition": "Eniluracil is a potent inactivator of dihydropyrimidine dehydrogenase, an enzyme that rapidly catabolizes 5-fluorouracil (5-FU), allowing for oral dosing of 5-FU and potentially enhancing its antitumor activity."
 }

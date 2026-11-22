@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "anti-EGFR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "(EGFR)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "EGFR is a receptor that is expressed at higher levels in asthmatic animals than controls, and its expression is significantly correlated with the occurrence and development of hepatocellular carcinoma (HCC), and is associated with the prognosis of nasopharyngeal cancer (NPC), involved in airway mucin production, and targeted by anti-cancer agents."
+        },
+        {
+          "keyword": "(mCRC)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "mCRC refers to metastatic colorectal cancer, a condition with varying responses to treatments such as chemotherapy, targeted therapies, and immune checkpoint inhibitors, often with a focus on identifying prognostic markers and optimizing treatment strategies."
+        },
+        {
+          "keyword": "wild-type",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wild-type refers to the natural, non-mutated form of a gene, protein, or organism, typically used as a standard for comparison in genetic and biological studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-EGFR refers to monoclonal antibodies targeting the epidermal growth factor receptor (EGFR), used in the treatment of metastatic colorectal cancer (mCRC) and head and neck squamous cell carcinoma (HNSCC), with efficacy dependent on RAS wild-type status and resistance mechanisms."
+    },
+    {
       "keyword": "IgG1",
       "depth": 2,
       "children": [
@@ -61,134 +97,77 @@
       "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
-      "keyword": "inhibits",
+      "keyword": "EGFR",
       "depth": 2,
       "children": [
         {
-          "keyword": "constraints",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Constraints are limitations or restrictions that affect processes, decisions, or outcomes in various contexts, such as differential equations, photocatalysis, legal proceedings, thromboembolism prevention, environmental settlements, and systemic research."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "spillover",
+          "keyword": "repeats",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Spillover refers to the transfer or overflow of effects, substances, or phenomena from one area or context to another, often resulting in significant impacts or changes in the receiving area."
+          "definition": "Repeats is a process or action that is performed or occurs again in a sequential or cyclic manner."
         },
         {
-          "keyword": "conservatism",
+          "keyword": "mutations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conservatism is a principle or approach characterized by cautiousness, adherence to traditional practices, and resistance to change, often observed in various contexts such as political ideologies, cultural norms, and technological adoption."
+          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
         },
         {
-          "keyword": "output",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Output refers to the result or product of a process, such as the displacement volume affected by the septal-to-wall distance in the context of LVAD support or the performance of diblock-particle mixtures in CH-BD models."
-        },
-        {
-          "keyword": "clearance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Clearance refers to the process of removing or reducing accumulations, such as waste, stock, or pathological entities, through various mechanisms including physiological, operational, and immune system-mediated pathways."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         }
       ],
       "duplicate": false,
-      "definition": "The term 'inhibits' generally refers to the act of restricting, limiting, or preventing certain processes, actions, or developments in various contexts."
+      "definition": "EGFR is a transmembrane receptor with an extracellular domain containing 34 epidermal growth factor repeats, commonly mutated in various cancers."
     },
     {
-      "keyword": "inhibition",
+      "keyword": "blocking",
       "depth": 2,
       "children": [
         {
-          "keyword": "coefficient",
+          "keyword": "positioning",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A numerical value representing a measurable property or characteristic, often used in statistical analysis, mathematical functions, and various scientific measurements, indicating the degree of a particular attribute or the rate of change in a system."
+          "definition": "Positioning refers to the strategic placement or alignment of objects, systems, or elements in a specific location or orientation, often to optimize performance, accuracy, or functionality."
         },
         {
-          "keyword": "collusion",
+          "keyword": "censorship",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Collusion refers to secret or illegal cooperation or conspiracy, especially in order to deceive or defraud others, as seen in various contexts such as academic peer reviewing, market manipulation, and government and industry interactions."
+          "definition": "Censorship refers to the suppression or prohibition of speech, communication, or information which may be considered objectionable, harmful, sensitive, or inconvenient as determined by governments, media outlets, authorities, or other controlling bodies."
         },
         {
-          "keyword": "debt",
+          "keyword": "progression",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Debt is a financial obligation that is owed or due, often resulting in a liability or economic burden until repaid."
+          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
         },
         {
-          "keyword": "authority",
+          "keyword": "intervention",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Authority refers to the power or right to give orders, make decisions, and enforce obedience, often exercised by individuals in positions of governance or control."
-        },
-        {
-          "keyword": "change",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Change refers to a process involving alterations in state, condition, or magnitude, as observed in various scientific and technical contexts such as fluid dynamics, quantum systems, and structural modifications."
+          "definition": "Intervention is a process or action taken to prevent, manage, or ameliorate a particular situation or condition, typically without direct human involvement."
         }
       ],
       "duplicate": false,
-      "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
-    },
-    {
-      "keyword": "rash",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "condition",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
-        },
-        {
-          "keyword": "presentations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "presentations is a method of delivering information, typically involving a structured talk and visual aids, to convey research findings, theories, or educational content in academic and professional settings."
-        },
-        {
-          "keyword": "blotchy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Blotchy appearances in metallization typically indicate adhesion issues, and blotchy skin patterns are observed in various medical conditions such as erythematous lesions, eschar, skin necrosis, and as a symptom in diseases like decompensated cirrhosis and melasma."
-        },
-        {
-          "keyword": "edema",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Edema is a condition characterized by an excess accumulation of fluid in the interstitial spaces of tissues or within body cavities, leading to swelling, which can be observed in various organs and systems such as the lungs, brain, and skin."
-        },
-        {
-          "keyword": "involvement",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Involvement refers to the active participation or engagement in processes, systems, or decision-making across various contexts such as interdisciplinary approaches, autonomous systems, research, and engineering solutions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Rash is a dermatological condition characterized by a variety of clinical presentations, including a blotchy, pitted facial rash, edema, and potential for systemic involvement, often associated with autoimmune diseases such as lupus."
+      "definition": "Blocking is the act of obstructing or hindering progress, access, or communication, as seen in various contexts such as character positioning in a play, internet censorship, and the prevention of disease progression through medical intervention."
     }
   ],
-  "definition": "zalutumumab is a human monoclonal IgG1 EGFR antibody that inhibits EGFR signaling and is used in the treatment of recurrent or metastatic squamous-cell carcinoma of the head and neck, with generally well-tolerated but sometimes associated with skin rash and mucositis."
+  "definition": "Zalutumumab is a fully human IgG1 anti-EGFR monoclonal antibody currently in phase III clinical trials, with a dual mechanism of action that includes blocking EGFR signaling by preventing ligand binding and inducing receptor downmodulation."
 }

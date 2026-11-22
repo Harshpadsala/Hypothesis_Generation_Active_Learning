@@ -1,7 +1,158 @@
 {
   "keyword": "sodium_bicarbonate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "media",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+        },
+        {
+          "keyword": "dissemination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dissemination is the act of spreading or distributing information, knowledge, or products widely or to a large number of people."
+        },
+        {
+          "keyword": "advertising",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Advertising is the act of promoting products, services, or ideas through various media to inform or influence the audience's purchasing decisions."
+        },
+        {
+          "keyword": "platforms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Platforms are systems or environments used for various purposes such as optimizing recommendations on e-commerce, developing social media strategies, conducting scientific research, modeling driving automation systems, and supporting research sharing and knowledge building in neuroscience."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Media refers to various platforms and tools used for communication, information dissemination, and advertising, including printed materials, broadcasting, and digital platforms."
+    },
+    {
+      "keyword": "granules",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "feeds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Feeds are substances or food provided to organisms for consumption, growth, and energy, often studied in relation to diet composition, feeding strategy, and nutritional impact."
+        },
+        {
+          "keyword": "nanoparticles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanoparticles are small particles used in various applications, including drug delivery, diagnostics, and material science, characterized by their ability to cross biological barriers and interact with biological systems."
+        },
+        {
+          "keyword": "perovskite",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Perovskite is a crystalline material used in various applications such as solar cells, ferroelectric tunnel junctions, and as a component in composite nanostructures, exhibiting unique properties like light absorption enhancement, energy bandgap manipulation, and potential for high-efficiency energy conversion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Granules are small, often densely packed particles or aggregates of solid material, observed in various biological and technological contexts such as compound feeds, dense core granules in cells, and synthesized nanoparticles in perovskite fabrication."
+    },
+    {
+      "keyword": "acidosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acidity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acidity refers to the level of hydrogen ion concentration in a solution, affecting processes such as soil chemistry, respiratory function, and food preservation."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "hypoventilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoventilation is a respiratory condition characterized by reduced airflow and ventilation leading to elevated Pco2, hypoxemia, and often associated with conditions such as obesity hypoventilation syndrome, congenital central hypoventilation syndrome, and respiratory acidosis."
+        },
+        {
+          "keyword": "hypoxemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoxemia is a condition characterized by low blood oxygen levels, often associated with severe pneumonia, respiratory distress, and requiring oxygen therapy, particularly in cases like portal-venous congestion and acute respiratory distress syndrome."
+        },
+        {
+          "keyword": "potassium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Potassium plays a critical role in cardiovascular function, affecting heart rate, blood pressure, and ventricular depolarization, and is involved in the pathophysiology of conditions like cirrhosis and portal hypertension, as well as in the immune response and electrolyte balance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acidosis is a condition characterized by an excessive acidity in the body fluids, often resulting from metabolic processes such as hypoventilation, hypoxemia, and shifts of potassium into cells, leading to a decrease in blood pH below the normal range."
+    }
+  ],
+  "definition": "Sodium bicarbonate is used in various biomedical applications, including as a buffering agent in cell culture media, in the formulation of effervescent granules for drug delivery, in the treatment of metabolic acidosis, and in the management of hypoxic lactic acidosis."
 }

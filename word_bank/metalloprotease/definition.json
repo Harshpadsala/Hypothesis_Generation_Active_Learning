@@ -1,13 +1,18 @@
 {
   "keyword": "metalloprotease",
-  "definition": "A zinc-dependent enzyme that cleaves substrates, typically involved in processes such as tissue remodeling, inflammation, and pathogen invasion.",
+  "search_phrase": "metalloprotease",
+  "search_forms": [
+    "metalloprotease"
+  ],
+  "definition": "Metalloprotease is an enzyme that cleaves peptide bonds in proteins, often requiring zinc as a cofactor, and plays a role in various physiological and pathological processes including tissue remodeling, inflammation, and disease mechanisms.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "zinc-dependent",
     "enzyme",
-    "substrate",
-    "remodeling",
-    "inflammation"
-  ]
+    "bonds",
+    "proteins",
+    "zinc",
+    "cofactor"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,7 +1,130 @@
 {
   "keyword": "glycine_betaine",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "solute",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diffusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diffusion refers to the process by which substances, such as riboflavin in corneal cross-linking, spread from areas of higher concentration to areas of lower concentration, both before and during UVA treatment."
+        },
+        {
+          "keyword": "membranes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solute is a substance that, when dissolved, results in a solution and is typically characterized by its ability to diffuse across biological membranes and participate in transport processes."
+    },
+    {
+      "keyword": "osmoprotectant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "betaine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Betaine is involved in osmotic stress response, acting as an osmolyte that accumulates in various organisms to counteract osmotic stress, and plays a role in methionine metabolism and homocysteine remethylation."
+        },
+        {
+          "keyword": "5-hydroxyectoine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "5-hydroxyectoine is an effective compatible solute, it not only confers protection against osmotic stress, salt stress, temperature stress and dehydration, but also has potential applications in pharmaceutical, bio-manufacturing, and chemical industries."
+        },
+        {
+          "keyword": "stabilizing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stabilizing refers to the process of maintaining stability or steady conditions, often through interventions or mechanisms that prevent or mitigate changes or disruptions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An osmoprotectant is a compound synthesized or accumulated by organisms to maintain normal function under hypertonic conditions, such as glycine betaine and 5-hydroxyectoine, which serve as osmoprotectants and exhibit protein stabilizing properties."
+    },
+    {
+      "keyword": "stress",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "stimuli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+    },
+    {
+      "keyword": "balance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "equilibrium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equilibrium refers to a state of balance or stability, often involving equal forces or influences, where there is no net change over time, as seen in various biological, chemical, physical, and economic systems."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        },
+        {
+          "keyword": "technology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Balance refers to a state of equilibrium or stability, often pertaining to physical equilibrium or the capacity to maintain physical stability, with metaphorical applications in finance, performance, and technology."
+    }
+  ],
+  "definition": "Glycine betaine is a compatible solute synthesized and accumulated in response to abiotic stress, acting as an osmoprotectant to restore and maintain osmotic balance in living cells."
 }

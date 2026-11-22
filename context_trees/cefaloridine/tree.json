@@ -3,36 +3,93 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antibiotic",
+      "keyword": "salts",
       "depth": 2,
       "children": [
         {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "strains",
+          "keyword": "corrosion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+          "definition": "Corrosion refers to the gradual destruction of materials, often metals, by chemical and/or electrochemical reaction with their environment, leading to deterioration of the material and loss of functionality."
         },
         {
-          "keyword": "program",
+          "keyword": "dialysis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+          "definition": "Dialysis is a medical treatment that involves the removal of waste products and excess fluid from the blood when the kidneys are unable to do so, typically using a machine or a membrane to facilitate diffusion across a semi-permeable barrier."
+        },
+        {
+          "keyword": "additives",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Additives are substances incorporated into models or systems to modify their properties, such as combining old and new samples in adaptive models or reducing hardware requirements in surveillance machines."
+        },
+        {
+          "keyword": "equilibriums",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equilibriums are defined as the maximum number of different stable states that a system, such as a subsystem or a model, can possess, where each state is maintained by the system's inherent properties and interactions."
+        },
+        {
+          "keyword": "(TDS)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TDS refers to Total Dissolved Solids, a measure of the combined content of all inorganic and organic substances contained in a liquid in molecular, ionized, or dissolved form, typically used to assess water quality."
         }
       ],
       "duplicate": false,
-      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+      "definition": "Salts are compounds that can form when an acid and a base react, often resulting in the formation of water and a salt, and are involved in various biological and chemical processes such as electrochemical corrosion, dialysis, and as components in food additives."
     },
     {
-      "keyword": "beta-lactamase",
+      "keyword": "antimycobacterial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mycobacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mycobacteria are microorganisms that include species such as Mycobacterium tuberculosis and Mycobacterium leprae, known to cause diseases like tuberculosis and leprosy, and associated with specific cellular processes like copper homeostasis and heme uptake."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "isoniazid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isoniazid is a first-line antitubercular medication used in the treatment of both latent and active tuberculosis, often in combination with other drugs such as rifampicin, pyrazinamide, and ethambutol."
+        },
+        {
+          "keyword": "pyrazinamide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pyrazinamide is a medication used in combination with rifampicin, isoniazid, and ethambutol for the treatment of tuberculosis, particularly in the intensive phase of therapy."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antimycobacterial refers to substances or agents that exhibit in vitro or in vivo activity against mycobacteria, including drugs that inhibit mycobacterial growth or are used in the treatment of mycobacterial diseases such as tuberculosis."
+    },
+    {
+      "keyword": "cefalosporines",
       "depth": 2,
       "children": [
         {
@@ -41,71 +98,6 @@
           "children": [],
           "duplicate": false,
           "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Beta-lactamase refers to enzymes produced by some bacteria that hydrolyze beta-lactam antibiotics such as penicillins, cephalosporins, cephamycins, and carbapenems, causing bacterial resistance to these antibiotics."
-    },
-    {
-      "keyword": "cefalosporin",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antibiotics",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
-        },
-        {
-          "keyword": "beta-lactamase",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Beta-lactamase refers to enzymes produced by some bacteria that hydrolyze beta-lactam antibiotics such as penicillins, cephalosporins, cephamycins, and carbapenems, causing bacterial resistance to these antibiotics."
-        },
-        {
-          "keyword": "coli",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Escherichia coli, a bacterium, is utilized in various biotechnological applications and research methodologies, including the Bacterial Foraging Algorithm for optimization problems and the production of recombinant proteins."
-        },
-        {
-          "keyword": "pneumonia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
-        },
-        {
-          "keyword": "baumannii",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "baumannii is a bacterium frequently associated with hospital-acquired infections and known for its multidrug resistance, particularly in the context of Acinetobacter baumannii strains isolated from various clinical settings and their resistance profiles."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cefalosporin is a class of antibiotics to which certain bacterial strains, including extended-spectrum beta-lactamase producing Escherichia coli, Klebsiella pneumonia, and multi-drug resistant Acinetobacter baumannii, are highly sensitive, particularly when combined with beta-lactamase inhibitors, but resistant to ampicillin and Gentamicin."
-    },
-    {
-      "keyword": "aminoglycoside",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antibiotic",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
         },
         {
           "keyword": "bacteria",
@@ -115,73 +107,81 @@
           "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
         },
         {
-          "keyword": "nephrotoxicity",
+          "keyword": "sensitivity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "kidneys",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+          "definition": "Sensitivity refers to the responsiveness or susceptibility of a system, process, or organism to changes in initial conditions, external stimuli, or perturbations, often characterized by high variability and dependence on initial states."
         }
       ],
       "duplicate": false,
-      "definition": "Aminoglycosides are a group of antibiotics used to treat Gram-negative bacterial infections, but their use is limited due to nephrotoxicity induced by oxidative stress in the kidneys."
+      "definition": "Cefalosporines are a class of antibiotics used in the treatment of various bacterial infections, often showing sensitivity to Gram-positive and some Gram-negative bacteria."
     },
     {
-      "keyword": "resistance",
+      "keyword": "N-oxidation",
       "depth": 2,
       "children": [
         {
-          "keyword": "blur",
+          "keyword": "P450",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Blur refers to a visual or auditory phenomenon where details become indistinct or unclear, often due to factors such as image blocking, speech rate, or environmental conditions."
+          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
         },
         {
-          "keyword": "changes",
+          "keyword": "monooxygenase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+          "definition": "monooxygenase is an enzyme that catalyzes the incorporation of one atom of oxygen into its substrate while reducing the other atom to water, often involved in the metabolism of xenobiotics and the synthesis of biologically active compounds"
         },
         {
-          "keyword": "distortion",
+          "keyword": "N-oxides",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Distortion refers to the alteration or deformation of an object or image, as seen in various contexts such as image processing, explosive effects on glass, protein conformation, customer experience, and physical systems in nature."
+          "definition": "N-oxides are derivatives of primary aromatic amines and their corresponding hydroxylamines, which are considered mutagenic, but tertiary aryl amines or their relevant tertiary N-oxides are non-mutagenic, and are involved in various biological processes including antibiotic activity, endothelial function, and as biomarkers of tobacco smoke exposure."
         },
         {
-          "keyword": "attacks",
+          "keyword": "carcinogens",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
-        },
-        {
-          "keyword": "overhead",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Overhead refers to the additional burden or cost associated with certain activities or processes, such as the noise from jets affecting survey responses at an airport testing site, the additional computational and communication overhead in IKEv2 protocols, the cost of running an anodizing process with an overhead conveyor, and the overhead in ESD protection for ICs."
+          "definition": "Carcinogens are substances, particularly certain metabolites of polycyclic aromatic hydrocarbons like benz[a]anthracene, that are implicated as potent carcinogens by causing covalent binding to DNA bases, leading to mutations and tumor development."
         }
       ],
       "duplicate": false,
-      "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+      "definition": "N-oxidation is a metabolic process involving the oxidation of nitrogen in certain compounds, primarily catalyzed by enzymes such as cytochrome P450 and flavin-containing monooxygenase, leading to the formation of N-oxides, which are intermediates in the activation of certain carcinogens and pharmacologically active metabolites."
+    },
+    {
+      "keyword": "concentrations",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Francisco",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Francisco is associated with various research and professional activities, including voice conversion challenges, tumor immunology, superconducting materials, and ultra-thin chip technology."
+        },
+        {
+          "keyword": "ladies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ladies refers to a group of women, often associated with specific social, cultural, or professional contexts."
+        },
+        {
+          "keyword": "Square",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Square is a geometric shape with four equal straight sides and four right angles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The specific area in San Francisco known as the 'painted ladies' houses' has one of the greatest concentrations of these houses, particularly visible from Alamo Square."
     }
   ],
-  "definition": "Cefaloridine is an antibiotic that has shown resistance in certain bacterial strains such as B. clausii and K. pneumoniae, and is associated with the production of AmpC beta-lactamases."
+  "definition": "Cefaloridine is a pyridinium-based antibiotic with antimycobacterial properties, present in some cefalosporines, and exhibits varying minimum inhibitory concentrations upon N-oxidation of pyridine."
 }

@@ -1,11 +1,15 @@
 {
   "keyword": "isolate",
-  "definition": "To separate or set apart for specific use or purpose",
+  "search_phrase": "isolate",
+  "search_forms": [
+    "isolate"
+  ],
+  "definition": "Isolate refers to the process of separating a part from the whole or extracting specific components for analysis or purification.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "separation",
-    "purpose",
-    "use"
-  ]
+    "extraction"
+  ],
+  "fix": "07 few-shot retry"
 }

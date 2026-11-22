@@ -1,7 +1,115 @@
 {
   "keyword": "capric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "fermentation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "gases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gases are various substances that can exist in a gaseous state at room temperature and play roles in physiological processes, environmental studies, and industrial applications."
+        },
+        {
+          "keyword": "alcohol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alcohol is a substance that, when ingested, can lead to conditions such as cirrhosis of the liver, and is associated with various health risks including hypertension, cardiovascular diseases, and is a contributing factor to criminal activities such as rape."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fermentation is a metabolic process that converts sugar to acids, gases, or alcohol in the absence of oxygen, often appreciated in the context of aging wine or leavening bread."
+    },
+    {
+      "keyword": "antimicrobial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
+        },
+        {
+          "keyword": "AcrAB-TolC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AcrAB-TolC is a tripartite multidrug efflux system in Escherichia coli that extrudes various substrates including antibiotics, dyes, and steroids, with AcrB as the inner membrane pump component."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+    }
+  ],
+  "definition": "Capric acid, a medium-chain fatty acid, is identified as a significant component in the aroma profiles of fermented fruit, with a substantial amount remaining in distillation residue and known for its antimicrobial properties."
 }

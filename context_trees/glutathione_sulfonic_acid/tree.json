@@ -1,7 +1,115 @@
 {
   "keyword": "glutathione_sulfonic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "site",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "apparatus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apparatus is a general term for devices or equipment used for a specific purpose, often in scientific experiments or medical procedures."
+        },
+        {
+          "keyword": "insulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulation refers to materials and methods used to prevent the transfer of heat, sound, or electricity, commonly applied in construction, electronics, and environmental control to enhance energy efficiency and safety."
+        },
+        {
+          "keyword": "network",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
+    },
+    {
+      "keyword": "crystallography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diffraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "X-ray diffraction is a technique used to characterize the crystalline structure of materials, revealing information about their phase formation processes, crystal structures, and electrochemical performances through methods such as thermogravimetric analyses, X-ray diffraction, charge-discharge tests, and cyclic voltammetry."
+        },
+        {
+          "keyword": "lattice",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lattice refers to a structured array or grid used in various contexts such as path planning algorithms, wind speed measurement structures, and material characterization."
+        },
+        {
+          "keyword": "angles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, angles refer to the space between two intersecting lines or surfaces at or close to a point, typically measured in degrees or radians."
+        },
+        {
+          "keyword": "intensities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intensities refer to the magnitude or strength of a phenomenon, often quantified in terms such as signal intensity in imaging, noise intensity in control systems, or the intensity of substances in biological assays."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Crystallography is a scientific technique used to determine the arrangement of atoms within a crystal, involving the measurement of the angles and intensities of X-ray beams diffracted by the crystal lattice, and is applied in various fields such as determining the structure of proteins, DNA, and other complex molecules."
+    }
+  ],
+  "definition": "Glutathione sulfonic acid is a compound that localizes to the glutathione-binding site in the structure of Bombyx mori PGES as determined by X-ray crystallography."
 }

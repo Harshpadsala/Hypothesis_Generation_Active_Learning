@@ -54,49 +54,18 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "NK1RA, specifically netupitant, is a neurokinin-1 receptor antagonist used in fixed-dose combinations for the prevention of chemotherapy-induced nausea and vomiting (CINV), showing non-inferiority to other regimens in clinical trials."
         },
         {
           "keyword": "(5HT3RA)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "5HT3RA is a second-generation 5-hydroxytryptamine three receptor antagonist (5HT3RA) used in the prevention of chemotherapy-induced nausea and vomiting (CINV)."
         }
       ],
       "duplicate": false,
       "definition": "netupitant is a highly selective neurokinin-1 receptor antagonist (NK1RA) used in combination with palonosetron, a pharmacologically distinct 5-hydroxytryptamine-3 receptor antagonist (5HT3RA), to prevent chemotherapy-induced nausea and vomiting (CINV) in patients receiving highly emetogenic chemotherapy."
-    },
-    {
-      "keyword": "receptor",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "signals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
-        },
-        {
-          "keyword": "binding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     },
     {
       "keyword": "palonosetron",
@@ -107,14 +76,14 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
         },
         {
           "keyword": "(CINV)",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "CINV is chemotherapy-induced nausea and vomiting, a common side effect of cancer treatments."
+          "duplicate": true,
+          "definition": "Chemotherapy-induced nausea and vomiting (CINV) is a frequent side effect experienced by sufferers of malignant tumor undergoing chemotherapy, occurring in acute and delayed phases."
         },
         {
           "keyword": "second-generation",
@@ -142,27 +111,56 @@
       "definition": "Palonosetron is a second-generation 5-HT3 receptor antagonist used for the prevention of chemotherapy-induced nausea and vomiting (CINV) and is known for its longer half-life and strong affinity for its receptors."
     },
     {
-      "keyword": "vomiting",
+      "keyword": "(CINV)",
       "depth": 2,
       "children": [
         {
-          "keyword": "gastrointestinal",
+          "keyword": "vomiting",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The gastrointestinal tract is imaged by capsule endoscopy, which is passively moved through the tract by peristalsis, and is used for diagnosis and intervention planning."
+          "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
         },
         {
-          "keyword": "nausea",
+          "keyword": "phase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Nausea is a symptom characterized by an unpleasant sensation often preceded by dizziness, typically leading to vomiting, and is commonly experienced in various medical conditions and as a side effect of treatments."
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
         }
       ],
       "duplicate": false,
-      "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
+      "definition": "Chemotherapy-induced nausea and vomiting (CINV) is a frequent side effect experienced by sufferers of malignant tumor undergoing chemotherapy, occurring in acute and delayed phases."
+    },
+    {
+      "keyword": "administration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hosting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
     }
   ],
-  "definition": "Fosnetupitant is a phosphorylated pro-drug of netupitant with high binding affinity and selectivity for the neurokinin 1 receptor and a long half-life of 70 hours, used in combination with palonosetron for chemotherapy-induced nausea and vomiting prevention."
+  "definition": "Fosnetupitant is a water-soluble phosphorylated pro-drug of netupitant used in combination with palonosetron for the prevention of chemotherapy-induced nausea and vomiting (CINV), without requiring surfactants, emulsifiers, or allergenic excipients, and approved for intravenous administration."
 }

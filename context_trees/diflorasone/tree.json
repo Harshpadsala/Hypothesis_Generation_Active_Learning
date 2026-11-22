@@ -3,171 +3,135 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "corticosteroid",
+      "keyword": "drug",
       "depth": 2,
       "children": [
         {
-          "keyword": "hormone",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
         },
         {
-          "keyword": "cortisol",
+          "keyword": "diagnose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cortisol is a steroid hormone produced in the human body by the adrenal gland in response to elevated levels of stress, with normal levels ranging from 6-23 microgram per deciliter."
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         },
         {
-          "keyword": "glucocorticoid",
+          "keyword": "treat",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
         },
         {
-          "keyword": "suppression",
+          "keyword": "cure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
         }
       ],
       "duplicate": false,
-      "definition": "A hormone corticosteroid drug used to treat edema, inflammation, and angiogenic eye diseases, often referred to as a stress hormone due to its involvement in response to stress and anxiety, serving to increase blood sugar levels, store sugar in the liver as glycogen, and suppress the immune system."
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
     },
     {
-      "keyword": "potency",
+      "keyword": "psoriasis",
       "depth": 2,
       "children": [
         {
-          "keyword": "gonadotropins",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Gonadotropins are hormones that stimulate the gonads, including luteinizing hormone and follicle-stimulating hormone, and are involved in the regulation of the reproductive axis."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
-          "keyword": "preparation",
+          "keyword": "response",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
-        },
-        {
-          "keyword": "doses",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        },
-        {
-          "keyword": "(MIC)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "(MIC) is the minimal inhibitory concentration, the lowest concentration of an antimicrobial that will inhibit the visible growth of a microorganism after overnight incubation."
+          "duplicate": true,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "Potency refers to the effectiveness or strength of a substance, method, or system in achieving its intended effect, as demonstrated through various applications such as gonadotropin measurement, anesthesia potency, antimicrobial activity, and optimization of engineering designs."
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
     },
     {
-      "keyword": "11",
+      "keyword": "response",
       "depth": 2,
       "children": [
         {
-          "keyword": "X-band",
+          "keyword": "effectiveness",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "X-band is a frequency band within the microwave region of the electromagnetic spectrum, typically ranging from 6 to 26 GHz, used in various applications such as radar, satellite communication, and EPR spectroscopy."
+          "definition": "Effectiveness is the capacity of a method, treatment, or system to produce a desired or intended result, as demonstrated through experimental results, simulations, or comparative analysis in various contexts such as medical treatments, technological advancements, and educational interventions."
         },
         {
-          "keyword": "TWT",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tripterygium wilfordii tablet, known as TWT, is widely used to treat autoimmune diseases such as rheumatoid arthritis and is recognized for its beneficial effects including anti-inflammatory, anti-obesity, anti-cancer, and immunomodulatory properties."
-        },
-        {
-          "keyword": "power",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Power is the ability to influence or control the course of events, as demonstrated by the strategic decisions and actions of historical figures, the effectiveness of medical treatments, and the operational capabilities of technological systems."
-        },
-        {
-          "keyword": "efficiency",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         }
       ],
       "duplicate": false,
-      "definition": "11 refers to a frequency band in the X-band range, specifically from 8 to 12 GHz, where a high output power of 480 W and an interaction efficiency of 11.8% are achieved in a designed rectangular helix TWT."
+      "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
     },
     {
-      "keyword": "ointment",
+      "keyword": "inflammation",
       "depth": 2,
       "children": [
         {
-          "keyword": "medication",
+          "keyword": "response",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+          "duplicate": true,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "skin",
+          "keyword": "flow",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+        },
+        {
+          "keyword": "infiltration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infiltration refers to the process by which tumor-associated neutrophils enter and affect tumor biology, as well as the penetration of unauthorized messages into networks and the movement of substances or organisms into a particular space or structure."
+        },
+        {
+          "keyword": "redness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Redness is a symptom associated with various conditions and responses, including ideological indoctrination, medication effects, ocular irritation, and physiological responses such as inflammation and dry eye syndrome."
         }
       ],
       "duplicate": false,
-      "definition": "Ointment is a topical medication formulation applied to the skin, often used for its therapeutic effects on various conditions."
-    },
-    {
-      "keyword": "gel",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "polyacrylamide",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Polyacrylamide is a polymer used in the formation of gels for electrophoresis and blotting techniques in molecular biology."
-        },
-        {
-          "keyword": "hydrogels",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hydrogels are highly swelling polymers, hydrophilic, three-dimensional networks that can easily absorb a significant amount water, fluid, or drug, widely used in various applications such as foods, cosmetics, and medical devices."
-        },
-        {
-          "keyword": "electrophoresis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Electrophoresis is a technique used for the separation of charged particles under an electric field, typically involving the migration of molecules through a gel matrix."
-        }
-      ],
-      "duplicate": false,
-      "definition": "gel is a substance used in various scientific and medical contexts, such as polyacrylamide gel electrophoresis for protein separation, hydrogels for drug delivery, and starch gel electrophoresis for DNA analysis."
+      "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
     }
   ],
-  "definition": "Diflorasone is an Ultrahigh potency topical corticosteroid (Class 11) used in various formulations such as ointment, gel, cream, lotion, foam, solution, and scalp solution for the treatment of dermatological conditions."
+  "definition": "diflorasone is a steroidal anti-inflammatory drug used topically in various dermatological conditions, including psoriasis, and studied for its effects on immune response and skin inflammation."
 }

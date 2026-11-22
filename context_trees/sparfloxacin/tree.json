@@ -3,15 +3,15 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antimicrobial",
+      "keyword": "fluoroquinolone",
       "depth": 2,
       "children": [
         {
-          "keyword": "antibacterial",
+          "keyword": "antibiotics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
         },
         {
           "keyword": "resistance",
@@ -21,130 +21,44 @@
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "complexes",
+          "keyword": "pump",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Complexes refer to various structures and systems, including industrial, biological, and mathematical, that are integral to specific processes or environments."
-        },
-        {
-          "keyword": "AcrAB-TolC",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "AcrAB-TolC is a tripartite multidrug efflux system in Escherichia coli that extrudes various substrates including antibiotics, dyes, and steroids, with AcrB as the inner membrane pump component."
+          "definition": "Pump is a mechanical device used to move fluids or gases by mechanical action, often involving a reciprocating or rotary mechanism to create flow."
         }
       ],
       "duplicate": false,
-      "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+      "definition": "Fluoroquinolone is a class of broad-spectrum antibiotics used for prophylaxis of infection following transrectal prostate biopsy, associated with resistance mutations and efflux pumps like NorA in Staphylococcus aureus."
     },
     {
-      "keyword": "activity",
+      "keyword": "antibiotic",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "goal",
+          "keyword": "strains",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-    },
-    {
-      "keyword": "fluoroquinolones-sensitive",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "mycoplasma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mycoplasma refers to a genus of bacteria that can cause respiratory infections and other diseases, often associated with conditions like pneumonia and hemopneumonia, and is known for its resistance to common antibiotics."
-        },
-        {
-          "keyword": "fluoroquinolones",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fluoroquinolones are a class of antibiotics commonly used in human and veterinary medicine, associated with resistance mechanisms, environmental presence, and potential adverse effects such as tendinopathy and tendon rupture."
-        },
-        {
-          "keyword": "susceptibility",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Susceptibility is the tendency or predisposition to be affected by a particular condition, influence, or attack, such as faults in MPSoC manufacturing, plant modelling errors, cyberattacks, EMI, or environmental factors."
-        },
-        {
-          "keyword": "concentrations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The specific area in San Francisco known as the 'painted ladies' houses' has one of the greatest concentrations of these houses, particularly visible from Alamo Square."
-        },
-        {
-          "keyword": "effect",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Fluoroquinolones-sensitive refers to mycoplasma species that exhibit susceptibility to fluoroquinolone antibiotics, as demonstrated by minimum inhibitory concentrations (MICs) and synergistic antimycoplasmal effects with triclosan."
-    },
-    {
-      "keyword": "fluoroquinolones-resistant",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Shigella",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Shigella is a bacterial genus responsible for causing shigellosis, with varying degrees of resistance to antibiotics and detection through multiplex PCR assays."
-        },
-        {
-          "keyword": "acid",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
-        {
-          "keyword": "gyrA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "gyrA is a gene encoding the GyrA subunit of DNA gyrase, associated with fluoroquinolone resistance through point mutations in its quinolone resistance determining region (QRDR)."
-        },
-        {
-          "keyword": "parC",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "parC is a cytoskeletal structure that assembles dynamically and localizes at cell centers or poles, interacting with ParB proteins and a centromere-like DNA element to mediate positional effects during cell division."
-        },
-        {
-          "keyword": "(QRDR)",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "(QRDR) refers to the quinolone resistance-determining region, a specific area within certain bacterial genes where mutations contribute to antibiotic resistance."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Fluoroquinolones-resistant refers to bacterial strains, including Shigella and Enterobacterales, that exhibit resistance to fluoroquinolone antibiotics, often associated with specific gene mutations in gyrA and parC genes, but not mediated by R plasmids."
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
       "keyword": "infections",
@@ -176,5 +90,5 @@
       "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
     }
   ],
-  "definition": "Sparaflxacin is a broad-spectrum antimicrobial agent with demonstrated antimycoplasmal activity against both fluoroquinolones-sensitive and resistant species, and is used in various treatments including urinary tract infections, periodontal disease, and as part of nanoparticle systems for targeted drug delivery."
+  "definition": "Sparfloxacin is a fluoroquinolone antibiotic with broad-spectrum activity, used in the treatment of various bacterial infections."
 }

@@ -3,47 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "sulfone",
+      "keyword": "drug",
       "depth": 2,
       "children": [
         {
-          "keyword": "sulfonamides",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sulfonamides are antibiotics that act as carbonic anhydrase inhibitors and have documented roles in modulation of cognitive, learning, and memory processes, as well as being used in the treatment of various infections and as components in drug-induced photosensitivity reactions."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
         },
         {
-          "keyword": "anticancer",
+          "keyword": "diagnose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anticancer refers to treatments or agents that inhibit the growth of cancer cells or induce their death."
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         },
         {
-          "keyword": "metabolism",
+          "keyword": "treat",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
         },
         {
-          "keyword": "contaminants",
+          "keyword": "cure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
         },
         {
-          "keyword": "polymers",
+          "keyword": "prevent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Polymers are large-scale molecules used in various applications, including dynamic light scattering for studying their dynamics, smart polymers for treating airway collapse, and fibre-reinforced polymers for modern construction."
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
         }
       ],
       "duplicate": false,
-      "definition": "Sulfone is a chemical group characterized by a sulfonyl functional group attached to an aromatic or aliphatic compound, often associated with pharmaceuticals, polymers, and environmental contaminants, and known for its role in drug metabolism and potential anticancer effects."
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
     },
     {
       "keyword": "phosphodiesterase",
@@ -123,50 +123,7 @@
       ],
       "duplicate": false,
       "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
-    },
-    {
-      "keyword": "tumor-related",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antigen",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
-        },
-        {
-          "keyword": "angiogenesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "metabolism",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-        },
-        {
-          "keyword": "microvasculature",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microvasculature refers to the network of small blood vessels, including capillaries, arterioles, and venules, that are involved in the exchange of substances between blood and tissues."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tumor-related refers to characteristics, mechanisms, or conditions associated with the presence, development, or impact of tumors, including their metabolic activity, genetic mutations, and effects on surrounding tissues or organs."
     }
   ],
-  "definition": "Exisulind is a sulindac metabolite that acts as a selective apoptotic antineoplastic drug by inhibiting tumor-related cGMP phosphodiesterase and activating protein kinase G, and has shown efficacy in combination with chemotherapy in various tumor models."
+  "definition": "Exisulind is a selective apoptotic antineoplastic drug that acts by inhibiting tumor-related cGMP phosphodiesterase and activating protein kinase G, inducing apoptosis in various human cancer cell lines."
 }

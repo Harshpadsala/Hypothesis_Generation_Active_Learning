@@ -54,7 +54,7 @@
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "cAMP is a cyclic adenosine monophosphate that serves as a second messenger involved in cellular signal transduction, known to bind to and activate protein kinase A."
+          "definition": "cAMP is a nucleotide that serves as a second messenger in various signaling pathways, elevated by adenylyl cyclase, and involved in processes such as protein kinase A activation, gene transcription, and metabolism."
         }
       ],
       "duplicate": false,
@@ -65,13 +65,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "monophosphate",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate is involved in the suppression of interleukin 1-induced synthesis of matrix metalloproteinases in human uterine cervical fibroblasts and shows strong binding affinity in molecular docking studies on H. pylori inosine 5\u2032-monophosphate dehydrogenase."
-        },
-        {
           "keyword": "messenger",
           "depth": 3,
           "children": [],
@@ -79,15 +72,36 @@
           "definition": "A messenger is an individual or entity that conveys messages, information, or objects from one person or place to another, often playing a role in communication, transportation, or ceremonial functions."
         },
         {
-          "keyword": "transduction",
+          "keyword": "cyclase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Adenylyl cyclase is an enzyme that converts adenosine triphosphate (ATP) to cyclic adenosine monophosphate (cAMP), a second messenger mediating a range of cellular activities."
+        },
+        {
+          "keyword": "(PKA)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transduction is identified as a key characteristic of technology in the relational process of becoming, described as bringing together disparate things into composites of relations that evolve and propagate a structure throughout a domain, or 'overflow existing modalities of perception and movement on many scales.'"
+          "definition": "PKA is a serine/threonine kinase that plays a critical role in cellular processes such as growth, survival, lipid and glucose metabolism, energy homeostasis, and insulin secretion."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         }
       ],
       "duplicate": false,
-      "definition": "cAMP is a cyclic adenosine monophosphate that serves as a second messenger involved in cellular signal transduction, known to bind to and activate protein kinase A."
+      "definition": "cAMP is a nucleotide that serves as a second messenger in various signaling pathways, elevated by adenylyl cyclase, and involved in processes such as protein kinase A activation, gene transcription, and metabolism."
     }
   ],
   "definition": "Colforsin is a water-soluble derivative of forskolin that directly activates the adenylate cyclase enzyme, leading to elevated levels of cyclic adenosine monophosphate (cAMP) and used in various therapeutic applications including treatment of glaucoma, hypertension, heart failure, and as a vasodilator."

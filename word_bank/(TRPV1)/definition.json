@@ -1,13 +1,17 @@
 {
   "keyword": "(TRPV1)",
-  "definition": "TRPV1 is a transient receptor potential vanilloid receptor 1 that is activated by capsaicin, acid, hyperthermia, and various endogenous inflammatory mediators, and has been implicated in the genesis of cough and the regulation of visceral hyperalgesia in irritable bowel syndrome models.",
+  "search_phrase": "TRPV1",
+  "search_forms": [
+    "(TRPV1)",
+    "TRPV1"
+  ],
+  "definition": "TRPV1 is a capsaicin- and heat-activated ion channel expressed by peripheral nociceptors, implicated in various inflammatory and neuropathic pain conditions, and involved in the release of proinflammatory neuropeptides.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "potential",
-    "vanilloid",
-    "receptor",
-    "capsaicin",
-    "acid"
+    "capsaicin-activated",
+    "channel",
+    "nociceptors",
+    "neuropeptides"
   ]
 }

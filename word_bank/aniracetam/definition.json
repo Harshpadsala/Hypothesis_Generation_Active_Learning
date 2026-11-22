@@ -1,12 +1,16 @@
 {
   "keyword": "aniracetam",
-  "definition": "Anoxetam is a nootropic drug that facilitates and blocks ethanol tolerance, suggesting involvement of non-NMDA receptors, inhibits monoamine uptake, shows neuroprotective effects, and is bioequivalent to its reference formulation.",
+  "search_phrase": "aniracetam",
+  "search_forms": [
+    "aniracetam"
+  ],
+  "definition": "Aniracetam is a nootropic drug with potential effects on learning and memory.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "receptors",
-    "uptake",
-    "effects",
-    "bioequivalence"
-  ]
+    "nootropic",
+    "learning",
+    "memory"
+  ],
+  "fix": "07 few-shot retry"
 }

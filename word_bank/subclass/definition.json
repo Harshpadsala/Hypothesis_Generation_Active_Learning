@@ -1,11 +1,16 @@
 {
   "keyword": "subclass",
-  "definition": "A specific category within a broader class, often defined by additional constraints or characteristics, and frequently used in the context of model selection, biological classification, or technological categorization.",
+  "search_phrase": "subclass",
+  "search_forms": [
+    "subclass"
+  ],
+  "definition": "Subclass refers to a specific category or group within a broader class, often characterized by distinct features or criteria, and is used to organize or classify entities based on shared attributes.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "selection",
-    "classification",
-    "categorization"
-  ]
+    "category",
+    "group",
+    "class"
+  ],
+  "fix": "07 few-shot retry"
 }

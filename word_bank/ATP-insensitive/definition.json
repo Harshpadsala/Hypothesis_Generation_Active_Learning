@@ -1,13 +1,15 @@
 {
   "keyword": "ATP-insensitive",
-  "definition": "ATP-insensitive refers to proteins and channels, such as Kir6.1, Kir6.2, and Kir2.1, that do not bind or are not regulated by ATP, as evidenced by their distinct functional responses to ATP and lack of direct binding of ATP analogues like TNP-ATP to their terminal regions, and their differential sensitivity to ATP-sensitive and ATP-insensitive topoisomerase II poisons.",
+  "search_phrase": "ATP-insensitive",
+  "search_forms": [
+    "ATP-insensitive"
+  ],
+  "definition": "ATP-insensitive refers to molecular or cellular entities that exhibit functional characteristics or responses independent of ATP binding or activation.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "Kir6.1",
-    "Kir6.2",
-    "Kir2.1",
-    "TNP-ATP",
-    "channels"
+    "molecular",
+    "cellular",
+    "binding"
   ]
 }

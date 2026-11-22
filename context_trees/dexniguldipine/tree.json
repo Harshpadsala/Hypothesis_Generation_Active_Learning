@@ -18,7 +18,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A calcium channel blocker used in the treatment of hypertension and angina, and studied for its effects on various physiological parameters and interactions with other medications."
+          "definition": "Amlodipine is a calcium channel blocker used in the treatment of hypertension and angina."
         },
         {
           "keyword": "nitrendipine",
@@ -82,6 +82,35 @@
       "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
     },
     {
+      "keyword": "P-glycoprotein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "transporter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P-glycoprotein is a protein that plays a significant role in drug resistance, particularly in the context of cancer chemotherapy, by acting as a drug efflux transporter and is associated with multidrug resistance."
+    },
+    {
       "keyword": "antineoplastic",
       "depth": 2,
       "children": [
@@ -97,7 +126,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Osteotoxicity refers to the toxic effects on bone tissue, often characterized by disturbances in bone mineralization, structure, and function."
+          "definition": "Osteotoxicity refers to the toxic effects on bone tissue, often indicated by a decrease in bone mineral density and disruption of bone formation processes."
         },
         {
           "keyword": "nephrotoxicity",
@@ -125,41 +154,27 @@
       "definition": "Antineoplastic agents are drugs used to treat cancer by inhibiting the growth of malignant cells, often with significant side effects such as ototoxicity and nephrotoxicity."
     },
     {
-      "keyword": "pharmacokinetics",
+      "keyword": "cytotoxicity",
       "depth": 2,
       "children": [
         {
-          "keyword": "absorption",
+          "keyword": "viability",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
         },
         {
-          "keyword": "distribution",
+          "keyword": "death",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
-        },
-        {
-          "keyword": "metabolism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-        },
-        {
-          "keyword": "excretion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+      "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
     }
   ],
-  "definition": "Dexniguldipine is a dihydropyridine derivative with antineoplastic activity and potency for overcoming multidrug resistance, used in clinical evaluation and pharmacokinetic studies."
+  "definition": "Dexniguldipine is a dihydropyridine derivative with antineoplastic activity and potency for overcoming multidrug resistance, acting as a potent modulator of P-glycoprotein and reversing multidrug resistance phenotypes."
 }

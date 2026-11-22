@@ -32,8 +32,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "ARNI is a class of drugs consisting of an angiotensin receptor blocker paired with a neprilysin inhibitor, used for the treatment of heart failure, particularly showing benefits across a range of left ventricular ejection fraction (LVEF) levels."
         },
         {
           "keyword": "failure",
@@ -76,99 +75,84 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange."
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         }
       ],
       "duplicate": false,
       "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
     },
     {
-      "keyword": "ET-1",
+      "keyword": "pressure",
       "depth": 2,
       "children": [
         {
-          "keyword": "vasoconstrictor",
+          "keyword": "dynamics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A substance that induces vasoconstriction, reducing the diameter of blood vessels, thereby increasing blood pressure and reducing blood flow to certain areas of the body."
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
         },
         {
-          "keyword": "endothelial",
+          "keyword": "stress",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Endothelial cells are involved in various biological processes including tissue repair, angiogenesis, and response to oxidative stress, as well as playing a role in inflammatory responses and vascular diseases."
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
         },
         {
-          "keyword": "hypertension",
+          "keyword": "congestion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
         },
         {
-          "keyword": "cardiovascular",
+          "keyword": "infrastructure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The cardiovascular system encompasses the heart and blood vessels, playing a critical role in circulating blood throughout the body to supply tissues with oxygen and nutrients and remove metabolic wastes."
+          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
         }
       ],
       "duplicate": false,
-      "definition": "ET-1 is a potent vasoconstrictor, involved in various physiological and pathological processes including endothelial dysfunction, hypertension, and cardiovascular diseases."
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
     },
     {
-      "keyword": "receptor",
+      "keyword": "nephropathy",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "signals",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "binding",
+          "keyword": "albuminuria",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Albuminuria is a condition characterized by the presence of albumin in urine, often indicative of kidney damage or disease, and is associated with an increased risk of chronic kidney disease (CKD) and cardiovascular events."
+        },
+        {
+          "keyword": "glomerulosclerosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glomerulosclerosis is a pathological condition characterized by the scarring or hardening of the glomeruli within the kidney, often leading to chronic kidney disease and end-stage renal disease."
         }
       ],
       "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-    },
-    {
-      "keyword": "synthase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        },
-        {
-          "keyword": "synthesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
+      "definition": "Nephropathy refers to kidney disease or damage, often indicated by high levels of albumin in urine and associated with conditions such as diabetic nephropathy and glomerulosclerosis."
     }
   ],
-  "definition": "Daglutril is a combined neprilysin-endothelin converting enzyme inhibitor that reduces the systemic conversion of big ET-1 to the mature peptide and may increase plasma ANP levels."
+  "definition": "Daglutril is a dual neprilysin-endothelin converting enzyme inhibitor which was shown to decrease blood pressure in patients with type 2 diabetic nephropathy."
 }

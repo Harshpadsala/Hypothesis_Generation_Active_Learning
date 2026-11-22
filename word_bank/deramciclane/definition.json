@@ -1,11 +1,16 @@
 {
   "keyword": "deramciclane",
-  "definition": "Deramciclane is a serotonin 5-HT2 antagonist with anxiolytic activity, a low-affinity uncompetitive NMDA receptor antagonist, and a metabolite that exhibits nonlinear pharmacokinetics and is preferentially excreted via bile.",
+  "search_phrase": "deramciclane",
+  "search_forms": [
+    "deramciclane"
+  ],
+  "definition": "Deramciclane is a novel putative non-benzodiazepine-type anxiolytic compound that acts as a selective serotonin 5-HT(2A) and 5-HT(2C) receptor antagonist with inverse agonist properties.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "anxiolytic",
     "antagonist",
-    "pharmacokinetics",
-    "excretion"
-  ]
+    "agonist"
+  ],
+  "fix": "07 few-shot retry"
 }

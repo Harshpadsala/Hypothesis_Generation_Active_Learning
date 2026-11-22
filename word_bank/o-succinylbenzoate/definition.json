@@ -1,13 +1,17 @@
 {
   "keyword": "o-succinylbenzoate",
-  "definition": "O-succinylbenzoate is a precursor in the biosynthesis of phylloquinone, synthesized from isochorismate and involved in the electron transport chain, localized in the cytosol and linked to the development of the photosynthetic apparatus.",
+  "search_phrase": "o-succinylbenzoate",
+  "search_forms": [
+    "o-succinylbenzoate"
+  ],
+  "definition": "o-succinylbenzoate is a precursor in the biosynthesis of menaquinone (MK) and is involved in the shikimate pathway, synthesized via the o-succinylbenzoate (OSB) pathway in bacteria and the OSB-coenzyme A synthase pathway in Mycobacterium tuberculosis, and is also a precursor in the synthesis of hypericin and naphthoquinone.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "phylloquinone",
-    "precursor",
-    "isochorismate",
-    "cytosol",
-    "apparatus"
+    "pathway",
+    "(MK)",
+    "chorismate",
+    "naphthoquinone",
+    "MenE"
   ]
 }

@@ -1,7 +1,80 @@
 {
   "keyword": "aica_ribonucleotide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "AICARFTase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biosynthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+        },
+        {
+          "keyword": "formyltransferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formyltransferase is an enzyme involved in the formylation of tRNA and purine synthesis, playing specific roles in de novo purine biosynthesis and antifolate drug action."
+        }
+      ],
+      "duplicate": false,
+      "definition": "AICARFTase is an enzyme targeted by certain antifolate therapeutics, involved as the second folate-dependent step in de novo purine biosynthesis, with inhibition suggested by incomplete protection from compounds like AG127 and AG5, and confirmed by targeted metabolomics and enzyme assays."
+    },
+    {
+      "keyword": "biosynthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+    },
+    {
+      "keyword": "5-aminoimidazole-4-carboxamide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "AMPK",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AMPK is an important metabolic stress-sensing protein kinase responsible for regulating metabolism in response to changing energy demand and nutrient supply."
+        },
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "5-aminoimidazole-4-carboxamide is a pharmacological activator of AMPK, widely used as an AMPK activator, and involved in the regulation of cellular energy homeostasis and metabolic pathways."
+    }
+  ],
+  "definition": "Aica ribonucleotide is an enzyme target for compounds that are not fully protected by 5-aminoimidazole-4-carboxamide (AICA) at higher drug concentrations, suggesting inhibition of AICARFTase, the second folate-dependent enzyme in purine biosynthesis."
 }

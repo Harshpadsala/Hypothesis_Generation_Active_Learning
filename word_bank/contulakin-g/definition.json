@@ -1,13 +1,16 @@
 {
   "keyword": "contulakin-g",
-  "definition": "Contulakin-G is a 16-amino acid O-linked glycopeptide, specifically glycosylated at Thr10, found in Conus geographus venom, with a disaccharide structure of \u03b2-d-Galp-(1\u21923)-\u03b1-d-GalpNAc-(1\u2192) attached to it.",
+  "search_phrase": "contulakin-g",
+  "search_forms": [
+    "contulakin-g"
+  ],
+  "definition": "Contulakin-G is a 16-amino acid O-linked glycopeptide incorporating the disaccharide \u03b2-d-Galp-(1\u21923)-\u03b1-d-GalpNAc-(1\u2192) attached to Thr10, recognized by mammalian uridine diphospho-N-acetyl-d-galactosamine:polypeptide N-acetylgalactosaminyltransferase T1.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "glycopeptide",
-    "Thr10",
-    "geographus",
-    "venom",
-    "disaccharide"
+    "O-linked",
+    "disaccharide",
+    "N-acetylgalactosaminyltransferase"
   ]
 }

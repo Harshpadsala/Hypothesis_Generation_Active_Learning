@@ -1,7 +1,130 @@
 {
   "keyword": "nitrilotriacetic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "resin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "materials",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "materials are studied in the context of parabolic distributed parameter systems with space-dependent thermal conductivity, focusing on the problems of state feedback and observer-based output feedback for fixed-time stabilisation, inspired by the heat conduction process of rods with nonhomogenous materials and irregularly shaped domains"
+        },
+        {
+          "keyword": "particleboards",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Particleboards are engineered wood products manufactured from various densities of wood particles bonded with adhesives, tested for physical and mechanical properties such as modulus of rupture, modulus of elasticity, and internal bonding strength."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resin is a material used in various biomedical applications, including as a component in denture teeth, core materials for endodontically treated roots, and in the fabrication of composite particleboards."
+    },
+    {
+      "keyword": "purification",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "impurities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impurities are substances that contaminate or pollute a system, often leading to degradation or adverse effects."
+        },
+        {
+          "keyword": "contaminants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
+        },
+        {
+          "keyword": "cleanliness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleanliness refers to the state of being clean, free from dirt, impurities, or contamination, and is essential in various contexts such as environmental maintenance, hygiene, and the preservation of objects and spaces."
+        },
+        {
+          "keyword": "purity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purity refers to the degree to which a substance or system is free from contaminants or impurities, often quantified in terms of concentration or purity levels in various contexts such as pharmaceuticals, genetics, and signal processing."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
+    },
+    {
+      "keyword": "chromatography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+        },
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "chromatography is a technique used for the separation of a mixture into its individual components based on differential partitioning between a mobile phase and a stationary phase."
+    }
+  ],
+  "definition": "Nitrilotriacetic acid is used in protein purification processes involving nickel-nitrilotriacetic acid resin for affinity chromatography."
 }

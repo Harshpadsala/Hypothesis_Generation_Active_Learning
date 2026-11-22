@@ -25,33 +25,26 @@
       "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
-      "keyword": "DR5",
+      "keyword": "(TRAIL-R2)",
       "depth": 2,
       "children": [
         {
-          "keyword": "mRNA",
+          "keyword": "apoptosis",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
+          "duplicate": true,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
         },
         {
-          "keyword": "meningitis",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Meningitis is an inflammation of the meninges, which covers the brain and spinal cord."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "DR5 mRNA expression is significantly increased in peripheral blood mononuclear cells of patients with cryptococcal meningitis, indicating its potential involvement in the pathologic development of the disease."
+      "definition": "TRAIL-R2, also known as DR5 or TRICK2, is a death receptor that, upon binding with TRAIL-related apoptosis-inducing ligand (TRAIL), induces apoptosis in cancer cells."
     },
     {
       "keyword": "apoptosis",
@@ -90,5 +83,5 @@
       "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
     }
   ],
-  "definition": "Lexatumumab is a fully human monoclonal antibody that binds and activates the TRAIL-receptor 2 (DR5), inducing apoptosis in various tumor cell types."
+  "definition": "Lexatumumab is a fully human agonistic monoclonal antibody that targets and activates the tumor necrosis factor-related apoptosis-inducing ligand receptor 2 (TRAIL-R2), also known as DR5, with potential antitumor activity."
 }

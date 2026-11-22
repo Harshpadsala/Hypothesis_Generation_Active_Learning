@@ -27,9 +27,31 @@
     {
       "keyword": "(BLyS)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "stimulator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimulator refers to devices or systems designed to initiate, enhance, or regulate a particular process or activity, often used in medical and technological contexts."
+        },
+        {
+          "keyword": "superfamily",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Superfamily is a taxonomic rank in biological classification that is above family and below order, representing a group of related families."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
       "duplicate": false,
-      "definition": null
+      "definition": "BlyS, also known as B-lymphocyte stimulator (BLyS), is a crucial survival factor for B cells and a member of the tumor necrosis factor (TNF) superfamily of ligands, involved in B-cell proliferation, survival, and function."
     }
   ],
   "definition": "Belimumab is a monoclonal antibody against the B-lymphocyte stimulator (BLyS), approved for the treatment of systemic lupus erythematosus (SLE)."

@@ -48,10 +48,38 @@
     {
       "keyword": "(SERD)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "degrader",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A degrader is a molecule that targets specific proteins for degradation, often utilizing the proteasome pathway."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "SERD is a selective estrogen receptor degrader that antagonizes and degrades the estrogen receptor (ER), inhibiting the ER signaling pathway, and is used in the treatment of hormone receptor-positive metastatic breast cancer."
     },
     {
       "keyword": "mutations",

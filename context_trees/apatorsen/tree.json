@@ -46,49 +46,6 @@
       "definition": "An oligonucleotide is a synthetic molecule used as a primer in PCR amplification, a probe in hybridization assays, or a component in biosensor technology for detecting specific substances or genetic sequences."
     },
     {
-      "keyword": "27",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "frequency",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "In the context of approximation problems, frequency refers to the necessity of validating the transition from physical problems to finding the minimum of maximum deviation, involving equations that compare experimental curves with functions of specific forms over segments of the x-axis under defined physical conditions."
-        },
-        {
-          "keyword": "hardness",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hardness is a property that indicates the resistance of a material to deformation or scratching, and in biological contexts, it can relate to the structural integrity and mechanical properties of tissues, bones, and other materials."
-        },
-        {
-          "keyword": "bandwidth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bandwidth is the capacity of a communication channel to transmit information per unit of time, typically measured in bits per second (bps)."
-        },
-        {
-          "keyword": "Gain",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Gain is the act of acquiring or obtaining something, often with the implication of profit or advantage, as seen in various contexts such as scientific research, historical events, personal development, and legal scenarios."
-        },
-        {
-          "keyword": "shift",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Shift refers to a fundamental change in various domains including network programmability paradigms, waste-management strategies, user roles in media, perceptions of state boundaries, lighting schedules affecting behavior, methyl-esterification status of pectins, and protein associations."
-        }
-      ],
-      "duplicate": false,
-      "definition": "27 refers to a frequency or measurement value that appears in various contexts such as resonant frequency in inverters, maximum hardness of films, frequency ranges in antennas and transponders, and image recognition benchmarks."
-    },
-    {
       "keyword": "Hsp27",
       "depth": 2,
       "children": [
@@ -132,70 +89,92 @@
       "definition": "Hsp27 is a small heat shock protein that regulates cell death and is involved in the regulation of muscle mass and function, potentially playing a role in ageing."
     },
     {
-      "keyword": "chemotherapy",
+      "keyword": "mRNA",
       "depth": 2,
       "children": [
         {
-          "keyword": "cancer",
+          "keyword": "acid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
-          "keyword": "medication",
+          "keyword": "synthesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
-        },
-        {
-          "keyword": "treatment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
         }
       ],
       "duplicate": false,
-      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+      "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
     },
     {
-      "keyword": "cells",
+      "keyword": "apoptosis",
       "depth": 2,
       "children": [
         {
-          "keyword": "electropermeabilization",
+          "keyword": "developmental",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+          "definition": "Developmental refers to processes, systems, or methods that are in the stage of growth, maturation, or progression towards a more advanced or complex state."
         },
         {
-          "keyword": "spindle",
+          "keyword": "regulated",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
+          "definition": "Regulated refers to processes or systems that are controlled or maintained within set parameters or limits, often to achieve a desired outcome or maintain stability."
         },
         {
-          "keyword": "chromosomes",
+          "keyword": "cytogenetic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
         },
         {
-          "keyword": "centrosomes",
+          "keyword": "cell",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
         }
       ],
       "duplicate": false,
-      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    },
+    {
+      "keyword": "growth",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "expansion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
+        },
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+        },
+        {
+          "keyword": "solutions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
     }
   ],
-  "definition": "Apatorsen is an antisense oligonucleotide that binds Heat shock protein 27 (Hsp27) mRNA, inhibiting Hsp27 production and potentially sensitizing tumor cells to chemotherapy in various cancers."
+  "definition": "Apatorsen is an antisense oligonucleotide that binds to Hsp27 mRNA, inhibiting the production of the Hsp27 protein, which has been shown to increase apoptosis, inhibit tumor growth, and sensitize tumor cells to chemotherapy in various malignancies."
 }

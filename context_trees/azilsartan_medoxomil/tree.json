@@ -1,7 +1,80 @@
 {
   "keyword": "azilsartan_medoxomil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radio frequency identification (RFID) is a technology used for tracking purposes that employs radio waves for identification without the need for contact, and is utilized in various sectors including supply chain management, waste management, and healthcare."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        },
+        {
+          "keyword": "tag",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tag is a label or marker used in various contexts such as cloning detection, circuit modeling, and variable identification in systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "azilsartan",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blocker",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A blocker is a device or mechanism used to obstruct, separate, or prevent certain actions or movements, such as in the roles of chaser and blocker fish in a hunting scenario, or in RFID systems to prevent unauthorized access."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Azilsartan is an angiotensin II receptor blocker (ARB) approved for the treatment of hypertension, rapidly hydrolyzed to azilsartan after oral administration."
+    }
+  ],
+  "definition": "Azilsartan medoxomil is an angiotensin II receptor blocker approved to treat hypertension, rapidly hydrolyzed to azilsartan after oral administration."
 }

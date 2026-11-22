@@ -1,13 +1,17 @@
 {
   "keyword": "sucrosofate",
-  "definition": "Sucrosofate is a salt form of irinotecan used in liposomal encapsulation for extended plasma half-life and higher intratumoral deposition.",
+  "search_phrase": "sucrosofate",
+  "search_forms": [
+    "sucrosofate"
+  ],
+  "definition": "Sucrosofate is a salt form of irinotecan encapsulated in pegylated liposomes, used in the treatment of BTC after failure of 1st line Gem/Cis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "salt",
     "irinotecan",
-    "liposomal",
-    "encapsulation",
-    "half-life"
+    "salt",
+    "liposomes",
+    "pegylated",
+    "BTC"
   ]
 }

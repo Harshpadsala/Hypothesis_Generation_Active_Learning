@@ -3,47 +3,69 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "inhibitor",
+      "keyword": "ketoconazole",
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "agent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
-          "keyword": "microorganisms",
+          "keyword": "interactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
         },
         {
-          "keyword": "etching",
+          "keyword": "metabolism",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "pharmaceuticals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         }
       ],
       "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+      "definition": "ketoconazole is an antifungal agent used in the treatment of various infections, including tinea infections and certain types of fungal endophthalmitis, and is also involved in drug-drug interactions affecting the metabolism of other drugs."
+    },
+    {
+      "keyword": "steroidogenesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cholesterol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+        },
+        {
+          "keyword": "glucocorticoids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucocorticoids are steroid hormones that inhibit the release of pro-inflammatory prostaglandins and leukotrienes, and reduce the synthesis of anti-inflammatory lipoxin A4, resolvins, protectins, and maresins, affecting immune response and inflammation."
+        },
+        {
+          "keyword": "progesterone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progesterone is a steroid hormone involved in the regulation of metabolism, growth, and development, and adaptation processes, as well as being a key factor in the mucoadhesive interactions with artificial and mucosa membranes."
+        },
+        {
+          "keyword": "androgens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Androgens are hormones that regulate a wide range of physiological responses, including male sexual differentiation and maturation, and are involved in the development, growth, and maintenance of the prostate."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Steroidogenesis refers to the biological process of steroid hormone production, including the biosynthesis of glucocorticoids, progesterone, and androgens from cholesterol in the adrenal cortex and gonads."
     },
     {
       "keyword": "syndrome",
@@ -87,36 +109,7 @@
       ],
       "duplicate": false,
       "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
-    },
-    {
-      "keyword": "cortisol",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hormone",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
-        },
-        {
-          "keyword": "gland",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cortisol is a steroid hormone produced in the human body by the adrenal gland in response to elevated levels of stress, with normal levels ranging from 6-23 microgram per deciliter."
     }
   ],
-  "definition": "Levoketoconazole is a steroidogenesis inhibitor under investigation for the treatment of Cushing's syndrome, showing effectiveness in normalizing cortisol levels and improving biomarkers of cardiovascular risk in clinical trials."
+  "definition": "Levoketoconazole is a ketoconazole stereoisomer in clinical trials for the treatment of Cushing's syndrome, known for its potent inhibition of steroidogenesis."
 }

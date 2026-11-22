@@ -48,10 +48,31 @@
     {
       "keyword": "\u03bc-agonist",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "agonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+        },
+        {
+          "keyword": "affinities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'affinities' refers to the relative binding strengths or preferences between molecules, such as ligands and their receptors, or between different molecules in various biochemical interactions."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "A \u03bc-agonist is a compound that selectively binds and activates the mu-opioid receptor, exhibiting distinct affinities for individually expressed and co-expressed mu and delta receptors."
     },
     {
       "keyword": "analgesic",
@@ -105,7 +126,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
         }
       ],
       "duplicate": false,

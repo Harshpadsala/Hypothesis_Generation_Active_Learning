@@ -1,11 +1,15 @@
 {
   "keyword": "reflex",
-  "definition": "A spontaneous, involuntary response to a stimulus, often as a defensive or protective mechanism",
+  "search_phrase": "reflex",
+  "search_forms": [
+    "reflex"
+  ],
+  "definition": "Reflex refers to an involuntary and nearly instantaneous movement in response to a stimulus, which is mediated by the nervous system.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "stimulus",
-    "response",
-    "mechanism"
-  ]
+    "movement",
+    "stimulus"
+  ],
+  "fix": "07 few-shot retry"
 }

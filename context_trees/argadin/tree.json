@@ -14,36 +14,36 @@
           "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
         },
         {
-          "keyword": "activity",
+          "keyword": "cyclopentane",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "Cyclopentane is a hydrocarbon with the chemical formula C5H10, characterized by a single cyclopentane ring, and is a component of various compounds such as glycerol dibiphytanyl glycerol tetraether (GDGT) membrane lipids in archaea and a constituent of essential oils."
         },
         {
-          "keyword": "chitinases",
+          "keyword": "inhibitor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Chitinases are enzymes that degrade chitin, found in diverse organisms and involved in immune regulation, allergic reactions, and defense against pathogens with chitinous cell walls."
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         },
         {
-          "keyword": "DNA",
+          "keyword": "antagonist",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
         },
         {
-          "keyword": "receptors",
+          "keyword": "radiolabeling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "Radiolabeling is a technique used to track or measure biological processes, often involving the incorporation of radioactive isotopes into molecules for detection and quantification in biological systems."
         }
       ],
       "duplicate": false,
-      "definition": "A cyclopentapeptide is a peptide composed of a five-membered ring structure that has been shown to possess inhibitory activity against chitinases, interact with DNA and endothelin receptors, and can be used for targeted drug delivery and imaging."
+      "definition": "A cyclopentapeptide is a peptide containing a cyclopentane ring structure, which has been identified in various natural product inhibitors of chitinases and CXCR4 antagonists, and has been synthesized for radiolabeling and targeted drug delivery applications."
     },
     {
       "keyword": "chitinase",
@@ -130,7 +130,36 @@
       ],
       "duplicate": false,
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "chitinases",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "chitin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chitin is a naturally occurring polymer composed of 2-amino-2-deoxy-(1\u20134)\u03b2-d-glucopyranose residues, found in the cell walls of fungi and exoskeletons of arthropods, and is utilized in various biomedical applications such as binding salivary phosphorus and as a component in biomimetic materials."
+        },
+        {
+          "keyword": "degrade",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degrade refers to the process by which the structural integrity, functionality, or quality of materials, systems, or organisms is diminished or impaired over time or under specific conditions, such as through nonadiabatic effects in atomic interactions, mechanical wear in connections, or the breakdown of substances like DNA, pigments, or cellular components."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chitinases are enzymes that degrade chitin, found in diverse organisms and involved in immune regulation, allergic reactions, and defense against pathogens with chitinous cell walls."
     }
   ],
-  "definition": "Argadin is a cyclopentapeptide chitinase inhibitor isolated from a fungal strain, characterized by its superior inhibitory activity against family-18 chitinases."
+  "definition": "Argadin is a cyclopentapeptide chitinase inhibitor isolated from the cultured broth of a fungal strain, characterized by its superior inhibitory activity against family-18 chitinases."
 }

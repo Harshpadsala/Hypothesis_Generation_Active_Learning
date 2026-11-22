@@ -32,47 +32,98 @@
       "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
     },
     {
-      "keyword": "chloride",
+      "keyword": "related",
       "depth": 2,
       "children": [
         {
-          "keyword": "equilibrium",
+          "keyword": "association",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Equilibrium refers to a state of balance or stability, often involving equal forces or influences, where there is no net change over time, as seen in various biological, chemical, physical, and economic systems."
+          "definition": "The concept of association involves constructing relationships or connections between different elements, such as between equations in an optimization problem or between system components in a hierarchical framework."
         },
         {
-          "keyword": "Na+",
+          "keyword": "connection",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Na+ is involved in various biological processes including ion transport, enzyme activity, and as a component of cellular structures."
-        },
-        {
-          "keyword": "Cl\u2212",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cl\u2212 is a chloride ion that functions as a plasma membrane protein bestrophin, which is implicated in physiological conditions and is associated with the human bestrophin-1 gene linked to macular degeneration."
-        },
-        {
-          "keyword": "clearance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Clearance refers to the process of removing or reducing accumulations, such as waste, stock, or pathological entities, through various mechanisms including physiological, operational, and immune system-mediated pathways."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
         }
       ],
       "duplicate": false,
-      "definition": "Chloride is involved in establishing Gibbs-Donnan equilibrium, where the product of the concentrations of Na+ and Cl\u2212 ions is constant across a membrane, and is a component in various biological and chemical processes such as mucociliary clearance, antifungal activity, and the synthesis of ionic compounds."
+      "definition": "The term 'related' signifies a connection or association between different entities, concepts, or occurrences, often indicating a cause-effect relationship, similarity, or a shared characteristic."
+    },
+    {
+      "keyword": "chlorothiazide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "thiazide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thiazide is a class of diuretics that inhibit the reabsorption of sodium and chloride ions in the distal convoluted tubule of the kidney, leading to increased excretion of sodium in the urine."
+        },
+        {
+          "keyword": "diuretic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
+        },
+        {
+          "keyword": "cotransporter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cotransporter is a membrane transport protein that moves more than one species of molecule or ion through a membrane in the same direction, exemplified by the Na+/K+/2Cl\u2212 cotransporter and SGLT2."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "estradiol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estradiol is a steroid hormone and the primary female sex hormone, involved in the regulation of the reproductive and menstrual cycle and is also responsible for the development and maintenance of female secondary sexual characteristics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chlorothiazide is a thiazide diuretic that inhibits the Na+-Cl\u2212 cotransporter in the distal convoluted tubule, used orally to treat hypertension and as a combination drug with ethinyl estradiol to prevent fluid retention."
+    },
+    {
+      "keyword": "excretion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "urine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
+        },
+        {
+          "keyword": "products",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
     },
     {
       "keyword": "sodium",
@@ -102,93 +153,7 @@
       ],
       "duplicate": false,
       "definition": "Sodium is a chemical element that is essential for life and is commonly used in various biomedical applications such as nuclear reactors, fermentation processes, and as an electrolyte in medical treatments."
-    },
-    {
-      "keyword": "bicarbonate",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "pH",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
-        },
-        {
-          "keyword": "agent",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
-        },
-        {
-          "keyword": "plasma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
-        },
-        {
-          "keyword": "procedures",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
-        },
-        {
-          "keyword": "stabilization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stabilization refers to the process of making something stable, often involving the use of external fixation systems, mechanical oscillators, or thermal insulation techniques to maintain a desired state or condition."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bicarbonate is a chemical compound used in various biomedical applications, including as a buffering agent in blood plasma, in the regulation of pH during diagnostic procedures, in the stabilization of enzymes, and in the treatment of acid-base imbalances."
-    },
-    {
-      "keyword": "potassium",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "rate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
-        },
-        {
-          "keyword": "pressure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-        },
-        {
-          "keyword": "depolarization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Depolarization refers to the reduction of the membrane potential difference in cells, often induced by ion channel activation, leading to a less negative or positive membrane potential."
-        },
-        {
-          "keyword": "balance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Balance refers to a state of equilibrium or stability, often pertaining to physical equilibrium or the capacity to maintain physical stability, with metaphorical applications in finance, performance, and technology."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Potassium plays a critical role in cardiovascular function, affecting heart rate, blood pressure, and ventricular depolarization, and is involved in the pathophysiology of conditions like cirrhosis and portal hypertension, as well as in the immune response and electrolyte balance."
     }
   ],
-  "definition": "Benzthiazide is a diuretic chemically related to chlorothiazide, with similar action but causing a loss of chloride disproportionate to sodium and without increasing bicarbonate excretion, and with a similar tendency to cause hypokalaemia."
+  "definition": "Benzthiazide is a diuretic chemically related to chlorothiazide, with a similar mode of action that causes increased urinary excretion of sodium and chloride, and a smaller increase in potassium, often used in the treatment of oedema and with a risk of causing hypokalaemia."
 }

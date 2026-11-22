@@ -18,7 +18,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         },
         {
           "keyword": "abnormalities",
@@ -41,10 +41,45 @@
     {
       "keyword": "(CRBN)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "cereblon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cereblon (CRBN) is a substrate receptor of the E3 ubiquitin ligase complex CRL4CRBN, critical for the efficacy of immunomodulatory drugs like lenalidomide and pomalidomide, and targeted for protein degradation via PROTACs."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "ligase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A ligase is an enzyme that catalyzes the joining of two molecules through the formation of a covalent bond, typically using ATP as a phosphate donor."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "IMiDs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunomodulatory drugs (IMiDs), including thalidomide and its derivatives such as lenalidomide and pomalidomide, are utilized in the treatment of multiple myeloma (MM) and have improved patient outcomes."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "CRBN is a substrate receptor of the cullin-4 RING E3 ligase (CRL4) utilized for targeted protein degradation via small molecular weight CRBN modulators and is requited for IMiDs' anti-tumor activity."
     },
     {
       "keyword": "anti-inflammatory",

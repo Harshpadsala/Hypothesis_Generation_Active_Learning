@@ -1,7 +1,166 @@
 {
   "keyword": "trans-urocanic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "histidine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "decarboxylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "De carboxylase is an enzyme that catalyzes the removal of a carboxyl group from organic molecules, specifically exemplified by glutamic acid decarboxylase and ornithine decarboxylase."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Histidine is an amino acid that is used in the synthesis of proteins and is involved in various metabolic processes, including the metabolism of other amino acids, the formation of histidine decarboxylase, and as a component in the structure of certain enzymes and transcription factors."
+    },
+    {
+      "keyword": "deamination",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "adenosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenosine is a nucleoside that is a key component in the synthesis of adenosine triphosphate (ATP), used as an energy source in cells, and involved in various physiological processes including signaling, metabolism, and as a therapeutic agent in conditions like asthma, diabetes, and cancer."
+        },
+        {
+          "keyword": "inosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inosine is a naturally occurring purine nucleoside that is involved in RNA editing and metabolic processes."
+        },
+        {
+          "keyword": "deaminase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A deaminase is an enzyme that functions to remove an amino group from a molecule, often resulting in the conversion of amino acids to their corresponding keto acids."
+        },
+        {
+          "keyword": "oxidases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidases are enzymes that facilitate superoxide anion generation, often as a source of reactive oxygen species (ROS), and play roles in various physiological and pathological processes, including vascular function and oxidative stress."
+        },
+        {
+          "keyword": "amines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amines are organic compounds characterized by the presence of one or more amine groups (-NH2), which are derivatives of ammonia where one or more hydrogen atoms have been replaced by organic substituents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Deamination is a biochemical process involving the removal of an amino group from a molecule, typically an amino acid or nucleotide, resulting in the formation of a carbonyl group; exemplified by the deamination of adenosine to inosine catalyzed by enzymes like adenosine deaminase (ADA) and the oxidative deamination of biogenic and dietary amines by monoamine oxidases (MAOs)."
+    },
+    {
+      "keyword": "photoisomerization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "azobenzene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "azobenzene is a compound that undergoes reversible photoswitching between cis and trans configurations upon exposure to light, used in various chemical systems for light-controllable properties."
+        },
+        {
+          "keyword": "11-cis-retinal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "11-cis-retinal is the chromophore of visual G-protein-coupled receptors, specifically bound to opsin in rhodopsin, and is involved in the photoisomerization process essential for vision, being regenerated from all-trans-retinal."
+        },
+        {
+          "keyword": "rhodopsin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rhodopsin is a seven-transmembrane domain G protein-coupled receptor that, upon activation by photons, undergoes a conformational change to initiate the visual transduction cascade."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Photoisomerization is the process involving the conversion of a molecule's geometry upon exposure to light, typically observed in photochromic compounds like azobenzene and in biological systems such as the photoisomerization of 11-cis-retinal in rhodopsin, leading to visual perception or other biological responses."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "immunosuppression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transplantation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunosuppression refers to the reduction of the activation or efficacy of the immune system, often induced therapeutically to prevent the rejection of transplanted organs or to treat autoimmune diseases."
+    }
+  ],
+  "definition": "trans-urocanic acid is a deamination product of histidine that accumulates in the skin, undergoes photoisomerization to cis-urocanic acid upon UV exposure, and plays a role in UV-induced immunosuppression and photoprotection."
 }

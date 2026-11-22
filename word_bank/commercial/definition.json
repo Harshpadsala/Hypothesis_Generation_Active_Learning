@@ -1,11 +1,16 @@
 {
   "keyword": "commercial",
-  "definition": "Relating to or involved in commerce or trade, specifically activities, properties, or transactions associated with the buying and selling of goods and services.",
+  "search_phrase": "commercial",
+  "search_forms": [
+    "commercial"
+  ],
+  "definition": "Commercial refers to activities related to the production, purchase, or sale of goods and services for profit.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "trade",
     "goods",
-    "services"
-  ]
+    "services",
+    "profit"
+  ],
+  "fix": "07 few-shot retry"
 }

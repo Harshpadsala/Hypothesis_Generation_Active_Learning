@@ -1,13 +1,18 @@
 {
   "keyword": "(ADCC)",
-  "definition": "(ADCC) is a mechanism where serum antibodies target cells for destruction by immune cells, as evidenced by reduced ADCC and EMAb levels in the treatment of Graves\u2019 ophthalmopathy and the effects of Yupingfeng Powder on immune function in vitro.",
+  "search_phrase": "ADCC",
+  "search_forms": [
+    "(ADCC)",
+    "ADCC"
+  ],
+  "definition": "ADCC is a mechanism of immune response where antibodies facilitate the destruction of target cells through the engagement of Fc receptors on natural killer (NK) cells, leading to the release of cytotoxic granules and subsequent cell lysis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "cytotoxicity",
+    "response",
     "antibodies",
-    "cells",
-    "destruction",
-    "ophthalmopathy",
-    "Powder"
+    "receptors",
+    "cells"
   ]
 }

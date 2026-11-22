@@ -1,13 +1,17 @@
 {
   "keyword": "erythromycylamine",
-  "definition": "Erythromycylamine is a metabolite of dirithromycin, studied for its pharmacokinetics, bioavailability, and effects on phagocyte function, with established methods for its determination in human plasma.",
+  "search_phrase": "erythromycylamine",
+  "search_forms": [
+    "erythromycylamine"
+  ],
+  "definition": "Erythromycylamine is a metabolite of erythromycin, a macrolide antibiotic, that has been studied for its pharmacokinetics, metabolic interactions, and effects on human cells, including its conversion to erythromycin, its role in antibiotic activity, and its potential to cause phospholipidosis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "pharmacokinetics",
-    "bioavailability",
-    "HPLC",
-    "macrophages",
-    "dirithromycin"
+    "erythromycin",
+    "macrolides",
+    "phospholipidosis",
+    "metabolite",
+    "pharmacokinetics"
   ]
 }

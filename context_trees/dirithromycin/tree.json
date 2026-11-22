@@ -36,43 +36,43 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "erythromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Erythromycin is a macrolide antibiotic used in the treatment of various bacterial infections, including pertussis, streptococcal pharyngitis, and cat-scratch disease, and is known to confer resistance to certain bacteria through mechanisms such as the erm gene."
+        },
+        {
+          "keyword": "macrolides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Macrolides are a class of antibiotics characterized by large lactone rings with conjugated double bonds and an aminosugar moiety, often exhibiting antifungal activity and used in severe cases of infection, with resistance and therapeutic failure noted."
+        },
+        {
+          "keyword": "phospholipidosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phospholipidosis is a pathological condition in which phospholipid excessively accumulates in cells and tissues, often characterized by the formation of concentric lamellar bodies within lysosomes."
+        },
+        {
+          "keyword": "metabolite",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+        },
+        {
           "keyword": "pharmacokinetics",
           "depth": 3,
           "children": [],
           "duplicate": true,
           "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
-        },
-        {
-          "keyword": "bioavailability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Bioavailability refers to the proportion of a drug or substance that enters the systemic circulation when introduced into the body and is thus available for therapeutic effect, as evidenced by studies on drug delivery methods, metabolism, and systemic absorption."
-        },
-        {
-          "keyword": "HPLC",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "HPLC is a technique in analytical chemistry used for separating, identifying, and quantifying compounds in a mixture, utilizing shared instruments like plate readers, centrifuges, and HPLC systems."
-        },
-        {
-          "keyword": "macrophages",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Macrophages are immune cells that remove debris, destroy microorganisms, process antigens, kill abnormal cells, and secrete substances like lysozyme and Interferon, playing crucial roles in tissue homeostasis and immunity."
-        },
-        {
-          "keyword": "dirithromycin",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Dirithromycin is a macrolide antibiotic with an active metabolite, erythromycylamine, used in the treatment of bacterial infections and characterized by a favorable pharmacokinetic profile allowing twice-a-day administration, a broad spectrum of activity, and low interaction with the cytochrome P-450 system."
         }
       ],
       "duplicate": false,
-      "definition": "Erythromycylamine is a metabolite of dirithromycin, studied for its pharmacokinetics, bioavailability, and effects on phagocyte function, with established methods for its determination in human plasma."
+      "definition": "Erythromycylamine is a metabolite of erythromycin, a macrolide antibiotic, that has been studied for its pharmacokinetics, metabolic interactions, and effects on human cells, including its conversion to erythromycin, its role in antibiotic activity, and its potential to cause phospholipidosis."
     },
     {
       "keyword": "pharmacokinetics",

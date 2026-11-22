@@ -1,13 +1,18 @@
 {
   "keyword": "organism",
-  "definition": "An entity that exhibits the characteristics of life, such as growth, reproduction, functional activity, and continuous change preceding death.",
+  "search_phrase": "organism",
+  "search_forms": [
+    "organism"
+  ],
+  "definition": "Organism is a living entity capable of performing vital functions such as growth, reproduction, and response to stimuli.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "life",
+    "entity",
+    "functions",
     "growth",
     "reproduction",
-    "activity",
-    "change"
-  ]
+    "stimuli"
+  ],
+  "fix": "07 few-shot retry"
 }

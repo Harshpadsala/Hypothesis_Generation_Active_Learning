@@ -3,26 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "cyclopentapeptides",
+      "keyword": "cyclopentapeptide",
       "depth": 2,
       "children": [
         {
-          "keyword": "peptides",
+          "keyword": "peptide",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Peptides are short chains of amino acids that play key roles in biological processes, including acting as hormones, neurotransmitters, and immune system components."
+          "definition": "A peptide is a chain of amino acids that can stimulate the production of a long chain of a single amino acid, such as phenylalanine, and can be involved in binding processes, like the binding of gold nanoparticles to E. coli, or in the secretion of hormones like cholecystokinin."
         },
         {
-          "keyword": "proline",
+          "keyword": "cyclopentane",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Proline is an amino acid that is involved in the stereochemical output of alkylation of chiral nickel complexes derived from amino acids and is associated with various domains such as PH, Arf GAP, and ankyrin repeat, and is implicated in protein folding, splicing, cell signaling, and transmembrane active transport."
+          "definition": "Cyclopentane is a hydrocarbon with the chemical formula C5H10, characterized by a single cyclopentane ring, and is a component of various compounds such as glycerol dibiphytanyl glycerol tetraether (GDGT) membrane lipids in archaea and a constituent of essential oils."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "antagonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+        },
+        {
+          "keyword": "radiolabeling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiolabeling is a technique used to track or measure biological processes, often involving the incorporation of radioactive isotopes into molecules for detection and quantification in biological systems."
         }
       ],
       "duplicate": false,
-      "definition": "Cyclopentapeptides are a family of peptides characterized by a 16-membered ring system containing a unique \u03b2,\u03b3-dichlorinated proline, isolated from medicinal plants and fungi, showing various biological activities including antitumour, fibrinolytic enhancement, and interactions with bacterial chitinases."
+      "definition": "A cyclopentapeptide is a peptide containing a cyclopentane ring structure, which has been identified in various natural product inhibitors of chitinases and CXCR4 antagonists, and has been synthesized for radiolabeling and targeted drug delivery applications."
     },
     {
       "keyword": "chitinase",
@@ -60,7 +81,7 @@
           "keyword": "inhibitor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         }
       ],
@@ -68,85 +89,77 @@
       "definition": "Chitinase is a class of hydrolytic enzyme capable of degrading polymeric chitin, identified and isolated from various sources, including fungi and bacteria, and used in applications such as staining fungal organisms and as an inhibitor."
     },
     {
-      "keyword": "fungus",
+      "keyword": "inhibitor",
       "depth": 2,
       "children": [
         {
-          "keyword": "Alternaria",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Alternaria is a genus of fungus that includes ellipsoid and cylinder shaped substructures, associated with various plant diseases and allergens."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
-          "keyword": "spp.",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "spp. refers to cultivars of Pyrus pyrifolia and other species in various studies."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
         }
       ],
       "duplicate": false,
-      "definition": "A genus of fungus comprising ellipsoid and cylinder shaped substructures, specifically Alternaria, which is represented in biological structures and associated with postharvest fungus growth in red fruits."
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "fumigatus",
+      "keyword": "mimicry",
       "depth": 2,
       "children": [
         {
-          "keyword": "fungus",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "A genus of fungus comprising ellipsoid and cylinder shaped substructures, specifically Alternaria, which is represented in biological structures and associated with postharvest fungus growth in red fruits."
-        },
-        {
-          "keyword": "Aspergillus",
+          "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Aspergillus refers to a genus of fungi that includes species such as Aspergillus flavus and Aspergillus niger, known for their industrial enzyme production and involvement in various infections, particularly in immunocompromised individuals."
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         },
         {
-          "keyword": "infection",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "immunocompromised",
+          "keyword": "patterns",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Refers to individuals with a weakened immune system, often due to factors such as HIV infection, chemotherapy, or immunosuppressive medications, making them more susceptible to infections and certain diseases."
+          "definition": "Patterns refer to distinct operational or structural arrangements, such as specific PWM switching patterns in electrical converters, characteristic movement or behavioral patterns in wildlife, or identifiable features in medical diagnostics like ECG patterns."
         }
       ],
       "duplicate": false,
-      "definition": "Aspergillus fumigatus is a human pathogenic fungus known to cause infections, particularly in immunocompromised individuals, and is associated with certain plant-related health effects."
-    },
-    {
-      "keyword": "activity",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "actions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
-        },
-        {
-          "keyword": "goal",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
-        }
-      ],
-      "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "Mimicry refers to the phenomenon where certain organisms, such as butterflies or bacteria, exhibit visual or behavioral patterns that resemble other organisms or objects, often for protective or reproductive purposes, including Batesian and M\u00fcllerian mimicry, as well as in the context of immune responses and disease."
     }
   ],
-  "definition": "argifin, a detailed study of the interactions between two cyclopentapeptides, argifin and argafin, and a 'bacterial' chitinase secreted by the fungus Aspergillus fumigatus, is a cyclopentapeptide natural product that shows strong inhibitory activity against chitinases."
+  "definition": "argifin, a natural product cyclopentapeptide, competitively inhibits family 18 chitinases in the nanomolar to micromolar range and shows extensive substrate mimicry."
 }

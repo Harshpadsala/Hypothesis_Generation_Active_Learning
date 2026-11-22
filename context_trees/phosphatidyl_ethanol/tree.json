@@ -1,7 +1,116 @@
 {
   "keyword": "phosphatidyl_ethanol",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ethanol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "level",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The speed of propagation of level sets in solutions to Fisher-KPP reaction-diffusion equations with fractional diffusion is exponential in time, independent of space direction."
+        },
+        {
+          "keyword": "solvent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ethanol is a chemical compound that is monitored for its absorption in infrared detection, used in medical settings to measure blood alcohol levels, and is a solvent in various biological and chemical extraction processes."
+    },
+    {
+      "keyword": "phospholipid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
+        },
+        {
+          "keyword": "membrane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "membrane induces chattering effects in engineering systems due to excessive large gains of the controller, resulting in unwanted oscillations in control inputs and system outputs"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phospholipid is a lipid molecule that forms a key component of cellular membranes and is involved in various biological processes such as signaling and metabolism."
+    },
+    {
+      "keyword": "biomarker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "fluids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fluids are substances that flow and conform to the shape of their containers, exhibiting dramatic changes in rheological properties such as viscosity or yield stress in the presence of an electric field, as seen in Electro-Rheological Fluids (ERFs)."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A biomarker is a biological molecule found in blood, other body fluids, or tissues that is a sign of a normal or abnormal process, or of a condition or disease."
+    },
+    {
+      "keyword": "consumption",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "value",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Value refers to the recognized significance and impact of the internet of things (IoT) and its applications in various domains, as well as the potential of blockchain technology in enhancing IoT security."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Consumption refers to the utilization of resources, goods, or services, often influenced by factors such as price, with notable examples including the consumption of tobacco and alcohol, and the utilization of energy in various technologies."
+    }
+  ],
+  "definition": "Phosphatidyl ethanol is a phospholipid detected in blood, urine, and tissues that forms in the presence of ethanol via a transphosphatidylation reaction mediated by phospholipase D, used as a biomarker for alcohol consumption."
 }

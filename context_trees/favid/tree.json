@@ -3,6 +3,28 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
       "keyword": "immunotherapy",
       "depth": 2,
       "children": [
@@ -32,48 +54,48 @@
       "definition": "Immunotherapy is a treatment strategy that harnesses the patient\u2019s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
     },
     {
-      "keyword": "GM-CSF",
+      "keyword": "malignancies",
       "depth": 2,
       "children": [
         {
-          "keyword": "cytokine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
-        },
-        {
-          "keyword": "cells",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         },
         {
-          "keyword": "immunomodulatory",
+          "keyword": "immunotherapies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Immunomodulatory refers to the capacity to modify or regulate one or more biosynthetic pathways or cellular processes within the immune system, as evidenced by studies on substances like Centella asiatica, spermidine, selgantolimod, and teriflunomide."
+          "definition": "Immunotherapies are treatments that elicit an immune response against cancer, with their efficacy depending on the immunogenicity of the therapeutic agent and the duration of the immune response."
         },
         {
-          "keyword": "granulocyte",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A granulocyte is a type of white blood cell characterized by the presence of granules in its cytoplasm, including neutrophils, basophils, and eosinophils, and their immediate precursors."
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
         },
         {
-          "keyword": "macrophage",
+          "keyword": "PD-1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A cell type involved in immune response, inflammation, and tissue repair, characterized by its ability to phagocytose pathogens and present antigens, and its role in various diseases and conditions."
+          "definition": "PD-1 is a target for immune checkpoint inhibitors used in cancer therapy, including CTLA-4 and PD-L1, and is involved in T cell inhibition pathways for treating various malignancies."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
         }
       ],
       "duplicate": false,
-      "definition": "GM-CSF is a cytokine that is involved in the differentiation of hematopoietic cells and has immunomodulatory effects, including the stimulation of granulocyte and macrophage proliferation."
+      "definition": "Malignancies refer to various forms of cancer, including hematologic, solid tumors, and malignant neoplasms that can arise in different organs and tissues, often characterized by uncontrolled cell growth and potential to invade or spread to other parts of the body."
     }
   ],
-  "definition": "FavId is a therapeutic agent used in idiotype immunotherapy for treating certain types of lymphomas, involving the administration along with GM-CSF."
+  "definition": "Favid is a recombinant antibody used in idiotype immunotherapy studies, particularly in the treatment of B cell malignancies."
 }

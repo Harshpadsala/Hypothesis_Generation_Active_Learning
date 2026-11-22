@@ -1,12 +1,16 @@
 {
   "keyword": "convulsant",
-  "definition": "A substance that induces seizures or convulsions, often used in research to model epileptic activity.",
+  "search_phrase": "convulsant",
+  "search_forms": [
+    "convulsant"
+  ],
+  "definition": "Convulsant is a chemical agent that induces seizures or has the potential to cause involuntary muscle contractions.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "agent",
     "seizures",
-    "convulsions",
-    "activity",
-    "model"
-  ]
+    "contractions"
+  ],
+  "fix": "07 few-shot retry"
 }

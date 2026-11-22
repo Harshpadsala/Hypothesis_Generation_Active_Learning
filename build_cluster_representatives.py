@@ -28,10 +28,16 @@ CHANGE comments)
 Updated: 2026-10-15 (log output reduced to one timestamped line per step
 with its seconds; the checkpoint, memory and "Saved" lines are removed)
 Updated: 2026-10-16 (NO_RESULT records why no result was produced, for the keyword log)
+Updated: 2026-11-01 (50 or fewer abstracts: clustering is skipped, every
+abstract is a winner with its first keyword chunk; see select_first_keyword_chunks)
+Updated: 2026-11-01 (search_forms: a keyword is searched as one or more
+forms whose doc_ids are merged, e.g. protamine_sulfate as "protamine sulfate",
+(ABCD1) as "(ABCD1)" and "ABCD1"; file names keep the keyword)
 """
 
 import gc
 import os
+import re
 import time
 
 import numpy as np
@@ -44,9 +50,11 @@ from cluster_keyword import (
     get_matching_doc_ids,  # CHANGE (2026-10-14): was get_matching_abstracts
     get_chunks_for_doc_ids,  # CHANGE (2026-10-14): was get_chunks_for_abstracts
     get_abstracts_for_doc_ids,  # CHANGE (2026-10-14): new, abstracts of the winners only
+    ABSTRACTS_PER_KEYWORD,  # CHANGE (2026-11-01): at or below this many abstracts, clustering is skipped
     choose_k,
     cluster_chunks_and_select_representatives,
 )
+from build_word_index import keyword_pattern  # CHANGE (2026-11-01): same whole word match as the search
 
 # Must match embed_abstracts_chunked.py exactly. If that script's
 # chunking parameters ever change, the chunk boundaries reconstructed
@@ -281,11 +289,75 @@ def score_chunk_text_against_stored_embeddings(representatives_df, stored_embedd
     return representatives_df
 
 
-def build_representatives_csv(keyword, output_dir=None):
+def select_first_keyword_chunks(search_forms, doc_ids, chunk_doc_ids, chunk_ids, tokenizer):
+    """
+    Pick one winning chunk per abstract without clustering: the first
+    chunk whose text contains any of `search_forms`.
+
+    CHANGE (2026-11-01): used instead of cluster_chunks_and_select_representatives
+    when a keyword has ABSTRACTS_PER_KEYWORD (50) or fewer abstracts. With
+    k = number of abstracts, k-means over chunks could leave a cluster
+    empty (np.argmin of an empty cluster crashed, e.g. carbaphosphonate:
+    4 abstracts, 6 chunks) and could pick the same abstract twice. Here
+    every abstract is a winner exactly once.
+
+    Parameters
+    ----------
+    search_forms : list[str]
+        Forms the keyword was searched as (see build_representatives_csv).
+    doc_ids : array like of int
+        Matching abstracts, ABSTRACTS_PER_KEYWORD or fewer.
+    chunk_doc_ids, chunk_ids : numpy.ndarray
+        As returned by get_chunks_for_doc_ids, so matrix_row indexes the
+        same embeddings array the verification step reads.
+    tokenizer : transformers.PreTrainedTokenizer
+        Tokenizer matching TOKENIZER_MODEL_NAME, used to rebuild the chunks.
+
+    Returns
+    -------
+    pandas.DataFrame
+        Same columns as cluster_chunks_and_select_representatives:
+        cluster_id (just the row number), cluster_size_chunks (chunks in
+        that abstract), doc_id, chunk_id, distance_to_centroid (NaN, there
+        is no centroid) and matrix_row. Abstracts with no stored chunk
+        embedding are left out.
+    """
+    # Same whole word match as the search and add_context_windows.find_keyword_sentence_indices;
+    # re.ASCII so \b treats letters like β the way DuckDB's search does.
+    pattern = re.compile("|".join(f"(?:{keyword_pattern(form)})" for form in search_forms), re.IGNORECASE | re.ASCII)
+    abstracts_df = get_abstracts_for_doc_ids(doc_ids).sort_values("doc_id")
+
+    rows = []
+    for doc_id, abstract in zip(abstracts_df["doc_id"], abstracts_df["abstract"]):
+        stored_rows = np.flatnonzero(chunk_doc_ids == doc_id)
+        if len(stored_rows) == 0:
+            continue
+        stored_chunk_ids = chunk_ids[stored_rows]
+
+        text_chunks = reconstruct_chunk_sentences(sent_tokenize(abstract), tokenizer)
+        keyword_chunk_ids = [i for i, text in enumerate(text_chunks) if pattern.search(text) and i in stored_chunk_ids]
+        # Fallback when no stored chunk matches the regex: the abstract's first stored chunk.
+        chunk_id = keyword_chunk_ids[0] if keyword_chunk_ids else int(stored_chunk_ids.min())
+
+        rows.append({
+            "cluster_id": len(rows),
+            "cluster_size_chunks": len(stored_rows),
+            "doc_id": int(doc_id),
+            "chunk_id": int(chunk_id),
+            "distance_to_centroid": np.nan,
+            "matrix_row": int(stored_rows[stored_chunk_ids == chunk_id][0]),
+        })
+
+    return pd.DataFrame(rows)
+
+
+def build_representatives_csv(keyword, output_dir=None, search_forms=None):
     """
     Run the clustering pipeline for `keyword`, attach chunk_text to
     each representative, verify it against the stored embedding, and
-    save the result.
+    save the result. With ABSTRACTS_PER_KEYWORD or fewer abstracts,
+    clustering is skipped and every abstract is a representative (see
+    select_first_keyword_chunks).
 
     Parameters
     ----------
@@ -295,6 +367,11 @@ def build_representatives_csv(keyword, output_dir=None):
     output_dir : str or None
         Directory to save clusters_<keyword>.csv into. Defaults to
         OUTPUT_DIR if not given.
+    search_forms : list[str] or None
+        CHANGE (2026-11-01): texts actually searched for; their doc_ids
+        are merged. E.g. ["protamine sulfate"] for protamine_sulfate,
+        ["(ABCD1)", "ABCD1"] for (ABCD1). Defaults to [keyword]. The file
+        name always uses `keyword`.
 
     Returns
     -------
@@ -306,12 +383,15 @@ def build_representatives_csv(keyword, output_dir=None):
         no separate language filtering step here.
     """
     now = lambda: time.strftime("%H:%M:%S")
+    forms = search_forms or [keyword]  # CHANGE (2026-11-01)
     step = time.time()
-    doc_ids = get_matching_doc_ids(keyword)
+    doc_ids = np.unique(np.concatenate([get_matching_doc_ids(form) for form in forms]))  # merged doc_ids of every form
     print(f"[{now()}] {keyword}: {len(doc_ids):,} documents found ({time.time() - step:.1f}s)")
     if len(doc_ids) == 0:
         print(f"[{now()}] {keyword}: no matches found")
         NO_RESULT["reason"] = "no documents found"  # CHANGE (2026-10-16): read by build_context_tree.py for its keyword log
+        if forms != [keyword]:
+            NO_RESULT["reason"] = f"no documents found (searched as: {' | '.join(forms)})"  # CHANGE (2026-11-01)
         return None
 
     step = time.time()
@@ -323,9 +403,15 @@ def build_representatives_csv(keyword, output_dir=None):
         return None
 
     step = time.time()
-    k = choose_k(len(doc_ids))
-    representatives_df, k = cluster_chunks_and_select_representatives(chunk_doc_ids, chunk_ids, embeddings, k)
-    print(f"[{now()}] {keyword}: {len(representatives_df)} clusters selected ({time.time() - step:.1f}s)")
+    # CHANGE (2026-11-01): 50 or fewer abstracts are all used, no clustering (see select_first_keyword_chunks).
+    if len(doc_ids) <= ABSTRACTS_PER_KEYWORD:
+        tokenizer, _ = get_tokenizer_and_encoder()
+        representatives_df = select_first_keyword_chunks(forms, doc_ids, chunk_doc_ids, chunk_ids, tokenizer)
+        print(f"[{now()}] {keyword}: {len(representatives_df)} abstracts used, clustering skipped ({time.time() - step:.1f}s)")
+    else:
+        k = choose_k(len(doc_ids))
+        representatives_df, k = cluster_chunks_and_select_representatives(chunk_doc_ids, chunk_ids, embeddings, k)
+        print(f"[{now()}] {keyword}: {len(representatives_df)} clusters selected ({time.time() - step:.1f}s)")
 
     # CHANGE (2026-10-14): abstracts are fetched only for the winning
     # documents (at most k), not for every matched abstract.

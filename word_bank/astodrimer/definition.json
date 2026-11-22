@@ -1,13 +1,17 @@
 {
   "keyword": "astodrimer",
-  "definition": "Astodrimer is a compound used in nasal barrier products that inhibits SARS-CoV-2 infection of primary human airway epithelial cultures and significantly reduces viral genome copies and infectious virus in the lung and trachea.",
+  "search_phrase": "astodrimer",
+  "search_forms": [
+    "astodrimer"
+  ],
+  "definition": "Astodrimer sodium, a dendrimer with broad spectrum antimicrobial activity, including against enveloped viruses, inhibits replication of SARS-CoV-2 in vitro, demonstrating antiviral activity with EC50 values ranging from 0.002 to 0.037 mg/mL in Vero E6 and Calu-3 cells.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "dendrimer",
+    "activity",
     "SARS-CoV-2",
-    "products",
-    "infection",
-    "genome",
-    "lung"
+    "vitro",
+    "EC50"
   ]
 }

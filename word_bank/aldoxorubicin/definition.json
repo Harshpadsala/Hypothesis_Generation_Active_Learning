@@ -1,13 +1,17 @@
 {
   "keyword": "aldoxorubicin",
-  "definition": "A prodrug aldoxorubicin by CytRx Corporation, designed with an acid-sensitive hydrazone spacer to facilitate tumor accumulation and triggered drug release in both extra- and intracellular environments, has reached clinical trials for the treatment of Kaposi sarcoma, glioblastoma, and soft tissue sarcoma.",
+  "search_phrase": "aldoxorubicin",
+  "search_forms": [
+    "aldoxorubicin"
+  ],
+  "definition": "aldoxorubicin is a prodrug of doxorubicin that covalently binds to albumin and is released in acidic tumor environments, demonstrating enhanced anti-tumor efficacy and reduced cardiotoxicity.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "prodrug",
-    "spacer",
-    "accumulation",
-    "release",
-    "assay"
+    "doxorubicin",
+    "albumin",
+    "environments",
+    "efficacy"
   ]
 }

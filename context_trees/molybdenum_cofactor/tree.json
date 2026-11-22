@@ -1,7 +1,152 @@
 {
   "keyword": "molybdenum_cofactor",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "cofactor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "matrix",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
+        },
+        {
+          "keyword": "graphs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Graphs are used to present data such as performance data for solar cells, temperature versus time during medical procedures, trends in economic indicators, and results from various studies, to illustrate and analyze patterns, relationships, and changes over time."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A cofactor is a substance that is necessary for the activity of an enzyme, as represented by its role in the kth diagonal element of the Laplacian matrix in a weighted digraph of spanning unicyclic graphs."
+    },
+    {
+      "keyword": "molybdenum",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "human",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "human refers to Homo sapiens, a species known for its ability to perceive, process information, and react to stimuli, often involving complex reasoning and teleological evaluation."
+        },
+        {
+          "keyword": "activities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activities encompass research and development efforts aimed at creating, improving, and innovating various technologies, devices, and systems across multiple fields such as optoelectronics, photonic platforms, semiconductor fabrication, antenna design, computational electromagnetism, and aeroacoustics."
+        },
+        {
+          "keyword": "oxidase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidase is an enzyme activity initially thought exclusive to phagocytes of the immune system, but discovered in vascular smooth muscle cells, which has since been identified as a homolog of phagocyte NADPH Oxidase called Nox1, with a family of Nox enzymes investigated for their roles in vascular pathologies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Molybdenum is a trace dietary element necessary for the survival of humans, involved in key metabolic activities through enzymes such as xanthine oxidase, aldehyde oxidase, and sulfite oxidase."
+    },
+    {
+      "keyword": "molybdoenzymes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cofactor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A cofactor is a substance that is necessary for the activity of an enzyme, as represented by its role in the kth diagonal element of the Laplacian matrix in a weighted digraph of spanning unicyclic graphs."
+        },
+        {
+          "keyword": "site",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
+        },
+        {
+          "keyword": "nitrogenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nitrogenase is an enzyme complex consisting of two components, the iron (Fe-protein) and the molybdenum-iron (MoFe-protein), that together mediate the ATP-hydrolysis-dependent reduction of atmospheric dinitrogen to ammonia during the process of biological nitrogen fixation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Molybdoenzymes are a class of enzymes that contain a molybdenum cofactor essential for their activity, except for nitrogenase, and are involved in various metabolic functions including nitrogen assimilation and oxidoreductive detoxification."
+    },
+    {
+      "keyword": "proteins",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biomolecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biomolecules are functional entities that include proteins, lipids, carbohydrates, and nucleic acids, playing crucial roles in biological processes and structures, and are the source of cholesterol-free, low-calorie foods with health benefits."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        },
+        {
+          "keyword": "transporters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transporters are proteins that facilitate the movement of substances across cell membranes, including drug transporters, ion channels, and organic anion transporters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+    },
+    {
+      "keyword": "insertion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "data",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
+        },
+        {
+          "keyword": "integration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Integration refers to the process of combining skill competitions with regional posts and professional skills courses to enhance the training of mechatronics professionals, as well as incorporating national and provincial competition standards into curriculum standards and teaching processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Insertion is the process of introducing new elements or data into a system, which can include the placement of physical objects, the addition of information, or the integration of external factors into a model or dataset."
+    }
+  ],
+  "definition": "Molybdenum cofactor is a complex compound essential for the activity of all molybdoenzymes except nitrogenase, deeply embedded within these enzymes and requiring private chaperone proteins for cofactor insertion and enzyme maturation."
 }

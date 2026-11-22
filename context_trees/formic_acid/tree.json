@@ -1,7 +1,137 @@
 {
   "keyword": "formic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "separation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resonator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A resonator is a device or system that oscillates or vibrates at a particular natural frequency, often used in various applications such as sensing, signal processing, and energy harvesting."
+        },
+        {
+          "keyword": "character",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "character refers to the distinctive qualities, traits, or features that define an individual or entity, as observed in various contexts such as photonic crystal fibers, probability methods, secure multicast signaling protocols, and the portrayal of cultural and historical significance in theater and literature."
+        },
+        {
+          "keyword": "day",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "day is a unit of time in the 24-hour cycle, commonly used in calendars and timekeeping systems."
+        },
+        {
+          "keyword": "curves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Curves are graphical representations used in various contexts such as depicting growth rates, financial market trends, and physical phenomena, often to analyze changes over time or to compare different conditions."
+        },
+        {
+          "keyword": "voltage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Voltage is a measure of electric potential difference, often expressed in volts, and is a fundamental concept in electrical circuits, used to describe the potential energy per unit charge."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Separation refers to the process of creating a distinction or division between entities, such as the division of a waveguide resonator to achieve wider spacing between resonances, the establishment of geographical separation in disaster plans, the separation of meanings in Chinese characters, the distinction between leisure and worship days, the separation of renal survival curves based on disease stage, the separation of current and voltage in power systems, the separation of rf and dc current paths in a DC-DC converter, the separation of stone from shadow in image processing, and the separation of excess demand and supply in market models."
+    },
+    {
+      "keyword": "extraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "roots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "roots refer to the fundamental basis or origin of various entities, such as baseball clubs, computer systems, and biological processes."
+        },
+        {
+          "keyword": "paresthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paresthesia refers to abnormal sensations such as tingling, prickling, or numbness experienced in various parts of the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+    },
+    {
+      "keyword": "treatment",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "improve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+    }
+  ],
+  "definition": "Formic acid is utilized in various biological and chemical processes, including as a background electrolyte in peptide separation, in the extraction of lipids, and in the treatment of oils to modify their characteristics."
 }

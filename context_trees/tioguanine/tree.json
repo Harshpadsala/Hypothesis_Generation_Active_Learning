@@ -25,142 +25,177 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Thiopurine methyltransferase (TPMT) is an enzyme involved in the metabolism of azathioprine (AZA), with polymorphisms associated with AZA-related adverse drug reactions, and its activity and genotypes can influence the safety of AZA treatment in patients."
+          "definition": "TPMT is a cytosolic enzyme that preferentially catalyzes the S-methylation of thiopurine drugs including azathioprine, 6-mercaptopurine, and thioguanine, with genetic polymorphism affecting enzymatic activity and patient risk of hematopoietic toxicity."
         }
       ],
       "duplicate": false,
       "definition": "Thiopurine is a class of drugs, including azathioprine and 6-mercaptopurine, used extensively in cancer therapy and for maintenance treatment in inflammatory bowel disease, which are metabolized by the enzyme thiopurine S-methyltransferase (TPMT)."
     },
     {
-      "keyword": "Diseases",
+      "keyword": "6-tioguanine",
       "depth": 2,
       "children": [
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "azathioprine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Azathioprine is an immunosuppressive medication used in the treatment of various autoimmune diseases and in organ transplantation."
+        },
+        {
+          "keyword": "metabolite",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+        },
+        {
+          "keyword": "thiopurine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Thiopurine is a class of drugs, including azathioprine and 6-mercaptopurine, used extensively in cancer therapy and for maintenance treatment in inflammatory bowel disease, which are metabolized by the enzyme thiopurine S-methyltransferase (TPMT)."
+        },
         {
           "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "disorder",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         }
       ],
       "duplicate": false,
-      "definition": "Diseases are conditions that impair normal functioning and are typically manifested by distinctive symptoms and signs, often affecting multiple organs or the whole body, and can be caused by factors such as genetic mutations, environmental exposure, or pathogens."
+      "definition": "6-tioguanine nucleotides are the active metabolites of azathioprine, involved in the thiopurine drugs' metabolism, which are associated with efficacy and toxicity in inflammatory bowel disease treatment."
     },
     {
-      "keyword": "Ara-C",
+      "keyword": "TGN",
       "depth": 2,
       "children": [
         {
-          "keyword": "cytarabine",
+          "keyword": "network",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cytarabine is a chemotherapeutic agent used in the treatment of various hematologic malignancies, including acute myeloid leukemia and non-Hodgkin's lymphoma, often in combination with other drugs, and is associated with specific hematological and biochemical parameters changes."
+          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
         },
         {
-          "keyword": "arabinoside",
+          "keyword": "proteins",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Arabinoside is a chemotherapeutic agent used in the treatment of various cancers, including acute myeloid leukemia, and involved in studies related to its pharmacokinetics, effects on cell proliferation, and role in DNA repair mechanisms."
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
         },
         {
-          "keyword": "chemotherapy",
+          "keyword": "anterograde",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+          "definition": "Anterograde refers to the direction of transport or signaling that moves from the cell body towards the axon terminal or from the periphery towards the center, exemplified by anterograde axonal transport driven by kinesin motors."
         },
         {
-          "keyword": "leukemia",
+          "keyword": "apparatus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+          "definition": "Apparatus is a general term for devices or equipment used for a specific purpose, often in scientific experiments or medical procedures."
+        },
+        {
+          "keyword": "glycosylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycosylation is a biochemical process involving the addition of sugar molecules to proteins, affecting their function and localization, associated with various pathologies in humans and diverse biological systems."
         }
       ],
       "duplicate": false,
-      "definition": "Ara-C is a cytarabine, a cytosine arabinoside derivative used in chemotherapy regimens for the treatment of acute myeloid leukemia (AML) and other hematological malignancies."
+      "definition": "The trans-Golgi network (TGN) is a membrane compartment involved in the sorting and trafficking of proteins from the endoplasmic reticulum to the Golgi apparatus and to the plasma membrane, typically glycosylating proteins in an anterograde direction."
     },
     {
-      "keyword": "metabolites",
+      "keyword": "biopsy",
       "depth": 2,
       "children": [
         {
-          "keyword": "functions",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "species-specific",
+          "keyword": "tissues",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Species-specific refers to characteristics, mechanisms, or processes that are unique or particular to a particular species."
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "examination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Examination is a systematic review or analysis of data, phenomena, or systems, often to assess characteristics, effects, or outcomes."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         }
       ],
       "duplicate": false,
-      "definition": "Metabolites are secondary compounds produced by organisms, often with specific biological functions, that are highly species-specific and play a role in the survival of the producing organism within its natural habitat."
+      "definition": "Biopsy is a procedure involving the extraction of cells or tissues for examination to diagnose disease."
     },
     {
-      "keyword": "monitoring",
+      "keyword": "phlebosclerosis",
       "depth": 2,
       "children": [
         {
-          "keyword": "EEG",
+          "keyword": "degeneration",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "EEG is a method to record electrical activity of the brain via electrodes placed on the scalp, often used to analyze brain function and diagnose neurological disorders."
+          "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
         },
         {
-          "keyword": "fMRI",
+          "keyword": "wall",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "fMRI is a technique used to measure brain activities and has been applied in studies involving emotional processing, motor cortical activation, and resting-state functional connectivity."
+          "definition": "wall is a physical structure that defines boundaries, supports functions, or is used as a reference point in various contexts including navigation, construction, and technology."
         },
         {
-          "keyword": "video-EEG",
+          "keyword": "calcification",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "video-EEG is a diagnostic method combining video monitoring with electroencephalogram (EEG) to record bioelectrical activity of the cerebral cortex and explore its relationship with various clinical manifestations, such as seizures, sleep disorders, and developmental disorders."
+          "definition": "Calcification refers to the accumulation of calcium salts in body tissue, which can occur in various forms such as tissue hardening or the formation of bone-like structures in soft tissue."
         },
         {
-          "keyword": "estimation",
+          "keyword": "vein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Estimation is the process of determining values or magnitudes based on available data, often involving mathematical calculations or models."
+          "definition": "A vein is a conduit for blood in the body, often associated with the transport of nutrients and removal of waste, and can be involved in medical procedures such as suturing or injection."
         },
         {
-          "keyword": "filter",
+          "keyword": "ischemia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+          "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
         }
       ],
       "duplicate": false,
-      "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+      "definition": "Phlebosclerosis is a fibrotic degeneration of the venous wall, commonly associated with portal hypertension and characterized by calcification of the mesenteric vein, causing chronic mesenteric ischemia."
     }
   ],
-  "definition": "Tioguanine is a thiopurine derivative used as a treatment for Inflammatory Bowel Diseases (IBD), often in combination with other drugs like Ara-C, and its metabolites are monitored for therapeutic optimization."
+  "definition": "Tioguanine, an alternative thiopurine derivative used in the treatment of inflammatory bowel disease (IBD) when conventional thiopurines fail due to adverse events, is considered safe at doses of 20 mg daily with TGN levels remaining \u2264600 pmol/8 \u00d7 10^8 RBC and does not increase the risk of nodular regenerative hyperplasia or signs of portal hypertension."
 }

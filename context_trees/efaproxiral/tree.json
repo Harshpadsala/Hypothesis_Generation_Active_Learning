@@ -11,21 +11,21 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
           "keyword": "controller",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A person or entity that exercises authority, regulates, or manages a system, process, or organization, often influencing strategic decisions and outcomes."
+          "definition": "Controller refers to an entity or mechanism that exercises authority, regulates processes, or influences outcomes in various contexts, including governance, technology, and biological systems."
         },
         {
           "keyword": "formula",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A mathematical expression that defines a relationship between variables, specifically used for calculating estimates, describing physical properties, or representing relationships in biological processes."
+          "definition": "Formula refers to a mathematical expression used to represent relationships among variables, as seen in the context of magnetic nanoparticles deposition, wireless network authentication security, and various other scientific and medical applications."
         },
         {
           "keyword": "potential",
@@ -75,50 +75,7 @@
       "definition": "Hemoglobin is a protein in red blood cells that carries oxygen from the lungs to the body's tissues and returns carbon dioxide from the tissues to the lungs."
     },
     {
-      "keyword": "affinity",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "design",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
-        },
-        {
-          "keyword": "clustering",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Clustering refers to the grouping of quasi-isotropic laminates based on their ply clustering levels to investigate mechanical properties and failure mechanisms."
-        },
-        {
-          "keyword": "interactions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
-        },
-        {
-          "keyword": "compatibility",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Compatibility is the ability of different systems, components, or methods to function together without conflict or errors, as demonstrated in various applications such as ensuring the compatibility of vehicle seats with CRSs, the compatibility of mathematical models with pathological data, the compatibility of seismic data with Martian mantle layering, and the compatibility of algorithms with model-free control systems."
-        },
-        {
-          "keyword": "suitability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Suitability is the capacity of a method, tool, or system to effectively meet the requirements or conditions of a specific purpose or situation."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
-    },
-    {
-      "keyword": "radiosensitivity",
+      "keyword": "radiosensitizer",
       "depth": 2,
       "children": [
         {
@@ -129,22 +86,65 @@
           "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
         },
         {
-          "keyword": "repair",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "effect",
+          "keyword": "doses",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
+          "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
         }
       ],
       "duplicate": false,
-      "definition": "Radiosensitivity refers to the susceptibility of cells, tissues, or organisms to the harmful effects of ionizing radiation, often influenced by factors such as oxygen levels, cell cycle phase, and DNA repair capacity."
+      "definition": "A radiosensitizer is a substance that sensitizes cells to the lethal effects of ionizing radiation, allowing the use of lower radiation doses for equivalent cancer control while minimizing adverse effects to normal tissues."
+    },
+    {
+      "keyword": "release",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "availability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of availability refers to the accessibility and readiness of resources, such as food security in households, efficient optical logic systems, and the feasibility of various technologies and methodologies across different scientific and engineering fields."
+        },
+        {
+          "keyword": "provision",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Provision is the act of providing or supplying something, such as services, resources, or information, often within a structured or formal context."
+        },
+        {
+          "keyword": "granting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Granting is the act of officially giving or bestowing something, such as permission, rights, or financial support, often in a formal or ceremonial context."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
     },
     {
       "keyword": "oxygenation",
@@ -190,5 +190,5 @@
       "definition": "Oxygenation refers to the process of adding oxygen to the body or a substance, particularly involving the pulmonary alveoli where arteries and veins connect, facilitating the oxygenation of venous blood returning to the heart."
     }
   ],
-  "definition": "Efaproxiral is a synthetic allosteric modifier of hemoglobin that decreases hemoglobin-oxygen binding affinity, thereby increasing tissue oxygenation and potentially improving radiosensitivity in solid tumors."
+  "definition": "Efaproxiral is a synthetic allosteric modifier of hemoglobin that acts as an increasing the release of oxygen from hemoglobin and enhances the diffusion of oxygen from blood to tissues, used as a radiosensitizer in tumor therapies."
 }

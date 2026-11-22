@@ -1,12 +1,18 @@
 {
   "keyword": "method",
-  "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem",
+  "search_phrase": "method",
+  "search_forms": [
+    "method"
+  ],
+  "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "procedure",
-    "task",
-    "solve",
-    "accomplish"
-  ]
+    "systematic",
+    "structured",
+    "approach",
+    "goal",
+    "question"
+  ],
+  "fix": "07 few-shot retry"
 }

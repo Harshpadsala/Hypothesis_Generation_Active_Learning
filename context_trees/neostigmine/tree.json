@@ -57,6 +57,13 @@
           "definition": "Theory refers to a proposed framework for constructing a new cavity laser based on waveguide cavity theory, involving coaxial-off grating and plane grating for spectral branch selection."
         },
         {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
           "keyword": "subset",
           "depth": 3,
           "children": [],
@@ -64,29 +71,22 @@
           "definition": "A subset is a select portion or group within a larger set, often used to indicate a specific category or a particular instance that represents a smaller, distinct part of a whole."
         },
         {
-          "keyword": "vertices",
+          "keyword": "nodes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vertices are fundamental components in various structures, representing points where edges meet in geometric figures, serving as organizational units in network models, and as critical points in the construction and analysis of complex systems."
+          "definition": "Nodes are points in a graph representing devices in a DC-MG, interconnected by resistive power lines, and are crucial in determining the topology and electrical characteristics of the system."
         },
         {
-          "keyword": "connected",
+          "keyword": "edges",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Connected refers to relationships or associations between individuals, objects, or concepts, as evidenced by instances of social acquaintance, shared interests, or functional linkage."
-        },
-        {
-          "keyword": "edge",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The edge refers to the boundary or periphery of a structure, area, or concept, often associated with significant changes or transitions, such as the boundary of a steep geological formation or the surgical edge of a muscle."
+          "definition": "Edges define the potential barrier to transport experienced by an electron or hole at a semi-conductor heterojunction, dominating the function of the Schottky Barrier height."
         }
       ],
       "duplicate": false,
-      "definition": "A fundamental unit in graph theory, representing a subset of vertices within a graph that are connected in a way that no two vertices within the subset are directly connected by an edge."
+      "definition": "Block refers to a fundamental concept in graph theory and network analysis, representing a subset of nodes connected by edges without considering the direction of connections."
     },
     {
       "keyword": "gravis",

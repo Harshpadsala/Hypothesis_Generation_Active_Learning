@@ -1,7 +1,144 @@
 {
   "keyword": "stanolone_acetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "precursor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "algorithm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
+        },
+        {
+          "keyword": "TD(\u03bb)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
+        },
+        {
+          "keyword": "filter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+    },
+    {
+      "keyword": "synthesis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+    },
+    {
+      "keyword": "5\u03b1-Androst-1-ene-3,17-dione",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "steroid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A steroid is a type of organic compound that acts as a hormone in the body, influencing various physiological processes and can be used therapeutically to manage conditions such as asthma, inflammation, and autoimmune diseases."
+        },
+        {
+          "keyword": "metabolite",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
+        },
+        {
+          "keyword": "urinary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urinary refers to the system and processes associated with the production, storage, and excretion of urine in the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "5\u03b1-Androst-1-ene-3,17-dione is a steroid compound that undergoes metabolic transformation into urinary metabolites, including 17\u03b2-hydroxy-5\u03b1-androst-1-en-3-one and 17\u03b2-(1'-methoxycyclohexyloxy)-5\u03b1-androst-1-en-3-one."
+    },
+    {
+      "keyword": "1-testosterone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "steroid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A steroid is a type of organic compound that acts as a hormone in the body, influencing various physiological processes and can be used therapeutically to manage conditions such as asthma, inflammation, and autoimmune diseases."
+        },
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        },
+        {
+          "keyword": "A-ring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The A-ring is a structural component targeted by FDBRs during the second reduction site in PEB biosynthetic enzymes, and is also involved in the aromatization process of androgens to estrogens, as well as being a key feature in the pharmacological activity of certain compounds and the binding affinity of molecular probes to receptors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "1-testosterone is a steroid hormone involved in anabolic processes, characterized by its 17\u03b2-hydroxy group and 5\u03b1-androst-1-ene ring structure, essential for anaerobic degradation of steroid A-ring in certain microbial transformations."
+    }
+  ],
+  "definition": "Stanolone acetate is a precursor in the synthesis of 5\u03b1-Androst-1-ene-3,17-dione, a prodrug of 1-testosterone."
 }

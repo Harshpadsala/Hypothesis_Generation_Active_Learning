@@ -1,12 +1,16 @@
 {
   "keyword": "fragment",
-  "definition": "A segment of a larger entity, often used in the context of DNA sequencing, optical angular momentum in micro-machines, or data transmission protocols.",
+  "search_phrase": "fragment",
+  "search_forms": [
+    "fragment"
+  ],
+  "definition": "Fragment is a part of a whole, especially one that is particularly small or useful, and is often used in the context of data processing, genetic analysis, and mechanical systems.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "sequencing",
-    "momentum",
-    "micro-machines",
-    "protocols"
-  ]
+    "processing",
+    "analysis",
+    "systems"
+  ],
+  "fix": "07 few-shot retry"
 }

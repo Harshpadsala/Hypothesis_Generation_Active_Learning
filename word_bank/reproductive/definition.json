@@ -1,10 +1,14 @@
 {
   "keyword": "reproductive",
-  "definition": "Relating to or involving reproduction, particularly in the context of biological processes, fertility, and the development of offspring.",
+  "search_phrase": "reproductive",
+  "search_forms": [
+    "reproductive"
+  ],
+  "definition": "Reproductive refers to the physiological processes involved in the production of offspring.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "fertility",
     "offspring"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

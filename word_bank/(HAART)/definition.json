@@ -1,10 +1,18 @@
 {
   "keyword": "(HAART)",
-  "definition": "HAART is associated with dyslipidemia in patients and some of them have an increased risk of cardiovascular complications.",
+  "search_phrase": "HAART",
+  "search_forms": [
+    "(HAART)",
+    "HAART"
+  ],
+  "definition": "HAART is a combination of anti-HIV drugs used to rapidly reduce the mortality and morbidity related to HIV/AIDS by achieving long-term suppression of HIV.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "dyslipidemia",
-    "complications"
+    "drugs",
+    "suppression",
+    "mortality",
+    "morbidity",
+    "HIV/AIDS"
   ]
 }

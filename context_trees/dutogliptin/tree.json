@@ -46,142 +46,84 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "G-CSF",
+      "keyword": "control",
       "depth": 2,
       "children": [
         {
-          "keyword": "cytokine",
+          "keyword": "behavior",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
         },
         {
-          "keyword": "granulocyte",
+          "keyword": "growth",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A granulocyte is a type of white blood cell characterized by the presence of granules in its cytoplasm, including neutrophils, basophils, and eosinophils, and their immediate precursors."
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
         },
         {
-          "keyword": "monocyte",
+          "keyword": "management",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A type of white blood cell that develops into macrophages, a key component of the inflammatory response, with the majority developing in the bone marrow and some generated in the spleen."
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
         },
         {
-          "keyword": "hematopoiesis",
+          "keyword": "regulation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "hematopoiesis is the process that generates distinct lineage-committed blood cells from a single multipotent hematopoietic stem cell, regulated by dynamic transcriptional programs and influenced by cytokines, growth factors, transcription factors, and chromatin remodeling"
-        },
-        {
-          "keyword": "neutropenia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Neutropenia is a condition characterized by an abnormally low count of neutrophils, a type of white blood cell, often leading to a heightened risk of infection and requiring interventions such as the use of myelopoietic growth factors or dose adjustments in treatments."
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
         }
       ],
       "duplicate": false,
-      "definition": "G-CSF is a cytokine that stimulates the production and differentiation of granulocytes and monocytes, and is used clinically to mobilize hematopoietic stem cells and support patients with neutropenia."
+      "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
     },
     {
-      "keyword": "mobilization",
+      "keyword": "diabetes",
       "depth": 2,
       "children": [
         {
-          "keyword": "planning",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Planning refers to the systematic process of making decisions and allocating resources to achieve specific goals, often involving the organization and layout of space, the development of strategies, and the anticipation of future needs or events."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
-          "keyword": "allocation",
+          "keyword": "levels",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Allocation refers to the distribution or assignment of resources, tasks, or responsibilities, often with an emphasis on optimizing efficiency and effectiveness."
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
         },
         {
-          "keyword": "coordination",
+          "keyword": "insulin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Coordination is the process of organizing the activities of different businesses by senior partners who exert influence across a range of activities, allowing control of multiple businesses while insulating from prosecution through legal ownership assignments, with the bookmaking operation centered on the Hawthorne Smoke Shop in Cicero being a significant part of this system."
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
         }
       ],
       "duplicate": false,
-      "definition": "Mobilization is the process of enabling movement or the relocation of resources, systems, or individuals to meet specific objectives or respond to needs, often involving strategic planning, resource allocation, and logistical coordination."
-    },
-    {
-      "keyword": "infarction",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "death",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
-        },
-        {
-          "keyword": "ischemia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
-    },
-    {
-      "keyword": "survival",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "law",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "law is a principle or rule established by precedent or statute that governs conduct, often involving legal principles such as causality, rights in personal property, conditional gifts and transfers, contracts involving a promise to marry, and legal remedies and tax implications"
-        },
-        {
-          "keyword": "optimisation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Optimisation is the process of making a system or design as effective or functional as possible, often requiring evaluation and improvement of parameters such as dust quality and outflow in various settings."
-        },
-        {
-          "keyword": "interference",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "In various contexts, interference refers to the obstruction, disruption, or distortion of processes, signals, or information, often necessitating methods to identify, quantify, or mitigate its effects."
-        },
-        {
-          "keyword": "speed",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Speed refers to the rate of motion, including the quickness of movement or the rapidity of action, as exemplified by the swiftness of light and sound, the pace of trains, and the aggressive tempo in various music genres and historical events."
-        },
-        {
-          "keyword": "accuracy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Survival refers to the ability to continue existing or recovering from adverse conditions, often following a biological, ecological, or mechanical challenge."
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
     }
   ],
-  "definition": "Dutogliptin, a novel DPP4 inhibitor, combined with stem cell mobilization using G-CSF significantly improved survival and reduced infarct size in a murine model after acute myocardial infarction."
+  "definition": "Dutogliptin is a novel, orally available, potent, and selective DPP4 inhibitor that improves glycemic control in type 2 diabetic patients."
 }

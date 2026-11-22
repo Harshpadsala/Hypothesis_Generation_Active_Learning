@@ -1,10 +1,15 @@
 {
   "keyword": "subtype",
-  "definition": "A specific category or variation within a broader classification, often used to denote a distinct characteristic or variation within a disease, type, or system.",
+  "search_phrase": "subtype",
+  "search_forms": [
+    "subtype"
+  ],
+  "definition": "Subtype refers to distinct classifications within a broader category, often characterized by specific features or criteria.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "disease",
-    "variation"
-  ]
+    "classifications",
+    "distinct"
+  ],
+  "fix": "07 few-shot retry"
 }

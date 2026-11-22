@@ -1,7 +1,180 @@
 {
   "keyword": "pyrophosphoric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "ester",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An ester is a chemical compound derived from an acid by replacing the hydrogen of the carboxyl group with an alkyl or aryl group."
+    },
+    {
+      "keyword": "DNAPL",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "liquids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Liquids are substances that flow and conform to the shape of their container, often used in medical contexts for feeding, drug administration, and diagnostic procedures."
+        },
+        {
+          "keyword": "contaminants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contaminants are substances that cause pollution or impurity, often found in various environments such as water, soil, or air, and can include a range of chemical, biological, or physical agents that are detrimental to health or the environment."
+        },
+        {
+          "keyword": "heterogeneity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heterogeneity refers to the presence of diverse characteristics or variations within a system, leading to differences in properties and behaviors, as observed in various biomedical and technological contexts."
+        },
+        {
+          "keyword": "table",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A table is a flat surface supported by one or more legs, used for various activities such as dining, writing, or assembly."
+        },
+        {
+          "keyword": "tetrachloroethylene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tetrachloroethylene is a chemical compound used as a Freon 113 substitute, detected in environmental samples and known for its extraction efficiency in microfluidic devices and its role as a contaminant in water and soil."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dense nonaqueous phase liquids (DNAPLs) are persistent groundwater contaminants that change to light nonaqueous phase liquids (LNAPLs) and float up after interaction with light organic liquid, with their behavior and remediation influenced by soil textures, stratification, and subsurface heterogeneity."
+    },
+    {
+      "keyword": "oxidation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "electrochemical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrochemical refers to processes and phenomena involving the interchange of electrons and ions, typically involving chemical reactions that produce or consume electrical energy."
+        },
+        {
+          "keyword": "ions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ions are charged particles that are fundamental to various biological and chemical processes, such as membrane transport, metabolic enhancement, and the generation of electrical signals."
+        },
+        {
+          "keyword": "hydrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrogen is utilized in various applications, including as a fuel in solid oxide fuel cells (SOFCs) for electricity generation, in the detection of bacterial vaginosis through hydrogen peroxide concentration, in the study of sperm-specific sodium-hydrogen exchanger (sNHE) expression, in the observation of pleural cavity drainage with hydrogen peroxide, in the staining of bones with hydrogen peroxide leading to copper absorption, in the generation of reactive oxygen species (ROS) through mitoKATP channel opening, in the determination of dicamba in baby foods using hydrogen peroxide, in the study of hydrogen sulfide (H2S) production in cells, in the identification of long-chain bases using gas chromatography (GC), in the cleaning process involving hydrogen peroxide, and in the analysis of hydrogen sulfide's cytoprotective actions."
+        },
+        {
+          "keyword": "monoxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monoxide is a colorless, odorless, and tasteless gas produced by the incomplete combustion of carbon-containing fuels, used in various industrial processes and as a byproduct in the production of electricity via Solid Oxide Fuel Cells (SOFCs), and associated with risks such as carbon monoxide poisoning and environmental pollution."
+        },
+        {
+          "keyword": "(SOFCs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solid oxide fuel cells (SOFCs) are electrochemical conversion devices that typically consist of contiguous electrical and ionic conduction solid phases in an interconnected porous structure, with performance and lifetime strongly dependent on electrode microstructure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+    },
+    {
+      "keyword": "complex",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interconnected",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interconnected refers to systems or structures where components are linked or related in a way that allows for interaction, influence, or dependency among them, as seen in various contexts such as materials science, biology, ecology, and social networks."
+        },
+        {
+          "keyword": "interdependent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interdependent refers to entities or processes that rely on each other to function or exist, as demonstrated in various contexts such as GFEM for dynamic fracture simulation, selective laser melting in additive manufacturing, and the interplay of factors in preeclampsia, Alzheimer's disease-related miRNAs, and the financial characteristics of economic units."
+        },
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+    }
+  ],
+  "definition": "A salt or ester of pyrophosphoric acid, used in various biological and chemical processes such as DNA synthesis, gene sequencing, and the stabilization of metal species."
 }

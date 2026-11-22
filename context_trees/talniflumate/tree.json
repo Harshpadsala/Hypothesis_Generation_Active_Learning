@@ -3,199 +3,185 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "bioequivalence",
+      "keyword": "prodrug",
       "depth": 2,
       "children": [
         {
-          "keyword": "bioavailability",
+          "keyword": "metabolized",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bioavailability refers to the proportion of a drug or substance that enters the systemic circulation when introduced into the body and is thus available for therapeutic effect, as evidenced by studies on drug delivery methods, metabolism, and systemic absorption."
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
         },
         {
-          "keyword": "products",
+          "keyword": "agent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
-        },
-        {
-          "keyword": "generic",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Generic refers to standard, non-specific, or typical items, methods, or solutions that are not tailored to individual cases but are widely applicable or used as a common reference point."
-        },
-        {
-          "keyword": "counterpart",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Counterpart serves as a substitute or equivalent in a particular context, often used to describe an alternative or opposing entity or concept."
-        },
-        {
-          "keyword": "ingredient",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An element or component that is part of a larger whole, especially in the context of manufacturing, cooking, or biological systems, and is essential for the structure, function, or taste of the final product."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
-      "definition": "Bioequivalence refers to the requirement that two pharmaceutical products, typically a generic and its brand-name counterpart, must show equivalent bioavailability, ensuring that they deliver the same amount of active ingredient into the bloodstream at the same rate and extent."
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
     },
     {
-      "keyword": "GCNT3",
+      "keyword": "acid",
       "depth": 2,
       "children": [
         {
-          "keyword": "biosynthesis",
+          "keyword": "neutralization",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Biosynthesis is the process by which living organisms produce complex compounds from simpler ones, often involving enzyme-mediated reactions."
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
         },
         {
-          "keyword": "expressed",
+          "keyword": "pH",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'expressed' is used to describe the representation or articulation of various concepts, parameters, or characteristics in different contexts such as data classification, sputtering parameters, film quality, and more."
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
         },
         {
-          "keyword": "co-expression",
+          "keyword": "rate",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Co-expression is the simultaneous expression of multiple genes or proteins within a cell or across different cells."
-        },
-        {
-          "keyword": "resistance",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "responses",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Responses are the outputs generated by a system or component in reaction to stimuli, often used to indicate status, results, or actions, and are critical in protocols, communication, and system analysis."
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
         }
       ],
       "duplicate": false,
-      "definition": "GCNT3 is a gene associated with mucin type O-glycan biosynthesis, differentially expressed in various conditions such as tumor development, immune responses, and drug resistance, and identified as a hub gene in gene co-expression networks."
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
     },
     {
-      "keyword": "mucin",
+      "keyword": "esterase",
       "depth": 2,
       "children": [
         {
-          "keyword": "glycoprotein",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
-          "keyword": "leukocytes",
+          "keyword": "hydrolyze",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "leukocytes are central players in sickle cell vaso-occlusion and are involved in the regulation of hematopoietic stem cell proliferation in bone marrow, with implications for atherosclerosis and inflammatory responses"
+          "definition": "Hydrolyze is the process of breaking chemical bonds through the addition of water, often catalyzed by enzymes or acids."
         },
         {
-          "keyword": "cells",
+          "keyword": "testis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+          "definition": "The testis is an organ that contains spermatogonia, primary spermatocytes, and elongating spermatids, and is involved in the process of spermatogenesis."
         },
         {
-          "keyword": "platelets",
+          "keyword": "glucose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Platelets are blood components that lose viability and functionality quickly in whole blood, making them unsuitable for treating haemostatic disorders, and are involved in thrombus formation and the regulation of blood clotting."
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
         },
-        {
-          "keyword": "villi",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Villi are finger-like extensions of the intestinal or placental tissue that increase surface area for absorption"
-        }
-      ],
-      "duplicate": false,
-      "definition": "Mucin is a glycoprotein expressed on leukocytes that mediates tethering and rolling of circulating leukocytes on endothelial cells, platelets, and adherent leukocytes under flow, and is a component of the fuzzy glycocalyx coat of the villi, consisting of a family of glycoproteins and proteoglycans, protecting intestinal epithelial cells from autodigestion and bacterial invasion."
-    },
-    {
-      "keyword": "anti-inflammatory",
-      "depth": 2,
-      "children": [
         {
           "keyword": "inflammation",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "cytokines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
-        },
-        {
-          "keyword": "pro-inflammatory",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pro-inflammatory refers to processes, substances, or conditions that promote inflammation, characterized by increased levels of pro-inflammatory cytokines such as TNF-\u03b1, IL-1\u03b2, IL-6, and IL-18."
         }
       ],
       "duplicate": false,
-      "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+      "definition": "Esterase refers to enzymes that hydrolyze esters, such as cholesterol esterase in testis, and are involved in various biological processes including blood glucose regulation, inflammation, and the hydrolysis of various substrates."
     },
     {
-      "keyword": "NSAID",
+      "keyword": "expression",
       "depth": 2,
       "children": [
         {
-          "keyword": "drug",
+          "keyword": "density",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
         },
         {
-          "keyword": "analgesic",
+          "keyword": "silicon",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+          "definition": "Silicon is a chemical element used in various applications, including as a semiconductor in electronics, in the fabrication of microelectromechanical systems (MEMS), and in the production of photovoltaic cells."
         },
         {
-          "keyword": "antipyretic",
+          "keyword": "SiO2",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A drug with analgesic and antipyretic effects, commonly used to reduce fever."
+          "definition": "SiO2 is utilized in various applications such as internal structures of automobile exhaust systems for CO2 absorption, IR-emitting materials for therapeutic effects, substrates for chemical reactions, components in sensor designs, and materials for optical force sensing, among others."
         },
         {
-          "keyword": "anti-inflammatory",
+          "keyword": "capacitance",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+          "duplicate": false,
+          "definition": "Capacitance is defined as the ability to store and release electrical energy in a system, typically quantified as the ratio of the voltage change to the resulting charge change, and is a key parameter in the design and analysis of electronic circuits, capacitors, and various biological and physical systems."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "NSAID is a non-steroidal anti-inflammatory drug with analgesic, antipyretic, and anti-inflammatory properties."
+      "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+    },
+    {
+      "keyword": "inflammation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+        },
+        {
+          "keyword": "infiltration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infiltration refers to the process by which tumor-associated neutrophils enter and affect tumor biology, as well as the penetration of unauthorized messages into networks and the movement of substances or organisms into a particular space or structure."
+        },
+        {
+          "keyword": "redness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Redness is a symptom associated with various conditions and responses, including ideological indoctrination, medication effects, ocular irritation, and physiological responses such as inflammation and dry eye syndrome."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
     }
   ],
-  "definition": "Talniflumate is a compound with demonstrated bioequivalence to a reference drug, inhibits GCNT3 expression, impairs mucin expression, and shows potential in treating conditions such as arthralgia, gastrointestinal discomfort, and inflammation without significant overt toxicity."
+  "definition": "Talniflumate is a prodrug of niflumic acid, synthesized by esterification of the carboxyl group of niflumic acid, exerting its activity in the body through its conversion to niflumic acid by esterase, widely used for the treatment of rheumatoid diseases and investigated for its effects on mucin expression and inflammation."
 }

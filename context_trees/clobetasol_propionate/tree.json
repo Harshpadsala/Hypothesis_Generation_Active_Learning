@@ -1,7 +1,131 @@
 {
   "keyword": "clobetasol_propionate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "steroid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A steroid is a type of organic compound that acts as a hormone in the body, influencing various physiological processes and can be used therapeutically to manage conditions such as asthma, inflammation, and autoimmune diseases."
+    },
+    {
+      "keyword": "psoriasis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+    },
+    {
+      "keyword": "areata",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "autoimmune",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Autoimmune refers to a condition where the immune system mistakenly attacks the body's own cells, tissues, or organs, as evidenced by diseases like vitiligo, alopecia areata, autoimmune diabetes mellitus, systemic lupus erythematosus, and autoimmune enteropathy."
+        },
+        {
+          "keyword": "hair-loss",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hair-loss is a symptom associated with trichothiodystrophy, a photosensitive disease linked to specific mutations in the XPD gene, and is also a common manifestation of autoimmune conditions like alopecia areata, and can be induced by radiation incidents or certain treatments."
+        },
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Alopecia areata is an autoimmune hair-loss disorder that can be psychologically distressing and impair quality of life."
+    },
+    {
+      "keyword": "planus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pes refers to a group of muscles originating from the pelvis and inserting on the femur, including the gracilis, adductor longus, adductor brevis, gracilis, and adductor magnus, with the gracilis being part of the pes anserine group."
+        },
+        {
+          "keyword": "arch",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An architectural element that spans an opening or space, often utilized in theater and building designs"
+        }
+      ],
+      "duplicate": false,
+      "definition": "planus refers to a condition characterized by a flat or flattened arch, particularly in the context of pes planus"
+    },
+    {
+      "keyword": "occlusion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vessel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A vessel is a structure that can be used as a substitute for arteries, tolerating arterial pressure without aneurysm formation, as demonstrated by Carrel and Guthrie."
+        },
+        {
+          "keyword": "blockage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blockage is a physical obstruction that hinders the normal flow or function in various biological and medical contexts, such as blood flow in arteries, urinary flow in catheters, or signal transmission in neural pathways."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Occlusion refers to the blockage or closing of a blood vessel, duct, or passage, often leading to restricted or stopped flow."
+    }
+  ],
+  "definition": "Clobetasol propionate is a potent topical steroid widely used for the treatment of various dermatological conditions such as psoriasis, alopecia areata, and lichen planus, often applied under occlusion for enhanced efficacy."
 }

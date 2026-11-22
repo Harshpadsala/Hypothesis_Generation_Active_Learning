@@ -29,43 +29,29 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "PD-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PD-1 is a target for immune checkpoint inhibitors used in cancer therapy, including CTLA-4 and PD-L1, and is involved in T cell inhibition pathways for treating various malignancies."
+        },
+        {
           "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        },
-        {
-          "keyword": "molecule",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
-        },
-        {
-          "keyword": "CD28",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "CD28 is a costimulatory molecule that interacts with CD80 or CD86 to provide costimulatory signals for T cell activation, leading to increased IL-2 gene and protein expression."
-        },
-        {
-          "keyword": "CTLA-4",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "CTLA-4 is a protein that plays a role in forming and maintaining peripheral tolerance of T cells, which control the activation and reactivity of T cells themselves, and is targeted by immune checkpoint inhibitors to treat various malignancies."
-        },
-        {
-          "keyword": "microenvironment",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The microenvironment refers to the immediate physical and biochemical surroundings of cells, including factors such as cytokines, cellular interactions, and extracellular matrix components, which influence cellular functions and behaviors."
         }
       ],
       "duplicate": false,
-      "definition": "(PD)-1 is an inhibitory receptor that belongs to the costimulatory molecule 28(CD28)/cytotoxic lymphocyte associated antigen(CTLA-4) family, playing a pivotal role in maintaining the immunosuppressive microenvironment."
+      "definition": "(PD)-1 is an immune checkpoint inhibitor that binds to its receptor PD-1 expressed by T cells and other immune cells to regulate immune responses, ultimately preventing exacerbated activation and autoimmunity, and is often overexpressed in tumors correlating with poor prognosis."
     },
     {
       "keyword": "evasion",

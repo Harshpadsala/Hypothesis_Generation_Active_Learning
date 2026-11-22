@@ -1,7 +1,79 @@
 {
   "keyword": "cyclic_adenosine_monophosphate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "monophosphate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dehydrogenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+        },
+        {
+          "keyword": "docking",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Docking refers to the process of connecting or interacting with real signals of living things to achieve interaction with a living body, optimization of the body\u2019s main program, and transfer of the body\u2019s main program, serving as an upgrade substitute for brain\u2013computer interface technology."
+        },
+        {
+          "keyword": "metalloproteinases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Matrix metalloproteinases are fundamental to the normal development of animals and key regulators for the remodeling and repair of the skeleton, involved in cleaving antagonists of the BMP subfamily of transforming growth factor \u03b2 signaling molecules."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate is involved in the suppression of interleukin 1-induced synthesis of matrix metalloproteinases in human uterine cervical fibroblasts and shows strong binding affinity in molecular docking studies on H. pylori inosine 5\u2032-monophosphate dehydrogenase."
+    },
+    {
+      "keyword": "phosphodiesterase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "hydrolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+        },
+        {
+          "keyword": "cAMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate (cAMP) is the first identified second messenger, playing a fundamental role in the cellular response to hormones and neurotransmitters."
+        },
+        {
+          "keyword": "cGMP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphodiesterase is an enzyme that catalyzes the hydrolysis of cyclic nucleotides, such as cAMP and cGMP, thereby regulating intracellular levels of these messengers."
+    }
+  ],
+  "definition": "Cyclic adenosine monophosphate is a molecule that is involved in intracellular signal transduction, activated by protein kinase A and inhibited by phosphodiesterase, playing a key role in regulating cardiovascular functions and muscle atrophy."
 }

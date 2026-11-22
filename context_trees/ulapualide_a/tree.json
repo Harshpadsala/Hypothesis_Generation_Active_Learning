@@ -1,7 +1,137 @@
 {
   "keyword": "ulapualide_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "macrolide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "erythromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Erythromycin is a macrolide antibiotic used in the treatment of various bacterial infections, including pertussis, streptococcal pharyngitis, and cat-scratch disease, and is known to confer resistance to certain bacteria through mechanisms such as the erm gene."
+        },
+        {
+          "keyword": "clarithromycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clarithromycin is an antibiotic used in the treatment of various bacterial infections, including upper respiratory tract infections and Helicobacter pylori eradication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Macrolide is a class of antibiotics that includes erythromycin and clarithromycin, used to treat a variety of bacterial infections and known for their ability to suppress inflammatory reactions."
+    },
+    {
+      "keyword": "tris-oxazole",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "macrolide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Macrolide is a class of antibiotics that includes erythromycin and clarithromycin, used to treat a variety of bacterial infections and known for their ability to suppress inflammatory reactions."
+        },
+        {
+          "keyword": "cytotoxic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
+        },
+        {
+          "keyword": "antifungal",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antifungal refers to substances or treatments that inhibit the growth of or destroy fungi, often used in the context of medical therapies for fungal infections."
+        },
+        {
+          "keyword": "actin-depolymerizing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "actin-depolymerizing factor/cofilin, a family of proteins that play a definitive role in the depolymerization of actin filaments, regulating various cellular processes including cell motility, neuronal pathfinding, and membrane dynamics"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tris-oxazole is a structural motif found in certain bioactive macrolide compounds isolated from marine sponges, characterized by its cytotoxic, antifungal, and actin-depolymerizing activities."
+    },
+    {
+      "keyword": "antifungal",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        },
+        {
+          "keyword": "inhibit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'inhibit' refers to actions or mechanisms that restrict, delay, or prevent certain processes or behaviors, such as the use of detailed models in optimisation due to capacity limitations and computational time, the prevention of premature convergence in algorithms through chaos mechanism, the reduction of air leakage in suction technology, the restraint of corporate investment due to high development costs, the suppression of electromagnetic wave propagation in structures, the adjustment of state variables to minimize errors, and the control of vibration in engineering."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "therapies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapies encompass the use of stem cells for cardiac diseases, optimization of cancer therapies through mathematical models, development of novel mathematical models for CML hematopoiesis and TKI treatment, exploration of drug effects on postprandial glucose levels and carotid artery atherosclerosis, and the application of various medical and surgical therapies for conditions such as NOWS, chronic HBV infection, and breast cancer."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antifungal refers to substances or treatments that inhibit the growth of or destroy fungi, often used in the context of medical therapies for fungal infections."
+    },
+    {
+      "keyword": "leukaemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "proliferation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+        }
+      ],
+      "duplicate": false,
+      "definition": "leukaemia is a type of blood cancer characterized by the uncontrolled proliferation of abnormal white blood cells, often resulting in the suppression of normal blood cell production and various systemic symptoms."
+    }
+  ],
+  "definition": "Ulapualide A is a tris-oxazole based macrolide isolated from the egg masses of the marine sponge Hexabranchus sanguineus, exhibiting potent antifungal activity and inhibition of leukaemia cell proliferation."
 }

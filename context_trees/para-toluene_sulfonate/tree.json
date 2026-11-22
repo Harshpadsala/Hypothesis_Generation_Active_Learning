@@ -1,7 +1,116 @@
 {
   "keyword": "para-toluene_sulfonate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "dopant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "semiconductor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Semiconductor is a material used in various applications such as microchips, lasers, and detectors, characterized by its ability to conduct electricity under certain conditions."
+        },
+        {
+          "keyword": "polymers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polymers are large-scale molecules used in various applications, including dynamic light scattering for studying their dynamics, smart polymers for treating airway collapse, and fibre-reinforced polymers for modern construction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A dopant is a substance added in small amounts to a semiconductor to alter its electrical properties, as evidenced by its role in modifying electronic properties in rare-earth layers, enhancing performance in phosphate glass add-drop filters, and improving electrochemical properties in conducting polymers."
+    },
+    {
+      "keyword": "conductivity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conductors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conductors are materials used in various applications, including as supports and current conductors in alkaline membrane electrolyzers, for their ionic conductivity and ability to generate ionic transport between electrodes, enhancing energy density in batteries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conductivity in various contexts includes thermal, hydraulic, and electrical forms, with applications in telework limitations, material properties, and medical treatments."
+    },
+    {
+      "keyword": "polypyrrole",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "polymer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A polymer is a substance consisting of long, repeating chains of molecules, exemplified by its use in lithium/polymer/insertion cells and as a component of human milk."
+        },
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications refer to the diverse and multifaceted uses of biochar, straw, and manure in enhancing soil aggregate stability, particularly at a 20 cm soil depth, and their significant effects on small macro-aggregate fraction at a 20\u201330 cm soil depth."
+        },
+        {
+          "keyword": "sensors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "supercapacitors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Supercapacitors are high-power energy storage devices due to their charge storage capability and long cyclic stability, relying on highly porous materials for electrodes with substantial surface area per mass, such as highly porous carbon."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polypyrrole is a conductive polymer utilized in various biomedical applications, including sensors, drug delivery systems, and supercapacitors, often modified with other materials or dopants for enhanced properties."
+    },
+    {
+      "keyword": "biocompatibility",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "non-carcinogenicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Non-carcinogenicity refers to the property of substances that do not cause cancer, as suggested by various studies and assessments across different contexts and substances."
+        },
+        {
+          "keyword": "biodegradable",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biodegradable refers to materials that can be decomposed by biological agents, such as microorganisms, into water, carbon dioxide, and biomass, under normal environmental conditions."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biocompatibility refers to the ability of a material to perform with an appropriate host response in a specific application; in the context of medical devices, it encompasses non-toxicity, non-carcinogenicity, biodegradability, and stability under physiological conditions."
+    }
+  ],
+  "definition": "Para-toluene sulfonate is a dopant used to modify the electrical conductivity and biocompatibility of polypyrrole substrates for various biomedical applications."
 }

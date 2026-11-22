@@ -3,6 +3,71 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "serotonin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neurotransmitter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+        },
+        {
+          "keyword": "5-HTP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "5-HTP is a precursor of serotonin, melatonin, and other neurotransmitters in the central nervous system."
+        }
+      ],
+      "duplicate": false,
+      "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+    },
+    {
+      "keyword": "5-HT1A",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "propranolol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Propranolol is a \u03b2-blocker used in the treatment of various cardiovascular conditions, demonstrated to cause bradycardia and hypotension, and is sensitive to genetic polymorphisms affecting drug metabolism."
+        },
+        {
+          "keyword": "methysergide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methysergide is a nonselective antagonist of 5-HT1 and 5-HT2 receptors, used as a prophylactic treatment for migraine and associated with vascular insufficiency states."
+        },
+        {
+          "keyword": "head-weaving",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Head-weaving is a stereotyped behavior characterized by repetitive lateral head movements, induced by direct stimulation of central 5-HT1A receptors."
+        },
+        {
+          "keyword": "serotonin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
+        }
+      ],
+      "duplicate": false,
+      "definition": "5-HT1A is a receptor subtype that, when antagonized, can suppress behaviors such as head-weaving in streptozotocin-diabetic mice and is implicated in the modulation of micturition reflexes, mood, and neuroprotection."
+    },
+    {
       "keyword": "agonist",
       "depth": 2,
       "children": [
@@ -17,7 +82,7 @@
           "keyword": "receptor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
@@ -25,130 +90,58 @@
       "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
     },
     {
-      "keyword": "subtype",
+      "keyword": "neuroprotective",
       "depth": 2,
       "children": [
         {
-          "keyword": "disease",
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        },
+        {
+          "keyword": "strategies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strategies refer to systematic plans or methods designed to achieve specific goals, such as reducing aircraft noise transmission below 200 Hz using acoustic metamaterials, ensuring equal current sharing in DC-MG systems, overcoming design difficulties in quasi-optical mode converters, applying cavity mode theory in AND gate design, measuring intra- and interspecific association among predators, managing privacy concerns in cloud computing, developing conservation strategies for marine turtles, designing antennas for communication, investigating optimal control in NCSs, characterizing electrical parameters of guard rings, extending unstable domains in homogeneous cases, reducing aircraft trailing vortices, fabricating gratings with specific properties, investigating quantum effects in laser-driven plasma, enhancing laminar mixing, designing micromachined quadruplet filters, investigating FPVSI control parameters, regularizing speed in control systems, proposing coupled patch antennas, presenting fuzzy-based controllers for DFIG, and researching school gun violence prevention strategies."
+        },
+        {
+          "keyword": "injury",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
         },
         {
-          "keyword": "variation",
+          "keyword": "degeneration",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Variation refers to different strategies, adaptations, or alterations in various contexts such as film genres, network protocols, and biological processes."
+          "definition": "Degeneration is the process of deterioration or decline in function, structure, or performance, often observed in product line viability, synaptic degeneration in dementia, or structural changes in materials or systems over time."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
         }
       ],
       "duplicate": false,
-      "definition": "A specific category or variation within a broader classification, often used to denote a distinct characteristic or variation within a disease, type, or system."
+      "definition": "Neuroprotective refers to agents or strategies that safeguard the nervous system against injury or degeneration, often used in the context of neurodegenerative diseases, ischemic events, or exposure to toxins."
     },
     {
-      "keyword": "effects",
+      "keyword": "injury",
       "depth": 2,
       "children": [
         {
-          "keyword": "performance",
+          "keyword": "harm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
-        },
-        {
-          "keyword": "stability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
-        },
-        {
-          "keyword": "convergence",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Convergence refers to the process where different genetic spanners produce the same clinical picture, indicating a unifying hypothesis at an integrative physiological level."
-        },
-        {
-          "keyword": "communications",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
-        },
-        {
-          "keyword": "throughput",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Throughput is the capacity of a system to process a large amount of data or transactions in a given time."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
-    },
-    {
-      "keyword": "disease",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hypertension",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
-        },
-        {
-          "keyword": "tuberculosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
-        },
-        {
-          "keyword": "2019",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "norovirus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
-        }
-      ],
-      "duplicate": false,
-      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-    },
-    {
-      "keyword": "ischemia",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "supply",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Supply refers to the provision or availability of something needed or required, particularly in the context of resources, goods, or services, often dependent on an external energy source and ceasing when that source is removed."
-        },
-        {
-          "keyword": "tissues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
         },
         {
           "keyword": "damage",
@@ -158,16 +151,16 @@
           "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
         },
         {
-          "keyword": "death",
+          "keyword": "attention",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+          "definition": "Attention is a cognitive process that involves the selective concentration on a specific aspect of information while ignoring other perceivable information. It is crucial for various mental functions and is often associated with conditions like attention deficit disorder."
         }
       ],
       "duplicate": false,
-      "definition": "Ischemia refers to a condition characterized by insufficient blood supply to tissues, leading to a shortage of oxygen and nutrients that can cause cell damage or death."
+      "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
     }
   ],
-  "definition": "repinotan is a selective full serotonin receptor agonist at the 5-HT1A subtype with neuroprotective effects in models of Parkinson's disease and cerebral ischemia, primarily metabolized by CYP2D6."
+  "definition": "repinotan is a selective full serotonin receptor agonist at the 5-HT1A subtype with neuroprotective effects in experimental models of brain injury."
 }

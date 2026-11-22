@@ -1,11 +1,15 @@
 {
   "keyword": "feeding",
-  "definition": "Feed ing is the process of supplying food to individuals or systems, which encompasses direct nourishment, image processing for recognition, or data input for analysis and prediction across various contexts.",
+  "search_phrase": "feeding",
+  "search_forms": [
+    "feeding"
+  ],
+  "definition": "Feeding is the process of providing food to individuals or organisms for consumption.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "nutrition",
-    "processing",
-    "analysis"
-  ]
+    "consumption"
+  ],
+  "fix": "07 few-shot retry"
 }

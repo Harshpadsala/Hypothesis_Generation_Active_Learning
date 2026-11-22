@@ -1,7 +1,201 @@
 {
   "keyword": "isoamyl_alcohol",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "diluent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+        },
+        {
+          "keyword": "volume",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Volume refers to the large quantity of data generated, including location data, sensor data, and communication traffic, that requires efficient storage, transfer, and processing."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "incubation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Incubation refers to the period before the onset of symptoms, during which an individual may be infectious or a process may be developing, as exemplified by the need for more time to let subconscious thoughts develop or the delay in the appearance of symptoms despite exposure to pathogens."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diluent is a substance used to dilute other substances, as evidenced by its use in various experimental protocols and procedures to adjust concentrations or volumes for analysis, incubation, and processing."
+    },
+    {
+      "keyword": "alcohol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cirrhosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cirrhosis is a pathological condition of the liver characterized by the formation of liver fibrosis and architectural changes leading to decreased liver function, often associated with portal hypertension and complications such as hepatic encephalopathy and hepatocellular carcinoma."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "f2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A treatment technique involving the use of F2 gas and UV light for surface deposition and SiO2 film fabrication, as well as a method for determining viscosity in optical trapping and a factor in international business and investment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Alcohol is a substance that, when ingested, can lead to conditions such as cirrhosis of the liver, and is associated with various health risks including hypertension, cardiovascular diseases, and is a contributing factor to criminal activities such as rape."
+    },
+    {
+      "keyword": "RT-PCR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biology is extensively investigated in many practical processes, including biology, pharmacy, multi-agent systems, network control, and other fields due to the importance and wide application of positive systems."
+        },
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "markers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Markers are used as reference points or indicators in various scientific and technological contexts, such as in genetic marker testing, microfluidic particle sorting, liquid biopsy analysis, and vehicle navigation systems."
+        },
+        {
+          "keyword": "serum",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "RT-PCR is a sophisticated technique in molecular biology that allows one to detect circulating cells on the basis of the presence of specific genetic material unique to that cell, such as PSA mRNA in a peripheral blood sample."
+    },
+    {
+      "keyword": "extraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "roots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "roots refer to the fundamental basis or origin of various entities, such as baseball clubs, computer systems, and biological processes."
+        },
+        {
+          "keyword": "paresthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paresthesia refers to abnormal sensations such as tingling, prickling, or numbness experienced in various parts of the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Extraction refers to the process of removing roots during a dental procedure, which can lead to complications such as permanent paresthesia."
+    },
+    {
+      "keyword": "ddPCR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "PCR",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PCR is a technique used for amplifying specific DNA sequences, validating gene expression, detecting antibodies, and controlling access to public areas through vaccine and PCR tests."
+        },
+        {
+          "keyword": "mutations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+        },
+        {
+          "keyword": "expression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+        },
+        {
+          "keyword": "variations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variations refer to the multitude of different forms, methods, or outcomes that can exist within a particular context, often coexisting or merging and then separating, such as in spiritual practices, dialysis adequacy, analytic function composition, IoT transaction safety, RFID reader design, Bergman spaces, Shakespeare's character adaptations, blockchain consensus protocols, and more."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Digital droplet polymerase chain reaction (ddPCR) is a technique used for detecting and quantifying mutations, gene expression, and copy number variations by partitioning a DNA sample into thousands of droplets and performing PCR in each droplet."
+    }
+  ],
+  "definition": "Isoamyl alcohol is utilized as a diluent in the synthesis of styrene\u20142,2-bismethacryloyloxyphenyl propane (bisvinyl-A) copolymers and in various DNA and RNA extraction and purification protocols."
 }

@@ -3,7 +3,7 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "receptor",
+      "keyword": "antibody",
       "depth": 2,
       "children": [
         {
@@ -14,66 +14,67 @@
           "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "signals",
+          "keyword": "antigens",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
-        },
-        {
-          "keyword": "binding",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
         }
       ],
       "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
-      "keyword": "reactions",
+      "keyword": "signaling",
       "depth": 2,
       "children": [
         {
-          "keyword": "bonding",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bonding refers to the process of forming connections or relationships, either in a biological context such as calcium ion bonding with organic and inorganic molecules, or in various applications like channel bonding in WLANs, or in the context of executive contracts and family ties."
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         },
         {
-          "keyword": "shell",
+          "keyword": "mechanisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Shell is a protective outer layer, often found in marine organisms and vehicles, that can be manipulated via simple keystrokes or mouse clicks."
+          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
         },
         {
-          "keyword": "development",
+          "keyword": "protocols",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
-        },
-        {
-          "keyword": "release",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
-        },
-        {
-          "keyword": "uptake",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+          "definition": "Protocols are systematic procedures or sets of rules designed to guide actions, particularly in healthcare, drug testing, fabrication, and user networks, ensuring standardized practices and outcomes."
         }
       ],
       "duplicate": false,
-      "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+      "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     }
   ],
-  "definition": "Matuzumab is a fully human IgG1 monoclonal anti-epidermal growth factor receptor (EGFR) antibody used in combination with chemotherapy for the treatment of advanced non-small cell lung cancer (NSCLC) and characterized by significant skin reactions in patients."
+  "definition": "Matuzumab is a humanized monoclonal anti-EGFR antibody that inhibits ligand-mediated receptor signaling and has demonstrated antitumor activity in solid tumors."
 }

@@ -11,7 +11,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Aminophenazine refers to a class of chemical compounds characterized by a structure with a phenazine skeleton, which includes a nitrogen-containing aromatic ring, as demonstrated by the isolation of a red pigment P-I with the formula C17H19N3O9 from Ps. aeruginosa, strain No.145."
+          "definition": "Aminophenazine refers to a class of chemical compounds characterized by a phenazine skeleton with an amino group, which exhibit genotoxicity and DNA-damaging activity, as demonstrated in Drosophila melanogaster wing spot and DNA-repair tests."
         },
         {
           "keyword": "dye",
@@ -21,22 +21,15 @@
           "definition": "Dye is a substance used to change the color of fabric, ink, or other materials, often used in printing, textile dyeing, and scientific experiments for visualization purposes."
         },
         {
-          "keyword": "DNA",
+          "keyword": "antileprosy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
-        },
-        {
-          "keyword": "transcription",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+          "definition": "Antileprosy refers to the medical treatment and management of leprosy, a chronic infectious disease caused by Mycobacterium leprae, characterized by skin lesions and nerve damage."
         }
       ],
       "duplicate": false,
-      "definition": "iminophenazine is a substituted iminophenazine dye, originally developed as an anti-TB agent, but primarily used as an antileprosy drug, with mechanisms of action including binding to mycobacterial DNA and inhibition of RNA transcription."
+      "definition": "iminophenazine is a substituted iminophenazine dye, primarily used as an antileprosy drug."
     },
     {
       "keyword": "leprae",
@@ -89,7 +82,7 @@
           "keyword": "DNA",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
         }
       ],

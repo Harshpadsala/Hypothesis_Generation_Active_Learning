@@ -18,7 +18,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
         },
         {
           "keyword": "ovarian",
@@ -50,15 +50,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "development",
+          "keyword": "period",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+          "definition": "period is a span of time during which specific events, conditions, or processes are observed or measured, often used in contexts such as interval reverse nearest neighbor queries, fabrication tolerance studies, and recalibration of positioning area models."
+        },
+        {
+          "keyword": "stages",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stages refer to distinct sequential phases or levels within a process, such as in mechanical pulping, CKD management, or electronic system development."
+        },
+        {
+          "keyword": "events",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
         }
       ],
       "duplicate": false,
-      "definition": "A distinct period or stage in a process, series, or sequence of events, often marked by specific characteristics or developments."
+      "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
     },
     {
       "keyword": "surge",
@@ -132,7 +146,7 @@
           "keyword": "development",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
         }
       ],

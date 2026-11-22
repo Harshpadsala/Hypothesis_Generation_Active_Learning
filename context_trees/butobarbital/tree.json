@@ -10,7 +10,7 @@
           "keyword": "sedative",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
         },
         {
@@ -46,26 +46,33 @@
       "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
     },
     {
-      "keyword": "depressant",
+      "keyword": "sedative",
       "depth": 2,
       "children": [
         {
-          "keyword": "sedation",
+          "keyword": "Haldol",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
+          "definition": "Haldol is an antipsychotic medication, specifically a typical antipsychotic, used in the treatment of schizophrenia and other psychotic disorders, known for its potential to lower the seizure threshold and induce seizures, hyperthermia, and neuroleptic malignant syndrome."
         },
         {
-          "keyword": "depression",
+          "keyword": "Lorazepam",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+          "definition": "Lorazepam is a medication used for its anxiolytic, sedative, and anticonvulsant properties, often administered intravenously or intramuscularly for conditions such as anxiety, insomnia, and seizures."
+        },
+        {
+          "keyword": "hydrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrate refers to the process of adding water or the state of being saturated with water, as used in various contexts such as materials science and biological systems."
         }
       ],
       "duplicate": false,
-      "definition": "A depressant is a substance that inhibits certain physiological and psychological functions, often resulting in sedation, reduced central nervous system activity, and impaired reasoning, memory, perception, balance, coordination, and potentially leading to respiratory depression."
+      "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
     },
     {
       "keyword": "insomnia",
@@ -96,7 +103,7 @@
           "keyword": "depression",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
         }
       ],
@@ -104,48 +111,34 @@
       "definition": "Insomnia is characterized by symptoms such as fatigue, anxiety, depression, and difficulty in falling or staying asleep, often impacting the quality of life of patients."
     },
     {
-      "keyword": "overdose",
+      "keyword": "pharmacotherapy",
       "depth": 2,
       "children": [
         {
-          "keyword": "substance",
+          "keyword": "treatment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         },
         {
-          "keyword": "ingestion",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ingestion refers to the process of consuming or introducing substances into the body, either orally or through other means, which is a critical step in drug delivery systems, environmental exposure assessments, and various physiological and mechanical processes."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "effects",
+          "keyword": "drugs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
-        },
-        {
-          "keyword": "quantity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Quantity refers to the amount or volume of something, as seen in various contexts such as the volume of laws inscribed on Krete, the amount of works produced by Chinese novelists, the quantity of electricity consumed, the quantity of seed kernel in nutmeg, the quantity of particles in different segments of the intestine, the quantity of magnetic flux in SQUIDs, the quantity of application packets in network traffic, and the quantity of food given to a horse during training."
-        },
-        {
-          "keyword": "amounts",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Amounts refer to the specific quantities of energy, data, or physical dimensions managed or quantified in various engineering and scientific contexts."
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         }
       ],
       "duplicate": false,
-      "definition": "Overdose refers to the ingestion or exposure to a substance in quantities greater than recommended or generally practiced, leading to severe adverse effects or death."
+      "definition": "Pharmacotherapy refers to the treatment of disease through the administration of drugs."
     }
   ],
-  "definition": "Butobarbital is an intermediate-acting barbiturate used for the treatment of intractable insomnia, but its combination with other CNS depressants increases the risk of dangerous overdose effects on the CNS and respiratory system."
+  "definition": "butobarbital is a barbiturate used clinically as well as in veterinary practice, which can be prescribed for intractable insomnia and has sedative effects, but its frequent sedative effects are undesirable in certain indications."
 }

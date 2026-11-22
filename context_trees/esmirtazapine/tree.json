@@ -39,6 +39,64 @@
       "definition": "Insomnia is characterized by symptoms such as fatigue, anxiety, depression, and difficulty in falling or staying asleep, often impacting the quality of life of patients."
     },
     {
+      "keyword": "symptoms",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fever",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
+        },
+        {
+          "keyword": "cough",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
+        },
+        {
+          "keyword": "fatigue",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fatigue is a state of physical and/or mental weariness resulting from overwork or stress, often leading to decreased performance and potential for breakage or damage in various contexts such as industrial control systems, medical conditions, and psychological effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+    },
+    {
+      "keyword": "antidepressant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "neurotransmitters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
+    },
+    {
       "keyword": "sleep-promoting",
       "depth": 2,
       "children": [
@@ -82,99 +140,48 @@
       "definition": "Sleep-promoting refers to substances or interventions that facilitate the onset or quality of sleep, such as melatonin, a hormone produced by the pineal gland, and ramelteon, a selective melatonin receptor agonist."
     },
     {
-      "keyword": "chronic",
+      "keyword": "antipsychotic",
       "depth": 2,
       "children": [
         {
-          "keyword": "long-lasting",
+          "keyword": "schizophrenia",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Long-lasting refers to phenomena, processes, or designs that persist or continue for an extended period, often with significant impact or relevance over time."
+          "definition": "Schizophrenia is a mental disorder characterized by disruptions in thought processes, perceptions, emotional responsiveness, and social behavior, often involving symptoms such as delusions, hallucinations, and cognitive impairments."
         },
         {
-          "keyword": "progressive",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progressive refers to a method or process that advances gradually or incrementally, often used in contexts such as hierarchical coding, energy efficiency, transmission, and model building."
-        },
-        {
-          "keyword": "duration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Duration refers to the length of time that an event, process, or period lasts, as evidenced by various instances ranging from the lifespan of materials under specific conditions, the operational time of space missions, the time required for medical procedures, to the time span of historical events and policies."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Chronic refers to conditions or situations that are persistent, long-lasting, and often progressive, typically indicating a long duration or constant state."
-    },
-    {
-      "keyword": "randomized",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "trial",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A trial is a methodological approach involving testing, experimentation, or evaluation to determine the efficacy, safety, or functionality of a concept, product, or process in various contexts such as medical research, engineering, or legal proceedings."
-        },
-        {
-          "keyword": "design",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Randomized refers to a study design or process where subjects or elements are assigned to different groups using randomization, ensuring that each group is statistically similar and reducing the risk of bias in the results."
-    },
-    {
-      "keyword": "double-blind",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "design",
+          "keyword": "symptoms",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
         },
         {
-          "keyword": "participants",
+          "keyword": "medications",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Participants are individuals involved in studies, including patients and eyewitnesses, who contribute data or experiences relevant to the research."
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
         },
         {
-          "keyword": "researchers",
+          "keyword": "behavior",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Researchers have warned of a possible 'labeling' effect that may come from official processing of juveniles and have contributed to various fields such as noncommutative geometry, quantum gravity theories, and the study of astrophysical systems, among others."
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
         },
         {
-          "keyword": "group",
+          "keyword": "cavefish",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
-        },
-        {
-          "keyword": "unbiased",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'unbiased' refers to methods, processes, or evaluations that are systematic, fair, and free from prejudice or favoritism, ensuring equal treatment and representation across different groups or conditions."
+          "definition": "Cavefish, specifically the Mexican tetra (Astyanax mexicanus), are morphotypes with cave-dwelling and riverine surface-dwelling populations, used as a model system for studying genetic variation in metabolic adaptation."
         }
       ],
       "duplicate": false,
-      "definition": "Double-blind is a study design where neither the participants nor the researchers know which participants belong to the control group or the experimental group, ensuring unbiased results."
+      "definition": "Antipsychotic medications are primarily used to treat schizophrenia, particularly targeting positive symptoms, and are also associated with treatment of other mental disorders, with implications for various physiological and behavioral outcomes."
     }
   ],
-  "definition": "Esmirtazapine (1.5\u20134.5 mg) has demonstrated short-term sleep-promoting effects in nonelderly outpatients with chronic insomnia, investigated for long-term efficacy and safety in a phase 3, randomized, double-blind study."
+  "definition": "Esmirtazapine is an investigational medicine evaluated for the efficacy and safety in the treatment of adult insomnia, vasomotor symptoms in postmenopausal women, and as an alternative to classical hypnotics."
 }

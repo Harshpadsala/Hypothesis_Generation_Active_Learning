@@ -119,27 +119,27 @@
       "definition": "Interleukin-23 is a cytokine primarily secreted by activated dendritic cells, monocytes, and macrophages, implicated in the pathogenesis of various autoimmune diseases and critical for the development of T-helper cell subset producing interleukin-17."
     },
     {
-      "keyword": "psoriatic",
+      "keyword": "psoriasis",
       "depth": 2,
       "children": [
         {
-          "keyword": "psoriasis",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
-          "keyword": "arthritis",
+          "keyword": "response",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
+          "duplicate": true,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "Psoriatic refers to a condition associated with psoriasis, characterized by arthritis and other joint-related symptoms."
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
     }
   ],
-  "definition": "Briakinumab is a monoclonal antibody against the p40 molecule shared by interleukin-12 and interleukin-23, which is overexpressed in psoriatic skin lesions."
+  "definition": "Briakinumab is a monoclonal antibody targeting the p40 subunit shared by interleukin-12 and interleukin-23, used in the treatment of psoriasis."
 }

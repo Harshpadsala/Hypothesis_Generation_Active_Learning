@@ -46,85 +46,156 @@
       "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
     },
     {
-      "keyword": "PXR",
+      "keyword": "antiproliferative",
       "depth": 2,
       "children": [
         {
-          "keyword": "receptor",
+          "keyword": "mofetil",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Mycophenolate mofetil, a prodrug of mycophenolic acid, is widely used as an immunosuppressant in kidney, heart, and liver transplantation and as a medication to treat other ailments."
         },
         {
-          "keyword": "P450",
+          "keyword": "miRNA-182",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+          "definition": "miRNA-182, which is induced after activation of na\u00efve T cells and regulated by IL-2/Stat5, downregulates the antiproliferative transcription factor Foxo1, resulting in chronic T-cell proliferation, and is specifically induced in chronically activated effector/memory Th1 cells, controlling survival of these cells by targeting Bim and Pten."
         },
         {
-          "keyword": "enzymes",
+          "keyword": "Foxo1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+          "definition": "Foxo1 is a transcription factor that regulates the expression of IL-7R and is involved in the competition for survival cytokines among non-T cell lymphocytes and T cells, and is implicated in various signaling pathways and diseases."
         },
         {
-          "keyword": "transporters",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transporters are proteins that facilitate the movement of substances across cell membranes, including drug transporters, ion channels, and organic anion transporters."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "Bim",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "BIM refers to a method of bonding roll-to-roll extruded films onto polymer parts, involving pre-patterned microstructured V-shaped grooves."
         }
       ],
       "duplicate": false,
-      "definition": "PXR, also known as the pregnane X receptor, is a nuclear receptor activated by a diverse array of lipophilic chemicals, including xenobiotics and endogenous substances, that regulates the expression of cytochromes P450, conjugating enzymes, and transporters involved in the metabolism and elimination of these potentially harmful chemicals from the body."
+      "definition": "Antiproliferative refers to the property of substances or mechanisms that inhibit or prevent the proliferation of cells, as evidenced by studies on mycophenolate mofetil, miRNA-regulated gene expression in T cells, and the antiproliferative effects of various compounds and natural extracts."
     },
     {
-      "keyword": "CAR",
+      "keyword": "vitro",
       "depth": 2,
       "children": [
         {
-          "keyword": "receptor",
+          "keyword": "environment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The environment encompasses various scientific and technological contexts including molecular information processing, supramolecular structures in cell nuclei, electromagnetic wave diffraction in slot-coupled systems, magnetic field considerations in astrophysics, and the design of SQUID systems in different settings."
+        },
+        {
+          "keyword": "experiments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+        },
+        {
+          "keyword": "tube",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "tube is a cylindrical structure used in various contexts such as hypersurfaces in quaternionic projective space, components in electrical circuits, and containers for biological samples."
+        },
+        {
+          "keyword": "dish",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dish is a flat container used for serving or holding food, as depicted in various cultural and culinary contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "vitro refers to experiments conducted in a controlled artificial environment outside a living organism, typically in a test tube or petri dish."
+    },
+    {
+      "keyword": "vivo",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "organism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organism is a living entity capable of performing vital functions such as growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "experiments",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
         },
         {
-          "keyword": "therapy",
+          "keyword": "activity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
         }
       ],
       "duplicate": false,
-      "definition": "CAR refers to chimeric antigen receptor T cell therapy, a form of adoptive cell therapy that has shown success in cancer treatment by isolating patient T cells based on specific cell markers."
+      "definition": "Vivo refers to biological processes or experiments conducted within a living organism."
     },
     {
-      "keyword": "carcinoma",
+      "keyword": "tumours",
       "depth": 2,
       "children": [
         {
-          "keyword": "cancer",
+          "keyword": "growth",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
         },
         {
-          "keyword": "tissue",
+          "keyword": "proliferation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+        },
+        {
+          "keyword": "metastasize",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metastasize is the process by which tumor cells spread from the primary site to other parts of the body, often through mechanisms such as haematogenous or transabdominal implantation, with common metastatic sites including the liver, omentum, mesentery, lungs, and brain."
+        },
+        {
+          "keyword": "lymphomas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphomas are a diverse group of blood cancers that develop from lymphocytes, a type of white blood cell crucial to the immune system. They are characterized by the uncontrolled growth of lymphocytes and can present in various forms, including B-cell and T-cell types, with distinct molecular and clinical features."
+        },
+        {
+          "keyword": "cancers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cancers are a group of diseases characterized by uncontrolled cell growth and the potential to invade or spread to other parts of the body, often evaluated in terms of their incidence, types, and associated risk factors."
         }
       ],
       "duplicate": false,
-      "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+      "definition": "Tumours are abnormal growths of cells that can develop in various parts of the body, often characterized by uncontrolled proliferation and potential to invade or metastasize, as indicated by their presence in diverse conditions such as brain, bone, and endocrine systems, and their association with genetic alterations like those in ras, p53, and c-erbB-2."
     }
   ],
-  "definition": "Seocalcitol, also known as (1R,3S,5Z)-5-[(2E)-2-[(1R,3aS,7aR)-1-[(1R,2E,4E)-6-ethyl-6-hydroxy-1-methyl-2,4-octadien-1-yl]-octahydro-7\u03b1-methyl-4H-inden-4-ylidene]ethylidene]-4-methylene-1,3-cyclohexanediol, is a vitamin D analogue that activates PXR and CAR receptors and is used in the treatment of hepatocellular carcinoma."
+  "definition": "Seocalcitol is a vitamin D analogue with strong antiproliferative effects in vitro and in vivo, currently under clinical evaluation for the systemic treatment of various solid tumours."
 }

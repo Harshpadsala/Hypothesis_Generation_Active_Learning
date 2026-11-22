@@ -1,7 +1,151 @@
 {
   "keyword": "hexadecyl_octanoate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ligand",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "binds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of 'binds' encompasses the linking or connecting of entities, processes, or ideas, ranging from social connections within art collectives, dynamic web service compositions, ecological relationships between a city and its watershed, to the integration of theory and practice in humanities, the influence of social reality on individual behavior, the combination of data and ownership in data-centric architectures, the unification of various industries through tourism, the cohesion of thematic digital collections, the synchronization of Ca2+ and cAMP oscillations in pancreatic \u03b2-cells, the regulation of cAMP dynamics by Ca2+ and G protein-coupled receptors, the attachment of a monoclonal antibody to CD45 protein in cancer treatment, the interplay between cooperation and competition in industrial districts, the spiritual development in education, the formation of identity and social dominance, the critique of neoclassical theory by institutional economists, the creation of a shared sense of 'home', the chemical binding in the production of charcoal briquettes, and the binding of cisplatin to DNA in cancer treatment."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
+    },
+    {
+      "keyword": "homodimer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        },
+        {
+          "keyword": "associate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'associate' refers to the process of connecting or pairing entities, such as in the context of linking individual tracks with real-time audio processing plugins in music development or associating different stages of a control method in power electronics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A homodimer is a molecular complex formed by two identical molecules, typically by non-covalent bonds, that associate to form a unit."
+    },
+    {
+      "keyword": "EthR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "regulator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A regulator is a substance or factor that controls or has a controlling effect on a biological process, such as the transformation of nanosheets into nanorods using water, the inhibition of GRP78 affecting autophagy and bortezomib's anti-myeloma effect, the role of GATA4 in root development and dentin formation, the regulation of adipocyte proliferation and lipid synthesis, the use of a regulator in traffic management systems, the development of a new rock-analogue material for gas\u2013solid coupling model tests, the regulation of food intake by macronutrient signals, the use of a tool in thrombectomy, the detection of NDMA in drugs by a regulator, the role of a setter in volleyball, the identification of a transcriptional regulator in progenitor cells, the design of a two-stream network with a guiding stream, the regulation of signaling pathways by primary cilia, the identification of a small pool screening approach for novel proteins, the control of food intake by RFID sensors and solenoids."
+        },
+        {
+          "keyword": "family",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
+        },
+        {
+          "keyword": "ethB",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The ethB gene encodes a cytochrome P450 monooxygenase involved in the biodegradation of ethyl tert-butyl ether (ETBE), as demonstrated by its increased expression in response to ETBE exposure, its presence in strains capable of ETBE degradation, and its role in the successful bioremediation of ETBE in various studies."
+        },
+        {
+          "keyword": "promoter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A promoter is an entity that initiates, supports, or encourages a particular activity, process, or development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EthR is a transcription regulator of the GntR family that represses ethB expression by direct interaction with the ethB promoter region."
+    },
+    {
+      "keyword": "family",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "algorithms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
+        },
+        {
+          "keyword": "converters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Converters are devices or systems that transform one type of energy or signal into another, often used in various applications such as power electronics, electrical systems, and signal processing."
+        },
+        {
+          "keyword": "sensors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
+    }
+  ],
+  "definition": "hexadecyl octanoate is a ligand identified in the crystal structure of EthR, a homodimer with an entirely helical structure similar to TetR family members."
 }

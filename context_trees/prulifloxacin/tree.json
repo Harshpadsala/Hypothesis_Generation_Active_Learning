@@ -18,7 +18,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
@@ -27,9 +27,45 @@
     {
       "keyword": "ulifloxacin",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "prulifloxacin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Prulifloxacin is a prodrug whose active compound, ulifloxacin, is derived from its transformation after oral administration and intestinal absorption, with pharmacokinetic parameters including Cmax, Tmax, AUC, and t1/2 measured in healthy volunteers."
+        },
+        {
+          "keyword": "prodrug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+        },
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "Gram-positive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
+        },
+        {
+          "keyword": "Gram-negative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-negative bacteria are characterized by a cell wall structure with a thin peptidoglycan layer located in the periplasmic space between the inner and outer membranes."
+        }
+      ],
       "duplicate": false,
-      "definition": null
+      "definition": "Ulivofloxacin is an active metabolite of prulifloxacin, a prodrug with broad-spectrum antibacterial activity against Gram-positive and Gram-negative bacteria, anaerobe, Legionella, chlamydia, and other pathogens."
     },
     {
       "keyword": "pharmacokinetics",

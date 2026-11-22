@@ -1,7 +1,208 @@
 {
   "keyword": "lactic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "glycolysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production refers to the process of creating, manufacturing, or refining goods and services, particularly analyzed in the context of small-scale peasant economy in China through traditional agricultural and neo-classical production functions, and the adaptability of marginal analysis to family cropping."
+        },
+        {
+          "keyword": "ATP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATP is a molecule that carries energy within cells for metabolism and is utilized in ATP bioluminescence assays for detecting bacterial residues on medical instruments and in various simulations, including substation modeling and train control systems."
+        },
+        {
+          "keyword": "intermediates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In biological systems, intermediates are substances that exist transiently during a chemical reaction or signaling pathway, serving as a bridge between reactants and products. They are characterized by their role in facilitating processes such as metabolic reactions, signal transduction, and genetic expression."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycolysis is a metabolic pathway that involves the breakdown of glucose to produce energy, ATP, and metabolic intermediates, and is linked to various physiological processes and conditions such as neuronal function, cancer metabolism, and energy production in red blood cells."
+    },
+    {
+      "keyword": "fermentation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        },
+        {
+          "keyword": "gases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gases are various substances that can exist in a gaseous state at room temperature and play roles in physiological processes, environmental studies, and industrial applications."
+        },
+        {
+          "keyword": "alcohol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alcohol is a substance that, when ingested, can lead to conditions such as cirrhosis of the liver, and is associated with various health risks including hypertension, cardiovascular diseases, and is a contributing factor to criminal activities such as rape."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fermentation is a metabolic process that converts sugar to acids, gases, or alcohol in the absence of oxygen, often appreciated in the context of aging wine or leavening bread."
+    },
+    {
+      "keyword": "bioconservation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diversity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diversity refers to the variety and variability of elements within a particular system, including species richness, genetic variation, and different responses or behaviors under varying conditions."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "preservation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preservation is the process of maintaining or keeping something in its original state or preventing deterioration, as demonstrated in various contexts such as the maintenance of film characteristics using LPCVD SiNx ILD0, the prevention of crystalline structure alteration during low-temperature silicon film deposition, the maintenance of beam quality in laser systems, the safeguarding of biospecimens in PMCB, and the retention of historical narratives through storytelling."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bioconservation is the practice of preserving biological diversity, including the use of microorganisms and natural compounds for food preservation and safety, complementing but not replacing hygiene procedures."
+    },
+    {
+      "keyword": "acid)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "donation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Donation is the transfer of assets or property without receiving goods, services, or other consideration in return."
+        },
+        {
+          "keyword": "acceptance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acceptance is the widespread approval or adoption of a method, idea, or technology in various contexts such as communication protocols, control systems, and international relations."
+        },
+        {
+          "keyword": "taste",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "taste is the ability to perceive and discern flavors, including preferences for home entertainment or the health benefits of certain foods like olive oil."
+        },
+        {
+          "keyword": "bases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bases are the foundational elements upon which structures or systems are built, as exemplified by the bases of conical structures or the foundational chemical elements like oxygen and carbon dioxide in plant metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a chemical substance with a pH less than 7, characterized by its ability to donate protons or accept electrons, often associated with a sour taste and the capability to react with bases."
+    }
+  ],
+  "definition": "Lactic acid is a metabolite of glycolysis, produced by lactic acid bacteria during fermentation, used in food preservation, bioconservation, and as a component in bio-based polymers like poly(lactic acid) (PLA)."
 }

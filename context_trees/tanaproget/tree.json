@@ -3,6 +3,71 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "nonsteroidal",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "cyclooxygenases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyclooxygenases are the rate-limiting enzymes in the conversion of arachidonic acid into prostaglandins (PGs), with COX-1 and COX-2 being the primary isoforms involved in physiological and inflammatory prostaglandin synthesis."
+        },
+        {
+          "keyword": "prostanoids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prostanoids are synthesized from arachidonic acid by cyclooxygenase enzymes and play diverse roles in physiological and pathological functions, including inflammation, vascular homeostasis, and cellular responses."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nonsteroidal refers to a class of drugs that inhibit cyclooxygenases, key enzymes in the biosynthesis of prostanoids, and are used for treatment of pain, inflammation, and pyrexia, often with consideration of their potential adverse effects on renal function and gastrointestinal health."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
       "keyword": "endometriosis",
       "depth": 2,
       "children": [
@@ -46,93 +111,6 @@
       "definition": "Endometriosis is a common inflammatory estrogen-dependent gynecological disorder, associated with pelvic pain and reduced fertility in women."
     },
     {
-      "keyword": "metalloproteinase-3",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "arthritis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
-        },
-        {
-          "keyword": "ELISA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "ELISA is a technique used to detect antibodies against Lentivirus Small Ruminant Virus (Caprine arthritis-encephalitis virus-CAEV) in goats, simple to elaborate with a low cost of production."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Matrix metalloproteinase-3 is involved in the immunopathogenesis of rheumatoid arthritis (RA) and is measured by ELISA in serum samples of patients, analyzed in relation to various biomarkers and genetic factors."
-    },
-    {
-      "keyword": "metalloproteinase-7",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "matrix",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
-        },
-        {
-          "keyword": "invasion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Invasion refers to the unwanted entry or spread of harmful entities such as pathogens, substances, or unauthorized access into a system, environment, or organism, often leading to negative consequences such as disease, contamination, or privacy breaches."
-        },
-        {
-          "keyword": "metastasis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
-        },
-        {
-          "keyword": "cytokines",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
-        }
-      ],
-      "duplicate": false,
-      "definition": "Matrix metalloproteinase-7 is involved in the regulation of extracellular matrix degradation, has a role in cancer progression, and is associated with clinicopathological parameters and patient survival."
-    },
-    {
-      "keyword": "agonist",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "glutamate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
-        },
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        }
-      ],
-      "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
-    },
-    {
       "keyword": "regression",
       "depth": 2,
       "children": [
@@ -141,7 +119,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
         },
         {
           "keyword": "variable",
@@ -174,7 +152,50 @@
       ],
       "duplicate": false,
       "definition": "regression is a statistical method for modeling the relationship between a dependent variable and one or more independent variables, often used for prediction and determining the strength of the effect of the independent variables on the dependent variable."
+    },
+    {
+      "keyword": "analogue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "equivalent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
     }
   ],
-  "definition": "A novel nonsteroidal progesterone receptor agonist used in vitro and in vivo to down-regulate endometrial matrix metalloproteinase-3 and -7 expression, leading to therapeutic regression of experimental endometriosis."
+  "definition": "Tanaproget is a nonsteroidal progesterone receptor agonist with high relative affinity for progesterone receptors and low affinity for androgen and glucocorticoid receptors, used in vitro and in vivo for therapeutic regression of experimental endometriosis and as a potential candidate for imaging progesterone receptor expression in vivo."
 }

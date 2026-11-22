@@ -3,47 +3,155 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "detergent",
+      "keyword": "immunity",
       "depth": 2,
       "children": [
         {
-          "keyword": "solubilization",
+          "keyword": "density",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Solubilization is the process of dissolving substances, particularly insoluble forms of phosphorus and zinc into forms accessible to plants, enhancing their absorption and promoting growth."
+          "definition": "Density refers to the compactness of particles or objects, often quantified in terms of mass per unit volume, and is a critical factor in various scientific and literary contexts, including the study of ecosystems, genetic polymorphisms, and the structural analysis of narratives."
         },
         {
-          "keyword": "lipids",
+          "keyword": "interference",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Lipids are one of the six bulk elements and the second most common element in the human body, forming the majority of major molecules such as DNA, proteins, carbohydrates, and themselves, playing a crucial role in the carbon cycle."
+          "definition": "In various contexts, interference refers to the obstruction, disruption, or distortion of processes, signals, or information, often necessitating methods to identify, quantify, or mitigate its effects."
         },
         {
-          "keyword": "proteins",
+          "keyword": "resolution",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+          "definition": "resolution is the process of solving or determining the outcome of a problem, conflict, or decision-making scenario"
         },
         {
-          "keyword": "cleaning",
+          "keyword": "sensors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cleaning is the process of removing dirt, impurities, or contaminants from surfaces, objects, or environments to maintain hygiene, functionality, or aesthetics."
+          "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
         },
         {
-          "keyword": "sclerotherapy",
+          "keyword": "network",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sclerotherapy is a medical procedure involving the injection of a sclerosant solution into varicose veins or lymphatic malformations to cause blood vessel or lymphatic vessel obliteration."
+          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
         }
       ],
       "duplicate": false,
-      "definition": "Detergent is a substance used for cleaning, which can solubilize lipids and proteins, and is employed in various applications such as cleaning solar collectors, preparing samples for analysis, and in medical procedures like ultrasound-guided ethanol sclerotherapy."
+      "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
+    },
+    {
+      "keyword": "inhibition",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coefficient",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coefficient refers to a numerical value representing the ratio of change in one quantity caused by a one-unit change of another quantity, often used in statistical analysis, mathematical models, and scientific experiments."
+        },
+        {
+          "keyword": "collusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Collusion refers to secret or illegal cooperation or conspiracy, especially in order to deceive or defraud others, as seen in various contexts such as academic peer reviewing, market manipulation, and government and industry interactions."
+        },
+        {
+          "keyword": "debt",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Debt is a financial obligation that is owed or due, often resulting in a liability or economic burden until repaid."
+        },
+        {
+          "keyword": "authority",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authority refers to the power or right to give orders, make decisions, and enforce obedience, often exercised by individuals in positions of governance or control."
+        },
+        {
+          "keyword": "change",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Change refers to a process involving alterations in state, condition, or magnitude, as observed in various scientific and technical contexts such as fluid dynamics, quantum systems, and structural modifications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+    },
+    {
+      "keyword": "p97",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ATPase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATPase refers to enzymes that catalyze the hydrolysis of ATP into ADP and a free phosphate ion, which is a fundamental process in energy transfer within cells."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "p97, also known as VCP, is an AAA+ type ATPase involved in quality control of cellular proteins in normal and transformed cells, especially under cellular stress, by facilitating bulk protein degradation through the ubiquitin-proteasome system."
+    },
+    {
+      "keyword": "Npl4",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "p97",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "p97, also known as VCP, is an AAA+ type ATPase involved in quality control of cellular proteins in normal and transformed cells, especially under cellular stress, by facilitating bulk protein degradation through the ubiquitin-proteasome system."
+        },
+        {
+          "keyword": "Ufd1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ufd1 is a cofactor of Cdc48/p97 ATPase complex, interacting with polyubiquitinated substrates for their extraction from membranes for proteasomal degradation."
+        },
+        {
+          "keyword": "ATPase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "ATPase refers to enzymes that catalyze the hydrolysis of ATP into ADP and a free phosphate ion, which is a fundamental process in energy transfer within cells."
+        },
+        {
+          "keyword": "retrotranslocation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retrotranslocation is the process by which misfolded or unassembled proteins in the endoplasmic reticulum (ER) are transferred from the ER lumen to the cytosol for degradation by the ubiquitin-proteasome system, known as ER-associated degradation (ERAD)."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Npl4 is a cofactor that, in conjunction with Ufd1 and the AAA ATPase p97, is essential for the retrotranslocation of ubiquitinated proteins from the endoplasmic reticulum to the cytosol for proteasomal degradation."
     },
     {
       "keyword": "suspension",
@@ -66,36 +174,7 @@
       ],
       "duplicate": false,
       "definition": "Suspension is the state or action of temporarily halting or interrupting a process, system, or activity."
-    },
-    {
-      "keyword": "tissue",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cellular",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cellular automata are discrete dynamical systems that consist of patterns of symbols on a grid, which change according to a locally determined transition rule."
-        },
-        {
-          "keyword": "organizational",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Organizational refers to the structured arrangement and management of activities, resources, and people within an entity, often to achieve specific goals or functions."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
     }
   ],
-  "definition": "Thonzonium is a surface-acting detergent used in otic suspensions to facilitate greater contact between active drugs and ear tissue."
+  "definition": "Thonzonium bromide is a compound identified as an effective inhibitor for p97-Npl4 interaction, demonstrating antitumor immunity enhancement and fungal growth inhibition, and used in various formulations including otic suspensions and as a component in a whole-organism motility assay against ruminant parasites."
 }

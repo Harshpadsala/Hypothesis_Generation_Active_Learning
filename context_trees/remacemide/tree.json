@@ -72,11 +72,11 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "hydrochloride",
+          "keyword": "metabolite",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Hydrochloride is a chemical compound used in various pharmaceutical formulations, including as a salt form of certain drugs to enhance their solubility and stability."
+          "duplicate": true,
+          "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
         },
         {
           "keyword": "channels",
@@ -86,27 +86,27 @@
           "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
         },
         {
-          "keyword": "receptors",
+          "keyword": "receptor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "anticonvulsant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anticonvulsant refers to a drug used to prevent or treat seizures by stabilizing nerve cell activity in the brain."
         }
       ],
       "duplicate": false,
-      "definition": "Desglycinyl-remacemide is an active metabolite of remacemide hydrochloride with inhibitory actions on voltage-gated sodium channels and NMDA glutamate receptors, exhibiting efficacy in a wide range of seizure models."
+      "definition": "Desglycinyl-remacemide is an active metabolite of remacemide hydrochloride, reported to block neuronal Na+ channels and the NMDA subtype of glutamate receptor, with potential anticonvulsant properties."
     },
     {
       "keyword": "antagonist",
       "depth": 2,
       "children": [
-        {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
         {
           "keyword": "opposition",
           "depth": 3,
@@ -120,10 +120,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "models",
@@ -141,7 +148,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A challenge or difficulty that requires a solution, often leading to a sense of hopelessness or the need for intervention."
+          "definition": "Problem is a significant issue or challenge that requires attention, solution, or adjustment."
         },
         {
           "keyword": "oscillator",

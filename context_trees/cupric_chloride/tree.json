@@ -1,7 +1,166 @@
 {
   "keyword": "cupric_chloride",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "assays",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "studies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "presence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Presence refers to the existence or occurrence of a particular condition, factor, or entity in a specified context or environment."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Assays are experimental procedures carried out in scientific studies to test a hypothesis, measure the presence, amount, or activity of a substance, or evaluate the effects of treatments."
+    },
+    {
+      "keyword": "systems",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "consultation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Consultation is a process involving professional advice or information exchange, often between a patient and a healthcare provider, or among experts in various fields such as engineering, medicine, or policy-making."
+        },
+        {
+          "keyword": "dialogue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dialogue is a communicative process involving interactive conversation between individuals, communities, and organizations to conceptualize and implement solutions, particularly in the context of collective and global water visions or in various fields such as medical consultation, patient-computer interaction, and international occupational therapy dialogue."
+        },
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "communication refers to the transmission of information or signals from one place to another, encompassing various methods such as optical circuits for wavelength shifting and noise filtering, central bank communication about inflation, and fiber Bragg gratings for optical communication and sensing."
+        },
+        {
+          "keyword": "soliton",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A soliton is a self-reinforcing solitary wave that maintains its shape while traveling at a constant speed, typically observed in various physical systems, and is characterized by its stability and particle-like properties."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+    },
+    {
+      "keyword": "nanomaterials",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dose-responses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dose-responses are quantifiable biological reactions measured by the change in effect of a substance as its concentration increases, often used to assess the efficacy or potency of drugs, hormones, or other agents in biological systems."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nanomaterials are a diverse set of agents that exhibit hormetic dose-responses across a wide range of organisms, reflecting their generality."
+    },
+    {
+      "keyword": "defense",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "military",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The military is involved in various applications such as telecommunication systems, computers, space stations, aircraft, ships, and also in providing war supplies like arms, ammunition, and uniforms."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        },
+        {
+          "keyword": "strategies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strategies refer to systematic plans or methods designed to achieve specific goals, such as reducing aircraft noise transmission below 200 Hz using acoustic metamaterials, ensuring equal current sharing in DC-MG systems, overcoming design difficulties in quasi-optical mode converters, applying cavity mode theory in AND gate design, measuring intra- and interspecific association among predators, managing privacy concerns in cloud computing, developing conservation strategies for marine turtles, designing antennas for communication, investigating optimal control in NCSs, characterizing electrical parameters of guard rings, extending unstable domains in homogeneous cases, reducing aircraft trailing vortices, fabricating gratings with specific properties, investigating quantum effects in laser-driven plasma, enhancing laminar mixing, designing micromachined quadruplet filters, investigating FPVSI control parameters, regularizing speed in control systems, proposing coupled patch antennas, presenting fuzzy-based controllers for DFIG, and researching school gun violence prevention strategies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Defense refers to the strategies, systems, and measures employed to protect against threats, particularly in military and security contexts."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+    }
+  ],
+  "definition": "Cupric chloride is used in various biomedical applications, including as a reagent in biochemical assays, a component in battery systems, a synthesis reagent for nanomaterials, an elicitor in plant defense studies, and a metal salt affecting enzyme activity."
 }

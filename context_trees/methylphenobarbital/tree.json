@@ -10,7 +10,7 @@
           "keyword": "sedative",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
         },
         {
@@ -46,51 +46,15 @@
       "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
     },
     {
-      "keyword": "sedative",
+      "keyword": "P450",
       "depth": 2,
       "children": [
         {
-          "keyword": "Haldol",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Haldol is an antipsychotic medication, specifically a typical antipsychotic, used in the treatment of schizophrenia and other psychotic disorders, known for its potential to lower the seizure threshold and induce seizures, hyperthermia, and neuroleptic malignant syndrome."
-        },
-        {
-          "keyword": "Lorazepam",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lorazepam is a medication used for its anxiolytic, sedative, and anticonvulsant properties, often administered intravenously or intramuscularly for conditions such as anxiety, insomnia, and seizures."
-        },
-        {
-          "keyword": "hydrate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hydrate refers to the process of adding water or the state of being saturated with water, as used in various contexts such as materials science and biological systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
-    },
-    {
-      "keyword": "pharmacokinetics",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "absorption",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
-        },
-        {
-          "keyword": "distribution",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
           "keyword": "metabolism",
@@ -100,15 +64,72 @@
           "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         },
         {
-          "keyword": "excretion",
+          "keyword": "pharmacokinetics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+        },
+        {
+          "keyword": "xenobiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Xenobiotics are synthetic or natural chemicals, including drugs, pesticides, and other compounds, that are not produced endogenously and can include goitrogenic substances, environmental pollutants, and compounds involved in drug metabolism."
         }
       ],
       "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+      "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+    },
+    {
+      "keyword": "cholesterol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "membranes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
     },
     {
       "keyword": "CYP2C19",
@@ -133,5 +154,5 @@
       "definition": "CYP2C19 is an enzyme that plays a critical role in the metabolic activation of clopidogrel, with reduced function variants associated with lower levels of clopidogrel metabolites and diminished platelet inhibition."
     }
   ],
-  "definition": "Methylphenobarbital is a barbiturate derivative used in the treatment of epilepsy and as a sedative, with pharmacokinetic properties including one-compartment and two-compartment drug distribution models, and is a substrate for the CYP2C19 enzyme."
+  "definition": "Methylphenobarbital is a barbiturate derivative that maintains the heterocyclic ring puckering of the parent compound and is a substrate for the CYP2C19 enzyme, with its use linked to elevated cholesterol levels."
 }

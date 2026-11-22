@@ -1,7 +1,173 @@
 {
   "keyword": "dexamethasone_isonicotinate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "dexamethasone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glucocorticoid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "glucocorticoid is a potent steroid hormone used in therapy, particularly for its anti-inflammatory effects and as a treatment for conditions like adrenal insufficiency and asthma, often associated with systemic administration and potential side effects such as increased susceptibility to infection and osteoporosis."
+        },
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "anti-inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dexamethasone is a potent, long-acting glucocorticoid extensively used in the perioperative setting and for its analgesic and anti-inflammatory benefits."
+    },
+    {
+      "keyword": "isonicotinate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "pharmaceutical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The pharmaceutical sector involves the development, production, and distribution of drugs and medications for therapeutic, preventive, and diagnostic use in healthcare."
+        },
+        {
+          "keyword": "semiochemical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Semiochemicals are compounds used for chemical communication, often classified into pheromones, kairomones, and allomones."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Isonicotinate is a chemical compound used in various pharmaceutical formulations and as a semiochemical in pest management."
+    },
+    {
+      "keyword": "asthma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "passages",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Passages are utilized in various contexts such as vehicle communication in 6G V2X systems, clustering of training sequences, characterization of tumors, antigen preparation, nonadiabatic passages in quantum systems, longitudinal studies on reading skills, optimization of cell culture conditions, fabrication of internal cooling passages, deposition of metallic nanoparticles, generation of synthetic passages in perovskite-based solar cells, and the creation of cryptographic mix-zones for enhanced protection in communication systems."
+        },
+        {
+          "keyword": "lungs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+        },
+        {
+          "keyword": "tightening",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tightening refers to the process of making something more compact or less relaxed, often to improve security or performance, as in securing a connection or optimizing a system's operation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+    },
+    {
+      "keyword": "bronchial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tubes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tubes are used in various contexts such as air sampling, medical procedures, vehicular control, and scientific experiments for measurement, data collection, and system control."
+        },
+        {
+          "keyword": "artery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An artery is a blood vessel that carries blood away from the heart to various parts of the body."
+        },
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "lung",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The lung is an organ involved in respiration, where gas exchange occurs, and is susceptible to diseases such as pneumonia and lung cancer, and is a focus of research in various medical conditions and treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The bronchial tubes, which are accompanied by small branches of the pulmonary artery, are hypothesized to supply 'freshness' to venous blood in the lungs before it returns to the heart."
+    },
+    {
+      "keyword": "function",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a traditional culture context refer to the roles and symbolic meanings that objects play, acting as mediators between personal and alien concepts or as barriers to communication between these worlds."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+    }
+  ],
+  "definition": "Dexamethasone isonicotinate is effective in 70% of treated cases of severe chronic bronchial asthma, with the potential for long-term therapy benefits if side effects are significantly reduced."
 }

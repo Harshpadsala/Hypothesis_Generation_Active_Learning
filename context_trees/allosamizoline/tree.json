@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "allosamidin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "chitinases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chitinases are enzymes that degrade chitin, found in diverse organisms and involved in immune regulation, allergic reactions, and defense against pathogens with chitinous cell walls."
+        },
+        {
+          "keyword": "chitinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chitinase is a class of hydrolytic enzyme capable of degrading polymeric chitin, identified and isolated from various sources, including fungi and bacteria, and used in applications such as staining fungal organisms and as an inhibitor."
+        },
+        {
+          "keyword": "IC50",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IC50 refers to the concentration of a substance that inhibits a specific biological process or biological component by 50%"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Allosamidin is a competitive inhibitor of nonmammalian chitinases, including mouse acidic chitinase, with an IC50 of 0.4 \u03bcm, and is also known to inhibit family 18 chitinases."
+    },
+    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -89,36 +125,6 @@
       "definition": "Chitinase is a class of hydrolytic enzyme capable of degrading polymeric chitin, identified and isolated from various sources, including fungi and bacteria, and used in applications such as staining fungal organisms and as an inhibitor."
     },
     {
-      "keyword": "2-acetamido-2-deoxy-d-allose",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "N-acetyl-d-allosamine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "status": "failed",
-          "definition": null
-        },
-        {
-          "keyword": "aminocyclitol",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Aminocyclitol is a chemically stable ring unit referred to as 2-deoxystreptamine, typically linked to a modified ribose and N-acetylglucosamine in the structure of aminoglycoside antibiotics."
-        },
-        {
-          "keyword": "allosamizoline",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Allosamizoline is a novel insect chitinase inhibitor, consisting of 2-acetamido-2-deoxy-d-allose (N-acetyl-d- allosamine) and a novel aminocyclitol derivative (allosamizoline), which exhibits inhibitory effects on family 18 chitinases."
-        }
-      ],
-      "duplicate": false,
-      "definition": "2-acetamido-2-deoxy-d-allose is a unique basic pseudotrisaccharide consisting of 2-acetamido-2-deoxy-d-allose (N-acetyl-d-allosamine) and a novel aminocyclitol derivative (allosamizoline)."
-    },
-    {
       "keyword": "aminocyclitol",
       "depth": 2,
       "children": [
@@ -153,7 +159,22 @@
       ],
       "duplicate": false,
       "definition": "Aminocyclitol is a chemically stable ring unit referred to as 2-deoxystreptamine, typically linked to a modified ribose and N-acetylglucosamine in the structure of aminoglycoside antibiotics."
+    },
+    {
+      "keyword": "2-acetamido-2-deoxy-d-allose",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "allosamizoline",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Allosamizoline is a structural component of novel insect chitinase inhibitors, consisting of 2-acetamido-2-deoxy-d-allose and a novel aminocyclitol derivative."
+        }
+      ],
+      "duplicate": false,
+      "definition": "2-acetamido-2-deoxy-d-allose is a unique basic pseudotrisaccharide consisting of 2-acetamido-2-deoxy-d-allose (N-acetyl-d- allosamine) and a novel aminocyclitol derivative (allosamizoline)."
     }
   ],
-  "definition": "Allosamizoline is a novel insect chitinase inhibitor, consisting of 2-acetamido-2-deoxy-d-allose (N-acetyl-d- allosamine) and a novel aminocyclitol derivative (allosamizoline), which exhibits inhibitory effects on family 18 chitinases."
+  "definition": "Allosamizoline is a structural component of novel insect chitinase inhibitors, consisting of 2-acetamido-2-deoxy-d-allose and a novel aminocyclitol derivative."
 }

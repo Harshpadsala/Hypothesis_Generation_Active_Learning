@@ -10,7 +10,7 @@
           "keyword": "metabolism",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         },
         {
@@ -46,93 +46,142 @@
       "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
     },
     {
-      "keyword": "serum",
+      "keyword": "glycine",
       "depth": 2,
       "children": [
         {
-          "keyword": "blood",
+          "keyword": "acid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
-          "keyword": "clotting",
+          "keyword": "neurotransmitter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "clotting is the process of blood coagulation used to stop bleeding when a blood vessel is broken, and impaired in hereditary genetic disorders like hemophilia."
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
         },
         {
-          "keyword": "tests",
+          "keyword": "synthesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
         }
       ],
       "duplicate": false,
-      "definition": "Serum is the component of blood that remains after blood has clotted, devoid of cells and clotting factors, used in various diagnostic tests and experiments."
+      "definition": "Glycine is an amino acid that serves as a building block for proteins and is involved in various biological processes, including as a neurotransmitter and in the synthesis of other compounds."
     },
     {
-      "keyword": "infants",
+      "keyword": "serine",
       "depth": 2,
       "children": [
         {
-          "keyword": "(NICU)",
+          "keyword": "phosphorylation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "(NICU) is a specialized hospital unit dedicated to the care of ill or premature newborns."
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
         },
         {
-          "keyword": "distress",
+          "keyword": "protease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Distress is a state of extreme anxiety, sorrow, or pain, often leading to impaired functioning or requiring intervention, as seen in various contexts such as social distress, respiratory distress, and distress in economic conditions."
+          "definition": "Protease is an enzyme that cleaves peptide bonds within proteins, as demonstrated by its role in the cleavage of insulin-like growth factor-binding protein (IGFBP)-3 and its involvement in the processing of the mitochondrial fusion protein OPA1."
         },
         {
-          "keyword": "(TTN)",
+          "keyword": "II",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "A type-II compensator implemented with a capacitor and resistor in the loop filter for a voltage-to-duty-cycle controller."
+        },
+        {
+          "keyword": "pancreatitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acute pancreatitis is a condition characterized by the sudden inflammation of the pancreas, often presenting with severe abdominal pain and requiring medical intervention, as highlighted by patient experiences and clinical studies."
+        },
+        {
+          "keyword": "mutation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
         }
       ],
       "duplicate": false,
-      "definition": "Infants are young human beings, particularly in their earliest stages of life, who are dependent on care and nurturing."
+      "definition": "Serine is involved in the phosphorylation of proteins, including those in the serine protease family and the Ca(2+)/calmodulin-dependent protein kinase II, and is associated with various biological processes and diseases."
     },
     {
-      "keyword": "pathways",
+      "keyword": "threonine",
       "depth": 2,
       "children": [
         {
-          "keyword": "mapping",
+          "keyword": "acid",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Mapping is the process of establishing a relationship or correspondence between two or more sets of data, often involving the creation of a visual representation to illustrate the connections or differences."
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
-          "keyword": "intersections",
+          "keyword": "phosphorylation",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Intersections are points or zones where two or more entities meet, used in various contexts such as traffic, biology, and mathematics."
+          "duplicate": true,
+          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
         },
         {
-          "keyword": "navigation",
+          "keyword": "pathway",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Navigation refers to the process of planning and controlling the path from one point to another, often involving the use of maps, compasses, or GPS technology, and is essential in various contexts such as transportation, pilgrimage, and space-matter interaction."
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+        },
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        },
+        {
+          "keyword": "transferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transferase is an enzyme that catalyzes the transfer of specific functional groups from one molecule to another."
         }
       ],
       "duplicate": false,
-      "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+      "definition": "Threonine is an amino acid that is involved in the phosphorylation process, as indicated by its presence in phosphorylated proteins and its role in the hexosamine biosynthetic pathway where it is transferred to serine or threonine residues of substrate proteins."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
     }
   ],
-  "definition": "o-phosphonothreonine is a metabolite that shows significant differential expression between preterm and full-term infants, and is associated with altered metabolic pathways."
+  "definition": "O-phosphonothreonine is a metabolite that was significantly elevated in MCAO/Reperfusion group compared to MCAO and sham groups, and showed differential expression between preterm and full-term infants, and was associated with alterations in glycine, serine, and threonine metabolism pathways."
 }

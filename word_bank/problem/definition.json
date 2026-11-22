@@ -1,12 +1,15 @@
 {
   "keyword": "problem",
-  "definition": "A challenge or difficulty that requires a solution, often leading to a sense of hopelessness or the need for intervention.",
+  "search_phrase": "problem",
+  "search_forms": [
+    "problem"
+  ],
+  "definition": "Problem is a significant issue or challenge that requires attention, solution, or adjustment.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "challenge",
-    "difficulty",
-    "solution",
-    "intervention"
-  ]
+    "issue"
+  ],
+  "fix": "07 few-shot retry"
 }

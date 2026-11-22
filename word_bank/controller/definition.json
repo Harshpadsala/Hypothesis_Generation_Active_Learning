@@ -1,12 +1,17 @@
 {
   "keyword": "controller",
-  "definition": "A person or entity that exercises authority, regulates, or manages a system, process, or organization, often influencing strategic decisions and outcomes.",
+  "search_phrase": "controller",
+  "search_forms": [
+    "controller"
+  ],
+  "definition": "Controller refers to an entity or mechanism that exercises authority, regulates processes, or influences outcomes in various contexts, including governance, technology, and biological systems.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "governance",
     "authority",
     "regulation",
-    "management",
-    "decisions"
-  ]
+    "influence"
+  ],
+  "fix": "07 few-shot retry"
 }

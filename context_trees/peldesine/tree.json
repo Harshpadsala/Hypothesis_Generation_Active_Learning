@@ -3,84 +3,120 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agent",
+      "keyword": "inhibitor",
       "depth": 2,
       "children": [
         {
-          "keyword": "transactions",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transactions refer to the exchange of goods, services, or financial instruments between parties, often involving the transfer of ownership and the management of expense accountability records."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
-          "keyword": "management",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "antigens",
+          "keyword": "etching",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "CTCL",
+      "keyword": "lymphoma",
       "depth": 2,
       "children": [
         {
-          "keyword": "disorders",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         },
         {
-          "keyword": "T-lymphocytes",
+          "keyword": "lymphocytes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "T-lymphocytes are involved in cell-mediated immunity, exhibiting abnormalities such as lymphocytopenia, impaired delayed skin reactivity, and decreased in vitro lymphocyte proliferation, and are key players in the immune response against pathogens and in autoimmune conditions."
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
         },
         {
-          "keyword": "skin",
+          "keyword": "cell",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
-        },
-        {
-          "keyword": "fungoides",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fungoides refers to a stage of mycosis fungoides, a type of cutaneous T-cell lymphoma, characterized by the presence of tumors and skin lesions."
-        },
-        {
-          "keyword": "syndrome",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
         }
       ],
       "duplicate": false,
-      "definition": "CTCL is a group of lympho-proliferative disorders characterized by clonal accumulation of neoplastic T-lymphocytes in skin, with subtypes including mycosis fungoides and S\u00e9zary syndrome, often presenting with skin lesions and potentially leading to systemic involvement."
+      "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
     },
     {
-      "keyword": "rate",
+      "keyword": "skin",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "phenomena",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenomena refers to observable events, behaviors, or conditions, particularly those that are significant in the context of biological processes, medical conditions, or scientific research."
+        },
+        {
+          "keyword": "diffraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "X-ray diffraction is a technique used to characterize the crystalline structure of materials, revealing information about their phase formation processes, crystal structures, and electrochemical performances through methods such as thermogravimetric analyses, X-ray diffraction, charge-discharge tests, and cyclic voltammetry."
+        },
+        {
+          "keyword": "refraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Refraction is the change in speed and direction of light when it passes from one medium to another, often resulting in bending of the light path."
+        },
+        {
+          "keyword": "oscillations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oscillations refer to periodic fluctuations or variations in a system, which can manifest as changes in amplitude, frequency, or phase, often described in contexts such as electrical signals, biological rhythms, or traffic patterns."
+        },
+        {
+          "keyword": "oscillation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oscillation refers to the repetitive variation, fluctuation, or movement of a system or parameter, often characterized by a regular pattern, which can lead to instability or imbalance in various contexts such as network interactions, chemical processes, or biological systems."
+        }
+      ],
       "duplicate": false,
-      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+      "definition": "Skin is a complex biological structure that exhibits non-Hermitian transport phenomena such as amplified and decayed frequency diffraction, refraction, and non-Hermitian Bloch oscillations, which manifest as both power oscillation and asymmetric oscillation patterns."
     }
   ],
-  "definition": "Peldesine is a therapeutic agent demonstrated to have activity in treating CTCL, as evidenced by durable responses and a 30% response rate in advanced and refractory cases."
+  "definition": "Peldesine, a phosphorylase inhibitor, has demonstrated activity in treating cutaneous T-cell lymphoma (CTCL) and has been studied for its efficacy in delivering the compound into and across cryopreserved human cadaver skin."
 }

@@ -3,163 +3,142 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "IgG1\u03ba",
+      "keyword": "antibody",
       "depth": 2,
       "children": [
         {
-          "keyword": "IgG",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "IgG is a type of immunoglobulin that is produced in response to infection and is the most abundant antibody in the blood, playing a crucial role in the immune response."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "subclass",
+          "keyword": "antigens",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A specific category within a broader class, often defined by additional constraints or characteristics, and frequently used in the context of model selection, biological classification, or technological categorization."
-        },
-        {
-          "keyword": "Fas",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "FAS refers to Feature-Aggregation-Separation, a method proposed for crossing-scene pedestrian identification to improve recognition accuracy by aggregating and separating features twice."
-        },
-        {
-          "keyword": "apoptosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
-        },
-        {
-          "keyword": "carcinoma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
         }
       ],
       "duplicate": false,
-      "definition": "IgG1\u03ba is a subclass of IgG antibodies characterized by its association with Fas-mediated apoptosis induction in lung carcinoma cells."
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
     },
     {
-      "keyword": "CD2",
+      "keyword": "receptor",
       "depth": 2,
       "children": [
         {
-          "keyword": "cell",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
-        },
-        {
-          "keyword": "cells",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        },
-        {
-          "keyword": "CD7",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "CD7 is a molecule typically expressed on normal CD4+ T cells, often deficient on malignant T cells in cutaneous T cell lymphoma, and is used in immunophenotyping for various hematological conditions."
-        },
-        {
-          "keyword": "eosinophil",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Eosinophil is a type of white blood cell characterized by numerous clear vacuoles and an association with allergic responses and inflammation, often observed in increased numbers in conditions such as asthma and hypersensitivity pneumonitis."
-        }
-      ],
-      "duplicate": false,
-      "definition": "CD2 is a marker expressed on mature 'memory' helper T cells and is involved in T cell receptor signaling, often deficient in CD7 expression, and plays a role in the immune response to infection and autoimmune diseases."
-    },
-    {
-      "keyword": "T-cells",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "DNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
-        },
-        {
-          "keyword": "intercalation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Intercalation is the process of inserting molecules between the layers of another material, affecting their physical and chemical properties."
-        },
-        {
-          "keyword": "activity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
-        },
-        {
-          "keyword": "complex",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Complex refers to situations, systems, or problems characterized by multiple interconnected or interdependent components whose collective behavior cannot be simply inferred from the properties of the individual elements."
-        },
-        {
-          "keyword": "cross-priming",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cross-priming is a mechanism by which dendritic cells present extracellular antigens to CD8+ T cells through MHC class I molecules, requiring cognate CD4+ T cell help, and is essential for inducing CD8+ cytotoxic T lymphocyte responses in both viral infections and cancer."
-        }
-      ],
-      "duplicate": false,
-      "definition": "T-cells are immune cells that can interact with DNA through groove binding or intercalation, exhibit cytotoxic activity against cancer cells, and are involved in immune responses such as cross-priming of tumor-specific effector T-cells and recognition of antigens presented by the major histocompatibility complex."
-    },
-    {
-      "keyword": "NK-cells",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "lymphocytes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
-        },
-        {
-          "keyword": "response",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
         {
-          "keyword": "granularity",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Granularity refers to the level of detail or precision in measurement, data representation, or analysis, often affecting the interpretation of results or the identification of patterns."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
         }
       ],
       "duplicate": false,
-      "definition": "NK-cells are a type of large granular lymphocytes that can generate a fast immune response against infected or transformed cells."
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "malignancies",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "immunotherapies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunotherapies are treatments that elicit an immune response against cancer, with their efficacy depending on the immunogenicity of the therapeutic agent and the duration of the immune response."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "PD-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PD-1 is a target for immune checkpoint inhibitors used in cancer therapy, including CTLA-4 and PD-L1, and is involved in T cell inhibition pathways for treating various malignancies."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Malignancies refer to various forms of cancer, including hematologic, solid tumors, and malignant neoplasms that can arise in different organs and tissues, often characterized by uncontrolled cell growth and potential to invade or spread to other parts of the body."
+    },
+    {
+      "keyword": "disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
     }
   ],
-  "definition": "siplizumab is a humanized IgG1\u03ba class monoclonal antibody that binds to the CD2 receptor on human T- and NK-cells."
+  "definition": "siplizumab is a humanized anti-CD2 monoclonal antibody used in conditioning regimens for hematopoietic cell transplantation and tolerance induction, with a noted incidence of EBV-induced B-cell lymphoproliferative disease in patients."
 }

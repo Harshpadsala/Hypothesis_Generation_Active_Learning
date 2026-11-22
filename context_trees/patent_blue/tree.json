@@ -1,7 +1,165 @@
 {
   "keyword": "patent_blue",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "dye",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fabric",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fabric is a material or structure that is integral to various contexts, including the cultural fabric of societies, the construction of garments, the filtration of particles, and the creation of protective barriers."
+        },
+        {
+          "keyword": "ink",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ink is a substance used for writing or printing, typically liquid and containing pigments or dyes, applied to a surface to create marks."
+        },
+        {
+          "keyword": "materials",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "materials are studied in the context of parabolic distributed parameter systems with space-dependent thermal conductivity, focusing on the problems of state feedback and observer-based output feedback for fixed-time stabilisation, inspired by the heat conduction process of rods with nonhomogenous materials and irregularly shaped domains"
+        },
+        {
+          "keyword": "printing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Printing refers to the process of reproducing text and images, typically using a printing press or digital methods, as evidenced by the use of printing presses for translating and publishing texts in various languages, the application of 3D printing in manufacturing and medical prosthetics, and the utilization of printing techniques in art and cultural reproduction."
+        },
+        {
+          "keyword": "dyeing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dyeing refers to the process of applying color to textiles, leather, or other materials, often involving the use of various chemicals and techniques to achieve desired hues and fastness."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dye is a substance used to change the color of fabric, ink, or other materials, often used in printing, textile dyeing, and scientific experiments for visualization purposes."
+    },
+    {
+      "keyword": "mapping",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sets are collections of distinct entities grouped for a specific purpose, such as testing mechanical properties of composites, fabricating transistors, or analyzing genetic variability."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "connections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connections refer to direct input-output links in matrix transfer functions, relationships between neurons, and associations between muscles and nerves that can lead to compression or other physiological effects."
+        },
+        {
+          "keyword": "differences",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Differences refer to the distinct variations and contrasts observed in various biomedical and technical contexts, such as bifurcation phenomena in mathematical functions, particle scattering in electromagnetic fields, disparities in system responses due to parameter changes, and variations in system performance under different conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mapping is the process of establishing a relationship or correspondence between two or more sets of data, often involving the creation of a visual representation to illustrate the connections or differences."
+    },
+    {
+      "keyword": "detection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(QPOs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "QPOs are observed as quasi-periodic oscillations in various astrophysical contexts, often analyzed for their frequency, amplitude, and energy dependence to understand underlying physical processes."
+        },
+        {
+          "keyword": "curve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A curve is a geometric shape that can represent a road's bend, a breast's inward curve, or a river's meandering path, typically characterized by a continuous and smooth line that deviates from a straight path."
+        },
+        {
+          "keyword": "curves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Curves are graphical representations used in various contexts such as depicting growth rates, financial market trends, and physical phenomena, often to analyze changes over time or to compare different conditions."
+        },
+        {
+          "keyword": "period",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "period is a span of time during which specific events, conditions, or processes are observed or measured, often used in contexts such as interval reverse nearest neighbor queries, fabrication tolerance studies, and recalibration of positioning area models."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Detection is the identification of quasi-periodic oscillations (QPOs) in the gamma-ray light curve of 3C 454.3, with a dominant period of approximately 47 days, and simultaneous marginal detection in optical light curves."
+    },
+    {
+      "keyword": "injection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "puncture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "puncture is a medical procedure involving the creation of a small hole, often for the insertion of a needle or catheter, into a body cavity, organ, or tissue for various diagnostic or therapeutic purposes."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        },
+        {
+          "keyword": "diagnostic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnostic refers to a method or procedure used to determine the nature or cause of something, especially in a clinical or research context."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Injection is the act of introducing a substance into the body through a needle puncture, typically for therapeutic or diagnostic purposes."
+    }
+  ],
+  "definition": "Patent blue V is a rosaniline dye licensed for subcutaneous and intra-arterial use, commonly utilized in lymphatic mapping and sentinel node detection procedures."
 }

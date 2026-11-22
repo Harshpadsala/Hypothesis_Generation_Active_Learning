@@ -1,7 +1,194 @@
 {
   "keyword": "morphine_glucuronide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "glucuronide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "form",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Form refers to the arrangement or structure of an object or system, particularly in the context of packaging, architecture, or biological structures."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glucuronide is a conjugated form of a substance, typically involving the addition of glucuronic acid, often used in the context of drug metabolism and excretion."
+    },
+    {
+      "keyword": "UDP-glucuronosyltransferase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "bilirubin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bilirubin is a yellow color caramel substance created when red platelets separate or breakdown, found in the liver, and its accumulation in the blood can cause jaundice, characterized by yellowing of the skin and eyes."
+        },
+        {
+          "keyword": "steroids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Steroids are compounds that regulate gene expression upon binding, used in various biological processes and pharmaceutical applications, including as components in drugs, antibiotics, and anabolic agents."
+        },
+        {
+          "keyword": "neurotransmitters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "UDP-glucuronosyltransferase is an enzyme that catalyzes the transfer of glucuronic acid to substrates, including bilirubin, steroids, phenolic neurotransmitters, and various xenobiotics, facilitating their detoxification and excretion."
+    },
+    {
+      "keyword": "urine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        },
+        {
+          "keyword": "urination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urination is the process of expelling urine from the urinary bladder through the urethra, typically characterized by increased frequency, especially in pathological conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
+    },
+    {
+      "keyword": "blood",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+    },
+    {
+      "keyword": "hydrolysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "water",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Water is a vital resource utilized in various applications such as household appliances, agriculture, and industrial processes, characterized by its role in reducing torque ripples in motor-drive systems, contributing to hygiene, economic activities, and being a critical component in environmental and agricultural management."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
+        },
+        {
+          "keyword": "carbohydrates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carbohydrates are organic compounds that provide most calories and are important in helping to maintain normoglycemia, particularly in conditions like chronic liver disease where gluconeogenesis and glycogen storage capacity are reduced."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+    }
+  ],
+  "definition": "Morphine glucuronide is a metabolite of morphine, primarily formed through the action of UDP-glucuronosyltransferase enzymes, characterized by its presence in urine and blood, and its conversion to other compounds upon hydrolysis."
 }

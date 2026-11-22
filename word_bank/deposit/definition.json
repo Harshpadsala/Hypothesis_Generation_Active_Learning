@@ -1,13 +1,18 @@
 {
   "keyword": "deposit",
-  "definition": "A designated area or container for storing or placing items, objects, or substances, often with specific purposes such as safeguarding valuable belongings, preserving historical artifacts, or facilitating transactions.",
+  "search_phrase": "deposit",
+  "search_forms": [
+    "deposit"
+  ],
+  "definition": "Deposit refers to the act of placing or storing something, often in a secure location, as well as the items placed or stored, and the concept of preserving or safeguarding information or principles as exemplified in theological, biological, and technological contexts.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "storage",
-    "container",
-    "items",
-    "objects",
-    "substances"
-  ]
+    "information",
+    "theological",
+    "samples",
+    "artifacts"
+  ],
+  "fix": "07 few-shot retry"
 }

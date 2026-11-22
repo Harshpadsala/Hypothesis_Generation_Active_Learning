@@ -79,36 +79,36 @@
           "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         },
         {
-          "keyword": "metastatic",
+          "keyword": "chemotherapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metastatic refers to the spread of cancer cells from the original site to distant parts of the body, forming new tumors in organs or tissues not originally involved."
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
         },
         {
-          "keyword": "agents",
+          "keyword": "therapies",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+          "definition": "Therapies encompass the use of stem cells for cardiac diseases, optimization of cancer therapies through mathematical models, development of novel mathematical models for CML hematopoiesis and TKI treatment, exploration of drug effects on postprandial glucose levels and carotid artery atherosclerosis, and the application of various medical and surgical therapies for conditions such as NOWS, chronic HBV infection, and breast cancer."
         },
         {
-          "keyword": "antibodies",
+          "keyword": "inhibitors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
         },
         {
-          "keyword": "mutation",
+          "keyword": "markers",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
+          "definition": "Markers are used as reference points or indicators in various scientific and technological contexts, such as in genetic marker testing, microfluidic particle sorting, liquid biopsy analysis, and vehicle navigation systems."
         }
       ],
       "duplicate": false,
-      "definition": "Metastatic colorectal cancer (mCRC) treatment is based on tumor and patient-related factors, molecular information, and the use of molecular targeting agents such as anti-angiogenic agents and EGFR antibodies, with the choice of treatment influenced by the presence of specific mutations like RAS and KRAS."
+      "definition": "mCRC refers to metastatic colorectal cancer, a condition with varying responses to treatments such as chemotherapy, targeted therapies, and immune checkpoint inhibitors, often with a focus on identifying prognostic markers and optimizing treatment strategies."
     },
     {
       "keyword": "KRAS",
@@ -125,7 +125,7 @@
           "keyword": "mutation",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
         },
         {

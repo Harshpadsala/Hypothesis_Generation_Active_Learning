@@ -7,27 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "MAPK",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "MAPK is a signaling pathway that includes mitogen-activated protein kinases, which are involved in various cellular processes such as proliferation, differentiation, angiogenesis, metabolism, mobility, and invasion."
-        },
-        {
-          "keyword": "progenitors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progenitors are cells that give rise to differentiated cell types, playing a crucial role in processes such as hematopoiesis, tissue repair, and the development of various cell lineages."
-        },
-        {
-          "keyword": "phosphorylation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
-        },
-        {
           "keyword": "mutants",
           "depth": 3,
           "children": [],
@@ -35,87 +14,58 @@
           "definition": "Mutants are altered forms of organisms or proteins resulting from changes in their genetic material, often studied for their effects on biological processes or characteristics."
         },
         {
+          "keyword": "active",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Active refers to protocols and systems that are designed to resist active attacks, where adversaries deviate from the protocol description and engage in hostile actions, such as wiretapping or impersonation."
+        },
+        {
           "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "culture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Culture encompasses traditional knowledge, particularly in the context of indigenous medical systems, and is integral to the classification and intervention strategies within these systems."
         }
       ],
       "duplicate": false,
-      "definition": "p38\u03b1 is a member of the MAP kinase family that is highly expressed in various bone marrow hematopoietic cells, with phosphorylation mainly observed in multipotent progenitors, and some of its mutants are spontaneously active in several mammalian cells in culture."
+      "definition": "p38\u03b1 refers to a series of mutants of the human p38\u03b1 protein that are intrinsically active in several mammalian cells in culture."
     },
     {
-      "keyword": "kinase",
+      "keyword": "antagonist",
       "depth": 2,
       "children": [
         {
-          "keyword": "phosphorylation",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
-        },
-        {
-          "keyword": "protein",
+          "keyword": "opposition",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
         },
         {
-          "keyword": "enzyme",
+          "keyword": "resistance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
-    },
-    {
-      "keyword": "inflammation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        },
-        {
-          "keyword": "flow",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
-        },
-        {
-          "keyword": "permeability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
-        },
-        {
-          "keyword": "infiltration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Infiltration refers to the process by which tumor-associated neutrophils enter and affect tumor biology, as well as the penetration of unauthorized messages into networks and the movement of substances or organisms into a particular space or structure."
-        },
-        {
-          "keyword": "redness",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Redness is a symptom associated with various conditions and responses, including ideological indoctrination, medication effects, ocular irritation, and physiological responses such as inflammation and dry eye syndrome."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "dysfunction",
@@ -167,7 +117,50 @@
       ],
       "duplicate": false,
       "definition": "Memory, particularly in the context of concussions and mathematical problem-solving skills, can exhibit lasting impairments such as persistent memory loss and difficulties with attention and delayed memory, which may persist for months or affect performance."
+    },
+    {
+      "keyword": "disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
     }
   ],
-  "definition": "Neflamapimod is an oral antagonist of p38\u03b1, a kinase implicated in inflammation-induced hippocampal synaptic dysfunction, which demonstrated improvement in measures of episodic memory in phase 2a clinical trials for early Alzheimer's Disease."
+  "definition": "Neflamapimod is an oral antagonist of p38\u03b1, a kinase implicated in hippocampal dysfunction in preclinical studies and demonstrated disease-relevant pharmacologic activity in early AD clinical trials, showing improvement in measures of episodic memory."
 }

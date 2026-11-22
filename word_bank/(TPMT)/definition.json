@@ -1,13 +1,18 @@
 {
   "keyword": "(TPMT)",
-  "definition": "Thiopurine methyltransferase (TPMT) is an enzyme involved in the metabolism of azathioprine (AZA), with polymorphisms associated with AZA-related adverse drug reactions, and its activity and genotypes can influence the safety of AZA treatment in patients.",
+  "search_phrase": "TPMT",
+  "search_forms": [
+    "(TPMT)",
+    "TPMT"
+  ],
+  "definition": "TPMT is a cytosolic enzyme that preferentially catalyzes the S-methylation of thiopurine drugs including azathioprine, 6-mercaptopurine, and thioguanine, with genetic polymorphism affecting enzymatic activity and patient risk of hematopoietic toxicity.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "thiopurine",
+    "methylation",
     "enzyme",
-    "metabolism",
     "azathioprine",
-    "polymorphism",
-    "reaction"
+    "6-mercaptopurine"
   ]
 }

@@ -137,22 +137,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "endothelium-derived",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "endothelium-derived factors, including nitric oxide and endothelium-derived hyperpolarizing factor (EDHF), modulate vascular tone and contribute to vasodilation and blood flow regulation."
-        },
-        {
           "keyword": "muscle",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of various studies, channels refer to pathways or conduits for substances, signals, or information, such as the distribution channels of spices, endoscopic biopsy channel cleaning, flushing lubrication system of tractor engines, and communication channels for information or substances."
+        },
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
         }
       ],
       "duplicate": false,
-      "definition": "(EDHF) is the endothelium-derived hyperpolarizing factor, a substance involved in the relaxation of vascular smooth muscle cells."
+      "definition": "EDHF is an endothelium-derived hyperpolarizing factor that relaxes vascular smooth muscle through the activation of potassium channels, particularly significant in smaller resistance vessels."
     }
   ],
   "definition": "fasudil is a Rho kinase inhibitor used clinically to treat cerebral vasospasm and shown to improve gas exchange and decrease reactive oxygen and inflammation in the lung following cardiac arrest, and also has effects on various other pathological conditions."

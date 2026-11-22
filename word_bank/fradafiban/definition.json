@@ -1,13 +1,16 @@
 {
   "keyword": "fradafiban",
-  "definition": "Fradafiban is a glycoprotein IIb/IIIa antagonist that induces fibrinogen binding and platelet aggregation, and its effects are not blocked by MoAbs 2G12 and P2 or activation-specific MoAb PAC-1.",
+  "search_phrase": "fradafiban",
+  "search_forms": [
+    "fradafiban"
+  ],
+  "definition": "Fradafiban is a glycoprotein IIb/IIIa receptor antagonist that inhibits platelet aggregation, particularly assessed by PRP turbidimetry as more potent than WBSPC, and is a prodrug of lefradafiban.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "antagonist",
-    "binding",
     "aggregation",
-    "2G12",
-    "P2"
+    "turbidimetry",
+    "prodrug"
   ]
 }

@@ -11,7 +11,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Oligoethers are lithiophilic oligoethers that facilitate Li ion transport in 1D pore structures of 2D COFs, obstructing other ions and enabling high Li+/Mg2+ separation factors."
+          "definition": "Oligoethers, specifically lithiophilic oligoethers, form complex cations with lithium ions in solvate ionic liquids, facilitating Li\u207a diffusion and enhancing the stability of the complex cations."
         },
         {
           "keyword": "liquids",
@@ -46,66 +46,94 @@
       "definition": "Glyme refers to a class of oligoethers, specifically diglyme, triglyme, tetraglyme, and polyethylene glyme dimethyl ethers, used in solvate ionic liquids (SILs) with lithium salts, known for their thermal and electrochemical stability, non-flammability, and good ionic conductivity."
     },
     {
-      "keyword": "polyethyleneoxides",
+      "keyword": "electrolyte",
       "depth": 2,
       "children": [
         {
-          "keyword": "polymer",
+          "keyword": "solvent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A polymer is a substance consisting of long, repeating chains of molecules, exemplified by its use in lithium/polymer/insertion cells and as a component of human milk."
+          "definition": "Solvent is a substance used to dissolve other substances, integral in processes such as solvent extraction for isolating chemical constituents, solvent dielectric in spectroscopy, and solvent medium for hydroponics and protein extraction."
         },
         {
-          "keyword": "solubility",
+          "keyword": "current",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Solubility refers to the ability of a substance to dissolve in a solvent, forming a homogeneous solution, and is a critical factor in processes such as drug delivery, chemical reactions, and material science."
+          "definition": "Current refers to the present time or the period of time that is happening now, often used in the context of describing contemporary mechanisms, protocols, or research."
         },
         {
-          "keyword": "salts",
+          "keyword": "solution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solution refers to a method or means of solving a problem or dealing with a difficult situation, as demonstrated by various instances of problem-solving in historical, scientific, and social contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An electrolyte is a substance that produces an electrically conducting solution when dissolved in a polar solvent, such as water, with constituents that can carry electric current."
+    },
+    {
+      "keyword": "exchange",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reciprocal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reciprocal refers to mutual or exchange interactions, such as in genetic combinations, cellular interactions, or comparative analyses across different variables or conditions."
+        },
+        {
+          "keyword": "items",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Items are discarded during a highly efficient recyclable amplification protocol for protecting the single-photon entangled state, where they can be reused to increase success probability and fidelity of the distilled new mixed state, especially under high photon loss conditions."
+        },
+        {
+          "keyword": "information",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Information is data or details that can be used to gain knowledge or make decisions."
+        },
+        {
+          "keyword": "services",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Services refer to the various functionalities and support provided to end-users, including energy provision through microgrids (MGs), enhanced traffic efficiency through connected and automated vehicles (CAVs), and data-driven market trend predictions."
+        },
+        {
+          "keyword": "parties",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "parties refer to entities involved in agreements, collaborations, or negotiations, often with the aim of achieving mutual benefits or resolving conflicts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Exchange is the process involving the reciprocal giving and receiving of items, information, or services between parties."
+    },
+    {
+      "keyword": "bis(trifluoromethylsulfonyl)amide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "liquids",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Salts are compounds that can form when an acid and a base react, often resulting in the formation of water and a salt, and are involved in various biological and chemical processes such as electrochemical corrosion, dialysis, and as components in food additives."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Polyethyleneoxides are polymer liquids characterized by their flexibility and high solubility for alkaline salts."
-    },
-    {
-      "keyword": "weight",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "heaviness",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Heaviness generally refers to a sensation of increased weight or pressure, often associated with symptoms such as chest heaviness, leg heaviness, and respiratory heaviness, and is a significant clinical sign in various medical conditions including cardiovascular diseases, venous disorders, and certain types of cancer."
+          "definition": "Liquids are substances that flow and conform to the shape of their container, often used in medical contexts for feeding, drug administration, and diagnostic procedures."
         },
         {
-          "keyword": "object",
+          "keyword": "polysulfides",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that can be identified, such as a physical item, concept, or event, which is the focus of study or discussion."
-        }
-      ],
-      "duplicate": false,
-      "definition": "weight is the measure of the heaviness of an object, often quantified in units such as pounds or kilograms."
-    },
-    {
-      "keyword": "LiN(SO2CF3)2",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "salt",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Salt, in the context of nuclear power plants, refers to marine life, mud, and salt that have the potential to corrode the cooling system and is periodically tested through visual inspection by human workers."
+          "definition": "Polysulfides are compounds that play a significant role in the electrochemical processes of lithium\u2013sulfur (Li-S) batteries, where their dissolution into the electrolyte leads to the 'shuttle effect' and capacity degradation, hindering practical applications."
         },
         {
           "keyword": "conductivity",
@@ -113,32 +141,11 @@
           "children": [],
           "duplicate": false,
           "definition": "Conductivity in various contexts includes thermal, hydraulic, and electrical forms, with applications in telework limitations, material properties, and medical treatments."
-        },
-        {
-          "keyword": "exfoliation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Exfoliation refers to the process of shedding or peeling off layers, as observed in various biological and material contexts such as intestinal excretion of heavy metals, skin lesions, myelin disintegration, and the shedding of virus particles from leaf surfaces."
-        },
-        {
-          "keyword": "solutions",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
-        },
-        {
-          "keyword": "interaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
         }
       ],
       "duplicate": false,
-      "definition": "LiN(SO2CF3)2, also known as LiTFSI, is a lithium salt used in electrolyte solutions for batteries, where it enhances ionic conductivity and suppresses graphite exfoliation by reducing Li+\u2013solvent interaction strength."
+      "definition": "bis(trifluoromethylsulfonyl)amide is a compound used in ionic liquids, known for its low solubility of lithium polysulfides, contributing to stable electrolyte properties in Li-S batteries and exhibiting high ionic conductivity in certain mixtures."
     }
   ],
-  "definition": "Pentaglyme refers to a member of the glyme family, specifically a low molecular weight PEO-like homologue doped with LiN(SO2CF3)2, with molecular weights ranging between 400 and 2500."
+  "definition": "Pentaglyme refers to a glyme-based electrolyte where ligand exchange conduction occurs, specifically a concentrated solution of lithium bis(trifluoromethylsulfonyl)amide with a molar ratio of [pentaglyme]/[LiTf 2 N] = 1/2."
 }

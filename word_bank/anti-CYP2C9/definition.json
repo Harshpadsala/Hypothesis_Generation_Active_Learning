@@ -1,13 +1,17 @@
 {
   "keyword": "anti-CYP2C9",
-  "definition": "Anti-CYP2C9 refers to antibodies that specifically target and inhibit the activity of the cytochrome P450 2C9 enzyme, which is involved in the metabolism of various drugs, including nelfinavir and desogestrel.",
+  "search_phrase": "anti-CYP2C9",
+  "search_forms": [
+    "anti-CYP2C9"
+  ],
+  "definition": "Anti-CYP2C9 refers to monoclonal antibodies that specifically inhibit the cytochrome P450 2C9 (CYP2C9) enzyme, affecting the metabolism of various drugs by suppressing the hydroxylation activities catalyzed by liver microsomes.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "P450",
-    "2C9",
-    "enzyme",
-    "inhibition",
-    "metabolism"
+    "CYP2C9",
+    "hydroxylation",
+    "microsomes",
+    "inhibition"
   ]
 }

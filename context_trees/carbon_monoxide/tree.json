@@ -1,7 +1,79 @@
 {
   "keyword": "carbon_monoxide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "gas",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fuel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fuel is a substance that is consumed to produce energy, typically through combustion or chemical reaction, and is used to power engines, generate electricity, or provide heat."
+        },
+        {
+          "keyword": "heating",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heating refers to the process of raising the temperature of an object or space, often for comfort, preservation, or to facilitate chemical or physical reactions."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gas is a substance in the gaseous state, which is typically less dense than air and can be ignited or compressed, used as a fuel or for heating, and is found in various applications such as lighting systems and chemical analysis."
+    },
+    {
+      "keyword": "hemoglobin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hemoglobin is a protein in red blood cells that carries oxygen from the lungs to the body's tissues and returns carbon dioxide from the tissues to the lungs."
+    },
+    {
+      "keyword": "capacity",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Capacity refers to the maximum amount of data transmission, energy storage, or volume that a system, component, or medium can handle or contain, often characterized by metrics such as channel or transmission capacity."
+    }
+  ],
+  "definition": "Carbon monoxide is a colorless, odorless, and tasteless gas that can cause harmful health effects by binding with hemoglobin in the blood, reducing its oxygen-carrying capacity."
 }

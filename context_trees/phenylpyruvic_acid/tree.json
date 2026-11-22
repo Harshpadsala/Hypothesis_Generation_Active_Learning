@@ -1,7 +1,180 @@
 {
   "keyword": "phenylpyruvic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "intermediate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to distinct stages or periods within a process or series of events, often characterized by specific features or developments."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intermediate refers to a state or level that is between two extremes or stages, often used to describe a transitional phase or a point between two distinct conditions."
+    },
+    {
+      "keyword": "urine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        },
+        {
+          "keyword": "urination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urination is the process of expelling urine from the urinary bladder through the urethra, typically characterized by increased frequency, especially in pathological conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
+    },
+    {
+      "keyword": "phenylketonuria",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "defect",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Defect is a flaw or imperfection in a system, process, or object that indicates a deviation from an ideal or standard function."
+        },
+        {
+          "keyword": "phenylalanine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenylalanine is an essential amino acid that is incorporated into peptide chains during protein synthesis, and its genetic code was deciphered by Nirenberg."
+        },
+        {
+          "keyword": "disability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disability refers to the condition of being unable to perform certain tasks or activities to a degree that hinders normal functioning, often due to illness, injury, or age, and is a significant cause of disability and death worldwide."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phenylketonuria is an inherited metabolic disease resulting from an enzyme defect that leads to failure to utilize phenylalanine, characterized by elevated blood levels of phenylalanine and associated with intellectual disability and other neuropsychiatric disorders."
+    },
+    {
+      "keyword": "precursor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "algorithm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
+        },
+        {
+          "keyword": "TD(\u03bb)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
+        },
+        {
+          "keyword": "filter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A precursor is a substance or stage that precedes and is necessary for the formation of another substance or stage, often used as a starting point for a process or as a foundational element in a sequence of events or algorithms."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    }
+  ],
+  "definition": "Phenylpyruvic acid is a metabolic intermediate that can accumulate in urine, associated with phenylketonuria, and is a precursor to other compounds such as o-hydroxyphenylacetic acid."
 }

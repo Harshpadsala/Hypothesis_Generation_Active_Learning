@@ -46,78 +46,113 @@
       "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
     },
     {
-      "keyword": "site",
+      "keyword": "standard",
       "depth": 2,
       "children": [
         {
-          "keyword": "processing",
+          "keyword": "(TAVI)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+          "definition": "Transcatheter aortic valve implantation (TAVI) is a minimally invasive procedure introduced to treat aortic valve stenosis in elder patients, serving as an alternative to surgical aortic valve replacement (SAVR) for those with high operative risk."
         },
         {
-          "keyword": "apparatus",
+          "keyword": "stenosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An instrument or device used for a specific purpose, particularly in scientific, medical, or technical contexts."
+          "definition": "Stenosis refers to the narrowing of a bodily passage or valve, which can lead to restricted flow and potential complications in various medical conditions."
         },
         {
-          "keyword": "insulation",
+          "keyword": "laryngoscopy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Insulation refers to materials and methods used to prevent the transfer of heat, sound, or electricity, commonly applied in construction, electronics, and environmental control to enhance energy efficiency and safety."
-        },
-        {
-          "keyword": "network",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A system of interconnected people or things, such as a social network, communication network, or electrical network."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+          "definition": "Laryngoscopy is a diagnostic procedure involving visual examination of the larynx, typically performed using a laryngoscope, to assess vocal cord mobility, detect abnormalities, and facilitate tracheal intubation."
         }
       ],
       "duplicate": false,
-      "definition": "Site refers to a specific location or position where specific processes, measurements, or events occur, such as protein processing in the Golgi apparatus, motor insulation failure, or wireless network-based anti-theft systems."
+      "definition": "A standard procedure reserved for high-risk patients with severe aortic valve stenosis, and the use of video laryngoscopy by an experienced provider considered standard of care."
     },
     {
-      "keyword": "[14C]amobarbital",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "status": "failed",
-      "definition": null
-    },
-    {
-      "keyword": "IC50",
+      "keyword": "pharmacokinetics",
       "depth": 2,
       "children": [
         {
-          "keyword": "concentration",
+          "keyword": "absorption",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
         },
         {
-          "keyword": "inhibition",
+          "keyword": "distribution",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
         }
       ],
       "duplicate": false,
-      "definition": "IC50 refers to the concentration of a substance that inhibits a specific biological process or biological component by 50%"
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "methods",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "research",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Research is the systematic investigation into and study of materials, sources, problems, or theories to establish facts, principles, and discover new knowledge."
+        },
+        {
+          "keyword": "spectroscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+        },
+        {
+          "keyword": "cryptography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryptography is the practice and study of techniques for secure communication in the presence of third parties, often involving encryption and decryption of information."
+        },
+        {
+          "keyword": "dimensions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dimensions refer to the various aspects of size, extent, or magnitude, including physical measurements, spatial configurations, and the range of values within a particular context."
+        },
+        {
+          "keyword": "protocol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "protocol is a set of rules or procedures to be followed, as in a systematic plan of action, especially one designed to ensure consistency and efficiency in a process or series of events"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
     }
   ],
-  "definition": "Butabarbital is a barbiturate with a stoichiometry of one barbiturate-binding site per acetylcholine-binding site, as indicated by the complete inhibition of displaceable [14C]amobarbital binding by other barbiturates, except for barbital, which has a higher IC50."
+  "definition": "Butabarbital is a barbiturate used in the symptomatic treatment of anxiety and studied for its pharmacokinetic properties, such as its intermediate rate of disappearance from plasma and its use as an internal standard in various analytical methods."
 }

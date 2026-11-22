@@ -1,11 +1,14 @@
 {
   "keyword": "assess",
-  "definition": "To evaluate or determine the significance, worth, or quality of something, often through analysis or experimentation.",
+  "search_phrase": "assess",
+  "search_forms": [
+    "assess"
+  ],
+  "definition": "Assess is the act of making an evaluation or forming an opinion about the nature, quality, or value of something.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "analysis",
-    "experimentation",
-    "quality"
-  ]
+    "analysis"
+  ],
+  "fix": "07 few-shot retry"
 }

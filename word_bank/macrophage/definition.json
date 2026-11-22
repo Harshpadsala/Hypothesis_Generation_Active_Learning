@@ -1,13 +1,17 @@
 {
   "keyword": "macrophage",
-  "definition": "A cell type involved in immune response, inflammation, and tissue repair, characterized by its ability to phagocytose pathogens and present antigens, and its role in various diseases and conditions.",
+  "search_phrase": "macrophage",
+  "search_forms": [
+    "macrophage"
+  ],
+  "definition": "Macrophage is a cell type involved in the immune response and inflammation, characterized by its role in phagocytosis and secretion of cytokines.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "response",
     "inflammation",
-    "repair",
-    "phagocyte",
-    "presentation"
-  ]
+    "phagocytosis",
+    "cytokines"
+  ],
+  "fix": "07 few-shot retry"
 }

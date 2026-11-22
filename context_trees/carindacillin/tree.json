@@ -3,63 +3,134 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "neutropenia",
+      "keyword": "YHB1",
       "depth": 2,
       "children": [
         {
-          "keyword": "neutrophils",
+          "keyword": "flavohemoglobin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Neutrophils are immune cells recruited to sites of inflammation in response to cytokines, playing a key role in the body's defense against pathogens."
+          "definition": "flavohemoglobin is a nitric oxide dioxygenase enzyme encoded by the hmp gene, involved in the aerobic metabolism and detoxification of nitric oxide in prokaryotes, and essential for the virulence of Salmonella enterica serovar typhimurium."
         },
         {
-          "keyword": "cell",
+          "keyword": "detoxification",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+          "definition": "Detoxification is the process of removing toxins or waste substances from a system, particularly the body, as evidenced by its critical roles in liver function, alcohol detoxification, and the treatment of various diseases and conditions."
         },
         {
-          "keyword": "risk",
+          "keyword": "stress",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "cerevisiae",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cerevisiae is a model eukaryotic microorganism extensively used in biological studies, recognized for its genetic complexity and technical advantages similar to prokaryotes, facilitating rapid progress in molecular genetics."
+        },
+        {
+          "keyword": "dioxygenase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dioxygenase is an enzyme that incorporates atoms from molecular oxygen at two carbon atoms of a benzene ring, resulting in the formation of a cis-dihydrodiol, and is involved in the biodegradation of PAH molecules and has industrial interest."
         }
       ],
       "duplicate": false,
-      "definition": "Neutropenia is a condition characterized by an abnormally low count of neutrophils, a type of white blood cell, often leading to a heightened risk of infection and requiring interventions such as the use of myelopoietic growth factors or dose adjustments in treatments."
+      "definition": "YHB1 is a gene encoding flavohemoglobin in Saccharomyces cerevisiae, which is involved in the detoxification of nitric oxide (NO) and is associated with responses to oxidative stress."
     },
     {
-      "keyword": "penicillin",
+      "keyword": "affinity",
       "depth": 2,
       "children": [
         {
-          "keyword": "antibiotic",
+          "keyword": "design",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
         },
         {
-          "keyword": "samples",
+          "keyword": "clustering",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Samples are discrete observations or measurements collected for analysis, such as urine samples in medical studies, or data samples used in simulations and control systems."
+          "definition": "Clustering refers to the grouping of quasi-isotropic laminates based on their ply clustering levels to investigate mechanical properties and failure mechanisms."
         },
         {
-          "keyword": "treatment",
+          "keyword": "interactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "compatibility",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compatibility is the ability of different systems, components, or methods to function together without conflict or errors, as demonstrated in various applications such as ensuring the compatibility of vehicle seats with CRSs, the compatibility of mathematical models with pathological data, the compatibility of seismic data with Martian mantle layering, and the compatibility of algorithms with model-free control systems."
+        },
+        {
+          "keyword": "suitability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suitability is the capacity of a method, tool, or system to effectively meet the requirements or conditions of a specific purpose or situation."
         }
       ],
       "duplicate": false,
-      "definition": "Penicillin is a compound used in the treatment of bacterial infections, characterized by its use in capturing biological samples and its significant role in the history of antibiotic development."
+      "definition": "Affinity refers to the suitability or compatibility between different elements, such as types, features, or conditions, often used to describe the relationship or connection in various contexts including system design, data clustering, and biological interactions."
+    },
+    {
+      "keyword": "simulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "models",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Models are mathematical or computational representations used to simulate and analyze systems, such as the Kepler problem, harmonic oscillator with rational frequencies, and the rational Calogero-Moser system, which are examples of maximally superintegrable systems."
+        },
+        {
+          "keyword": "replicate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "To replicate is to duplicate or reproduce an experiment, process, or system, often to verify results or to understand underlying mechanisms."
+        },
+        {
+          "keyword": "study",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Study involves examining various aspects such as anomalies in B-meson decays, homogenization of nonlinear elliptic equations, security issues of cloud-based image detectors, topological invariants in string theory, weakly associative algebras, metamaterials with magnetic cores, radiation generation by quantum medium, existence of exceptional points in metamaterials, higher-spin gravity, Bloch-Zener oscillation in frustrated sawtooth lattices, low-frequency noise in SQUIDs, beam steering in antenna arrays, properties of limit space of inverse sequence, and solutions to Schr\u00f6dinger equations with Landau operators."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "phenomena",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenomena refers to observable events, behaviors, or conditions, particularly those that are significant in the context of biological processes, medical conditions, or scientific research."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Simulation refers to the use of models to replicate and study complex systems, processes, or phenomena, often for the purpose of analysis, prediction, or training."
     }
   ],
-  "definition": "Carindacillin is associated with a higher risk of neutropenia when compared with ticarcillin-clavulanate in children."
+  "definition": "Carindacillin exhibits better binding affinity with YHB1, a crucial residue for stable drug-target interaction, as revealed by molecular dynamic simulation."
 }

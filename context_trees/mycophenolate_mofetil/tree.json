@@ -1,7 +1,129 @@
 {
   "keyword": "mycophenolate_mofetil",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "immunosuppressant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "rejection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rejection is the act of refusing or the state of being refused, particularly in the context of transplantation, immune response, or acceptance in various fields such as medicine, law, and social interactions."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An immunosuppressant is a pharmacological agent that inhibits or prevents the immune response, often used to prevent organ transplant rejection or treat autoimmune diseases."
+    },
+    {
+      "keyword": "diseases",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "electroencephalography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electroencephalography is a technique that measures electrical activity in the brain."
+        },
+        {
+          "keyword": "phonocardiography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phonocardiography is a non-invasive diagnostic tool used to assess cardiac function by recording and analyzing heart sounds and murmurs, often in conjunction with other methods such as electrocardiography and echocardiography."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+    },
+    {
+      "keyword": "prophylaxis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Prophylaxis refers to preventive treatment or measures taken to prevent disease, particularly in the context of various medical conditions and procedures such as HIV progression, graft-versus-host disease, cytokine expression post-spinal cord injury, and the use of antibiotics and anticoagulants in surgical settings."
+    }
+  ],
+  "definition": "Mycophenolate mofetil is a medication used as immunosuppressant in various autoimmune diseases and as GVHD prophylaxis post-transplantation."
 }

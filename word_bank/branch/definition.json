@@ -1,11 +1,16 @@
 {
   "keyword": "branch",
-  "definition": "A division or section, either of an organization or a part of a structure, often used in the context of communication, circuit design, or historical and comparative studies.",
+  "search_phrase": "branch",
+  "search_forms": [
+    "branch"
+  ],
+  "definition": "Branch refers to a fundamental unit constituent in the implementation method for equivalent material parameters in two arbitrary coordinate transformations in circuit topologies.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "communication",
-    "design",
-    "studies"
-  ]
+    "topologies",
+    "parameters",
+    "transformations"
+  ],
+  "fix": "07 few-shot retry"
 }

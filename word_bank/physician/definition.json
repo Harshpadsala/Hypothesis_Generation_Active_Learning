@@ -1,11 +1,16 @@
 {
   "keyword": "physician",
-  "definition": "A medical professional who diagnoses, treats, and prevents illnesses, often working in collaboration with other healthcare providers and patients.",
+  "search_phrase": "physician",
+  "search_forms": [
+    "physician"
+  ],
+  "definition": "A physician is a healthcare professional who diagnoses and treats illnesses, performs medical procedures, and provides advice on maintaining health.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "diagnosis",
-    "treatment",
-    "illnesses"
-  ]
+    "professional",
+    "diagnoses",
+    "treats"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -1,11 +1,17 @@
 {
   "keyword": "decarboxylation",
-  "definition": "Decomposition of a carboxyl group, typically from organic compounds, resulting in the release of carbon dioxide.",
+  "search_phrase": "decarboxylation",
+  "search_forms": [
+    "decarboxylation"
+  ],
+  "definition": "Decarboxylation is a chemical reaction that removes a carboxyl group from an organic molecule, releasing carbon dioxide",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
+    "reaction",
     "group",
-    "compounds",
+    "molecule",
     "dioxide"
-  ]
+  ],
+  "fix": "07 few-shot retry"
 }

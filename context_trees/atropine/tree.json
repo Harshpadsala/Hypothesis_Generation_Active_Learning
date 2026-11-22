@@ -50,48 +50,48 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "enantiomer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
-        },
-        {
-          "keyword": "atropine",
+          "keyword": "alkaloid",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Atropine is a tropane alkaloid with physiological effects primarily attributed to l-hyoscyamine, used in various medical applications including as a muscarinic antagonist and in ophthalmology."
+          "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
         },
         {
-          "keyword": "pharmacokinetics",
+          "keyword": "antagonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+        },
+        {
+          "keyword": "receptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
         },
         {
-          "keyword": "systems",
+          "keyword": "poisoning",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+          "definition": "Poisoning refers to the harmful effects caused by the ingestion, inhalation, or absorption of toxic substances, leading to adverse health outcomes."
+        },
+        {
+          "keyword": "6\u03b2-hydroxyhyoscyamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "6\u03b2-hydroxyhyoscyamine, also known as anisodamine, is a tropane alkaloid that serves as an intermediate in the biosynthesis of scopolamine, catalyzed by the enzyme hyoscyamine 6\u03b2-hydroxylase (H6H), and is involved in the anticholinergic activity of these compounds."
         }
       ],
       "duplicate": false,
-      "definition": "l-hyoscyamine is a pharmacologically active enantiomer of atropine, primarily responsible for the therapeutic effects in medicine, with distinct pharmacokinetics and enantiomeric preference in biological systems."
+      "definition": "l-hyoscyamine is a tropane alkaloid that acts as an antagonist of acetylcholine muscarinic receptors, can induce anti-cholinergic poisoning, and is hydroxylated to 6\u03b2-hydroxyhyoscyamine and then epoxidated to scopolamine."
     },
     {
       "keyword": "antagonist",
       "depth": 2,
       "children": [
-        {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
         {
           "keyword": "opposition",
           "depth": 3,
@@ -105,10 +105,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "ophthalmology",

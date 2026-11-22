@@ -1,11 +1,16 @@
 {
   "keyword": "plant",
-  "definition": "A living organism that grows in a wide range of environments, typically with a root system and leaves, and is used for various purposes including food production, oxygen production, and as a component in ecosystems.",
+  "search_phrase": "plant",
+  "search_forms": [
+    "plant"
+  ],
+  "definition": "Plant is a living organism that typically grows in a natural or cultivated environment and is capable of photosynthesis.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "leaves",
-    "production",
-    "ecosystems"
-  ]
+    "organism",
+    "environment",
+    "photosynthesis"
+  ],
+  "fix": "07 few-shot retry"
 }

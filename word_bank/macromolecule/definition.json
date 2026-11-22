@@ -1,10 +1,18 @@
 {
   "keyword": "macromolecule",
-  "definition": "A large complex molecule, such as a protein or nucleic acid, that performs a diverse range of biological functions.",
+  "search_phrase": "macromolecule",
+  "search_forms": [
+    "macromolecule"
+  ],
+  "definition": "Macromolecule is a large molecule composed of thousands of covalently bonded atoms, typically forming complex structures such as proteins, nucleic acids, carbohydrates, or lipids.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "protein",
-    "acid"
-  ]
+    "molecule",
+    "atoms",
+    "proteins",
+    "acids",
+    "carbohydrates"
+  ],
+  "fix": "07 few-shot retry"
 }

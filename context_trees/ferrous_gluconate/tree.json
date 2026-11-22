@@ -1,7 +1,122 @@
 {
   "keyword": "ferrous_gluconate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "supplement",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "algorithm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An algorithm is a step-by-step procedure for calculations, data processing, and problem-solving in various fields, particularly in computer science and mathematics."
+        },
+        {
+          "keyword": "devices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Devices are tools or instruments used for specific purposes, including medical devices and electronic devices, to perform tasks, often relying on principles of physics and engineering."
+        },
+        {
+          "keyword": "standard",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A standard procedure reserved for high-risk patients with severe aortic valve stenosis, and the use of video laryngoscopy by an experienced provider considered standard of care."
+        },
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sharing is the act of exchanging or distributing resources, information, or responsibilities among multiple parties or locations."
+        },
+        {
+          "keyword": "capacity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Capacity refers to the maximum amount of data transmission, energy storage, or volume that a system, component, or medium can handle or contain, often characterized by metrics such as channel or transmission capacity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A method for sharing and managing data using the conventional cipher algorithm on lightweight devices in various circumstances is implemented as a supplement to IEEE 802.1Q standard, providing a data sharing function to supplement the insufficient capacity of lightweight device networks."
+    },
+    {
+      "keyword": "iron",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "furnace",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A furnace is a device used for heating, melting, or processing materials, as evidenced by its use in metalworking, glass production, crystal growth, and chemical synthesis."
+        },
+        {
+          "keyword": "crystal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A crystal is a solid material whose constituents, such as atoms, molecules, or ions, are arranged in a highly ordered structure, forming a crystalline solid."
+        },
+        {
+          "keyword": "magnetometer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A magnetometer is a device used to measure magnetic fields, detect metallic objects, and characterize magnetic properties of materials, often in various applications including airport security screening, magnetic resonance imaging, and navigation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Iron is a ferromagnetic material used in various applications such as electrical arc furnaces in steel production, components in photonic crystal structures for optical communication, and as a medium in magnetic sensors like magnetometers."
+    },
+    {
+      "keyword": "anemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+    }
+  ],
+  "definition": "Ferrous gluconate is an oral iron supplement used to treat iron deficiency anemia, with varying dosages of elemental iron and different total salt contents per tablet."
 }

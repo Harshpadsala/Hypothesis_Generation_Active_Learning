@@ -1,7 +1,180 @@
 {
   "keyword": "homoserine_lactone",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "sensing",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "information",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Information is data or details that can be used to gain knowledge or make decisions."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "instruments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Instruments are used for various purposes including curriculum integration, evaluation of integrated curriculum, surgical procedures, data collection, scientific research, and measurement of physical phenomena."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sensing is the act of detecting or receiving information through the use of sensory organs or instruments."
+    },
+    {
+      "keyword": "bacteria",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "single-celled",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "algorithms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+    },
+    {
+      "keyword": "chain",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "link",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Link is a connection or relationship between entities, as used in various contexts such as optical interconnects, magnetic flux generation, and historical migration patterns."
+        },
+        {
+          "keyword": "loop",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Loop refers to a recurring sequence or structure in various contexts, where an action or condition is repeated in a cyclic manner."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A series of connected links or bars forming a continuous loop, often used for securing or binding objects together or as a decorative element, as depicted in various instances of people wearing chains, basketball courts framed by chain-link fences, and the metaphorical representation of life's continuous progression."
+    },
+    {
+      "keyword": "lactone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ester",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An ester is a chemical compound derived from an acid by replacing the hydrogen of the carboxyl group with an alkyl or aryl group."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "antimicrobial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+        },
+        {
+          "keyword": "anti-inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lactone is a cyclic ester functional group commonly found in various bioactive compounds, including those with antimicrobial, anti-inflammatory, and therapeutic properties."
+    },
+    {
+      "keyword": "bond",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "link",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Link is a connection or relationship between entities, as used in various contexts such as optical interconnects, magnetic flux generation, and historical migration patterns."
+        },
+        {
+          "keyword": "entities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Entities refer to distinct components, structures, or units such as micro bumps in TSV interposer packages, entities in a three-dimensional finite element mode, or different weights in control design algorithms."
+        },
+        {
+          "keyword": "boards",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Printed circuit boards are utilized in various applications, including high-bit-rate optical interconnection and sensor fabrication, with potential scalability and low production costs."
+        },
+        {
+          "keyword": "robots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Robots are becoming more incorporated into our society to perform routine tasks in research and the workforce, offering consistency, repetition, and longevity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+    }
+  ],
+  "definition": "Homoserine lactone is a class of quorum sensing signals produced by Gram-negative bacteria, comprising an acyl chain linked by an amide bond to a homoserine lactone head group, used to coordinate group activity based on population density."
 }

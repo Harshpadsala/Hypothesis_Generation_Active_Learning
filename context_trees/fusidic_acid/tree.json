@@ -1,7 +1,152 @@
 {
   "keyword": "fusidic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "strains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strains refer to various manifestations including historical, social, biological, mechanical, and lattice strains, as well as antibacterial strains and electronic strains in different contexts."
+        },
+        {
+          "keyword": "program",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "program is a structured plan of action to achieve a specific goal, often involving multiple steps or phases, as implemented in various scientific and technological research and development projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+    },
+    {
+      "keyword": "action",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "trapping",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Trapping is the act of capturing or confining, often used in various contexts such as wildlife management, art, and technology."
+        },
+        {
+          "keyword": "loops",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Loops refer to recurring patterns or cycles, either in physical structures such as in antennas or in conceptual frameworks like in literature and music."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of photonic quasicrystals, action refers to the lasing phenomenon observed under optical pumping, and in various processes such as controlling random laser action using optical trapping techniques, fabricating devices with specific action properties, and adjusting actions in electrical systems through feedback loops."
+    },
+    {
+      "keyword": "susceptibility",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "faults",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Faults refer to inaccuracies, malfunctions, or deviations from the intended or correct operation, often necessitating repair or recalibration, particularly in instruments like aneroid sphygmomanometers and electronic components."
+        },
+        {
+          "keyword": "MPSoC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "MPSoC refers to a multiprocessor system-on-a-chip architecture that integrates multiple processing elements for executing parallel tasks, often utilizing reconfigurable options and optimized for specific application requirements."
+        },
+        {
+          "keyword": "errors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Errors refer to the recognition and correction of mistakes or inaccuracies in various contexts, including medical practice, data analysis, and historical documentation."
+        },
+        {
+          "keyword": "cyberattacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyberattacks are security threats that target various industries and systems, including finance, healthcare, IoT devices, wireless communication networks, and critical infrastructure, often aiming to compromise sensitive data or disrupt operations."
+        },
+        {
+          "keyword": "EMI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electromagnetic interference (EMI) filters are designed for specific frequencies to achieve desired steady-state dynamical behavior in converters and controllers, and high actuation voltage in devices like DEs may cause EMI."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Susceptibility is the tendency or predisposition to be affected by a particular condition, influence, or attack, such as faults in MPSoC manufacturing, plant modelling errors, cyberattacks, EMI, or environmental factors."
+    },
+    {
+      "keyword": "patterns",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+        },
+        {
+          "keyword": "topology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Topology refers to the arrangement of points, lines, and surfaces in space, including the properties and relations unaffected by continuous deformations such as stretching or bending, and is used in various contexts such as mathematics, physics, and biology to describe the structure and connectivity of systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Patterns refer to distinct operational or structural arrangements, such as specific PWM switching patterns in electrical converters, characteristic movement or behavioral patterns in wildlife, or identifiable features in medical diagnostics like ECG patterns."
+    },
+    {
+      "keyword": "growth",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "expansion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Expansion refers to the process of increasing in size, volume, quantity, or scope, often involving the use of additional components or stages, such as in the context of a two-stage configuration, crystal structure patterning, or the integration of optical components."
+        },
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+        },
+        {
+          "keyword": "solutions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solutions refer to the actions, methods, or processes of addressing problems or difficulties, such as implementing academic supervision and teacher performance assessments to identify and overcome teacher-related issues, managing dietary content for patients, and proposing alternative selections in medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+    }
+  ],
+  "definition": "Fusidic acid is a unique antibiotic with a unique mode of action, used topically and orally, showing susceptibility in various bacterial isolates and used in treatment regimens for infections, with noted resistance patterns and effects on bacterial growth and antibiotic resistance."
 }

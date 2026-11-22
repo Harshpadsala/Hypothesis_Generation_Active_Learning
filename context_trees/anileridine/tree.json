@@ -3,6 +3,28 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "narcotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "psychoactive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Psychoactive substances are drugs that affect the mind, emotions, and/or perception, often used for their therapeutic potential or as catalysts to expand human consciousness and attain greater spiritual awareness."
+        },
+        {
+          "keyword": "dependence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dependence is a reliance or need for something, often leading to vulnerability or limitation, as seen in various contexts such as social, economic, technological, and biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Narcotic refers to a substance or preparation with psychoactive properties, often used for pain relief or recreational purposes, which can lead to physical and psychological dependence."
+    },
+    {
       "keyword": "analgesic",
       "depth": 2,
       "children": [
@@ -39,142 +61,113 @@
       "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
     },
     {
-      "keyword": "activity",
+      "keyword": "potency",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "gonadotropins",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "Gonadotropins are hormones that stimulate the gonads, including luteinizing hormone and follicle-stimulating hormone, and are involved in the regulation of the reproductive axis."
         },
         {
-          "keyword": "goal",
+          "keyword": "preparation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+        },
+        {
+          "keyword": "doses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Doses refer to the quantified amounts of substances administered for therapeutic purposes, varying in response due to factors like metabolism, genetic polymorphisms, and environmental changes."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        },
+        {
+          "keyword": "(MIC)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "(MIC) is the minimal inhibitory concentration, the lowest concentration of an antimicrobial that will inhibit the visible growth of a microorganism after overnight incubation."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "Potency refers to the effectiveness or strength of a substance, method, or system in achieving its intended effect, as demonstrated through various applications such as gonadotropin measurement, anesthesia potency, antimicrobial activity, and optimization of engineering designs."
     },
     {
-      "keyword": "normeperidine",
+      "keyword": "morphine",
       "depth": 2,
       "children": [
         {
-          "keyword": "meperidine",
+          "keyword": "opioid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Meperidine, also known as Demerol, is a synthetic opioid analgesic used for pain relief, often administered intravenously or intramuscularly, and has been used in various medical procedures including childbirth, surgeries, and for the treatment of acute hereditary coproporphyria."
+          "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
         },
         {
-          "keyword": "toxicity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Toxicity refers to the degree to which a chemical substance or a particular form of energy can cause harm to an organism, including the adverse effects of chemicals, drugs, and other potentially harmful substances on living organisms."
-        },
-        {
-          "keyword": "seizures",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
-        },
-        {
-          "keyword": "agitation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Agitation refers to a state of nervousness or unrest, often characterized by rapid movement or verbal expression, and is a factor considered in various medical and biological contexts."
-        },
-        {
-          "keyword": "myoclonus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Myoclonus refers to involuntary, rapid, rhythmic muscle contractions and relaxations that can manifest as brief, shock-like jerks or sustained twisting movements."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Normeperidine is an active metabolite of meperidine with potent central excitatory toxicity, known to cause seizures, agitation, and myoclonus, and its accumulation can be particularly problematic in patients with renal insufficiency."
-    },
-    {
-      "keyword": "antagonism",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "competition",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Competition refers to the scenario creating fierce development in exploiting micro-cavities as light sources in microchips and suppressing mode competition in various technological applications, including telecommunications, optical systems, and gyrotron design."
-        },
-        {
-          "keyword": "collaboration",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Collaboration is the act of working together with others to achieve common goals, often involving joint efforts in research, projects, or problem-solving across various disciplines."
-        },
-        {
-          "keyword": "graphs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Graphs are used to present data such as performance data for solar cells, temperature versus time during medical procedures, trends in economic indicators, and results from various studies, to illustrate and analyze patterns, relationships, and changes over time."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Antagonism refers to opposition, hostility, or resistance, often represented in interactions between agents with both collaborative and competitive dynamics, and is a key consideration in bipartite consensus problems."
-    },
-    {
-      "keyword": "cross-tolerance",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "pathways",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
-        },
-        {
-          "keyword": "mechanisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
-        },
-        {
-          "keyword": "substance",
+          "keyword": "analgesic",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
         },
         {
-          "keyword": "sensitivity",
+          "keyword": "injection",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sensitivity refers to the responsiveness or susceptibility of a system, process, or organism to changes in initial conditions, external stimuli, or perturbations, often characterized by high variability and dependence on initial states."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "Injection is the act of introducing a substance into the body through a needle puncture, typically for therapeutic or diagnostic purposes."
         }
       ],
       "duplicate": false,
-      "definition": "Cross-tolerance refers to the phenomenon where exposure to one substance reduces the sensitivity or response to another substance, often due to shared pharmacological pathways or mechanisms."
+      "definition": "Morphine is a potent opioid analgesic used for pain relief, often administered via injections, and has been associated with treatment for alcoholism, as well as being a significant component in the pharmaceutical industry and medical research."
+    },
+    {
+      "keyword": "meperidine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "intravenous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intravenous refers to the administration of substances directly into a vein."
+        },
+        {
+          "keyword": "intramuscular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intramuscular refers to the administration of substances directly into a muscle, typically for medication or vaccination purposes."
+        },
+        {
+          "keyword": "coproporphyria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hereditary coproporphyria is an autosomal dominant acute hepatic porphyria characterized by the overproduction and excretion of coproporphyrin, often precipitated by drugs, with symptoms including peripheral and central nervous system dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Meperidine, also known as Demerol, is a synthetic opioid analgesic used for pain relief, often administered intravenously or intramuscularly, and has been used in various medical procedures including childbirth, surgeries, and for the treatment of acute hereditary coproporphyria."
     }
   ],
-  "definition": "Anileridine is a potent analgesic with high oral activity, less likely to cause delirium compared to other narcotics like meperidine, and can be metabolized to normeperidine."
+  "definition": "Anileridine is a synthetic narcotic used for the relief of moderate to severe pain, with analgesic potency approaching that of morphine and ten to twelve times more potent than meperidine."
 }

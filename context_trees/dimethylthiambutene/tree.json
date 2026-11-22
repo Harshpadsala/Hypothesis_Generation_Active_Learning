@@ -3,6 +3,28 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+    },
+    {
       "keyword": "analgesic",
       "depth": 2,
       "children": [
@@ -39,142 +61,56 @@
       "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
     },
     {
-      "keyword": "depressant",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "sedation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
-        },
-        {
-          "keyword": "depression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A depressant is a substance that inhibits certain physiological and psychological functions, often resulting in sedation, reduced central nervous system activity, and impaired reasoning, memory, perception, balance, coordination, and potentially leading to respiratory depression."
-    },
-    {
-      "keyword": "opioid",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "analgesia",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Analgesia refers to the therapeutic relief of pain without loss of consciousness."
-        },
-        {
-          "keyword": "depression",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
-        },
-        {
-          "keyword": "addiction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Addiction is a persistent pattern of behaviors that is typically characterized by an overwhelming desire or compulsion to engage in a specific activity or consume a substance, often leading to negative consequences and requiring significant psychological or physiological dependence."
-        },
-        {
-          "keyword": "management",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
-        },
-        {
-          "keyword": "treatments",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
-    },
-    {
       "keyword": "reflex",
       "depth": 2,
       "children": [
+        {
+          "keyword": "movement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movement refers to the change in position or posture of an object or entity, often involving the allocation of resources and the calculation of movement costs in response to various metrics, as well as the optimization of processes and the study of physical or abstract changes in position."
+        },
         {
           "keyword": "stimulus",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "stimulus is a factor that prompts a response or change, such as a sensory input, environmental change, or a specific event, leading to a reaction or adaptation in biological systems, technological processes, or social contexts."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        },
-        {
-          "keyword": "mechanism",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
         }
       ],
       "duplicate": false,
-      "definition": "A spontaneous, involuntary response to a stimulus, often as a defensive or protective mechanism"
+      "definition": "Reflex refers to an involuntary and nearly instantaneous movement in response to a stimulus, which is mediated by the nervous system."
     },
     {
-      "keyword": "propulsion",
+      "keyword": "ileum",
       "depth": 2,
       "children": [
         {
-          "keyword": "flagella",
+          "keyword": "intestine",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flagella are slender, thread-like structures that protrude from the cell body of certain bacteria, algae, and eukaryotic cells, used for locomotion and, in some cases, sensory functions."
+          "definition": "The intestine is a biological organ involved in the digestion and absorption of nutrients, where bile aids in the digestion of dietary fats, and is the site for the laying of eggs by adult flukes, and is also a focus for imaging and capsule endoscopy."
         },
         {
-          "keyword": "vehicles",
+          "keyword": "GIST",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Vehicles are integral components used in various applications such as unmanned aerial vehicles (UAVs) for rescue, environmental monitoring, and target search, as well as connected and automated vehicles (CAVs) for improving traffic operation efficiency and forming CAV platoons to enhance energy efficiency and reduce travel time."
+          "definition": "GIST refers to a group of tumors known as gastrointestinal stromal tumors, which are mesenchymal in origin and correspond to 1% of all gastrointestinal tumors, often expressing CD117, CD34, smooth muscle actin, S-100, and desmin, with a differential diagnosis useful for distinguishing from smooth muscle tumors and those of neurogenic origin."
         },
         {
-          "keyword": "UAVs",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Unmanned Aerial Vehicles (UAVs), also known as drones, are utilized in various applications including military operations, environmental monitoring, rescue missions, and target search, often employing technologies like radio frequency identification (RFID), the Internet of Things (IoT), and autonomous flight control systems."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "drones",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drones are unmanned aerial vehicles used for various applications, including material transportation, pesticide spraying, structure inspection, and more, with recent developments in commercialization and military use."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         }
       ],
       "duplicate": false,
-      "definition": "Propulsion refers to the action or process of driving or pushing forward, as exemplified by the use of rotating flagella for movement in certain motile bacteria, the application of sudden force or propulsion in various contexts, and the operation of vehicles and devices such as UAVs, track systems, and drones."
+      "definition": "The ileum is a terminal segment of the small intestine, often involved in specific medical conditions and studies, such as high-grade spindle cell gastrointestinal stromal tumors (GIST) and Crohn's disease."
     }
   ],
-  "definition": "Dimethylthiambutene refers to a compound with analgesic and respiratory depressant activities similar to morphine, codeine, and other opioids, as indicated by its comparable effects on the analgesic dose-to-gastrointestinal propulsion ratio and peristaltic reflex inhibition in animal studies."
+  "definition": "Dimethylthiambutene is a compound with relative respiratory depressant activity similar to morphine, codeine, pethidine, methadone, phenadoxone, and propoxyphene, and it inhibits the peristaltic reflex of the isolated guinea-pig ileum similarly to these compounds."
 }

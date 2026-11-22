@@ -1,7 +1,173 @@
 {
   "keyword": "soraphen_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "polyketide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolites",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolites are secondary compounds produced by organisms, often with specific biological functions, that are highly species-specific and play a role in the survival of the producing organism within its natural habitat."
+        },
+        {
+          "keyword": "polyketides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polyketides are a large and highly diverse group of natural products, including antibacterial, antifungal, anticancer, antiparasitic, and immunosuppressant activities, synthesized by multienzymatic complexes named polyketides synthases (PKS), and encoded by secondary metabolite gene clusters."
+        },
+        {
+          "keyword": "depsides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depsides are a class of secondary metabolites produced by lichens, belonging to the depsides, depsidones, dibenzofurans, and pulvinic acid derivative family, known for their antioxidant properties."
+        },
+        {
+          "keyword": "sidones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sidones are a class of secondary metabolites, specifically depsides and dep-sidones, derived biosynthetically from two acetyl-polymalonyl chains, found in lichen-forming fungi with ecological significance."
+        },
+        {
+          "keyword": "dibenzofurans",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dibenzofurans are heteroaromatic compounds, which have a variety of biological activities, and are identified as pollutants in various studies, including their presence in fish oils, their formation as phytoalexins in response to fungal infection, and their detection in environmental samples such as soils and sediments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polyketide is a class of secondary metabolites, particularly well-represented in aromatic polyketides such as depsides, dep- sidones, and dibenzofurans, derived from two acetyl-polymalonyl chains and involved in various biological functions including antibiotic production and plant defense."
+    },
+    {
+      "keyword": "Carboxylase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "malonyl-CoA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malonyl-CoA is a molecule involved in the biosynthesis of fatty acids, formed by the carboxylation of acetyl-CoA, and serving as an allosteric inhibitor of carnitine palmitoyl transferase-1, playing a role in the regulation of fatty acid oxidation and lipid metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acetyl-CoA carboxylase is an enzyme that catalyzes the carboxylation of acetyl-CoA to malonyl-CoA, the first committed step in fatty acid synthesis, and is involved in the regulation of lipid metabolism."
+    },
+    {
+      "keyword": "ACC",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "set",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "educeRegion is a function that aggregates data within a specified region using a reducer, with parameters for geometry, scale, and optional settings for native resolution and maxPixels."
+        },
+        {
+          "keyword": "sets",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sets are collections of distinct entities grouped for a specific purpose, such as testing mechanical properties of composites, fabricating transistors, or analyzing genetic variability."
+        },
+        {
+          "keyword": "subset",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A subset is a select portion or group within a larger set, often used to indicate a specific category or a particular instance that represents a smaller, distinct part of a whole."
+        },
+        {
+          "keyword": "map",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A map is a representation of an area that shows geographical features, boundaries, and other relevant information."
+        },
+        {
+          "keyword": "space",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Space refers to the vast, seemingly boundless three-dimensional extent in which objects and events have relative position and direction, encompassing everything from celestial bodies to the concept of outer limits beyond Earth's atmosphere."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ACC is an additive system on a finite set of non-empty finite sets, characterized by tuples satisfying specific properties including a subset C S acc, a map F S, and a finite F 2 vector space A S."
+    },
+    {
+      "keyword": "fungicide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        },
+        {
+          "keyword": "agriculture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agriculture is the practice of cultivating the soil, growing crops, and raising livestock for food, fiber, medicinal plants, and other products used to sustain and enhance human life."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A fungicide is a substance used to kill or inhibit the growth of fungi, often applied in agriculture to protect crops."
+    },
+    {
+      "keyword": "cell",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "life",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "reproduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reproduction is the biological process of producing offspring or replicating genetic material."
+        },
+        {
+          "keyword": "stimuli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimuli are external factors that elicit a response or change in behavior, often used to describe various triggers in different contexts such as political, environmental, or biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+    }
+  ],
+  "definition": "Soraphen A is a macrocyclic polyketide produced by the myxobacterium Sorangium cellulosum that specifically inhibits eukaryotic Acetyl-CoA Carboxylase (ACC) but not prokaryotic ACC, and is used as a fungicide and a potential inhibitor of ACC in cancer cells."
 }

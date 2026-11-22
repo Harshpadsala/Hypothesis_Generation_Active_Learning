@@ -50,61 +50,47 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "medication",
+          "keyword": "pressure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         },
         {
-          "keyword": "prostatitis",
+          "keyword": "sphincter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Prostatitis refers to inflammation of the prostate, often associated with symptoms such as urinary difficulties, discomfort, and in some cases, elevated prostate-specific antigen levels."
-        },
-        {
-          "keyword": "urination",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Urination is the process of expelling urine from the urinary bladder through the urethra, typically characterized by increased frequency, especially in pathological conditions."
-        },
-        {
-          "keyword": "NIH-CPSI",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "NIH-CPSI is a questionnaire used to evaluate the severity of symptoms in chronic prostatitis, including pain, urinary symptoms, and quality of life."
-        },
-        {
-          "keyword": "rate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+          "definition": "A circular muscle that normally maintains constriction of a natural opening or passage or acts as a valve, such as the lower esophageal sphincter or the anal sphincter."
         }
       ],
       "duplicate": false,
-      "definition": "\u03b1-blocker is a medication used in the treatment of type \u2162 prostatitis, showing significant reduction in urination score and total NIH-CPSI score, with a higher effective rate of treatment compared to control."
+      "definition": "An \u03b1-blocker is a medication class primarily used for lowering blood pressure and relaxing the urethral sphincter, often prescribed for conditions such as benign prostatic hyperplasia and lower urinary tract symptoms."
     },
     {
       "keyword": "\u03b22-agonist",
       "depth": 2,
       "children": [
         {
-          "keyword": "long-acting",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Long-acting refers to compounds and processes designed to function or release over an extended period, such as long-acting contraceptives, fertilizers, and pharmaceuticals with prolonged effects."
-        },
-        {
           "keyword": "asthma",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        },
+        {
+          "keyword": "COPD",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chronic obstructive pulmonary disease (COPD) is a preventable and curable condition that is a leading cause of chronic morbidity and mortality worldwide, characterized by difficulty in breathing and airflow obstruction, often resulting in increased CO2 concentration and hypercapnic respiratory failure."
+        },
+        {
+          "keyword": "bronchodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bronchodilation refers to the widening of the bronchi and bronchioles in the lungs, typically induced by pharmacological agents or physiological mechanisms, to improve airflow."
         },
         {
           "keyword": "corticosteroids",
@@ -114,15 +100,15 @@
           "definition": "Corticosteroids are used in the treatment of various conditions, including severe asthma, pericarditis, BOOP, and inflammatory myopathy, often with the goal of reducing inflammation and suppressing immune responses, but they can also cause side effects such as weight gain and suppress the synthesis of certain fatty acids."
         },
         {
-          "keyword": "effect",
+          "keyword": "antagonists",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
+          "definition": "Antagonists are entities that oppose or resist another force, idea, or action, often used in the context of pharmacology to describe substances that block or inhibit the action of certain receptors or enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "A long-acting \u03b22-agonist is a medication used in the treatment of asthma, often combined with inhaled corticosteroids, to improve clinical outcomes."
+      "definition": "A \u03b22-agonist is a medication class used in the treatment of asthma and COPD, characterized by bronchodilation effects and often combined with inhaled corticosteroids or long-acting muscarinic antagonists for enhanced control of respiratory symptoms."
     },
     {
       "keyword": "emergencies",

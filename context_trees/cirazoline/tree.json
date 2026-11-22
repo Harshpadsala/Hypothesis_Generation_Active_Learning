@@ -43,44 +43,22 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "effect",
+          "keyword": "vasoconstriction",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
+          "duplicate": true,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
         },
         {
-          "keyword": "sensitization",
+          "keyword": "prazosin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sensitization refers to the process by which exposure to an allergen or irritant leads to an increased reactivity of the immune system, often resulting in allergic reactions or heightened response to subsequent exposures."
-        },
-        {
-          "keyword": "transients",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Transients refer to temporary, unexpected bursts of packets in TCP causing network congestion, calcium transients in muscle cells, and various other temporary phenomena across different biomedical contexts."
-        },
-        {
-          "keyword": "\u03b11B-adrenoceptors",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "status": "failed",
-          "definition": null
-        },
-        {
-          "keyword": "alkalinization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Alkalinization refers to the process of increasing the pH level, often involving the administration of substances like sodium bicarbonate or acetazolamide, to treat conditions such as urinary tract infections, myonephropathic metabolic syndrome, or to prevent complications like acute renal failure."
+          "definition": "prazosin is an \u03b1-1 adrenergic antagonist used in the treatment of hypertension, PTSD, and urinary retention, and has effects on vascular resistance, blood pressure, and endothelial function."
         }
       ],
       "duplicate": false,
-      "definition": "\u03b11-adrenoceptor is a receptor subtype that, when stimulated, elicits a positive inotropic effect due to myofilament Ca2+ sensitization and a small increase in Ca2+ transients, predominantly mediated by \u03b11B-adrenoceptors via intracellular alkalinization and potential myosin light chain 2 phosphorylation, and is involved in the regulation of cardiac function and lower urinary tract symptoms associated with benign prostatic hyperplasia."
+      "definition": "An \u03b11-adrenoceptor is a type of adrenergic receptor that mediates vasoconstriction and is targeted by specific antagonists such as prazosin."
     },
     {
       "keyword": "agonist",

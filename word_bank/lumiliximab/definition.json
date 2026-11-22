@@ -1,13 +1,17 @@
 {
   "keyword": "lumiliximab",
-  "definition": "Lumiliximab is a monoclonal antibody that targets CD23, leading to inhibited antigen-specific lymphocyte proliferation and reduced secretion of proinflammatory and type 2 cytokines such as IL-5.",
+  "search_phrase": "lumiliximab",
+  "search_forms": [
+    "lumiliximab"
+  ],
+  "definition": "Lumiliximab is an anti-CD23 monoclonal antibody under investigation for the treatment of relapsed B-cell chronic lymphocytic leukemia (BCLL), binding specifically to human CD23, a glycoprotein expressed on the majority of BCLL cells, and demonstrating the ability to enhance apoptosis in combination with other therapies.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "antibody",
+    "(BCLL)",
     "CD23",
-    "proliferation",
-    "cytokines",
-    "IL-5"
+    "apoptosis",
+    "fludarabine"
   ]
 }

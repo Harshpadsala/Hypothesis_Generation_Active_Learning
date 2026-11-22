@@ -1,13 +1,17 @@
 {
   "keyword": "anti-CYP1A2",
-  "definition": "Anti-CYP1A2 autoreactivity is not uncommon in liver diseases, and antibodies against CYP1A2 can be detected in cases of dihydralazine-(anti-CYP1A2) or tienilic acid-(anti-CYP2C9) induced hepatitis, during hypersensitivity reactions to aromatic anti-convulsants (anti-CYP3A), or in children treated with immunosuppressive drugs (CYP3A4, CYP2C9).",
+  "search_phrase": "anti-CYP1A2",
+  "search_forms": [
+    "anti-CYP1A2"
+  ],
+  "definition": "Anti-CYP1A2 antibodies are associated with autoimmune hepatitis and are involved in the inhibition of 5-FU formation activities in human liver microsomes, suggesting a role in drug-induced hepatitis.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "autoantibodies",
+    "microsome",
+    "5-FU",
     "CYP1A2",
-    "diseases",
-    "reactions",
-    "drugs"
+    "hepatitis"
   ]
 }

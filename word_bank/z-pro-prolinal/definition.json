@@ -1,13 +1,17 @@
 {
   "keyword": "z-pro-prolinal",
-  "definition": "Z-Pro-prolinal is a peptidase inhibitor that reduces the translocation of glyceraldehyde-3-phosphate dehydrogenase (GAPDH) and formation of reactive oxygen species (ROS) in cells treated with toxicants, and is used to inhibit prolyl endopeptidase (POP) activity.",
+  "search_phrase": "z-pro-prolinal",
+  "search_forms": [
+    "z-pro-prolinal"
+  ],
+  "definition": "z-pro-prolinal is a transition-state analogue inhibitor of prolyl oligopeptidase (POP) that reduces the rise in plasma Ang-(1-7) after infusing Ang II, attenuates early neutrophil graft invasion, and reduces proinflammatory cytokine expression, thereby helping preserve allograft rejection-free survival and function.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitor",
-    "endopeptidase",
-    "dehydrogenase",
-    "species",
-    "toxicants"
+    "(POP)",
+    "Ang-(1-7)",
+    "invasion",
+    "expression"
   ]
 }

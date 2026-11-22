@@ -1,12 +1,16 @@
 {
   "keyword": "n-carbamoyl-l-aspartate",
-  "definition": "N-carbamoyl-l-aspartate is a pyrimidine biosynthesis intermediate formed by the condensation of aspartate and carbamoyl phosphate catalyzed by Aspartate Trans Carbamoylase (ATCase).",
+  "search_phrase": "n-carbamoyl-l-aspartate",
+  "search_forms": [
+    "n-carbamoyl-l-aspartate"
+  ],
+  "definition": "n-carbamoyl-l-aspartate is a compound formed by the enzymatic condensation of aspartate and carbamoyl phosphate, playing a role in the pyrimidine biosynthesis pathway and regulated by enzymes such as Aspartate Trans Carbamoylase (ATCase).",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "biosynthesis",
-    "Carbamoylase",
+    "aspartate",
     "phosphate",
-    "aspartate"
+    "biosynthesis",
+    "(ATCase)"
   ]
 }

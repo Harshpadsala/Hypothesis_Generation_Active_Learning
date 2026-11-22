@@ -1,12 +1,16 @@
 {
   "keyword": "enalkiren",
-  "definition": "Enalkiren is a renin inhibitor that demonstrates antihypertensive effects and is used in the evaluation of the renin-angiotensin system, particularly in the context of hemodynamic studies and chronic congestive heart failure.",
+  "search_phrase": "enalkiren",
+  "search_forms": [
+    "enalkiren"
+  ],
+  "definition": "Enalkiren is a renin inhibitor evaluated for its hemodynamic and hormonal effects in hypertensive patients.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitor",
-    "antihypertensive",
     "hemodynamic",
-    "II"
-  ]
+    "hypertension"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,10 +19,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "hypertension",
@@ -39,7 +39,7 @@
           "keyword": "pressure",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         },
         {
@@ -54,84 +54,27 @@
       "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
     },
     {
-      "keyword": "pressure",
+      "keyword": "failure",
       "depth": 2,
       "children": [
         {
-          "keyword": "dynamics",
+          "keyword": "inefficiency",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
+          "definition": "Inefficiency refers to a general lack of effectiveness or productivity, often due to wastefulness or poor management, as observed in various contexts such as algorithm optimization, whistleblowing discouragement, sound-field threshold testing, guanosine sensitivity, and resource material use in sericulture."
         },
         {
-          "keyword": "stress",
+          "keyword": "malfunction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "congestion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
-        },
-        {
-          "keyword": "infrastructure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
-        },
-        {
-          "keyword": "monitoring",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+          "definition": "Malfunction refers to a failure or improper operation of a system, device, or process, often requiring investigation or intervention to restore functionality."
         }
       ],
       "duplicate": false,
-      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
-    },
-    {
-      "keyword": "repopulation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Congress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Congress is a legislative body that amends appropriations bills, such as restricting NASA's flag placement on the Moon during missions funded solely by the United States, and creates national networks like the National Research and Education Network by combining ARPANet, NASA Science Net, and NSFNet."
-        },
-        {
-          "keyword": "state",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
-        },
-        {
-          "keyword": "macrophages",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Macrophages are immune cells that remove debris, destroy microorganisms, process antigens, kill abnormal cells, and secrete substances like lysozyme and Interferon, playing crucial roles in tissue homeostasis and immunity."
-        },
-        {
-          "keyword": "transplantation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Repopulation is the process of returning to full capacity or restoring a population, particularly after a decline or damage, such as the return of Congress to full working capacity or the repopulation of a city."
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
     }
   ],
-  "definition": "Darusentan is a selective endothelin A receptor antagonist used for the treatment of resistant hypertension and has shown effects on reducing blood pressure and improving liver repopulation after cell transplantation."
+  "definition": "Darusentan is a selective endothelin A receptor antagonist in clinical development for the treatment of resistant hypertension and congestive heart failure."
 }

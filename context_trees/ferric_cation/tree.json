@@ -1,7 +1,166 @@
 {
   "keyword": "ferric_cation",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "ferric",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "iron",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Iron is a ferromagnetic material used in various applications such as electrical arc furnaces in steel production, components in photonic crystal structures for optical communication, and as a medium in magnetic sensors like magnetometers."
+        },
+        {
+          "keyword": "state",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "State refers to the condition or situation of something at a particular time, such as the political status of a region, the operational state of a device, or the quality of life as measured by health-related scales."
+        },
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "potential refers to the capacity or possibility for something to happen or be developed in the future, as demonstrated in various applications and studies across different fields."
+        },
+        {
+          "keyword": "scavenging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Scavenging refers to the act of consuming dead animals, playing a key role in ecosystem structure, functioning, and stability, and providing key ecosystem services such as carcass removal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ferric refers to iron in its +3 oxidation state, commonly involved in biological processes such as oxygen transport, enzymatic reactions, and as a component of various metalloproteins."
+    },
+    {
+      "keyword": "cation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ion is the quintessential mechanism for dealing with complexity in design and control systems, particularly in automated planning and large search spaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cation is a positively charged ion, which is crucial in various biological and chemical processes."
+    },
+    {
+      "keyword": "complexation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "clusters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clusters refer to groups or collections of similar entities, such as cells, data points, or geographical areas, that are aggregated based on shared characteristics or proximity."
+        },
+        {
+          "keyword": "mechanism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Complexation refers to the process where molecules or ions form a complex through non-covalent interactions, often involving electrostatic forces, as demonstrated in the formation of nanoparticle clusters from polyelectrolytes and polyelectrolyte-neutral copolymers, or the interaction between host and guest molecules in sensing mechanisms."
+    },
+    {
+      "keyword": "spectroscopy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
+        },
+        {
+          "keyword": "quantification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantification is the process of measuring and analyzing numerical values to determine the quantity, extent, or volume of a variable or phenomenon."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
+    },
+    {
+      "keyword": "diffraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analyses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analyses is the systematic examination of data or materials to discover, interpret, and understand their nature, properties, or significance, often involving numerical or statistical evaluation."
+        },
+        {
+          "keyword": "tests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tests are procedures for evaluating, analyzing, or determining the quality, reliability, or performance of something, often through practical experimentation or observation."
+        },
+        {
+          "keyword": "voltammetry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Voltammetry is an electrochemical method used to characterize the electrochemical properties of materials and biological systems by measuring current as a function of applied voltage, often to determine the redox behavior, electron transfer kinetics, and analyte concentration."
+        }
+      ],
+      "duplicate": false,
+      "definition": "X-ray diffraction is a technique used to characterize the crystalline structure of materials, revealing information about their phase formation processes, crystal structures, and electrochemical performances through methods such as thermogravimetric analyses, X-ray diffraction, charge-discharge tests, and cyclic voltammetry."
+    }
+  ],
+  "definition": "The ferric cation [Fe(L2)(CH3CN)]3+ is characterized by UV/Vis and EPR spectroscopy, and X-ray diffraction analysis, and is involved in the coordination with ligands and the formation of complexes."
 }

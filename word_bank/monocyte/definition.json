@@ -1,13 +1,15 @@
 {
   "keyword": "monocyte",
-  "definition": "A type of white blood cell that develops into macrophages, a key component of the inflammatory response, with the majority developing in the bone marrow and some generated in the spleen.",
+  "search_phrase": "monocyte",
+  "search_forms": [
+    "monocyte"
+  ],
+  "definition": "Monocyte is a type of white blood cell that develops into macrophages and dendritic cells, playing a key role in the inflammatory response.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "cell",
-    "macrophage",
-    "response",
-    "marrow",
-    "spleen"
-  ]
+    "response"
+  ],
+  "fix": "07 few-shot retry"
 }

@@ -3,59 +3,9 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "drugs",
+      "keyword": "donor",
       "depth": 2,
       "children": [
-        {
-          "keyword": "UAVs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Unmanned Aerial Vehicles (UAVs), also known as drones, are utilized in various applications including military operations, environmental monitoring, rescue missions, and target search, often employing technologies like radio frequency identification (RFID), the Internet of Things (IoT), and autonomous flight control systems."
-        },
-        {
-          "keyword": "activities",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Activities encompass research and development efforts aimed at creating, improving, and innovating various technologies, devices, and systems across multiple fields such as optoelectronics, photonic platforms, semiconductor fabrication, antenna design, computational electromagnetism, and aeroacoustics."
-        },
-        {
-          "keyword": "smuggling",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Smuggling refers to the illegal movement of objects, substances, or people across borders or into areas where such movement is prohibited by law."
-        },
-        {
-          "keyword": "explosives",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Explosives are materials that undergo rapid chemical reactions with the release of energy, often resulting in the generation of high temperatures and gases, and are used in military, industrial, and demolition applications."
-        },
-        {
-          "keyword": "operations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Operations refer to the various processes and actions involved in the functioning and management of systems, including the monitoring, control, and manipulation of entities such as nanoparticles, lasers, and chemicals."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-    },
-    {
-      "keyword": "donors",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "tissues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
-        },
         {
           "keyword": "blood",
           "depth": 3,
@@ -64,75 +14,47 @@
           "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
         },
         {
-          "keyword": "materials",
+          "keyword": "organs",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "materials are studied in the context of parabolic distributed parameter systems with space-dependent thermal conductivity, focusing on the problems of state feedback and observer-based output feedback for fixed-time stabilisation, inspired by the heat conduction process of rods with nonhomogenous materials and irregularly shaped domains"
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
         },
         {
-          "keyword": "research",
+          "keyword": "tissues",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Research is the systematic investigation into and study of materials, sources, problems, or theories to establish facts, principles, and discover new knowledge."
-        },
-        {
-          "keyword": "transplantation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
         }
       ],
       "duplicate": false,
-      "definition": "Donors are individuals who provide tissues, blood, or other biological materials for medical research, transplantation, or other biomedical applications."
+      "definition": "Donor refers to an individual or entity that provides something, such as blood, organs, or tissues, for transplantation or medical use."
     },
     {
-      "keyword": "disorders",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
-    },
-    {
-      "keyword": "NO",
+      "keyword": "aspirin",
       "depth": 2,
       "children": [
         {
-          "keyword": "modules",
+          "keyword": "antiplatelet",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Modules are fundamental components of digital learning objects, created with the help of instructional design and pedagogical principles, used in lessons, modules, and curricula."
+          "definition": "Antiplatelet refers to agents that inhibit platelet aggregation, such as aspirin and clopidogrel, used to prevent thrombosis and bleeding events in various clinical settings including pediatric patients with LVADs and cardiovascular interventions."
         },
         {
-          "keyword": "sensors",
+          "keyword": "cardiovascular",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sensors are devices used to detect or measure physical properties, collect data, and provide information for analysis in various applications, including monitoring indoor air quality, recording cooking time, and enabling network-centric warfare."
-        },
-        {
-          "keyword": "drones",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drones are unmanned aerial vehicles used for various applications, including material transportation, pesticide spraying, structure inspection, and more, with recent developments in commercialization and military use."
-        },
-        {
-          "keyword": "scaling",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Scaling refers to the process of adjusting or measuring according to a standard, often involving the adjustment of size, proportion, or intensity, and is used in various contexts such as adjusting the size of objects, scaling in medical procedures, or scaling in data analysis."
+          "definition": "The cardiovascular system encompasses the heart and blood vessels, playing a critical role in circulating blood throughout the body to supply tissues with oxygen and nutrients and remove metabolic wastes."
         }
       ],
       "duplicate": false,
-      "definition": "NO refers to UWB modules that function as remote sensors for drone detection and positioning, employing enhanced multidimensional scaling without differentiating roles between anchor and tag."
+      "definition": "Aspirin is a medication used for preventing heart attacks, strokes, and blood clots in those who have already had these conditions, and for treating pain or fever."
     },
     {
-      "keyword": "PGs",
+      "keyword": "COX-2",
       "depth": 2,
       "children": [
         {
@@ -143,31 +65,109 @@
           "definition": "Prostaglandins are involved in the formation of proteases that degrade part of the follicular wall during ovulation and are regulated in the control of ovulation, corpus luteum function, and parturition."
         },
         {
-          "keyword": "15-PGDH",
+          "keyword": "uterotonic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "15-PGDH is an enzyme that degrades prostaglandin E2 (PGE2) and is involved in the prostaglandin catabolic pathway, with high levels found in the large intestine and implicated in various physiological and pathological processes."
+          "definition": "A uterotonic agent is a medication used to induce contraction of the uterus, typically administered during the third stage of labor or to manage postpartum hemorrhage."
         },
         {
-          "keyword": "PGE2",
+          "keyword": "up-regulation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "PGE2 is a specific product of COX-2-catalyzed arachidonic acid metabolism, measured in various studies related to inflammation, immune response, and tissue injury."
+          "definition": "Up-regulation refers to the process where the expression of certain genes or proteins is increased, often in response to external stimuli or as a regulatory mechanism, leading to enhanced cellular functions or responses."
         },
         {
-          "keyword": "PGR-F2\u03b1",
+          "keyword": "cyclooxygenase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "Cyclooxygenase is an enzyme that plays a key role in the inflammatory process and is involved in the synthesis of prostaglandins, with implications for inflammation and various diseases."
         }
       ],
       "duplicate": false,
-      "definition": "PGs are degraded by the enzyme 15-PGDH, which also inhibits PGE2 receptor subtypes and subtypes of the PG-F2\u03b1 receptor, and are involved in physiological processes of parturition."
+      "definition": "COX-2 is primarily upregulated via transcriptional mechanisms, leading to increased synthesis of prostaglandins PGE2 and PGF2\u03b1, which are uterotonic, in preparation for labor."
+    },
+    {
+      "keyword": "mechanism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "convergence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Convergence refers to the process where different genetic spanners produce the same clinical picture, indicating a unifying hypothesis at an integrative physiological level."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "splines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Splines are mathematical functions used for interpolation, smoothing, and modeling in various biomedical applications, including EPR data analysis, thrombosis prediction, and MRI image registration."
+        },
+        {
+          "keyword": "cubics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cubics are mathematical equations or curves that are used in various contexts such as solving equations, representing geometric shapes, and modeling biological processes."
+        },
+        {
+          "keyword": "range",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Range refers to a span of values extending from a minimum to a maximum, as used in various contexts such as the range of flagella conformations affecting cell movement, the range of microwave frequencies for antenna design, the range of video resolutions influencing QoE, the range of expression frequencies in blood cells, the range of factors affecting dividend policy, the range of ages for new organization members, the range of continuous ups or downs impacting stock earnings, and the range of temperatures affecting anaerobic reactor performance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A mechanism is a process or method, particularly in the context of scientific and technical research, that explains how certain phenomena occur or are achieved, such as the difference in the rate of convergence of Galerkin procedures with cubic splines and Hermite cubics, or the improved trade-off between frequency tuning range and Q-factor in resonator circuits."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes, systems, or methods that are in the stage of growth, maturation, or progression towards a more advanced or complex state."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to processes or systems that are controlled or maintained within set parameters or limits, often to achieve a desired outcome or maintain stability."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
     }
   ],
-  "definition": "Nitroaspirin, a synthesized nonsteroidal anti-inflammatory drug (NSAID) combined with NO donors, has been used in the treatment of inflammatory and noninflammatory disorders, suggesting the beneficial effect of drugs acting on NO and PGs simultaneously."
+  "definition": "Nitroaspirin, a synthesized nonsteroidal anti-inflammatory drug, acts as a NO donor and aspirin, inhibiting COX-2 activity through a cGMP-dependent mechanism, potentially offering advantages over traditional aspirin in cardiovascular disease prevention. It has been shown to induce apoptosis in neutrophils, suggesting anti-inflammatory properties, and is degraded to release NO and aspirin in tissues."
 }

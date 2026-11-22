@@ -3,69 +3,40 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "factor-I",
+      "keyword": "(rhIGF-1)",
       "depth": 2,
       "children": [
         {
-          "keyword": "Charges",
+          "keyword": "recombinant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Charges refer to the financial costs associated with healthcare services, hospitalization, and other medical-related transactions."
+          "definition": "Recombinant refers to DNA, cells, or proteins that have been genetically engineered or produced through a process involving the combination of genetic material from different sources, creating sequences that would not normally be found in the organism."
         },
         {
-          "keyword": "Payment",
+          "keyword": "metabolism",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Payment refers to the financial transaction required to accompany an order or service, often involving a processing fee or additional charges."
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         },
         {
-          "keyword": "ability",
+          "keyword": "therapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "ability is the capacity to anticipate and navigate through challenging situations, which is refined through experience and volume."
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
         },
         {
-          "keyword": "Banana",
+          "keyword": "IGF-1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Banana is a tropical fruit that is commonly used in various culinary dishes and has been the subject of studies involving its growth, disease resistance, and nutritional content."
+          "definition": "IGF-1 is a hormone involved in cell growth and development, particularly associated with the regulation of the insulin-like growth factor-1 receptor pathway and implicated in various physiological processes and diseases."
         }
       ],
       "duplicate": false,
-      "definition": "factor-I is associated with high absolute correlations with High Transportation Charges, Late Payment by wholesalers/village merchants, and Perish ability of the Banana with respective correlation coefficients of 0.507, 0.432, and 0.365."
-    },
-    {
-      "keyword": "analog",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "representation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
-        },
-        {
-          "keyword": "similar",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
-        },
-        {
-          "keyword": "choices",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Choices refer to the selection of alternative strategies, methods, or options in various scenarios, often involving trade-offs and decision-making processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Analog refers to a representation or system that is similar in some respects to another, often used to justify or compare societal structures or political choices."
+      "definition": "rhIGF-1 is a recombinant form of insulin-like growth factor-1 used in clinical studies to promote growth and has effects on carbohydrate and lipid metabolism, as well as potential therapeutic applications in various conditions such as diabetes, burns, and neurological disorders."
     },
     {
       "keyword": "deficiency",
@@ -109,7 +80,29 @@
       ],
       "duplicate": false,
       "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+    },
+    {
+      "keyword": "failure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inefficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inefficiency refers to a general lack of effectiveness or productivity, often due to wastefulness or poor management, as observed in various contexts such as algorithm optimization, whistleblowing discouragement, sound-field threshold testing, guanosine sensitivity, and resource material use in sericulture."
+        },
+        {
+          "keyword": "malfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malfunction refers to a failure or improper operation of a system, device, or process, often requiring investigation or intervention to restore functionality."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
     }
   ],
-  "definition": "Mecasermin is a recombinant insulin-like growth factor-I (rhIGF-1) analog, approved for the treatment of severe primary IGF-I deficiency."
+  "definition": "Mecasermin is a recombinant human insulin-like growth factor-I (rhIGF-1) approved for the treatment of growth failure in children with severe primary IGF-I deficiency."
 }

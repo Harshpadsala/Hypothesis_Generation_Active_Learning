@@ -1,0 +1,18 @@
+{
+  "keyword": "battery",
+  "search_phrase": "battery",
+  "search_forms": [
+    "battery"
+  ],
+  "definition": "Battery refers to a collection of methods, tests, and systems used for various purposes such as powering devices, storing energy, or conducting specific procedures like electrode separator inspection in rechargeable battery cells, or providing security measures like surface-to-air missile batteries.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "storage",
+    "inspection",
+    "cell",
+    "plant",
+    "pacemaker"
+  ],
+  "fix": "07 few-shot retry"
+}

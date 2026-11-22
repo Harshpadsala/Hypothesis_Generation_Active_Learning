@@ -1,7 +1,144 @@
 {
   "keyword": "alpha-l-iduronic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "anticoagulant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants are medications used to prevent or treat blood clots, with specific considerations for their use in patients with contraindications such as high INR levels, large wounds, or peripheral arterial disease."
+        },
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "viability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
+        },
+        {
+          "keyword": "storage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Storage refers to the preservation of items, such as blood samples in biobanks, culled duck meatballs, eggs, and historical artifacts, in controlled conditions to maintain their integrity over time."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+    },
+    {
+      "keyword": "sulfated",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "polysaccharides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polysaccharides are major constituents extracted from A. membranaceus, comprising saponins, flavonoids, and various identified polysaccharides, and are integral components of the extracellular matrix proteins (ECMs) and various plant and fungal tissues, playing roles in material exchange, immune response, and structural integrity."
+        },
+        {
+          "keyword": "groups",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, 'groups' refer to collections of entities that share common characteristics or are organized for a specific purpose, such as constituent groups of a publication, numerical flux functions, research groups, sensor node coalitions, and user groups in communication networks."
+        },
+        {
+          "keyword": "glycosaminoglycans",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycosaminoglycans are polysaccharides that are part of the extracellular matrix, proteoglycans, and are involved in various biological processes such as tissue repair, immune response, and cellular signaling."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfated refers to polysaccharides that contain hemi-ester sulfate groups in their sugar residues, commonly found in glycosaminoglycans."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "II",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compensator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compensator is a device or mechanism used to adjust, correct, or counteract a deficiency or imbalance, often in systems or processes to achieve stability or desired performance."
+        },
+        {
+          "keyword": "capacitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A capacitor is a device that stores and releases electrical energy, typically represented in circuits by a parallel resistor-capacitor configuration, and used in various applications such as energy storage, filtering, and timing."
+        },
+        {
+          "keyword": "resistor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A resistor is a component designed to limit the flow of electrical current in a circuit, characterized by its ability to introduce a known resistance to the flow of electricity."
+        },
+        {
+          "keyword": "controller",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Controller refers to an entity or mechanism that exercises authority, regulates processes, or influences outcomes in various contexts, including governance, technology, and biological systems."
+        },
+        {
+          "keyword": "filter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Filter is a process or device that removes impurities or unwanted elements from a substance, information, or signal."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A type-II compensator implemented with a capacitor and resistor in the loop filter for a voltage-to-duty-cycle controller."
+    }
+  ],
+  "definition": "alpha-l-iduronic acid is a sulfated monosaccharide that acts as a potent anticoagulant by forming a covalent complex with heparin cofactor II."
 }

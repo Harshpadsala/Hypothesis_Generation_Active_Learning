@@ -1,7 +1,194 @@
 {
   "keyword": "insulin_glargine",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "biosynthetic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+        },
+        {
+          "keyword": "steps",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Steps are the sequential actions taken to regulate body temperature in the management of hypothermia and hyperthermia, including adjusting room temperature, clothing, and administering treatments like corticosteroids."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biosynthetic refers to the complex processes by which living organisms produce complex compounds from simpler ones, often involving multiple enzymatic steps and pathways."
+    },
+    {
+      "keyword": "analogue",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "comparison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Comparison is the process of evaluating the similarities and differences between two or more items, often to establish a standard or to assess performance, typically involving the use of specific criteria or metrics."
+        },
+        {
+          "keyword": "representation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representation refers to the depiction or portrayal of various subjects, including data processing in genome-scale datasets, the correlation between surface detail and internal structure in materials, the coupling scheme in filter structures, the portrayal of social and cultural issues in historical contexts, and the depiction of geological models and racial demographics in medical studies."
+        },
+        {
+          "keyword": "similar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Similar refers to entities or phenomena that exhibit likeness or comparable characteristics or performance in various contexts."
+        },
+        {
+          "keyword": "equivalent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Equivalent refers to a state of being equal in value, amount, function, meaning, or significance; representing or being equivalent to something else."
+        },
+        {
+          "keyword": "concepts",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concepts are fundamental ideas or notions that serve as the building blocks for understanding various phenomena, ranging from surgical techniques and war management strategies to scientific principles and cultural studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analogue is a comparison or representation that is similar or equivalent to something else, often used to explain or simplify complex concepts."
+    },
+    {
+      "keyword": "control",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+    },
+    {
+      "keyword": "24-hour",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "24-hour monitoring refers to the continuous observation or measurement of physiological parameters, such as blood pressure or urinary excretion, over a 24-hour period to assess health, disease progression, or treatment response."
+    },
+    {
+      "keyword": "peak",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "wave",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Wave is a disturbance that transfers energy from one place to another, characterized by oscillations or vibrations."
+        },
+        {
+          "keyword": "quantity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Quantity refers to the amount or volume of something, as seen in various contexts such as the volume of laws inscribed on Krete, the amount of works produced by Chinese novelists, the quantity of electricity consumed, the quantity of seed kernel in nutmeg, the quantity of particles in different segments of the intestine, the quantity of magnetic flux in SQUIDs, the quantity of application packets in network traffic, and the quantity of food given to a horse during training."
+        },
+        {
+          "keyword": "value",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Value refers to the recognized significance and impact of the internet of things (IoT) and its applications in various domains, as well as the potential of blockchain technology in enhancing IoT security."
+        },
+        {
+          "keyword": "gain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "gain is the process of acquiring additional benefits, advantages, or profits, either through actions, changes, or developments, or by overcoming challenges or obstacles."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Peak refers to the highest point or maximum level reached by a wave, quantity, or value, often used to describe the maximum gain or performance in various contexts such as antenna design, security vulnerabilities, and biological studies."
+    }
+  ],
+  "definition": "Insulin glargine is a biosynthetic human insulin analogue that controls blood glucose levels over 24 hours without a pronounced peak."
 }

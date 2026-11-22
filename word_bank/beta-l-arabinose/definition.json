@@ -1,11 +1,16 @@
 {
   "keyword": "beta-l-arabinose",
-  "definition": "beta-l-arabinose is a monosaccharide that serves as a substrate for specific enzymes, such as mutarotase, but is not hydrolyzed by glucosyl fluoride-hydrolase.",
+  "search_phrase": "beta-l-arabinose",
+  "search_forms": [
+    "beta-l-arabinose"
+  ],
+  "definition": "beta-l-arabinose is a monosaccharide that serves as a substrate for specific enzymatic activities, such as transglycosylases, without being hydrolysed by glucosyl fluoride-hydrolase.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "monosaccharide",
-    "mutarotase",
+    "transglycosylases",
+    "activities",
     "fluoride-hydrolase"
   ]
 }

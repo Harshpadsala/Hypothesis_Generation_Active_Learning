@@ -1,7 +1,166 @@
 {
   "keyword": "gallamine_triethiodide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "opposition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+    },
+    {
+      "keyword": "paralysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "weakness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Weakness is a general deficiency or lack of strength, often used to describe various deficiencies in systems, materials, or biological functions."
+        },
+        {
+          "keyword": "movement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movement refers to the change in position or posture of an object or entity, often involving the allocation of resources and the calculation of movement costs in response to various metrics, as well as the optimization of processes and the study of physical or abstract changes in position."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Paralysis is a state of muscle weakness or loss of movement, often resulting from nerve damage, which can be caused by various factors including spinal cord injury, stroke, and certain diseases."
+    },
+    {
+      "keyword": "ventilation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "quality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "quality refers to the standard or level of excellence associated with a particular process, product, or service, often evaluated through feedback, measurements, or comparisons."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "respiration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
+        },
+        {
+          "keyword": "HVAC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "HVAC systems are responsible for a substantial component of the total building energy use, maintaining optimal temperature and air circulation for a comfortable indoor environment."
+        },
+        {
+          "keyword": "decontamination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Decontamination is the process of removing or neutralizing contaminants, such as microorganisms, chemicals, or radioactive substances, to make an environment safe for human use."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ventilation refers to the process of moving air in and out of spaces to control indoor air quality and temperature, as well as to remove contaminants and moisture, and is essential in various applications such as heating, ventilation, and air conditioning systems, and in medical settings for patient respiration."
+    },
+    {
+      "keyword": "anesthesia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+    }
+  ],
+  "definition": "gallamine triethiodide is a non-depolarizing neuromuscular blocking agent and specific cholinergic antagonist used for paralysis and ventilation in anesthesia, with effects on various physiological processes and receptors."
 }

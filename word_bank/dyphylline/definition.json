@@ -1,12 +1,17 @@
 {
   "keyword": "dyphylline",
-  "definition": "Dyphylline is a xanthine derivative, structurally related to theophylline, used in pharmaceutical preparations for the treatment of asthma and bronchial conditions, characterized by its bronchodilator properties and pharmacokinetic profile distinct from theophylline.",
+  "search_phrase": "dyphylline",
+  "search_forms": [
+    "dyphylline"
+  ],
+  "definition": "Dyphylline is a synthetic analog of theophylline that increases levels of cyclic AMP by inhibiting phosphodiesterase, less potent and shorter-acting than theophylline.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "derivative",
+    "analog",
     "theophylline",
-    "bronchodilator",
-    "pharmacokinetics"
+    "AMP",
+    "phosphodiesterase",
+    "inhibitor"
   ]
 }

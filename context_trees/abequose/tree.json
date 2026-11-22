@@ -3,7 +3,7 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "3,6-dideoxyhexose",
+      "keyword": "O-antigen",
       "depth": 2,
       "children": [
         {
@@ -21,101 +21,29 @@
           "definition": "Lipopolysaccharide is a component of the outer membrane of Gram-negative bacteria that can induce inflammatory responses and is recognized by Toll-like receptor 4 (TLR4), leading to the activation of NF-kB and the production of inflammatory cytokines."
         },
         {
-          "keyword": "abequose",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Abequose is a 3,6-dideoxyhexose sugar that can be O-acetylated during LPS synthesis and before export to the outer membrane in Gram-negative bacteria, with this modification occurring in the periplasm."
-        },
-        {
-          "keyword": "colitose",
+          "keyword": "serotyping",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Colitose is a 3,6-dideoxy-L-xylo-hexose sugar found in the O-antigens of certain Gram-negative bacteria, including Escherichia coli and Salmonella enterica, and characterized by its presence in hexasaccharide repeating units within lipopolysaccharides and its structural similarity to the Lewis(b) blood group antigenic determinant."
+          "definition": "Serotyping is the process of identifying and classifying bacteria or viruses based on their distinct surface antigens, typically using specific antibodies or molecular methods."
         },
         {
-          "keyword": "quinovosamine",
+          "keyword": "adsorption",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "quinovosamine is identified as 2-amino-2,6-dideoxyglucose, an amino sugar alcohol found in the lipopolysaccharides (LPS) of various bacteria, including Vibrio cholerae and Pseudomonas species, and characterized by its presence in O-polysaccharide chains and LPS core components."
+          "definition": "Adsorption refers to the process where molecules or particles adhere to a surface, as demonstrated in various studies involving the immobilization of enzymes, the adsorption of contaminants, and the interaction of dyes with adsorbents."
         }
       ],
       "duplicate": false,
-      "definition": "3,6-dideoxyhexose is a polysaccharide component mainly composed of 3,6-dideoxyhexose (abequose or colitose), quinovosamine, and glucosamine, found in the cell wall lipopolysaccharide (LPS) and capsular polysaccharide (CPS) of certain bacteria, and is involved in the immunogenic properties of these bacteria."
+      "definition": "O-antigen is a polysaccharide component of the lipopolysaccharide (LPS) in the outer membrane of Gram-negative bacteria, which elicits strong immune responses and is involved in bacterial serotyping and phage adsorption."
     },
     {
-      "keyword": "O-acetylation",
+      "keyword": "acetylation",
       "depth": 2,
-      "children": [
-        {
-          "keyword": "acetylation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Acetylation refers to the chemical process involving the addition of an acetyl group to a molecule, typically a protein or histone, affecting its function and regulation."
-        },
-        {
-          "keyword": "molecule",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "stability",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stability refers to the quality of being steady and not subject to change, often used in contexts such as maintaining structural integrity, ensuring consistent performance, or preserving a state of equilibrium."
-        },
-        {
-          "keyword": "interaction",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
-        }
-      ],
+      "children": [],
       "duplicate": false,
-      "definition": "O-acetylation is a biochemical process involving the addition of an acetyl group to the oxygen atom of a molecule, often affecting molecule function, stability, and interaction."
-    },
-    {
-      "keyword": "LPS",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "lipopolysaccharide",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Lipopolysaccharide is a component of the outer membrane of Gram-negative bacteria that can induce inflammatory responses and is recognized by Toll-like receptor 4 (TLR4), leading to the activation of NF-kB and the production of inflammatory cytokines."
-        },
-        {
-          "keyword": "TLR4",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "TLR4 is a toll-like receptor identified as a critical component of the innate immune system that recognizes bacterial components and initiates inflammatory responses."
-        },
-        {
-          "keyword": "immunity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "LPS refers to lipopolysaccharide, a bacteria-specific molecule that triggers immune response by binding to TLR4 on innate immune cells."
+      "definition": "Acetylation refers to the chemical process involving the addition of an acetyl group to a molecule, typically a protein or histone, affecting its function and regulation."
     },
     {
       "keyword": "periplasm",
@@ -154,41 +82,34 @@
       "definition": "The periplasm is a space located between the inner and outer membranes of Gram-negative bacteria, involved in processes such as protein maturation, signal transduction, and transport of molecules like DNA and chitooligosaccharides."
     },
     {
-      "keyword": "bacteria",
+      "keyword": "LPS",
       "depth": 2,
       "children": [
         {
-          "keyword": "single-celled",
+          "keyword": "lipopolysaccharide",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "single-celled organisms are capable of changing shape and adapting to environmental changes, exemplified by amoebas."
+          "duplicate": true,
+          "definition": "Lipopolysaccharide is a component of the outer membrane of Gram-negative bacteria that can induce inflammatory responses and is recognized by Toll-like receptor 4 (TLR4), leading to the activation of NF-kB and the production of inflammatory cytokines."
         },
         {
-          "keyword": "microorganisms",
+          "keyword": "TLR4",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "TLR4 is a toll-like receptor identified as a critical component of the innate immune system that recognizes bacterial components and initiates inflammatory responses."
         },
         {
-          "keyword": "resistance",
+          "keyword": "immunity",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "algorithms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Algorithms are computational procedures used in various biomedical applications, including optimization of control systems, analysis of large data sets, development of predictive models, and enhancement of medical imaging and diagnostic techniques."
+          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
         }
       ],
       "duplicate": false,
-      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+      "definition": "LPS refers to lipopolysaccharide, a bacteria-specific molecule that triggers immune response by binding to TLR4 on innate immune cells."
     }
   ],
-  "definition": "Abequose is a 3,6-dideoxyhexose sugar that can be O-acetylated during LPS synthesis and before export to the outer membrane in Gram-negative bacteria, with this modification occurring in the periplasm."
+  "definition": "Abequose is a 3,6-dideoxy-d-xylohexose sugar that is incorporated into the O-antigenic side chains of certain Salmonella strains and is recognized by specific antibodies, with its acetylation occurring during LPS synthesis and before export to the outer membrane, typically in the periplasm of Gram-negative bacteria."
 }

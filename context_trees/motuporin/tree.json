@@ -46,6 +46,49 @@
       "definition": "A cyclic pentapeptide recognized by the cyclic AMP-dependent protein kinase and involved in various biological processes such as peptidoglycan synthesis, cell adhesion, and immune response."
     },
     {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
       "keyword": "phosphatase",
       "depth": 2,
       "children": [
@@ -89,48 +132,84 @@
       "definition": "A protein phosphatase that triggers mitotic exit by dephosphorylating multiple targets, playing a control and timing function in the FEAR pathway connecting chromosome separation to mitotic exit."
     },
     {
-      "keyword": "inhibitor",
+      "keyword": "subunits",
       "depth": 2,
       "children": [
         {
-          "keyword": "reaction",
+          "keyword": "networks",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
         },
         {
-          "keyword": "microorganisms",
+          "keyword": "matrix",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+          "definition": "A matrix is a mathematical structure consisting of a collection of elements, such as numbers or functions, arranged in a specific order that allows for operations like addition and scalar multiplication, and is used to represent linear transformations and solve systems of linear equations."
         },
         {
-          "keyword": "etching",
+          "keyword": "function",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         },
         {
-          "keyword": "resistance",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
-        },
-        {
-          "keyword": "pharmaceuticals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         }
       ],
       "duplicate": false,
-      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+      "definition": "Subunits are integral components in various systems, including computing networks, where they enable a one-way division of a large system into independent subunits, and in biological contexts, they represent the main receptors for extracellular matrix and are involved in muscle function and ciliary systems."
+    },
+    {
+      "keyword": "PP-1c",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phosphatase-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphatase-1 is a protein tyrosine phosphatase involved in the regulation of cellular processes such as long-term potentiation and depression in hippocampal CA1 neurons."
+        },
+        {
+          "keyword": "subunit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A subunit is a distinct functional or structural component of a larger complex, often essential for the complex's viability or function, as exemplified by the pol-is subunit in DNA replication and the Elongator complex in yeast."
+        },
+        {
+          "keyword": "dephosphorylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Dephosphorylation is a biochemical process involving the removal of a phosphate group from a molecule by a phosphatase enzyme."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PP-1c is a catalytic subunit of protein phosphatase-1, involved in dephosphorylation processes and regulated by interactions with various regulatory proteins, with differential expression patterns across tissues."
     }
   ],
-  "definition": "Motuporin is a cyclic pentapeptide that inhibits type-1 and type-2A protein phosphatase catalytic subunits."
+  "definition": "Motuporin is a cyclic pentapeptide that acts as an inhibitor of type-1 and type-2A protein phosphatase catalytic subunits (PP-1c and PP-2Ac)."
 }

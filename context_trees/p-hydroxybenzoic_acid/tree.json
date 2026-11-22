@@ -1,7 +1,180 @@
 {
   "keyword": "p-hydroxybenzoic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "preservative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "decomposition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Decomposition refers to the process of organic matter breakdown, particularly in harsh climatic conditions that challenge biological processes and organic waste decomposition, often in regions reliant on natural resources and labor, and bearing environmental consequences of legacy wastes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Preservative is a substance used to prevent the spoilage of perishable items by inhibiting the growth of microorganisms or by slowing down chemical decomposition."
+    },
+    {
+      "keyword": "Q10",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sensitivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensitivity refers to the responsiveness or susceptibility of a system, process, or organism to changes in initial conditions, external stimuli, or perturbations, often characterized by high variability and dependence on initial states."
+        },
+        {
+          "keyword": "respiration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
+        },
+        {
+          "keyword": "pool",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pool is a body of water intended for recreational activities or a part of a building structure, exemplified by the construction of a new pool within a residence."
+        },
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Q10 refers to a multiplier used in various biological and chemical processes, including temperature sensitivity of respiration, maintenance respiration coefficients, and the default value in vegetation pool maintenance respiration coefficients."
+    },
+    {
+      "keyword": "antioxidant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radicals are mathematical objects used in radical technology for modeling complex automated systems, with principles of intellectualization including diverse goal setting, necessary information, and system redundancy."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "donation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Donation is the transfer of assets or property without receiving goods, services, or other consideration in return."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
+    },
+    {
+      "keyword": "compound",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mixture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A mixture is an amalgamation of various elements, such as Joint Ventures and independent companies in the automotive industry, diverse components in cell culture, or a combination of control strategies in network traffic management."
+        },
+        {
+          "keyword": "communications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communications is the exchange of information or messages between individuals or groups, often facilitated through various technologies and mediums."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+    },
+    {
+      "keyword": "assays",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        },
+        {
+          "keyword": "studies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "presence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Presence refers to the existence or occurrence of a particular condition, factor, or entity in a specified context or environment."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Assays are experimental procedures carried out in scientific studies to test a hypothesis, measure the presence, amount, or activity of a substance, or evaluate the effects of treatments."
+    }
+  ],
+  "definition": "p-hydroxybenzoic acid is a compound used as a preservative in cosmetics and pharmaceuticals, and a component in the biosynthesis of Coenzyme Q10, with various applications in antioxidant studies, phenolic compound research, and as a chemical treatment in PCR assays."
 }

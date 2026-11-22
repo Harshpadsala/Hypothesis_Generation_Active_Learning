@@ -7,36 +7,29 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "VEGF",
+          "keyword": "antisense",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "VEGF is a protein that plays a crucial role in angiogenesis and is targeted by anti-angiogenic therapies such as Avastin\u00ae, with implications in cancer treatment, diabetic nephropathy, and wound healing."
+          "definition": "Antisense refers to oligonucleotides designed to bind complementary mRNA sequences, thereby inhibiting translation and selectively blocking protein synthesis."
         },
         {
-          "keyword": "inhibition",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
-        },
-        {
-          "keyword": "binding",
+          "keyword": "angiogenesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
         },
         {
-          "keyword": "expression",
+          "keyword": "growth",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
         }
       ],
       "duplicate": false,
-      "definition": "VEGF-antisense refers to a compound that inhibits VEGF receptor binding and expression, resulting in tumor growth inhibition."
+      "definition": "VEGF-antisense refers to a molecular approach that inhibits the expression of vascular endothelial growth factor (VEGF) through the use of antisense oligonucleotides, leading to reduced angiogenesis and tumor growth."
     },
     {
       "keyword": "compound",
@@ -90,7 +83,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A numerical value representing a measurable property or characteristic, often used in statistical analysis, mathematical functions, and various scientific measurements, indicating the degree of a particular attribute or the rate of change in a system."
+          "definition": "Coefficient refers to a numerical value representing the ratio of change in one quantity caused by a one-unit change of another quantity, often used in statistical analysis, mathematical models, and scientific experiments."
         },
         {
           "keyword": "collusion",
@@ -123,36 +116,7 @@
       ],
       "duplicate": false,
       "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
-    },
-    {
-      "keyword": "receptor",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "signals",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
-        },
-        {
-          "keyword": "binding",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
-        }
-      ],
-      "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
     }
   ],
-  "definition": "Veglin is a novel VEGF-antisense compound that inhibits VEGF receptor binding and expression, resulting in tumor growth inhibition."
+  "definition": "Veglin is a novel VEGF-antisense compound developed to inhibit VEGF receptor binding and expression, resulting in tumor growth inhibition."
 }

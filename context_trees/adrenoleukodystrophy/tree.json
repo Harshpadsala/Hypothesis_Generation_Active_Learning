@@ -77,10 +77,45 @@
     {
       "keyword": "(ABCD1)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "transporter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
+        },
+        {
+          "keyword": "membrane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "membrane induces chattering effects in engineering systems due to excessive large gains of the controller, resulting in unwanted oscillations in control inputs and system outputs"
+        },
+        {
+          "keyword": "(ALD)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ALD refers to a variety of contexts including alcoholic liver disease, atomic layer deposition, and a trading strategy, with specific relevance to alcoholic liver disease where it investigates the effect of ethanol on liver cells, and to atomic layer deposition as a technique for thin-film material application."
+        },
+        {
+          "keyword": "(VLCFAs)",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Very long-chain fatty acids (VLCFAs) are saturated and unsaturated fatty acids longer than 18 carbons (C18) in length, synthesized from long-chain fatty acid precursors in the endoplasmic reticulum by the action of a membrane-bound, multienzyme acyl-CoA elongase complex, and are implicated in peroxisomal disorders such as X-linked adrenoleukodystrophy (X-ALD) due to their accumulation from impaired peroxisomal beta-oxidation."
+        },
+        {
+          "keyword": "\u03b2-oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "\u03b2-oxidation is a metabolic process involving the degradation of fatty acids within mitochondria and peroxisomes, generating acetyl-CoA which enters the tricarboxylic acid cycle to produce ATP"
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "ABCD1 is a member of the ATP-binding cassette (ABC) transporter protein family, and one of four ABC transporters in the mammalian peroxisomal membrane, with other members being the adrenoleukodystrophy-related protein (ALDR, ABCD2), the 70-kDa peroxisomal membrane protein (PMP70, ABCD3), and the PMP70-related protein (P70R/PMP69, ABCD4), mutations in which cause X-linked adrenoleukodystrophy (ALD) by affecting the peroxisomal \u03b2-oxidation of very long chain fatty acids (VLCFAs)."
     },
     {
       "keyword": "dysfunction",
@@ -123,25 +158,25 @@
           "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
         },
         {
-          "keyword": "waxes",
+          "keyword": "saturated",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Waxes are primarily soluble long-chain aliphatic molecules found in the epicuticular and intracuticular layers of plants, playing a role in plant protection, structure, and biomass, and are also secreted by animals such as cats."
+          "definition": "Saturated refers to a state of being fully filled or having reached the maximum capacity, often used in contexts such as solutions, markets, or magnetic resonance."
         },
         {
-          "keyword": "sphingolipids",
+          "keyword": "unsaturated",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Sphingolipids are essential structural components of cellular membranes, enriched in lipid rafts, and implicated in signaling processes, with defects in their metabolism causing various diseases."
+          "definition": "Unsaturated conditions are considered in the analysis of network performance, transmission probability in communication networks, and the behavior of various systems and protocols, often leading to specific optimizations or adaptations."
         },
         {
-          "keyword": "triacylglycerols",
+          "keyword": "reticulum",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Triacylglycerols are esters of glycerol and fatty acids, used to estimate triacylglycerol levels in laboratory tests."
+          "definition": "The reticulum is a cellular organelle involved in protein synthesis and modification, particularly in the context of calcium cycling through the sarcoplasmic reticulum and overall regulation of cardiac function."
         },
         {
           "keyword": "complex",
@@ -152,7 +187,7 @@
         }
       ],
       "duplicate": false,
-      "definition": "(Very-long-chain fatty acids) are critical components found in cuticular waxes, sphingolipids, and triacylglycerols in higher plants, catalyzed by a membrane-bound enzymatic complex for biosynthesis."
+      "definition": "Very long-chain fatty acids (VLCFAs) are saturated and unsaturated fatty acids longer than 18 carbons (C18) in length, synthesized from long-chain fatty acid precursors in the endoplasmic reticulum by the action of a membrane-bound, multienzyme acyl-CoA elongase complex, and are implicated in peroxisomal disorders such as X-linked adrenoleukodystrophy (X-ALD) due to their accumulation from impaired peroxisomal beta-oxidation."
     }
   ],
   "definition": "Adrenoleukodystrophy is a genetic disorder characterized by mutations in the ATP-binding cassette sub-family D member1 (ABCD1) gene, leading to peroxisomal dysfunction, elevated very long chain fatty acids (VLCFAs) in plasma and tissue, and resulting in adrenal gland dysfunction and neurological deficits due to myelin sheath destruction around neurons."

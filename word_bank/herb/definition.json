@@ -1,10 +1,16 @@
 {
   "keyword": "herb",
-  "definition": "A plant used for its medicinal properties, as documented in various studies and traditional practices.",
+  "search_phrase": "herb",
+  "search_forms": [
+    "herb"
+  ],
+  "definition": "Herb is used in traditional Chinese medicine and for the extraction of active ingredients from plants.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "studies",
-    "practices"
-  ]
+    "Medicine",
+    "ingredients",
+    "extraction"
+  ],
+  "fix": "07 few-shot retry"
 }

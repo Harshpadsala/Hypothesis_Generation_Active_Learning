@@ -1,7 +1,187 @@
 {
   "keyword": "iron_dextran",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "anaphylaxis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "onset",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Onset refers to the initial occurrence or development of a particular event, condition, or phase in various contexts such as diseases, technological implementations, or natural processes."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "allergens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Allergens are substances that can trigger an immune response, leading to allergic reactions, and are commonly tested for in relation to conditions such as asthma, allergic rhinitis, and atopic dermatitis."
+        },
+        {
+          "keyword": "triggers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Triggers are events or conditions that initiate a process, response, or change, such as instabilities, system activations, or biological responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anaphylaxis is a severe, potentially life-threatening allergic reaction characterized by rapid onset and the involvement of multiple body systems, often triggered by exposure to allergens such as food, insect stings, or medications."
+    },
+    {
+      "keyword": "anemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        },
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery is the process of transporting goods or services from one location to another, often involving complex logistics and systems for optimization and efficiency."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+    },
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, signs refer to indicators or manifestations of a condition, process, or event, such as clinical signs in medicine or economic signs in market analysis."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality is a condition or occurrence that deviates from the norm or standard, often used to describe irregularities or malfunctions in various contexts such as medical conditions, climate patterns, or system responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    },
+    {
+      "keyword": "hemodialysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "circuit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A path or network through which an electric current flows, used in various contexts such as legal circuits, musical performances, medical procedures, and semiconductor manufacturing."
+        },
+        {
+          "keyword": "kidney",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The kidney is a vital organ responsible for filtering waste products from the blood and regulating electrolyte balance, blood pressure, and fluid balance in the body."
+        },
+        {
+          "keyword": "purification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
+        },
+        {
+          "keyword": "motors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Motors are mechanical devices that convert energy into motion, used in various applications such as electrical machines, sound generating systems, vehicle components, and temperature control systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hemodialysis is a medical application that uses an extracorporeal circuit and an artificial kidney to replace kidney function, involving blood purification and reinjection into the patient, often utilizing stepper motors for blood pump control."
+    }
+  ],
+  "definition": "Iron dextran is a formulation used for intravenous iron therapy, associated with a higher rate of anaphylaxis compared to other IV iron products, and utilized in various clinical scenarios including treatment of iron deficiency anemia, restless legs syndrome, and as a component in certain experimental studies."
 }

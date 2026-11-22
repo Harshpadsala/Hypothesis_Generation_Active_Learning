@@ -3,26 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "agonist",
+      "keyword": "secretagogue",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
         },
         {
-          "keyword": "receptor",
+          "keyword": "secretion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
+        },
+        {
+          "keyword": "stimulate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "stimulate is to encourage or prompt an action, development, or occurrence in various contexts such as scientific research, system optimization, or behavioral responses."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "A secretagogue is a substance that stimulates the secretion of another substance, such as hormones or enzymes."
     },
     {
       "keyword": "deficiency",
@@ -68,48 +89,48 @@
       "definition": "Deficiency refers to a lack or insufficiency, often addressed by introducing new methods, algorithms, or modifications to overcome specific shortcomings in various scientific and technical contexts."
     },
     {
-      "keyword": "adult",
+      "keyword": "test",
       "depth": 2,
       "children": [
         {
-          "keyword": "maturity",
+          "keyword": "performance",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Maturity refers to the state of being fully developed or fully grown, often used to describe the advancement or sophistication of technologies, systems, or concepts."
+          "duplicate": true,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
         },
         {
-          "keyword": "growth",
+          "keyword": "reliability",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+          "definition": "Reliability refers to the consistency and dependability of measurement results, assessed through test-retest reliability, inter-rater reliability, and validity in various contexts such as sleep bruxism detection, audiometric assessments, and blood lead level measurements."
         },
         {
-          "keyword": "development",
+          "keyword": "academic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+          "definition": "Academic refers to the pursuit of knowledge, typically within an educational institution, focusing on research, teaching, and scholarly activities across various disciplines."
         },
         {
-          "keyword": "parenting",
+          "keyword": "medical",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Parenting is the practice of guiding and nurturing the growth, development, and well-being of children and adolescents, encompassing a range of activities from child-rearing and education to the management of family dynamics and the use of technology for support."
+          "definition": "Medical refers to the design and application of technologies and systems for healthcare, including wireless communication standards in medical industries, digital twin medical microrobots, tele-operation in medical robotics, microgrid control in healthcare facilities, and medical applications of smart materials and actuators."
         },
         {
-          "keyword": "adulthood",
+          "keyword": "technical",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Adulthood is a stage of life characterized by the transition from childhood to a more independent and mature phase, often associated with significant social, economic, and personal milestones."
+          "definition": "Technical refers to methods, procedures, or specific aspects related to the practical application of scientific and engineering principles in various fields."
         }
       ],
       "duplicate": false,
-      "definition": "An individual who has reached maturity and is fully grown, often associated with specific roles, responsibilities, or stages in life such as professional development, parenting, or legal adulthood."
+      "definition": "test is a procedure for evaluating, demonstrating, or ascertaining the quality, performance, or reliability of something, often used in academic, medical, or technical contexts."
     }
   ],
-  "definition": "Macimorelin is an orally active ghrelin receptor agonist approved for the diagnosis of adult growth hormone deficiency (AGHD) in the United States."
+  "definition": "Macimorelin is an orally active growth hormone (GH) secretagogue approved for the diagnosis of adult growth hormone deficiency (AGHD) and is considered an alternative to the insulin tolerance test (ITT) for measuring stimulated GH levels."
 }

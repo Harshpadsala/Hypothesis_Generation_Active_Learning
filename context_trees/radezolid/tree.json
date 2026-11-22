@@ -39,7 +39,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "MRSE refers to methicillin-resistant Staphylococcus epidermidis, a bacterial strain that exhibits resistance to methicillin and is identified in clinical studies."
+          "definition": "MRSE refers to manifest refraction spherical equivalent, a measure used to assess refractive error in ophthalmology."
         }
       ],
       "duplicate": false,
@@ -75,59 +75,9 @@
       "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
-      "keyword": "RRBP1",
+      "keyword": "linezolid-resistant",
       "depth": 2,
       "children": [
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "reticulum",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The reticulum is a cellular organelle involved in protein synthesis and modification, particularly in the context of calcium cycling through the sarcoplasmic reticulum and overall regulation of cardiac function."
-        },
-        {
-          "keyword": "dynamics",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
-        },
-        {
-          "keyword": "progression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
-        }
-      ],
-      "duplicate": false,
-      "definition": "RRBP1 is a ribosome-binding protein involved in ER stress and mitochondrial dynamics, associated with various cellular processes and implicated in cancer progression, diabetes, and Alzheimer's disease pathology."
-    },
-    {
-      "keyword": "cisplatin-resistance",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "cisplatin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
-        },
         {
           "keyword": "resistance",
           "depth": 3,
@@ -136,59 +86,88 @@
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
         },
         {
-          "keyword": "cells",
+          "keyword": "aureus",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+          "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
         },
         {
-          "keyword": "repair",
+          "keyword": "faecium",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
-        },
-        {
-          "keyword": "apoptosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+          "definition": "faecium is a bacterium that is part of the ESKAPE group of pathogens, known for acquiring resistance against multiple frontline antibiotics and posing a serious public health threat."
         }
       ],
       "duplicate": false,
-      "definition": "Cisplatin-resistance refers to the acquired ability of cancer cells, such as ovarian cancer cells and lung adenocarcinoma cells, to withstand the cytotoxic effects of cisplatin, often involving mechanisms like enhanced DNA repair, altered drug uptake, and changes in apoptotic pathways."
+      "definition": "Linezolid-resistant clinical isolates and treatment failures have been reported, necessitating careful use of linezolid to prevent widespread oxazolidinone resistance."
     },
     {
-      "keyword": "OSCC",
+      "keyword": "formation",
       "depth": 2,
       "children": [
         {
-          "keyword": "carcinoma",
+          "keyword": "grids",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+          "definition": "Grids are utilized in various contexts, including power distribution systems, experimental setups, and data analysis, to manage, control, or analyze different parameters such as voltage, biological samples, or data points."
         },
         {
-          "keyword": "malignancy",
+          "keyword": "sets",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Malignancy is a term used to describe a range of diseases characterized by uncontrolled cell growth and the potential to invade or spread to other parts of the body, as exemplified by cholangiocarcinoma (CCA) being a malignant neoplasm of the biliary duct system."
+          "definition": "Sets are collections of distinct entities grouped for a specific purpose, such as testing mechanical properties of composites, fabricating transistors, or analyzing genetic variability."
         },
         {
-          "keyword": "aberrations",
+          "keyword": "words",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Aberrations refer to deviations from the norm, including structural and chromosomal irregularities in cells, optical distortions in imaging, and unexpected variations in environmental conditions or system operations."
+          "definition": "words are elements of language used to convey meaning, often in written or spoken form."
+        },
+        {
+          "keyword": "particles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Particles are small localized objects of matter that are often involved in physical processes, such as being visible in a thundercloud as projectiles, forming ice particles around mud, being used in scientific experiments to visualize flow patterns, and being components of chemical compounds and structures."
+        },
+        {
+          "keyword": "currents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Currents refer to the flow of charged particles, typically electrons, through a conductor or medium, often characterized by their direction, velocity, and magnitude."
         }
       ],
       "duplicate": false,
-      "definition": "OSCC refers to oral squamous cell carcinoma, a common oral malignancy often preceded by potentially malignant disorders and associated with various molecular genetic aberrations."
+      "definition": "Formation involves creating map grids and converting text data sets to attribute words using SuperMap DeskPro, as well as developing methods for image formation of magnetic particles or electric currents by detecting magnetic signals modulated by sounds, and establishing virtual MIMO unicast, SM multicast, and SM unicast channels between AR devices."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     }
   ],
-  "definition": "Radezolid is an oxazolidinone antibiotic that represses the expression of RRBP1, inducing cisplatin-mediated cell death in chemoresistant OSCC."
+  "definition": "Radezolid is a novel oxazolidinone antibiotic that demonstrates activity against linezolid-resistant strains and inhibits peptide bond formation in a context-specific manner, showing promise in overcoming certain resistance mechanisms in bacteria."
 }

@@ -1,7 +1,187 @@
 {
   "keyword": "conestat_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "protein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+    },
+    {
+      "keyword": "C1INH",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "kallikrein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kallikrein is a serine protease involved in the activation of the kallikrein-kinin system, which plays roles in blood pressure regulation, inflammation, and tissue repair."
+        },
+        {
+          "keyword": "angioedema",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hereditary angioedema is an autosomal dominant disease caused by a quantitative or functional defect in C1-esterase inhibitor (C1-INH), presenting with episodes of angioedema which can be life-threatening."
+        },
+        {
+          "keyword": "bradykinin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bradykinin is a peptide that mediates various physiological processes, including vasodilation and inflammation, and its effects can be modulated by factors such as endothelial presence and nitric oxide synthesis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "C1INH is a serine proteinase inhibitor that regulates plasma kallikrein and is deficient in hereditary angioedema, leading to overproduction of bradykinin and subsequent edema."
+    },
+    {
+      "keyword": "angioedema",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "C1-INH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C1-INH is a serine protease inhibitor and major regulator of the contact activation pathway as well as the classical and lectin complement pathways, known to be a highly glycosylated plasma glycoprotein."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hereditary angioedema is an autosomal dominant disease caused by a quantitative or functional defect in C1-esterase inhibitor (C1-INH), presenting with episodes of angioedema which can be life-threatening."
+    },
+    {
+      "keyword": "HAE",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Angioedema",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hereditary angioedema is an autosomal dominant disease caused by a quantitative or functional defect in C1-esterase inhibitor (C1-INH), presenting with episodes of angioedema which can be life-threatening."
+        },
+        {
+          "keyword": "emission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Emission is the release or discharge of energy, particles, or waves, especially as a product of a particular process or activity."
+        },
+        {
+          "keyword": "galaxies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Galaxies are large systems of stars, dust, and dark matter, often hosting nuclear star clusters or massive black holes, with varying structures and hosting diverse stellar populations."
+        },
+        {
+          "keyword": "excess",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "excess is the part of the sum of the squared signals from the M error transducers that exceeds the minimum obtainable mean square error."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HAE refers to Hereditary Angioedema, a genetic disorder characterized by episodic swelling, and Halpha emitter (HAE) candidates, which are galaxies with excess emission in the 3.6um band due to Halpha radiation."
+    },
+    {
+      "keyword": "attacks",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cyber-attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyber-attacks can introduce harmful threats to patients, device components, and functionality, occurring due to malicious activities, human error, or non-optimal operations."
+        },
+        {
+          "keyword": "tubes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tubes are used in various contexts such as air sampling, medical procedures, vehicular control, and scientific experiments for measurement, data collection, and system control."
+        },
+        {
+          "keyword": "hurdles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hurdles refer to the challenges and obstacles encountered in various contexts, such as achieving residency in medicine, overcoming technical and social barriers for migrant families, addressing the complexities of medical research and treatment, and the difficulties in implementing and optimizing technological solutions."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        },
+        {
+          "keyword": "deposition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deposition refers to the geological process where sediments, soil, and rocks are added to a landform, as well as the process in atomic layer deposition where thin films are created on substrates."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Deliberate cyber-attacks on microgrids due to high reliance on communication networks, attacks on heating tubes in production processes, corrosive attacks on materials, and various other forms of attacks affecting different systems and materials"
+    }
+  ],
+  "definition": "Conestat alfa (Ruconest, rhC1INH) is the first recombinant human C1 inhibitor protein (C1INH) for the treatment of acute attacks of hereditary angioedema (HAE)."
 }

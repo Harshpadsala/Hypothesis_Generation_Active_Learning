@@ -1,11 +1,14 @@
 {
   "keyword": "community",
-  "definition": "A collective of individuals engaged in shared activities or interests, often within a specific geographical area or organization, as referenced in studies on public health, control systems, and social dynamics.",
+  "search_phrase": "community",
+  "search_forms": [
+    "community"
+  ],
+  "definition": "Community refers to a set of artistic and social characteristics of a unique theatrical style as exemplified by the 'Shubra Bakhoum' troupe.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "health",
-    "systems",
-    "dynamics"
-  ]
+    "style"
+  ],
+  "fix": "07 few-shot retry"
 }

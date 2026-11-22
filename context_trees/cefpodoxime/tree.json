@@ -158,6 +158,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "cephalosporin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cephalosporin is a class of antibiotics characterized by their broad-spectrum activity against various bacterial infections, typically administered orally or intravenously, and used for prophylaxis during surgeries."
+        },
+        {
           "keyword": "moiety",
           "depth": 3,
           "children": [],
@@ -165,15 +172,15 @@
           "definition": "moiety refers to a section of the same tribe that is considered profane and is responsible for base tasks, contrasting with the sacred section within the same tribe."
         },
         {
-          "keyword": "cephalosporin",
+          "keyword": "bacteria",
           "depth": 3,
           "children": [],
           "duplicate": true,
-          "definition": "Cephalosporin is a class of antibiotics characterized by their broad-spectrum activity against various bacterial infections, typically administered orally or intravenously, and used for prophylaxis during surgeries."
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
         }
       ],
       "duplicate": false,
-      "definition": "Thiadiazolylethenyl is a unique moiety at the 3 position of a novel oral cephalosporin."
+      "definition": "Thiadiazolylethenyl is a unique moiety at the 3 position of a novel oral cephalosporin, characterized by its activity against gram-positive bacteria."
     }
   ],
   "definition": "Cefpodoxime is a broad-spectrum cephalosporin antibiotic indicated for respiratory tract infections, with a unique thiadiazolylethenyl moiety at the 3 position, showing high activity against gram-positive bacteria and resistance to various antimicrobials."

@@ -46,40 +46,40 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "EGFR",
+      "keyword": "HER1",
       "depth": 2,
       "children": [
         {
-          "keyword": "receptor",
+          "keyword": "kinase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
-          "keyword": "repeats",
+          "keyword": "family",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Repeats is a process or action that is performed or occurs again in a sequential or cyclic manner."
+          "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
         },
         {
-          "keyword": "mutations",
+          "keyword": "proliferation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
         },
         {
-          "keyword": "cancer",
+          "keyword": "differentiation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
         }
       ],
       "duplicate": false,
-      "definition": "EGFR is a transmembrane receptor with an extracellular domain containing 34 epidermal growth factor repeats, commonly mutated in various cancers."
+      "definition": "HER1, also known as EGFR, is a transmembrane receptor tyrosine kinase that belongs to the EGFR family and regulates cell proliferation, survival, and differentiation."
     },
     {
       "keyword": "HER2",
@@ -97,13 +97,13 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A fundamental unit of heredity that is transferred from parent to offspring and determines some characteristic of the offspring."
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
         },
         {
           "keyword": "cancer",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         },
         {
@@ -125,7 +125,7 @@
           "keyword": "family",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "A family is a group of related entities or individuals, such as a family of algorithms, power converters, or sensor types."
         },
         {
@@ -140,27 +140,48 @@
       "definition": "HER4, also known as ErbB4, is a member of the epidermal growth factor receptor family that regulates cell survival, proliferation, adhesion, and differentiation."
     },
     {
-      "keyword": "activity",
+      "keyword": "shrinkage",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "data",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
         },
         {
-          "keyword": "goal",
+          "keyword": "analyses",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Analyses is the systematic examination of data or materials to discover, interpret, and understand their nature, properties, or significance, often involving numerical or statistical evaluation."
+        },
+        {
+          "keyword": "nanowires",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanowires are one-dimensional nanostructures with high aspect ratios, used for their unique physical and chemical properties in various applications including electronics, optoelectronics, and as reinforcement agents in hydrogels."
+        },
+        {
+          "keyword": "genes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genes are represented as binary sequences in computational models, which are converted into decimal variables according to specific constraints for further analysis."
+        },
+        {
+          "keyword": "evolution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Evolution is the process of gradual development or change over time, as exemplified by the historical progression of the Stanley Cup and the Hall of Fame, the advancement of power electronics for renewable energy integration, the development of various scientific and technological techniques, and the evolution of measurement technology for structural monitoring."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "Shrinkage refers to the reduction in size or volume of an object or tissue, often due to loss of moisture, thermal contraction, or structural changes, as observed in various biological and material contexts."
     }
   ],
-  "definition": "Varlitinib is a potent, reversible, small molecule pan-HER inhibitor that selectively binds to EGFR, HER2, and HER4, demonstrating anti-tumor activity in various cancer types and being investigated for therapeutic potential in combination with other drugs."
+  "definition": "Varlitinib is a potent, reversible, small molecule pan-HER inhibitor that selectively binds to HER1, HER2, and HER4, demonstrating efficacy in preclinical BTC models and clinical activity in phase I trials, with significant tumor shrinkage observed in BTC patients."
 }

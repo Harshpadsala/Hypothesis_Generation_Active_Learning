@@ -57,30 +57,36 @@
           "definition": "Terminase is a protein complex involved in the packaging of viral DNA into capsids, with specific roles in recognizing viral DNA, cleaving concatemeric DNA, and signaling the termination of DNA packaging."
         },
         {
-          "keyword": "Letermovir",
+          "keyword": "pUL89",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Letermovir is a terminase inhibitor with a unique mechanism of action, targeting the pUL56 viral terminase subunit complex to prevent cleavage of long DNA concatemers, resulting in production of noninfectious particles."
+          "definition": "The small terminase subunit pUL89 of human cytomegalovirus (HCMV) is thought to be required for cleavage of viral DNA into unit-length genomes in the cleavage/packaging process."
         },
         {
-          "keyword": "cleavage",
+          "keyword": "MHC-I",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Cleavage refers to the process of cutting or splitting something, particularly in the context of materials science, biology, and medicine, where it denotes the separation of a substance into parts or the breaking of bonds within a molecule."
+          "definition": "MHC-I refers to a class of major histocompatibility complex proteins encoded by polymorphic genes, noncovalently associated with invariant \u03b22-microglobulin, and presenting peptides derived from cellular proteins for recognition by MHC-I-restricted cytotoxic T lymphocytes."
         },
         {
-          "keyword": "concatomers",
+          "keyword": "processing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "status": "failed",
-          "definition": null
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "packaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Packaging refers to the process of enclosing or protecting products, particularly in the context of industrial devices, food products, and pharmaceuticals, often involving methods such as sterilization, containment, and transportation."
         }
       ],
       "duplicate": false,
-      "definition": "pUL56 is a subunit of the viral terminase complex in herpesviruses that interacts with pUL89 and is targeted by the terminase inhibitor Letermovir, preventing the cleavage of long DNA concatomers and leading to the production of noninfectious particles."
+      "definition": "pUL56 is a viral terminase subunit essential for herpesvirus DNA processing and packaging, interacting with pUL89 and potentially pUL51, and implicated in the downregulation of cell surface MHC-I."
     },
     {
       "keyword": "CMV",
@@ -91,7 +97,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A biological agent that can infect organisms and cause disease, often studied through models of transmission dynamics, detection methods, and impacts on health systems"
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
         },
         {
           "keyword": "infection",

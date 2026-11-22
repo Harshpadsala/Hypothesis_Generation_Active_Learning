@@ -3,83 +3,40 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "SPECT",
+      "keyword": "radioligand",
       "depth": 2,
       "children": [
         {
-          "keyword": "rays",
+          "keyword": "labeled",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Rays are distinct paths of electromagnetic radiation used in various applications such as medical imaging, solar energy collection, and material analysis."
+          "definition": "Labeled refers to the process of marking or tagging biological molecules, cells, or tissues with a detectable label, such as radioactive isotopes or fluorescent tags, for the purpose of tracking, quantification, or visualization in various experimental procedures."
         },
         {
-          "keyword": "imaging",
+          "keyword": "ligand",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+          "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
         },
         {
-          "keyword": "flow",
+          "keyword": "binding",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
         },
         {
-          "keyword": "function",
+          "keyword": "receptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
         }
       ],
       "duplicate": false,
-      "definition": "SPECT is a medical imaging technique that uses gamma rays and a special camera to create pictures of organs, tissues, or cells in the body, often used to evaluate blood flow and function."
-    },
-    {
-      "keyword": "PET",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Tomography",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tomography is a diagnostic imaging technique that involves the reconstruction of three-dimensional images from a series of two-dimensional projections, typically using X-ray computed tomography or magnetic resonance imaging, to evaluate internal structures such as the spine, vitreoretinal diseases, and atherosclerotic plaques."
-        },
-        {
-          "keyword": "tracers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tracers are substances used to follow the path of a process, to understand its mechanism, or to detect their presence, often utilized in medical imaging, environmental studies, and material science."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "encryption",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Encryption is the process of converting information or data into a code, especially to prevent unauthorized access, as evidenced by its application in symmetric encryption schemes, block cipher technology, and the use of keys for secure transmission."
-        }
-      ],
-      "duplicate": false,
-      "definition": "In the context of medical imaging, PET refers to Positron Emission Tomography, a non-invasive diagnostic technique that utilizes radioactive tracers to visualize metabolic processes in the body, particularly brain function and the detection of diseases such as cancer, heart disease, and brain disorders. In the realm of secure communications, PET denotes two secure protocols, Private Equality Test and Private Batch Equality Test, which employ somewhat homomorphic encryption for secure comparisons of l-bit integers."
+      "definition": "A radioligand is a radioactively labeled ligand used in molecular biology and pharmacology to study the binding to receptors, enzymes, or other proteins."
     },
     {
       "keyword": "transporter",
@@ -111,34 +68,84 @@
       "definition": "A transporter is a device or mechanism for moving goods, materials, or people from one location to another, often integral to manufacturing systems, robotics, and logistics."
     },
     {
-      "keyword": "binding",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "connection",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "contiguous",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "interaction",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "striatum",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ganglia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ganglia refers to a collection of nerve cell bodies, typically linked by synapses, forming a discrete discrete cluster in the peripheral nervous system and often associated with a specific function or region."
+        },
+        {
+          "keyword": "dopamine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dopamine is a neurotransmitter responsible for the communication between parts of the brain associated with the control and fluency of body movements, and is involved in various physiological and psychological processes, including the modulation of reward and pleasure systems."
+        },
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The striatum is a subcortical structure involved in various functions, including motor control and cognitive processes, and is a key component of the basal ganglia."
     }
   ],
-  "definition": "Altropane is a SPECT or PET imaging probe for dopamine neurons, used to measure dopamine transporter binding in the brain."
+  "definition": "Altropane is a radioligand with high affinity and selectivity for dopamine transporters (DATs) in the striatum, used as a SPECT imaging agent to assess DAT levels in various neurological conditions."
 }

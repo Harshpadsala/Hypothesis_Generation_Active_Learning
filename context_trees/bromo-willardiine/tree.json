@@ -89,35 +89,6 @@
       "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
     },
     {
-      "keyword": "cortex",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "brain",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
-        },
-        {
-          "keyword": "control",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
-        },
-        {
-          "keyword": "processing",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
-        }
-      ],
-      "duplicate": false,
-      "definition": "cortex is a region of the brain involved in various high-level functions, including cognitive control and sensory processing"
-    },
-    {
       "keyword": "mice",
       "depth": 2,
       "children": [
@@ -152,7 +123,36 @@
       ],
       "duplicate": false,
       "definition": "Mice are used in research as models for studying various biological processes, genetic disorders, and the effects of treatments, including cardiac metabolism, diabetes, and urinary tract infections."
+    },
+    {
+      "keyword": "administration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hosting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
     }
   ],
-  "definition": "Bromo-willardiine is a compound that exhibits neuroprotective effects against lesions induced by its injection into the cortex or white matter of mice."
+  "definition": "Bromo-willardiine is a compound that exhibits neuroprotective effects against lesions induced by its own administration in mouse models."
 }

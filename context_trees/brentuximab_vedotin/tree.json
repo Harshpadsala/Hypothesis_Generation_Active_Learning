@@ -1,7 +1,79 @@
 {
   "keyword": "brentuximab_vedotin",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "conjugate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biology is extensively investigated in many practical processes, including biology, pharmacy, multi-agent systems, network control, and other fields due to the importance and wide application of positive systems."
+        },
+        {
+          "keyword": "immunization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunization is a strategy to identify influential nodes in a complex network for disease spreading, virus infection, and rumor containment, and involves centrality measures to raise the epidemic threshold."
+        },
+        {
+          "keyword": "vaccines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccines are substances used to stimulate the production of antibodies and provide immunity to specific diseases."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "dye",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dye is a substance used to change the color of fabric, ink, or other materials, often used in printing, textile dyeing, and scientific experiments for visualization purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
+    },
+    {
+      "keyword": "lymphoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "lymphocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+    }
+  ],
+  "definition": "Brentuximab vedotin is a CD30-directed antibody-drug conjugate approved for the treatment of relapsed Hodgkin lymphoma and systemic anaplastic large cell lymphoma, and has shown efficacy in other CD30-expressing lymphomas."
 }

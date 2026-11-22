@@ -1,13 +1,15 @@
 {
   "keyword": "pelitinib",
-  "definition": "Pelitinib is an irreversible epidermal growth factor receptor tyrosine kinase inhibitor that has shown strong inhibitory effects in cancer cell lines and xenograft models, particularly in cells with downregulated RNF43 and PWWP2B expression, and is associated with the inhibition of cancer cell migration, invasion, and metalloprotease activities.",
+  "search_phrase": "pelitinib",
+  "search_forms": [
+    "pelitinib"
+  ],
+  "definition": "Pelitinib is an irreversible tyrosine kinase inhibitor that has shown strong inhibitory effects on cancer cell lines and is a candidate drug for non-small cell lung cancer (NSCLC) and gastric cancer, with potential roles in inhibiting EGFR and other pathways.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "inhibitor",
-    "lines",
-    "models",
-    "RNF43",
-    "PWWP2B"
+    "cancer",
+    "EGFR"
   ]
 }

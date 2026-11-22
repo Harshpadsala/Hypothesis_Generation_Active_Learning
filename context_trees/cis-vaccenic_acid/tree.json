@@ -1,7 +1,137 @@
 {
   "keyword": "cis-vaccenic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "desaturase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "\u03946-desaturase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "\u03946-desaturase is an enzyme involved in the biosynthesis of highly unsaturated fatty acids, sensitive to levels of specific fatty acids in testis, and associated with the synthesis of docosahexaenoic acid (DHA) and other polyunsaturated fatty acids."
+        },
+        {
+          "keyword": "\u03945-desaturase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "\u03945-desaturase is an enzyme associated with a deficiency in \u03946-desaturation, characterized by a significant decrease in \u03946-desaturase mRNA content in certain cultures, and linked to low levels of AA in tissues like vesicular gland."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Desaturase is an enzyme that catalyzes the introduction of double bonds into fatty acid chains, specifically involved in the \u03946 and \u03945 desaturation processes."
+    },
+    {
+      "keyword": "bond",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "link",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Link is a connection or relationship between entities, as used in various contexts such as optical interconnects, magnetic flux generation, and historical migration patterns."
+        },
+        {
+          "keyword": "entities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Entities refer to distinct components, structures, or units such as micro bumps in TSV interposer packages, entities in a three-dimensional finite element mode, or different weights in control design algorithms."
+        },
+        {
+          "keyword": "boards",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Printed circuit boards are utilized in various applications, including high-bit-rate optical interconnection and sensor fabrication, with potential scalability and low production costs."
+        },
+        {
+          "keyword": "robots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Robots are becoming more incorporated into our society to perform routine tasks in research and the workforce, offering consistency, repetition, and longevity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+    },
+    {
+      "keyword": "orientation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "graph",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Graph is a visual representation of data, showing the relationship between different variables, typically with variables plotted on the x and y axes."
+        },
+        {
+          "keyword": "alignment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alignment refers to the process of adjusting the positioning of elements to correspond with each other, as observed in quantum key distribution protocols, molecular alignment in biological systems, and the alignment of reference frames in quantum key distribution to avoid experimental imperfections."
+        },
+        {
+          "keyword": "positioning",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Positioning refers to the strategic placement or alignment of objects, systems, or elements in a specific location or orientation, often to optimize performance, accuracy, or functionality."
+        },
+        {
+          "keyword": "control",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Control is the act of managing or influencing the behavior or growth of something, often to achieve a specific outcome or maintain order."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Orientation refers to the alignment or positioning of an object or system, often in a specific direction or path, and is a critical factor in various scientific and technical contexts such as graph theory, medical diagnostics, and network management."
+    }
+  ],
+  "definition": "cis-vaccenic acid is a fatty acid recognized for its requirement for a \u03949 double bond in the cis orientation as a substrate for the A. castellanii desaturase enzyme"
 }

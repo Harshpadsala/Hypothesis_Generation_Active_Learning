@@ -1,7 +1,201 @@
 {
   "keyword": "bulgecin_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "product",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transformer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transformer is a device that converts electrical energy from one form to another, typically used in applications such as powering washing machines or facilitating communication in AI chatbots like ChatGPT."
+        },
+        {
+          "keyword": "waveguides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waveguides are structures used to guide electromagnetic waves, optical fibers, or acoustic waves, with applications in telecommunications, sensing, and integrated circuits."
+        },
+        {
+          "keyword": "technologies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
+    },
+    {
+      "keyword": "mesoacidophila",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Pseudomonas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pseudomonas is a genus of bacteria that includes species such as Pseudomonas aeruginosa and Pseudomonas mallei, known for causing diseases in humans, horses, and cats, and being involved in various research studies including antibiotic resistance, biofilm formation, and environmental interactions."
+        },
+        {
+          "keyword": "synthase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
+        },
+        {
+          "keyword": "isomerization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Isomerization is a chemical process involving the rearrangement of bonds within a molecule to form an isomer, often affecting the molecule's physical and chemical properties."
+        },
+        {
+          "keyword": "trehalulose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Trehalulose is a disaccharide produced by the enzymatic conversion of sucrose, characterized by an \u03b1-(1 \u2192 1) glucose-fructose glycosidic linkage, and known for its anticarious properties and low glycemic index."
+        },
+        {
+          "keyword": "isomaltulose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A disaccharide composed of glucose and fructose, isomaltulose is known for suppressing rapid elevation of blood glucose level and excess secretion of insulin."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mesoacidophila refers to a strain of Pseudomonas, specifically Pseudomonas mesoacidophila MX-45, which is known for producing trehalulose and isomaltulose through the action of trehalulose synthase, with a high yield of trehalulose."
+    },
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "\u03b2-lactams",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "penicillins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Penicillins are a class of antibiotics used to treat various bacterial infections, characterized by their ability to inhibit the synthesis of bacterial cell walls and are effective against Gram-positive bacteria, with some resistance noted in certain strains."
+        },
+        {
+          "keyword": "cephalosporins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cephalosporins are a class of \u03b2-lactam antibiotics used to treat a variety of infections, characterized by their broad antimicrobial spectrum against Gram-positive and Gram-negative bacteria, and their resistance to \u03b2-lactamases through the use of novel \u03b2-lactam moieties."
+        },
+        {
+          "keyword": "monobactams",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monobactams are a class of synthetic, monocyclic beta-lactam antimicrobial agents, active against gram-negative organisms, and include aztreonam, which hydrolyzes only carbapenems and shows very poor activity against penicillins and cephalosporins."
+        },
+        {
+          "keyword": "\u03b2-lactamases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "\u03b2-lactamases are enzymes produced by bacteria, such as Acinetobacter spp., that confer resistance to \u03b2-lactam antibiotics through hydrolyzing the antibiotic's \u03b2-lactam ring, with carbapenemases and metallo\u03b2-lactamases being the most prevalent types, particularly the New Delhi metallo-\u03b2-lactamases (NDM) in Acinetobacter baumannii."
+        }
+      ],
+      "duplicate": false,
+      "definition": "\u03b2-lactams are a class of antibiotics that include penicillins, cephalosporins, and monobactams, known for their activity against a wide range of bacteria and resistance to many \u03b2-lactamases."
+    },
+    {
+      "keyword": "PBP3",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "transpeptidase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transpeptidase is an enzyme involved in cell wall biosynthesis in bacteria, sensitive to penicillin, and used as a marker for liver function and muscle damage."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "PBP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PBP is a protein that functions as a negative transcriptional regulator of chivosazol biosynthesis and interacts with various transcriptional coactivators."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PBP3 is an essential high molecular weight class B penicillin binding protein with transpeptidase activity, primarily targeted by extended-spectrum \u03b2-lactamases (ESCs), and mutations in this protein are associated with \u03b2-lactam resistance."
+    }
+  ],
+  "definition": "bulgecin A is a natural product of Pseudomonas mesoacidophila and a lytic transglycosolase inhibitor that works synergistically with \u03b2-lactams targeting PBP3 for Enterobacteriaceae."
 }

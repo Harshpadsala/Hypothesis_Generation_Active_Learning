@@ -29,6 +29,13 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        },
+        {
           "keyword": "receptor",
           "depth": 3,
           "children": [],
@@ -36,79 +43,58 @@
           "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         },
         {
-          "keyword": "proliferation",
+          "keyword": "IGF-1",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
+          "definition": "IGF-1 is a hormone involved in cell growth and development, particularly associated with the regulation of the insulin-like growth factor-1 receptor pathway and implicated in various physiological processes and diseases."
         },
         {
-          "keyword": "survival",
+          "keyword": "IGF-2",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Survival refers to the ability to continue existing or recovering from adverse conditions, often following a biological, ecological, or mechanical challenge."
+          "definition": "IGF-2 is a protein with structural similarity to insulin, involved in cell growth regulation through the IGF system, and plays a role in various physiological processes and pathologies including cancer, hypoglycemia, and bone growth."
         },
         {
-          "keyword": "differentiation",
+          "keyword": "signaling",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Differentiation is the process of distinguishing or classifying different entities, such as cell types, traffic classes, or service priorities, based on specific characteristics or criteria."
-        },
-        {
-          "keyword": "malignancies",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Malignancies refer to various forms of cancer, including hematologic, solid tumors, and malignant neoplasms that can arise in different organs and tissues, often characterized by uncontrolled cell growth and potential to invade or spread to other parts of the body."
+          "definition": "Signaling refers to the process of conveying information through controlled signals, often used in various contexts such as communication systems, control mechanisms, and data transmission protocols."
         }
       ],
       "duplicate": false,
-      "definition": "IGF-1R is a receptor involved in the proliferation, survival, and differentiation of various cell types and is implicated in the occurrence and development of multiple types of malignancies, potentially serving as a predictive biomarker for radiosensitivity in certain cancers."
+      "definition": "IGF-1R is a transmembrane receptor tyrosine kinase that mediates insulin-like growth factor I (IGF-1) and IGF-2 signaling, involved in cellular processes such as proliferation, survival, and mitogenesis, and implicated in cancer development and acquired resistance to therapies."
     },
     {
       "keyword": "(TED)",
       "depth": 2,
       "children": [
         {
-          "keyword": "Devices",
+          "keyword": "technology",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Devices are tools or instruments used for specific purposes, particularly in the context of medical applications, electronics, and experimental setups, to facilitate processes, measurements, or treatments."
+          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
         },
         {
-          "keyword": "trawl",
+          "keyword": "entertainment",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Trawl is a method of fishing that involves dragging a net through the water, either at the surface or at a specified depth, to catch marine organisms."
+          "definition": "Entertainment encompasses activities and products designed to provide pleasure, amusement, and enjoyment, including leisure, sports, digital media, and games."
         },
         {
-          "keyword": "bycatch",
+          "keyword": "design",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bycatch refers to non-target species and individuals caught unintentionally in fishing gear, often resulting in high oscillations in species composition and ecological descriptors over time, with a pattern of having few common and abundant species and a large number of rare, infrequent species across various study sites."
-        },
-        {
-          "keyword": "organisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
-        },
-        {
-          "keyword": "turtles",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Turtles are a diverse group of reptiles that include both terrestrial and aquatic species, such as sea turtles and freshwater turtles."
+          "definition": "Design refers to the intentional creation or planning of systems, structures, or processes, often with specific objectives or functions in mind."
         }
       ],
       "duplicate": false,
-      "definition": "(TED) refers to Turtle Exclusion Devices, which are selective shrimp trawl devices designed to reduce bycatch and mortality of large-scale marine organisms, especially sea turtles, in tropic shrimp trawl fisheries."
+      "definition": "TED refers to Technology, Entertainment, Design, a concept that encompasses the integration of technological innovation, entertainment, and design principles."
     },
     {
       "keyword": "dysfunction",

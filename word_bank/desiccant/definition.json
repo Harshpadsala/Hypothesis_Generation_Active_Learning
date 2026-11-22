@@ -1,13 +1,15 @@
 {
   "keyword": "desiccant",
-  "definition": "A substance used to absorb moisture and maintain dryness, commonly employed in various applications such as preserving biological samples, cooling systems, and pest control.",
+  "search_phrase": "desiccant",
+  "search_forms": [
+    "desiccant"
+  ],
+  "definition": "Desiccant is a substance used to induce or sustain a state of dryness in its vicinity by absorbing moisture.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "absorption",
-    "maintenance",
-    "preservation",
-    "systems",
-    "control"
-  ]
+    "dryness"
+  ],
+  "fix": "07 few-shot retry"
 }

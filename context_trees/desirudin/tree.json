@@ -3,40 +3,40 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "eliminated",
+      "keyword": "hirudin",
       "depth": 2,
       "children": [
         {
-          "keyword": "influence",
+          "keyword": "inhibitor",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "The term 'influence' refers to the effect or impact that various factors, parameters, or conditions have on different outcomes or processes, such as photon generation rate, laser line shape, quantum particle energy levels, or the performance of optical devices and systems."
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         },
         {
-          "keyword": "disease",
+          "keyword": "anticoagulant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
         },
         {
-          "keyword": "actions",
+          "keyword": "bivalirudin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "Bivalirudin is a direct thrombin inhibitor used in the cardiac intensive care unit when heparin is contraindicated due to heparin-induced thrombocytopenia and has a plasma half-life of 25 minutes."
         },
         {
-          "keyword": "changes",
+          "keyword": "thrombin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+          "definition": "Thrombin is a main enzyme of coagulation involved in the conversion of fibrinogen to fibrin, activation of factors in the coagulation cascade, and endothelial damage, inflammation, and platelet activation."
         }
       ],
       "duplicate": false,
-      "definition": "eliminated refers to the process of removing or getting rid of something, such as foreign influence, disease, or undesirable elements, often through specific actions or changes."
+      "definition": "Hirudin is a direct thrombin inhibitor, structurally and functionally unrelated to heparin, used as an anticoagulant, particularly in the form of bivalirudin, and has been approved for use in percutaneous coronary intervention."
     },
     {
       "keyword": "inhibitor",
@@ -82,63 +82,91 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "thromboembolism",
+      "keyword": "thrombosis",
       "depth": 2,
       "children": [
         {
-          "keyword": "clot",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A blood clot is a collection of blood that has changed from a liquid to a gel, forming a semi-solid mass that can obstruct blood vessels and lead to conditions such as deep vein thrombosis, pulmonary embolism, stroke, and myocardial infarction."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "vessel",
+          "keyword": "wall",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A vessel is a structure that can be used as a substitute for arteries, tolerating arterial pressure without aneurysm formation, as demonstrated by Carrel and Guthrie."
+          "definition": "wall is a physical structure that defines boundaries, supports functions, or is used as a reference point in various contexts including navigation, construction, and technology."
         },
         {
-          "keyword": "embolism",
+          "keyword": "retention",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Embolism refers to the obstruction of a blood vessel by a blood clot or other foreign matter circulating in the bloodstream, leading to complications such as pulmonary embolism, deep vein thrombosis, and arterial embolism."
+          "definition": "Retention refers to the maintenance or preservation of a particular state, condition, or characteristic, as evidenced by various applications including water retention in hydrographic studies, retention of nutrient salts and carbon fluxes, preservation of protein structure despite non-native disulfide bond formation, retention of effector stages and activated cells in the liver, retention of substance in a controlled fusion process, retention of cultural identity and memory practices, and retention of energy resources impact on the world economy."
+        },
+        {
+          "keyword": "oxidation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidation is a chemical reaction involving the transfer of electrons from one substance to another, often associated with the production of energy or the degradation of materials, as exemplified by the electrochemical oxidation of oxygen ions with hydrogen or carbon monoxide on the anode side in solid oxide fuel cells (SOFCs) to generate electricity."
+        },
+        {
+          "keyword": "modification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "modification is the process of altering or adjusting something, often to improve or correct it, as seen in various contexts such as engineering, biology, and social systems."
         }
       ],
       "duplicate": false,
-      "definition": "Thromboembolism refers to the formation of a blood clot within a blood vessel that subsequently dislodges and obstructs blood flow, potentially causing life-threatening complications such as pulmonary embolism."
+      "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
     },
     {
-      "keyword": "(aPTT)",
+      "keyword": "surgery",
       "depth": 2,
       "children": [
         {
-          "keyword": "clotting",
+          "keyword": "procedure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "clotting is the process of blood coagulation used to stop bleeding when a blood vessel is broken, and impaired in hereditary genetic disorders like hemophilia."
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
         },
         {
-          "keyword": "pathways",
+          "keyword": "manipulation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+          "definition": "Manipulation involves the act of mathematically representing control signals through manipulation of equations and variables, as well as the physical alteration or adjustment of systems or organisms for various purposes such as experimental studies or therapeutic interventions."
         },
         {
-          "keyword": "time",
+          "keyword": "body",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Time is a fundamental concept that is independent of models and is used to describe the duration of events, the intervals between them, and the sequence in which they occur."
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        },
+        {
+          "keyword": "incision",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Incision refers to a surgical cut made in the body for various medical procedures, such as opening the abdomen for surgery or accessing internal organs."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
         }
       ],
       "duplicate": false,
-      "definition": "aPTT is a blood test that measures the time it takes for blood to clot, reflecting the efficiency of the intrinsic and common coagulation pathways and is used to evaluate the body's clotting ability and to monitor patients on anticoagulant therapy."
+      "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
     }
   ],
-  "definition": "Desirudin is a renally eliminated direct thrombin inhibitor approved to prevent venous thromboembolism, with a dosing regimen of 15 mg every 12 hours subcutaneously, and requiring monitoring of activated partial thromboplastin time (aPTT) in patients with moderate renal impairment."
+  "definition": "Desirudin is a novel recombinant hirudin and direct thrombin inhibitor approved for the prophylaxis of deep vein thrombosis in patients undergoing elective hip replacement surgery."
 }

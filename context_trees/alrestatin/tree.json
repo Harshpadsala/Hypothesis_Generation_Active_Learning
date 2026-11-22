@@ -3,28 +3,6 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "reductase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        },
-        {
-          "keyword": "glutathione",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Glutathione is a critical antioxidant involved in countering cellular inflammation, protecting against oxidative stress, and playing a significant role in the detoxification pathways."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Reductase is an enzyme that catalyzes the reduction of molecules, as indicated by its involvement in the reduction of glutathione and the inhibition of dihydrofolate reductase, affecting glutathione levels and DNA synthesis."
-    },
-    {
       "keyword": "inhibitor",
       "depth": 2,
       "children": [
@@ -68,127 +46,156 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "hydantoin",
+      "keyword": "sorbitol",
       "depth": 2,
       "children": [
         {
-          "keyword": "anticonvulsant",
+          "keyword": "plasticizer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Anticonvulsant refers to a drug used to prevent or treat seizures by stabilizing nerve cell activity in the brain."
+          "definition": "A plasticizer is a substance used to increase the plasticity or fluidity of a material, acting as a softening agent and improving flexibility in polymer blends."
         },
         {
-          "keyword": "disinfectant",
+          "keyword": "PEDOT:PSS",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A substance used to kill bacteria, viruses, and other microorganisms on surfaces, equipment, and materials to prevent infection and maintain hygiene."
+          "definition": "PEDOT:PSS is a conductive polymer utilized in various applications such as stretchable electrochemical sensors, organic photovoltaic cells, and as a hole-transporting layer in solar cells, known for its good electrochemical sensing performance, stability under mechanical deformation, and integration into manufacturing processes."
         },
         {
-          "keyword": "reactions",
+          "keyword": "lactoprotein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+          "definition": "Lactoprotein is a component found in milk, with a concentration of 45.8\u00b12.2g/L, and is involved in various biological processes and studies, including its role in milk production, its presence in colostrum, its effects on cellular structures such as mitochondria, and its interaction with other substances and conditions in biomedical research."
         },
         {
-          "keyword": "degradation",
+          "keyword": "pulp",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Degradation refers to the process of diminishing quality, strength, or value, often resulting in a decline in performance or functionality across various contexts such as environmental impact, material wear, or biological processes."
-        },
-        {
-          "keyword": "dermatitis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dermatitis is a chronic inflammatory skin disease characterized by T helper 2 cell (Th2)-shifted abnormal immunity, skin barrier impairment, and pruritus."
+          "definition": "Pulp refers to the fleshy, juicy part of fruits or vegetables, often used in culinary contexts or as a source of extracts, and is also a term used in various industrial and medical applications such as pulp mills in the paper industry, pulp in dental procedures, and pulp in the context of UAV sensor systems."
         }
       ],
       "duplicate": false,
-      "definition": "Hydantoin is a chemical compound used in the synthesis of certain anticonvulsant medications and as a disinfectant, and involved in various biochemical reactions including pyrimidine degradation and allergic contact dermatitis."
+      "definition": "Sorbitol is a sugar alcohol used in various applications, including as a plasticizer in Pb\u2013Sn plating baths, a component in ultrathin polymeric conductive adhesives for electrodes, a substrate in perovskite-silicon solar cells, and a component in lactoprotein for spleen pulp volume changes in rats."
     },
     {
-      "keyword": "membrane-permeable",
+      "keyword": "galactitol",
       "depth": 2,
       "children": [
         {
-          "keyword": "membranes",
+          "keyword": "alcohol",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+          "definition": "Alcohol is a substance that, when ingested, can lead to conditions such as cirrhosis of the liver, and is associated with various health risks including hypertension, cardiovascular diseases, and is a contributing factor to criminal activities such as rape."
         },
         {
-          "keyword": "compounds",
+          "keyword": "metabolism",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         },
         {
-          "keyword": "molecules",
+          "keyword": "cataract",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
-        },
-        {
-          "keyword": "agents",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
+          "duplicate": true,
+          "definition": "Cataract refers to a clouding of the eye's natural lens, leading to a decrease in vision, commonly associated with aging and known as the primary cause of blindness worldwide."
         }
       ],
       "duplicate": false,
-      "definition": "Membrane-permeable refers to compounds or molecules that can readily cross cell membranes, often used in the context of pharmacological agents or biological molecules that need to enter cells to exert their effects."
+      "definition": "Galactitol is a sugar alcohol that is a by-product of galactose metabolism, often elevated in galactosemia and associated with cataract formation."
     },
     {
-      "keyword": "selective",
+      "keyword": "diabetes",
       "depth": 2,
       "children": [
         {
-          "keyword": "methods",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         },
         {
-          "keyword": "parameters",
+          "keyword": "levels",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
         },
         {
-          "keyword": "efficiency",
+          "keyword": "insulin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Efficiency refers to the effectiveness of a system or process in converting inputs into useful outputs, often measured in terms of output per unit of input, and is a key indicator of performance in various fields such as engineering, economics, and healthcare."
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
         },
         {
-          "keyword": "accuracy",
+          "keyword": "retinopathy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Accuracy refers to the precision and correctness of measurements, assessments, or representations in various contexts, including diagnostic tests, historical accuracy, and data collection methodologies."
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
         },
         {
-          "keyword": "performance",
+          "keyword": "diseases",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
         }
       ],
       "duplicate": false,
-      "definition": "Selective refers to methods or processes that are designed to target or focus on specific elements, conditions, or parameters, often to improve efficiency, accuracy, or performance, while excluding others."
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+    },
+    {
+      "keyword": "cataract",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "clouding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clouding refers to a reduction in clarity of consciousness, the presence of toxic effects in cell populations, and the manifestation of corneal clouding in various conditions."
+        },
+        {
+          "keyword": "lens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lens is used for stereoscopic fundus examination to classify diabetic retinopathy (DR) according to the modified Airlie House system with a 90 diopter lens."
+        },
+        {
+          "keyword": "vision",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vision is the ability to see and interpret the environment, including the use of visual aids and techniques for enhancing or transmitting visual information."
+        },
+        {
+          "keyword": "aging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Aging refers to the process of becoming older, which is generally associated with a decline in physical and cognitive functions, and can influence various aspects such as employment, health, and societal roles."
+        },
+        {
+          "keyword": "blindness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blindness refers to a significant loss of vision or complete lack of vision, which can result from various causes including glaucoma, retinal damage, and neurological issues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cataract refers to a clouding of the eye's natural lens, leading to a decrease in vision, commonly associated with aging and known as the primary cause of blindness worldwide."
     }
   ],
-  "definition": "Alrestatin is a tricyclic hydantoin derivative, specifically a membrane-permeable and selective inhibitor of aldose reductase, used in the treatment of diabetic complications and studied for its effects on enzyme activity, inhibition constants, and interactions with the active site."
+  "definition": "Alrestatin is an aldose reductase inhibitor that blocks the production of sorbitol and galactitol, potentially reducing the formation of cataracts and polyneuropathy in diabetes."
 }

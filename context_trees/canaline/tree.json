@@ -48,9 +48,31 @@
     {
       "keyword": "aminotransferase",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer is the act of moving or conveying something from one place to another, as seen in various contexts such as the transfer of power, goods, or knowledge."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        }
+      ],
       "duplicate": false,
-      "definition": "An enzyme measured in blood tests to assess liver function, characterized by its role in catalyzing the transfer of an amino group from an amino acid to a keto acid."
+      "definition": "Aminotransferase is an enzyme that catalyzes the transfer of an amino group from a donor to an acceptor molecule, playing a critical role in amino acid metabolism."
     },
     {
       "keyword": "canavanine",

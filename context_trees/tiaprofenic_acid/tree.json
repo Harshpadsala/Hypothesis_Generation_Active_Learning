@@ -1,7 +1,108 @@
 {
   "keyword": "tiaprofenic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "(NSAID)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NSAIDs are a class of medications used for their analgesic, antipyretic, and anti-inflammatory properties, often involving the use of proton pump inhibitors for gastroprotection and COX-2 selective inhibitors for reduced gastrointestinal toxicity."
+    },
+    {
+      "keyword": "testing",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "strength",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Strength refers to the capacity of a system, component, or substance to withstand or exert force, pressure, or stress without yielding or breaking."
+        },
+        {
+          "keyword": "conductivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conductivity in various contexts includes thermal, hydraulic, and electrical forms, with applications in telework limitations, material properties, and medical treatments."
+        },
+        {
+          "keyword": "electrolytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrolytes are substances that dissociate into ions when dissolved in water, playing a critical role in various bodily functions such as maintaining fluid balance, transmitting nerve impulses, and muscle contraction."
+        },
+        {
+          "keyword": "composition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+        },
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "concentration refers to the process of accumulating or focusing a particular quantity, such as precursors\u2019 concentration and neutron density in a nuclear reactor model, or stress concentration in materials, or the focus of certain biomarkers in predicting mortality."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Testing refers to the systematic procedure of evaluating, measuring, and assessing various aspects such as functionality, performance, or quality to ensure compliance with standards or to gain insights."
+    },
+    {
+      "keyword": "cross-sensitization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "allergen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An allergen is a substance that can cause an allergic reaction, characterized by immune responses such as IgE-mediated sensitization and inflammation, and can lead to conditions like allergic rhinitis, asthma, and contact dermatitis."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "mechanisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mechanisms refer to the various processes and methods, such as adaptive output-feedback stabilising schemes, PI controllers for small-signal stability, and bifurcation analysis for system stability, used to address and solve specific problems or phenomena in various scientific and engineering contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cross-sensitization refers to the phenomenon where exposure to one allergen can induce a similar immune response to another, unrelated allergen, as evidenced by shared clinical reactions or immunological mechanisms across different substances."
+    }
+  ],
+  "definition": "Tiaprofenic acid is a non-steroidal anti-inflammatory drug (NSAID) that has been used in clinical studies for pain relief, with comparative effectiveness to other NSAIDs and a role in photopatch testing for cross-sensitization with related chemicals."
 }

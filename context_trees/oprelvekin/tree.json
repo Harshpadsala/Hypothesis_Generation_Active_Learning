@@ -32,6 +32,42 @@
       "definition": "IL-11 is a pleiotropic cytokine that functions differently from IL-6, often elevated in conditions like nonmetastatic cholestasis and associated with cardiovascular fibrosis."
     },
     {
+      "keyword": "thrombopoietin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "megakaryocyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A megakaryocyte is a cell type that increases production of normal PLAU transcripts in certain diseases, exhibits high uPA levels, and is associated with thrombocytopenia and wound healing problems, while also being a progenitor for platelets and affected by treatments like TXA."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "erythropoiesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Erythropoiesis refers to the process of red blood cell production, which includes the differentiation of progenitor cells into mature erythrocytes."
+        },
+        {
+          "keyword": "(MPL)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "MPL is a thrombopoietin receptor, also known as c-Mpl, which is constitutively expressed on endothelial cells and may modulate the permeability of the endothelium."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thrombopoietin (TPO) is a glycoprotein growth factor that supports hematopoietic stem cell survival and expansion and is the principal regulator of megakaryocyte growth and differentiation."
+    },
+    {
       "keyword": "thrombocytopenia",
       "depth": 2,
       "children": [
@@ -104,5 +140,5 @@
       "definition": "Chemotherapy-induced refers to the adverse effects and complications that arise as a direct result of undergoing chemotherapy treatment, including nausea, vomiting, peripheral neuropathy, anemia, cardiotoxicity, and immunosuppression."
     }
   ],
-  "definition": "Oprelvekin, a recombinant form of human IL-11, is associated with thrombocytopenia mitigation following myelosuppressive chemotherapy and is not typically used with other molecules of higher IC025, suggesting its strong candidacy for drug-induced thrombocytopenia."
+  "definition": "Oprelvekin, a recombinant form of human IL-11, is used to prevent severe thrombocytopenia and reduce the need for platelet transfusions following myelosuppressive chemotherapy in patients with non-myeloid malignancies."
 }

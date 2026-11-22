@@ -127,10 +127,31 @@
     {
       "keyword": "(SSTRs)",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "receptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+        },
+        {
+          "keyword": "cyclase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenylyl cyclase is an enzyme that converts adenosine triphosphate (ATP) to cyclic adenosine monophosphate (cAMP), a second messenger mediating a range of cellular activities."
+        },
+        {
+          "keyword": "G-proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "G-proteins are polyphyletic groups of worms that couple with seven transmembrane domain proteins to transduce extracellular stimuli into downstream intracellular signaling cascades."
+        }
+      ],
       "duplicate": false,
-      "status": "failed",
-      "definition": null
+      "definition": "SSTRs are a family of five subtypes of G-protein-coupled receptors (GPCRs) that bind somatostatin (SST), inhibiting adenylyl cyclase via inhibitory G-proteins, and are widely expressed in various tissues, often as multiple subtypes coexisting in the same cell."
     }
   ],
   "definition": "Vapreotide is a somatostatin analogue with an amidated tryptophan residue, conserving the Trp-Lys motif essential for binding to somatostatin receptors (SSTRs)."

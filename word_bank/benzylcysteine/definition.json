@@ -1,12 +1,17 @@
 {
   "keyword": "benzylcysteine",
-  "definition": "S-benzylcysteine is a modified amino acid derivative that can be hydrolyzed to yield S-benzylcysteine, which has been implicated in various biochemical processes including enzyme inactivation and antisera reactions.",
+  "search_phrase": "benzylcysteine",
+  "search_forms": [
+    "benzylcysteine"
+  ],
+  "definition": "S-benzylcysteine, when used as a substrate in enzymatic assays, leads to the formation of S-benzylcysteine, which is then acetylated, and is also a product of inactivation of certain proteins by alkylating agents, indicating its role in protein modification and enzyme inhibition.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "S-benzylcysteine",
-    "hydrolysis",
-    "inactivation",
-    "antisera"
+    "acetylation",
+    "assays",
+    "modification",
+    "inhibition"
   ]
 }

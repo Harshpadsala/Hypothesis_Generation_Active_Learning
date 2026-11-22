@@ -50,73 +50,109 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "enzyme",
+          "keyword": "oxidase",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+          "definition": "Oxidase is an enzyme activity initially thought exclusive to phagocytes of the immune system, but discovered in vascular smooth muscle cells, which has since been identified as a homolog of phagocyte NADPH Oxidase called Nox1, with a family of Nox enzymes investigated for their roles in vascular pathologies."
         },
         {
-          "keyword": "monoamine",
+          "keyword": "deamination",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "monoamine refers to a class of neurotransmitters that includes serotonin, dopamine, and noradrenaline, which are involved in various physiological processes and are targeted by certain psychotropic drugs and inhibitors."
+          "definition": "Deamination is a biochemical process involving the removal of an amino group from a molecule, typically an amino acid or nucleotide, resulting in the formation of a carbonyl group; exemplified by the deamination of adenosine to inosine catalyzed by enzymes like adenosine deaminase (ADA) and the oxidative deamination of biogenic and dietary amines by monoamine oxidases (MAOs)."
         },
         {
-          "keyword": "neurotransmitters",
+          "keyword": "neurotransmitter",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+          "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
         },
-        {
-          "keyword": "hormones",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
-        },
-        {
-          "keyword": "tissues",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
-        }
-      ],
-      "duplicate": false,
-      "definition": "(MAO-A) is an enzyme that oxidizes monoamine neurotransmitters and hormones, distributed in various tissues with notable presence in kidney and colon."
-    },
-    {
-      "keyword": "antidepressant",
-      "depth": 2,
-      "children": [
         {
           "keyword": "depression",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
         },
         {
-          "keyword": "medication",
+          "keyword": "disorder",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
-        },
-        {
-          "keyword": "neurotransmitters",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
         }
       ],
       "duplicate": false,
-      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
+      "definition": "MAO-A is an enzyme involved in neurotransmitter monoamine metabolism through an oxidative deamination reaction that produces a nerve-damaging substance, H2O2, and is known for its role in depression and anxiety disorder."
+    },
+    {
+      "keyword": "depression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sadness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sadness is a general emotional state characterized by feelings of discomfort, sorrow, or distress, often associated with loss, disappointment, or despair, and can influence various physiological and psychological responses."
+        },
+        {
+          "keyword": "interest",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of interest is central for guaranteeing self-synchronization and plays a significant role in switched linear systems, with applications ranging from control theory to communication systems and robotics."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "actions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+        },
+        {
+          "keyword": "goal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+        }
+      ],
+      "duplicate": false,
+      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
     }
   ],
-  "definition": "Pirlindole is a selective reversible inhibitor of monoamine oxidase A (MAO-A) used as an antidepressant."
+  "definition": "Pirlindole is a selective and reversible inhibitor of monoamine oxidase A (MAO-A) with potent inhibitory activity, rigid analogues of which exhibit potent and selective inhibition of MAO-A, and is used in the treatment of depression."
 }

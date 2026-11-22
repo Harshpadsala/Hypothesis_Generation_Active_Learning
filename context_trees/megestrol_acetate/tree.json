@@ -1,7 +1,144 @@
 {
   "keyword": "megestrol_acetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "progestin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "contraceptives",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contraceptives are associated with significant correlations between bids and profits in first-price auctions, negatively correlated with basal salivary progesterone in non-users, and have implications for various health conditions and societal programs."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
+        },
+        {
+          "keyword": "health",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Health encompasses physical, mental, and social well-being, and is influenced by social determinants and intersecting trauma, violence, substance use, and pain, particularly among marginalized populations."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Progestin is a synthetic hormone used in oral contraceptives and hormone replacement therapy, known for regulating menstruation, decreasing androgen levels, and potentially affecting bone health and cardiovascular risk."
+    },
+    {
+      "keyword": "orexigenic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ghrelin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ghrelin is a gastric peptide hormone, discovered as being the endogenous ligand of growth hormone secretagogue receptor, a potent orexigenic agent in human and rodent studies."
+        },
+        {
+          "keyword": "(NPY)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "NPY is a potent vasoconstrictor peptide contained in sympathetic nerve terminals, playing a role in various physiological processes including the regulation of appetite, circadian rhythm, and blood pressure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Orexigenic refers to agents or mechanisms that stimulate appetite and increase food intake."
+    },
+    {
+      "keyword": "antineoplastic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "osteotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteotoxicity refers to the toxic effects on bone tissue, often indicated by a decrease in bone mineral density and disruption of bone formation processes."
+        },
+        {
+          "keyword": "nephrotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+        },
+        {
+          "keyword": "mitochondria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mitochondria are organelles responsible for energy generation in the form of ATP, with roles in cellular respiration, calcium uptake, and regulation of apoptosis."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antineoplastic agents are drugs used to treat cancer by inhibiting the growth of malignant cells, often with significant side effects such as ototoxicity and nephrotoxicity."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    }
+  ],
+  "definition": "Megestrol acetate is a synthetic progestin used in hormonal therapy for advanced breast cancer, known for its progestational potency, ability to stimulate appetite, and as an orexigenic agent, with both antineoplastic and glucocorticoid receptor binding properties."
 }

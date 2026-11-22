@@ -3,6 +3,42 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "Tamoxifen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "(ER)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estrogen receptor(ER) is associated with the proliferation and differentiation of breast cancer cells, and its expression is correlated with clinicopathological features and prognosis."
+        },
+        {
+          "keyword": "recombinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cre recombinase is a tool used for site-specific recombination in genetic modifications, often involving the excision of specific gene sequences flanked by loxP sites."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "modulator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A modulator is a device or substance that alters the characteristics or behavior of another, such as a signal modulator in telecommunications or a biological modulator in physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tamoxifen is a drug used for the treatment and prevention of breast cancer, activated by tamoxifen-inducible Cre recombinase, and is associated with estrogen receptor (ER)\u03b1 modulation and resistance mechanisms in cancer cells."
+    },
+    {
       "keyword": "metabolite",
       "depth": 2,
       "children": [
@@ -46,42 +82,6 @@
       "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
     },
     {
-      "keyword": "tamoxifen",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "antagonist",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
-        },
-        {
-          "keyword": "agonist",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "receptor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tamoxifen is a drug with mixed estrogenic antagonist and agonist properties, used in the treatment of estrogen receptor-positive breast cancer, and has been shown to produce survival advantages and reduce the likelihood of cancer spread."
-    },
-    {
       "keyword": "modulation",
       "depth": 2,
       "children": [
@@ -118,72 +118,37 @@
       "definition": "Modulation is the process of varying a system's parameters to control its behavior, as exemplified in taxation incentives, DFIG control, gas valve operation, and urban spatial structure development."
     },
     {
-      "keyword": "cells",
+      "keyword": "ADSCs",
       "depth": 2,
       "children": [
         {
-          "keyword": "electropermeabilization",
+          "keyword": "cells",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Electropermeabilization is a process that increases cell membrane permeability by applying pulses of large amplitude electric fields, allowing nonpermeant molecules to enter the cell cytoplasm through transport."
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
         },
         {
-          "keyword": "spindle",
+          "keyword": "Differentiation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Spindle refers to a structure that is involved in various biological processes such as cell division, where it generates force to move chromosomes, and in various devices and systems where it provides support or alignment, like in the extraction of scaffolds from CLSM data or in the design of intravascular assist devices."
-        },
-        {
-          "keyword": "chromosomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
-        },
-        {
-          "keyword": "centrosomes",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Centrosomes act as Microtubule Organizing Centers in most animal cells, containing a pair of Centrioles arranged at right angles, organizing the microtubule cytoskeleton for cell division and interphase functions."
+          "definition": "Differentiation is the process involving antiapoptotic factors like Bcl-2 that maintain BCR repertoires in primary B cells, the preservation of differentiation status of hepatocytes in culture, the influence of SOCS-3 on myoblast differentiation in the absence of IGF-I, and the differentiation of mesenchymal stem cells into osteogenic lineages via Erk-Smad/\u03b2-catenin pathways."
         }
       ],
       "duplicate": false,
-      "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+      "definition": "Adipose-derived stem cells (ADSCs) are multipotent cells isolated from adipose tissue that can differentiate into various cell lineages and are used in regenerative medicine and tissue engineering."
     },
     {
-      "keyword": "viability",
+      "keyword": "proliferation",
       "depth": 2,
       "children": [
         {
-          "keyword": "survival",
+          "keyword": "generations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Survival refers to the ability to continue existing or recovering from adverse conditions, often following a biological, ecological, or mechanical challenge."
-        },
-        {
-          "keyword": "functionality",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Functionality refers to the capacity of a system, component, or process to perform its intended purpose or function, often emphasized in the context of software packages, medical treatments, or biological systems."
-        },
-        {
-          "keyword": "life",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
-        },
-        {
-          "keyword": "stress",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+          "definition": "generations refers to distinct periods or iterations in various contexts such as wireless technology compatibility, species interaction modeling, energy evaluations, and research studies on generations of mobile networks and their privacy concerns."
         },
         {
           "keyword": "technologies",
@@ -191,11 +156,18 @@
           "children": [],
           "duplicate": false,
           "definition": "Technologies encompass a range of methods, systems, and applications used for the development, maintenance, and improvement of various fields, including artificial intelligence, networked control systems, optical parametric oscillators, and advanced manufacturing processes."
+        },
+        {
+          "keyword": "resources",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resources refer to various entities such as energy, materials, and information utilized in processes or systems, including the fabrication of devices, optimization of communication networks, and provision of healthcare services."
         }
       ],
       "duplicate": false,
-      "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
+      "definition": "Proliferation refers to the widespread increase or rapid growth of various systems, applications, and devices, such as renewable generations, wireless communication technologies, and distributed energy resources."
     }
   ],
-  "definition": "Afimoxifene is a metabolite of tamoxifen, used in clinical trials for its potential in modulating biomarkers and attaining active concentrations in the breast, with no significant reduction in the viability or proliferation of human adipose-derived stem cells (ADSCs) at up to 1\u03bcM concentration."
+  "definition": "Afimoxifene is an active metabolite of Tamoxifen, being investigated for its biomarker modulation and potential use in transdermal gel form for breast cancer treatment, with effects on ADSCs proliferation and viability, and implications for angiogenic potential and adipogenic differentiation."
 }

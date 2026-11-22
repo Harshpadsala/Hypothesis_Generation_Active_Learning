@@ -3,16 +3,52 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antagonist",
+      "keyword": "lung-selective",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "lung",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "The lung is an organ involved in respiration, where gas exchange occurs, and is susceptible to diseases such as pneumonia and lung cancer, and is a focus of research in various medical conditions and treatments."
         },
+        {
+          "keyword": "selective",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Selective refers to methods or processes that are designed to target or focus on specific elements, conditions, or parameters, often to improve efficiency, accuracy, or performance, while excluding others."
+        },
+        {
+          "keyword": "nebulized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nebulized medications are administered in both acute and chronic conditions, such as the management of acute asthma and COPD exacerbations, home maintenance treatment for chronic respiratory diseases, and are also used in studies involving lung injury and drug delivery."
+        },
+        {
+          "keyword": "antagonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
+        },
+        {
+          "keyword": "pulmonary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pertaining to the lungs or the respiratory system, pulmonary conditions involve diseases such as pulmonary hypertension, asthma, or pulmonary embolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lung-selective refers to agents, delivery systems, or processes specifically targeting or affecting the lung tissue, often characterized by preferential accumulation or action within the lung environment."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
         {
           "keyword": "opposition",
           "depth": 3,
@@ -26,10 +62,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "disease",
@@ -73,65 +116,7 @@
       ],
       "duplicate": false,
       "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-    },
-    {
-      "keyword": "bronchodilation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "agents",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Agents are entities that interact within multi-agent systems, cooperate through strategies to achieve global goals, and are involved in various processes such as molecular imaging, power system stability, and environmental monitoring."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
-        },
-        {
-          "keyword": "spirometry",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Spirometry is a diagnostic method used to assess lung function by measuring forced expiratory volume in one second (FEV1) and forced vital capacity (FVC), as well as other parameters like FEV1/FVC ratio, midexpiratory flow rates, and impulse oscillometry (IOS) values."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Bronchodilation refers to the widening of the bronchi and bronchioles in the lungs, typically induced by pharmacological agents or physiological mechanisms, to improve airflow."
-    },
-    {
-      "keyword": "Questionnaire",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "collection",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A collection is an aggregate of items, such as data points, particles, or elements, often organized for analysis or reference."
-        },
-        {
-          "keyword": "life",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
-        },
-        {
-          "keyword": "preferences",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Preferences are inclinations or choices towards particular actions, beliefs, or items, often influenced by personal tastes, experiences, or values."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Questionnaire is a tool used to collect data from participants, assess quality of life, evaluate patient preferences, and explore epidemiological characteristics or awareness in various studies."
     }
   ],
-  "definition": "Revefenacin is a long-acting muscarinic antagonist approved for the maintenance treatment of patients with chronic obstructive pulmonary disease (COPD), showing significant bronchodilation and improvements in St George\u2019s Respiratory Questionnaire (SGRQ) in phase 3 trials."
+  "definition": "Revefenacin is a lung-selective, long-acting muscarinic antagonist indicated for the maintenance treatment of patients with chronic obstructive pulmonary disease."
 }

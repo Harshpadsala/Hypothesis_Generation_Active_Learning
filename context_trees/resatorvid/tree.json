@@ -3,19 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "TLR4",
+      "keyword": "molecule",
       "depth": 2,
       "children": [
         {
-          "keyword": "inflammation",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "composition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
         }
       ],
       "duplicate": false,
-      "definition": "TLR4 is a toll-like receptor identified as a critical component of the innate immune system that recognizes bacterial components and initiates inflammatory responses."
+      "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
     },
     {
       "keyword": "inhibitor",
@@ -61,34 +75,127 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "anti-inflammatory",
+      "keyword": "(TLR4)",
       "depth": 2,
       "children": [
         {
-          "keyword": "inflammation",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "cytokines",
+          "keyword": "glycoprotein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
         },
         {
-          "keyword": "pro-inflammatory",
+          "keyword": "NF-\u03baB",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pro-inflammatory refers to processes, substances, or conditions that promote inflammation, characterized by increased levels of pro-inflammatory cytokines such as TNF-\u03b1, IL-1\u03b2, IL-6, and IL-18."
+          "definition": "NF-\u03baB is a protein complex that functions as a transcription factor, playing a crucial role in regulating DNA transcription, cellular responses to stimuli, and cell survival."
+        },
+        {
+          "keyword": "kinases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinases are a family of serine/threonine kinases that produce multiple cellular responses, including changes in cell-cycle control, DNA repair, apoptosis, autophagy, and telomere maintenance, as well as pathways involving RNA processing and modulation of energy metabolism, especially when human mutations in key components of this signaling cascade cause genome instability and cancer."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "motifs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Motifs are conserved structural sequences within proteins that define their activity and mode of regulation."
         }
       ],
       "duplicate": false,
-      "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+      "definition": "TLR4 is a type I integral membrane glycoprotein that activates NF-\u03baB, mitogen-activated protein kinases, and other transducers of inflammatory signals in response to pathogen-specific structural motifs."
+    },
+    {
+      "keyword": "reactions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bonding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonding refers to the process of forming connections or relationships, either in a biological context such as calcium ion bonding with organic and inorganic molecules, or in various applications like channel bonding in WLANs, or in the context of executive contracts and family ties."
+        },
+        {
+          "keyword": "shell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Shell is a protective outer layer, often found in marine organisms and vehicles, that can be manipulated via simple keystrokes or mouse clicks."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+        },
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake is the process of absorbing or assimilating something, such as nutrients, gases, or information, as evidenced by various applications ranging from technology adoption to physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+    },
+    {
+      "keyword": "neuroinflammation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "A\u03b2",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A\u03b2 peptide, which is the proteolytic cleaved product of the transmembrane amyloid precursor protein (APP), is released by enzymatic cleavage and is a hallmark of Alzheimer's disease (AD)."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neuroinflammation is a pathological feature of neurodegenerative diseases, which is also indicated to mediate neuronal damage and deteriorate the backward accumulation of A\u03b2 in Alzheimer's disease."
     }
   ],
-  "definition": "Resatorvid is a specific inhibitor of TLR4, used to demonstrate the role of TLR4 in various inflammatory conditions and its potential as a therapeutic agent."
+  "definition": "Resatorvid is a small molecule inhibitor of Toll-like receptor 4 (TLR4) signaling pathways, used to suppress inflammatory reactions and potentially exert therapeutic effects in various conditions such as neuroinflammation, cancer, and autoimmune diseases."
 }

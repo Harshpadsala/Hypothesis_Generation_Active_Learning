@@ -10,7 +10,7 @@
           "keyword": "seizures",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
         },
         {
@@ -25,65 +25,7 @@
       "definition": "Anticonvulsant refers to a drug used to prevent or treat seizures by stabilizing nerve cell activity in the brain."
     },
     {
-      "keyword": "pharmacokinetics",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "absorption",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
-        },
-        {
-          "keyword": "distribution",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
-        },
-        {
-          "keyword": "metabolism",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-        },
-        {
-          "keyword": "excretion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
-    },
-    {
-      "keyword": "metabolism",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "conversion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conversion refers to the process of changing a material state from solid to gaseous during shock wave detonation, as well as the transformation of digital data into synthesized nucleotides for physical storage, and the change of variable integral into double integral for mathematical analysis."
-        },
-        {
-          "keyword": "elimination",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
-    },
-    {
-      "keyword": "seizures",
+      "keyword": "phenobarbital",
       "depth": 2,
       "children": [
         {
@@ -92,11 +34,75 @@
           "children": [],
           "duplicate": false,
           "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "P450",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+        },
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
         }
       ],
       "duplicate": false,
-      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+      "definition": "Phenobarbital is a medication used in the treatment of epilepsy and alcohol withdrawal, and is known to induce cytochrome P450 enzymes, affect drug metabolism, and has been associated with various drug interactions and side effects."
+    },
+    {
+      "keyword": "frequency",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "problem",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problem is a significant issue or challenge that requires attention, solution, or adjustment."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "deviation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deviation refers to a departure from a standard, expected, or normal state, as evidenced by inconsistencies in dialect use in literature, variations in biological processes, and shifts in social or political norms."
+        },
+        {
+          "keyword": "x-axis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In various contexts, the x-axis represents time, position, or a variable of measurement such as wavenumber, signal intensity, or viral load."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of approximation problems, frequency refers to the necessity of validating the transition from physical problems to finding the minimum of maximum deviation, involving equations that compare experimental curves with functions of specific forms over segments of the x-axis under defined physical conditions."
     }
   ],
-  "definition": "Ethotoin is an anticonvulsant medication used in the adjunctive therapy for control of intractable seizures, characterized by its pharmacokinetics, metabolism, and lack of significant enantioselectivity."
+  "definition": "Ethotoin is an anticonvulsant that interferes with the analysis of phenobarbital and is used in the treatment of intractable seizures, showing a reduction in seizure frequency in patients."
 }

@@ -1,7 +1,208 @@
 {
   "keyword": "pyromellitic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "dosimeter",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "exposure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exposure refers to the act of making something known or accessible, particularly in the context of revealing or showcasing the language of a minority, the risk of disease transmission, the potential for cheating in peer-to-peer systems, or the interaction of substances or information with a system or environment."
+        },
+        {
+          "keyword": "film",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Film is used in various contexts including thoracic imaging at meetings, photo detection systems, and as a medium for capturing images such as in the case of a TV host passing through kerosene flames, and in the analysis of starch content in LDPE blends."
+        },
+        {
+          "keyword": "vehicle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vehicle is a mode of transport or conveyance, especially a self-propelled one, such as a car, truck, or aircraft."
+        },
+        {
+          "keyword": "dosimetry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dosimetry refers to the measurement, calculation, and assessment of the radiation dose received by matter, including humans, from ionizing radiation."
+        },
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the emission or transmission of energy in the form of waves or particles through space or a material medium, which includes phenomena such as microwave radiation from antennas, solar radiation pressure, and the influence of radiation on measurement noises and system performance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A dosimeter is a device used to measure and monitor radiation exposure, such as in radiographic film monitoring, unmanned surface vehicle radiation surveys, and medical dosimetry for ionizing radiation."
+    },
+    {
+      "keyword": "adhesive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
+        },
+        {
+          "keyword": "bind",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bind is the process of connecting or associating entities, such as sensor configurations to application requirements, signaling protocols to secure channels, or components in various systems for specific functions, often enhancing flexibility, efficiency, or control."
+        },
+        {
+          "keyword": "stick",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A stick is a term used to describe a method or object that adheres or remains fixed in a particular position or manner, such as a stick-breaking procedure in probability distributions, a stick used for support in construction, or a stick used to hold or prop up objects."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adhesive is a substance or material used to bind or stick objects together, often applied in medical procedures, material science, and various applications requiring bonding."
+    },
+    {
+      "keyword": "framework",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "approach",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An approach is a methodical way of addressing a problem or conducting research, often involving specific theoretical or practical frameworks."
+        },
+        {
+          "keyword": "rules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rules are guidelines or directives that dictate behavior, processes, or criteria in various contexts such as legal systems, scientific methodologies, and social interactions."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "instruments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Instruments are used for various purposes including curriculum integration, evaluation of integrated curriculum, surgical procedures, data collection, scientific research, and measurement of physical phenomena."
+        },
+        {
+          "keyword": "establishment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The establishment refers to the process of setting up or founding an organization, system, or structure, often with the aim of commercialization, research, or development."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A framework is a structured approach or set of rules outlining how something is done, as exemplified by the development of research funding instruments, the establishment of programs, and the creation of models for various applications."
+    },
+    {
+      "keyword": "electrophysiological",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are the junctions between neurons where neurotransmitters are released to propagate nerve signals, characterized by their role in neurotransmission, their involvement in various physiological processes such as learning and memory, and their susceptibility to disruption by neurotoxins like neonicotinoids."
+        },
+        {
+          "keyword": "amplitude",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amplitude refers to the measure of the extent of variation or oscillation in a wave or physical quantity, often used to describe the maximum extent of a vibration or displacement in a waveform."
+        },
+        {
+          "keyword": "frequency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of approximation problems, frequency refers to the necessity of validating the transition from physical problems to finding the minimum of maximum deviation, involving equations that compare experimental curves with functions of specific forms over segments of the x-axis under defined physical conditions."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Electrophysiological analysis refers to the study of the electrical properties of biological cells and tissues, often involving techniques such as electrophysiological recording and imaging to investigate neuronal activity, synaptic connections, and ion channel function."
+    }
+  ],
+  "definition": "Pyromellitic acid is a benzene-1,2,4,5-tetracarboxylic acid used in various applications such as a dosimeter for radiation exposure, a component in dental restorations, a precursor in the synthesis of metal-organic frameworks, and a compound studied for its electrophysiological properties and effects on blood pressure."
 }

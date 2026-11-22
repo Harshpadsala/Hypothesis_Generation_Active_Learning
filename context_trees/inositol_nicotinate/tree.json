@@ -1,7 +1,173 @@
 {
   "keyword": "inositol_nicotinate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "hyperlipidemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lipids are one of the six bulk elements and the second most common element in the human body, forming the majority of major molecules such as DNA, proteins, carbohydrates, and themselves, playing a crucial role in the carbon cycle."
+        },
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hyperlipidemia is a condition characterized by elevated levels of lipids in the blood, often associated with an increased risk of cardiovascular diseases and metabolic syndrome."
+    },
+    {
+      "keyword": "claudication",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
+        },
+        {
+          "keyword": "exercise",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exercise is used to illustrate the potential of quantum phase space methods in constrained systems and to demonstrate a causal representation for quantum phase space quasidistributions through general parametrization."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Claudication is a condition characterized by muscle pain during exercise, relieved by rest, often due to peripheral arterial disease, and associated with symptoms such as intermittent claudication, rest pain, and ulcerous healing."
+    },
+    {
+      "keyword": "profile",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "attributes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Attributes refer to the inherent or designed characteristics, such as performance, efficiency, and design specifications, that define the functionality, suitability, and effectiveness of various devices, systems, or biological entities."
+        },
+        {
+          "keyword": "achievements",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Achievements refer to significant accomplishments or successful results, often in the context of research, development, or progress in various fields."
+        }
+      ],
+      "duplicate": false,
+      "definition": "profile is a detailed description or characteristic representation of an individual, situation, or concept, often used to assess or highlight specific attributes or achievements."
+    },
+    {
+      "keyword": "cholesterol",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A lipid is a biological molecule that significantly elevates C-reactive protein (CRP) levels, plays a role in atherosclerosis, and is involved in various metabolic processes and cellular functions."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "membranes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+        },
+        {
+          "keyword": "hormones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hormones are signaling molecules produced by glands in multicellular organisms to regulate physiology and behavior, including the synthesis and metabolism of cholesterol, influencing sexual functions, and modulating gene expression in response to environmental stimuli."
+        },
+        {
+          "keyword": "acids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acids are substances that can donate a proton (H+) or accept an electron pair in reactions, typically characterized by their ability to corrode or react with other materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cholesterol is a lipid molecule that is an essential structural component of animal cell membranes and is involved in the synthesis of steroid hormones and bile acids, and is monitored as a risk factor for cardiovascular disease."
+    },
+    {
+      "keyword": "triglycerides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fat refers to a property of distributions, systems, or structures that exhibit heavy tails or large values, often associated with higher variability and risk, and is used in various contexts such as statistical distributions, biological structures, and network topologies."
+        },
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "reserves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reserves refer to stored energy or materials that can be utilized when needed, as evidenced by their role in various biological processes, energy production, and material conservation."
+        },
+        {
+          "keyword": "adipokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adipokines are polypeptides secreted by fat cells that play a vital role in the control of energy metabolism and insulin sensitivity, and are implicated in the pathophysiology of various diseases, including obesity-related conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Triglycerides are a type of fat found in the blood, primarily serving as energy reserves and functioning as an endocrine organ that synthesizes and secretes important metabolic regulatory molecules including hormones and adipokines."
+    }
+  ],
+  "definition": "inositol nicotinate is a pharmacological agent used in the treatment of hyperlipidemia and intermittent claudication, demonstrated to decrease serum total cholesterol, triglycerides, and improve lipid profiles."
 }

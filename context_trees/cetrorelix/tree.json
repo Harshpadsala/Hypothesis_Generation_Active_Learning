@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
-        },
-        {
           "keyword": "opposition",
           "depth": 3,
           "children": [],
@@ -26,10 +19,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "surge",
@@ -72,18 +72,18 @@
       "depth": 2,
       "children": [
         {
+          "keyword": "vitro",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "vitro refers to experiments conducted in a controlled artificial environment outside a living organism, typically in a test tube or petri dish."
+        },
+        {
           "keyword": "fertilization",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Fertilization is the process by which a sperm cell unites with an egg cell, typically occurring in the fallopian tube, leading to the development of a new organism."
-        },
-        {
-          "keyword": "sperm",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sperm refers to the male reproductive cells that combine with the female egg during fertilization, as depicted in Superman lore and various biomedical studies."
         },
         {
           "keyword": "egg",
@@ -93,15 +93,22 @@
           "definition": "An egg is a reproductive structure laid by female animals, which contains an embryo developing within an amniotic membrane, typically encased in calcium carbonate."
         },
         {
-          "keyword": "body",
+          "keyword": "sperm",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+          "definition": "Sperm refers to the male reproductive cells that combine with the female egg during fertilization, as depicted in Superman lore and various biomedical studies."
+        },
+        {
+          "keyword": "hyperstimulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hyperstimulation refers to an excessive or abnormal stimulation of physiological processes, often leading to adverse effects such as ovarian hyperstimulation syndrome in assisted reproduction, cardiovascular toxicity, and metabolic acidosis."
         }
       ],
       "duplicate": false,
-      "definition": "IVF is a medical procedure used to assist with fertilization where an egg is combined with sperm outside the body."
+      "definition": "IVF is a medical procedure where an egg is fertilized by sperm outside the body, typically involving controlled ovarian hyperstimulation, egg retrieval, fertilization in a lab, and embryo transfer to the uterus."
     },
     {
       "keyword": "stimulation",

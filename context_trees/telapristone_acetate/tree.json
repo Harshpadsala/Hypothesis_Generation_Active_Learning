@@ -1,7 +1,159 @@
 {
   "keyword": "telapristone_acetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "modulator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "signal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signal refers to a piecewise function or a communicative gesture that conveys information, often used to indicate a change or to initiate an action, as observed in historical events, biological processes, and technological applications."
+        },
+        {
+          "keyword": "telecommunications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Telecommunications refers to the use of telecommunications technologies to provide medical information and services, including live videoconferencing, store-and-forward videoconferencing, remote patient monitoring, and mobile health, which involves the use of electronic information and telecommunications technologies to support long-distance clinical healthcare."
+        },
+        {
+          "keyword": "biological",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biological refers to processes, mechanisms, or phenomena that are characteristic of living organisms, such as cellular functions, DNA repair, or circadian rhythms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A modulator is a device or substance that alters the characteristics or behavior of another, such as a signal modulator in telecommunications or a biological modulator in physiological processes."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "biology",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
+        },
+        {
+          "keyword": "investigated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Investigated is the process of examining or researching a subject, system, or phenomenon in detail."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Biology is extensively investigated in many practical processes, including biology, pharmacy, multi-agent systems, network control, and other fields due to the importance and wide application of positive systems."
+    },
+    {
+      "keyword": "progesterone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "regulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulation refers to the control or management of processes, systems, or behaviors, often involving the setting of standards, rules, or guidelines to ensure desired outcomes, such as in model training, environmental protection, medical device approval, and government policy."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "development",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Progesterone is a steroid hormone involved in the regulation of metabolism, growth, and development, and adaptation processes, as well as being a key factor in the mucoadhesive interactions with artificial and mucosa membranes."
+    }
+  ],
+  "definition": "Telapristone acetate is a selective progesterone receptor modulator used in preclinical studies for the treatment of uterine fibroids and endometriosis, and investigated for its effects on endometrial biology, reproductive outcomes, and breast cancer."
 }

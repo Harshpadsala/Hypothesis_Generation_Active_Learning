@@ -3,22 +3,15 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "inhibitors",
+      "keyword": "inhibitor",
       "depth": 2,
       "children": [
         {
-          "keyword": "enzymes",
+          "keyword": "reaction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
-        },
-        {
-          "keyword": "function",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
         },
         {
           "keyword": "microorganisms",
@@ -28,15 +21,65 @@
           "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "suppression",
+          "keyword": "etching",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Suppression is a process or strategy applied in various contexts to reduce, inhibit, or prevent certain actions, behaviors, or phenomena, such as the transmission of messages in vehicular networks, the spread of information in social networks, the inhibition of tumor growth by demethylation, or the reduction of redundant retransmissions in broadcast protocols."
+          "definition": "Etching is a process involving chemical or plasma-based techniques to pattern or modify materials, including the fabrication of microdevices, semiconductor manufacturing, and the creation of microfluidic systems."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
         }
       ],
       "duplicate": false,
-      "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "Chk1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ATR",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ATR is an attractive target in cancer therapy because it signals replication stress and DNA lesions for repair and to S/G2 checkpoints."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the negative impact on system performance and stability caused by network constraints such as delay, packet loss, and congestion."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a recurring sequence of events or processes, such as the introduction and integration of Eastern medicine into Western practices over 450 years or the iterative design cycle in 3D printed photonic topological insulators."
+        },
+        {
+          "keyword": "kinase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chk1 is an essential kinase that is regulated by Atr and required for the G2/M DNA damage checkpoint."
     },
     {
       "keyword": "Chk2",
@@ -46,7 +89,7 @@
           "keyword": "kinase",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Kinase is a protein that modifies other proteins or enzymes through the addition of phosphate groups, often regulating their activity and function."
         },
         {
@@ -74,7 +117,7 @@
           "keyword": "Chk1",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Chk1 is an essential kinase that is regulated by Atr and required for the G2/M DNA damage checkpoint."
         }
       ],
@@ -82,70 +125,84 @@
       "definition": "Chk2 is a nuclear protein kinase involved in the DNA damage-induced ataxia telangiectasia mutated-dependent checkpoint arrest at multiple cell cycle phases and is phosphorylated by checkpoint kinases such as Chk1 and ATM."
     },
     {
-      "keyword": "T-loops",
+      "keyword": "sponge",
       "depth": 2,
       "children": [
         {
-          "keyword": "DNA",
+          "keyword": "dressing",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+          "definition": "Dressing is a procedure involving the application of materials to cover wounds, facilitate healing, and manage exudate, often with specific goals such as infection control, moisture maintenance, and protection from environmental factors."
         },
         {
-          "keyword": "ligation",
+          "keyword": "product",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ligation refers to the process of joining two molecules together, often involving the formation of a covalent bond, as seen in the ligation of DNA fragments, the ligation of blood vessels, or the ligation of the arterial duct."
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
         },
         {
-          "keyword": "pathway",
+          "keyword": "scaffold",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
+          "definition": "Scaffold is a structure used to support or guide the growth of tissue or cells, often employed in tissue engineering and regenerative medicine."
         },
         {
-          "keyword": "chromatin",
+          "keyword": "engineering",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chromatin structure and dynamics are influenced by genetic features, epigenetic modifications, and transcription factor activity, affecting gene expression and cellular processes."
-        },
-        {
-          "keyword": "TRF2",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "TRF2 is a telomere-associated protein that, as part of the shelterin complex, protects chromosome ends and regulates telomere length, interacting with other telomere-binding factors and being involved in telomere maintenance and damage prevention."
+          "definition": "Engineering is a discipline that involves the application of scientific and mathematical principles for the design, analysis, and construction of complex systems, structures, and processes, often with a focus on practicality and efficiency."
         }
       ],
       "duplicate": false,
-      "definition": "T-loops are large duplex DNA lariats observed both in purified crosslinked human telomeric DNA and in telomeric chromatin, providing an architectural mechanism for the protection of telomeres from ligation by the NHEJ pathway."
+      "definition": "Sponge is a material used in various medical applications, including wound dressing, tissue anti-adhesive products, and as a component in biodegradable scaffolds for bone tissue engineering."
     },
     {
-      "keyword": "activity",
+      "keyword": "alkaloid",
       "depth": 2,
       "children": [
         {
-          "keyword": "actions",
+          "keyword": "compound",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Actions are deliberate steps or measures taken to achieve a particular end or bring about a desired outcome, as reflected in various processes and mechanisms across different contexts."
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
         },
         {
-          "keyword": "goal",
+          "keyword": "atoms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The keyword 'goal' refers to the specific aim or purpose that guides a study, project, or endeavor, such as determining initial data from observation, studying boundary value problems, constructing homological equivalences, examining switching properties, achieving high power density with improved reliability, or establishing fair-mindedness in grant review."
+          "definition": "Atoms are the fundamental constituents of matter, forming the basic building blocks of molecules and compounds, and are involved in various scientific processes such as nuclear reactions, molecular configurations, and chemical bonding."
+        },
+        {
+          "keyword": "plants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plants are utilized by the Mambruk bird for nesting material, with 32 species from 25 families identified, predominantly woody plants, climb plants, herbs, shrubs, and various parts like leaves, twigs, and branches."
+        },
+        {
+          "keyword": "medicine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medicine is a field that encompasses the application of scientific knowledge, including biology, chemistry, and physics, for the diagnosis, treatment, and prevention of disease."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
         }
       ],
       "duplicate": false,
-      "definition": "activity is an action or series of actions, often involving human or mechanical processes, aimed at achieving a specific goal or result."
+      "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
     }
   ],
-  "definition": "Debromohymenialdisine is a distinct structural marine-derived small-molecule inhibitor of G2 checkpoint kinases, identified from a cell-based assay screening of natural extracts and characterized by its ability to inhibit Chk2 kinase activity through a unique dimeric arrangement of T-loops."
+  "definition": "Debromohymenialdisine is an ATP-competitive inhibitor that targets Chk1 and Chk2 kinases, with a unique hydrophobic pocket in Chk2 presenting an opportunity for rational drug design, isolated from marine sponges and exhibiting pharmacological activities including inhibition of G2/M arrest and potential treatment for Alzheimer's disease."
 }

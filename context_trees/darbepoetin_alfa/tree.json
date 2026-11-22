@@ -1,7 +1,129 @@
 {
   "keyword": "darbepoetin_alfa",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intermediary",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
+        },
+        {
+          "keyword": "representative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
+        },
+        {
+          "keyword": "legal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+    },
+    {
+      "keyword": "alfa",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        },
+        {
+          "keyword": "composition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Composition refers to the arrangement or structure of elements within a system, often indicating the makeup of materials or the design of a system."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "engine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An engine is a device that converts energy into mechanical work, often used in vehicles and machinery."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Alfa is a chemical compound used in various biomedical and industrial applications, including as a component in electrode composition, a treatment agent, and a part of a logical engine for agents."
+    },
+    {
+      "keyword": "half-life",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination is the process of removing or reducing something, such as defects, diseases, or unwanted elements, often through specific mechanisms or interventions."
+        },
+        {
+          "keyword": "decay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Decay refers to the gradual deterioration or decomposition of materials, systems, or structures over time, often necessitating interventions such as refactoring in software or medical treatments to restore functionality or health."
+        },
+        {
+          "keyword": "adjustments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adjustments are made in various contexts such as tuning the speed of motorized stages, modifying the geometry of WGP for electric field optimization, altering buffer gas ratios for particle size control, and modifying the structure of bandpass filters without welding or assembly."
+        },
+        {
+          "keyword": "shocks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "shocks are sudden, adverse events that can cause significant impact or disruption, often used in the context of physical, mechanical, or emotional disturbances."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        }
+      ],
+      "duplicate": false,
+      "definition": "half-life refers to the time required for a substance to reduce to half its initial amount, as observed in various contexts such as drug elimination, radioactive decay, and economic adjustments to shocks."
+    }
+  ],
+  "definition": "Darbepoetin alfa is an erythropoiesis-stimulating agent used to treat anemia in patients with chronic kidney disease not requiring dialysis, with a longer serum half-life allowing for less frequent administration."
 }

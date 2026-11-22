@@ -1,10 +1,14 @@
 {
   "keyword": "LAPAN-A2",
-  "definition": "LAPAN-A2 is a satellite operated by LAPAN that carries AIS sensors for monitoring ships globally.",
+  "search_phrase": "LAPAN-A2",
+  "search_forms": [
+    "LAPAN-A2"
+  ],
+  "definition": "LAPAN-A2 is a satellite equipped with Automatic Identification System (AIS) sensors used for monitoring Indonesian maritime.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "satellite",
-    "AIS"
+    "(AIS)"
   ]
 }

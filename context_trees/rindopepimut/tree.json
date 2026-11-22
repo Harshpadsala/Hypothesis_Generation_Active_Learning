@@ -7,13 +7,6 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "immunity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
-        },
-        {
           "keyword": "preparation",
           "depth": 3,
           "children": [],
@@ -21,22 +14,22 @@
           "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
         },
         {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
           "keyword": "response",
           "depth": 3,
           "children": [],
           "duplicate": true,
           "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "immunity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
         }
       ],
       "duplicate": false,
-      "definition": "A biological preparation that provides active acquired immunity to a particular disease by stimulating a person's immune response without causing the disease itself."
+      "definition": "Vaccine is a biological preparation that provides active acquired immunity to a particular infectious disease by stimulating the body's immune response."
     },
     {
       "keyword": "EGFRvIII",
@@ -53,7 +46,7 @@
           "keyword": "glioblastoma",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "glioblastoma is a highly malignant brain tumor treated with sophisticated medical devices like the Optune device and is associated with various genetic and molecular characteristics, including resistance to conventional therapies and specific genetic alterations."
         },
         {
@@ -75,40 +68,19 @@
       "definition": "EGFRvIII is a naturally occurring variation of the EGF receptor (EGFR) that is frequently found in glioblastoma, characterized by a deletion in the NH2-terminal portion of EGFR from residues 6 to 273, resulting in a truncated transmembrane receptor with constitutive activity."
     },
     {
-      "keyword": "glioblastoma",
+      "keyword": "hemocyanin",
       "depth": 2,
       "children": [
         {
-          "keyword": "tumor",
+          "keyword": "oxygen",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A tumor is an abnormal mass of tissue that arises from uncontrolled cell growth, which can be benign or malignant, and may invade nearby tissues or spread to other parts of the body."
-        },
-        {
-          "keyword": "device",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A tool or instrument used for a specific purpose, such as a glass perfusion device for maintaining sterility or a respiratory signal capture device for monitoring abdomen respiratory signals."
-        },
-        {
-          "keyword": "therapy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
-        },
-        {
-          "keyword": "alterations",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Alterations refer to changes or modifications made to systems, structures, or processes, often to improve performance, adapt to new conditions, or address issues."
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
         }
       ],
       "duplicate": false,
-      "definition": "glioblastoma is a highly malignant brain tumor treated with sophisticated medical devices like the Optune device and is associated with various genetic and molecular characteristics, including resistance to conventional therapies and specific genetic alterations."
+      "definition": "Hemocyanin is a biological macromolecule that occurs freely dissolved in the hemolymph of certain invertebrates and functions as an oxygen-carrying copper-containing protein."
     },
     {
       "keyword": "response",
@@ -131,50 +103,7 @@
       ],
       "duplicate": false,
       "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-    },
-    {
-      "keyword": "trials",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "experiments",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
-        },
-        {
-          "keyword": "data",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
-        },
-        {
-          "keyword": "analysis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
-        },
-        {
-          "keyword": "hypothesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A proposed explanation or supposition set forth for testing or investigation, as observed in various scientific studies and experiments."
-        },
-        {
-          "keyword": "method",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A systematic approach or procedure employed to accomplish a particular task or solve a problem"
-        }
-      ],
-      "duplicate": false,
-      "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
     }
   ],
-  "definition": "Rindopepimut is a peptide vaccine conjugated to keyhole limpet hemocyanin, developed to induce immune response against glioblastoma cells expressing EGFRvIII, which showed initial promise in phase II trials but failed to improve overall survival in phase III trials."
+  "definition": "Rindopepimut, also known as CDX-110, is a peptide vaccine conjugated to keyhole limpet hemocyanin, designed to elicit immune responses specifically against glioblastoma cells expressing the EGFRvIII mutation."
 }

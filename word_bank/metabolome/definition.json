@@ -1,7 +1,15 @@
 {
   "keyword": "metabolome",
-  "definition": null,
+  "search_phrase": "metabolome",
+  "search_forms": [
+    "metabolome"
+  ],
+  "definition": "The metabolome is the comprehensive profile of small molecule metabolites found within a biological system, as identified and quantified by specialized analytical techniques and computational analyses.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
-  "children": []
+  "keyword_verified": true,
+  "children": [
+    "metabolites",
+    "techniques",
+    "analyses"
+  ]
 }

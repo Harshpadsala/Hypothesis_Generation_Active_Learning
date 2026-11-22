@@ -3,33 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "receptor",
+      "keyword": "protein",
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
+          "keyword": "interactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
         },
         {
-          "keyword": "signals",
+          "keyword": "reactions",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
         },
         {
-          "keyword": "binding",
+          "keyword": "replication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
         }
       ],
       "duplicate": false,
-      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
     },
     {
       "keyword": "TNF-\u03b1",
@@ -73,115 +87,7 @@
       ],
       "duplicate": false,
       "definition": "TNF-\u03b1 is a proinflammatory cytokine primarily produced by macrophages but also found in lymphoid cells, mast cells, and endothelial cells, which upon binding to its receptors leads to the activation of nuclear factor-\u03baB and apoptosis."
-    },
-    {
-      "keyword": "conditions",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "traces",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "traces refers to the documented development, impact, or results in various contexts such as amphibious warfare, tilting algebras, neurological firing patterns, velocity measurements, and historical human habitation sites."
-        },
-        {
-          "keyword": "intensities",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Intensities refer to the magnitude or strength of a phenomenon, often quantified in terms such as signal intensity in imaging, noise intensity in control systems, or the intensity of substances in biological assays."
-        },
-        {
-          "keyword": "saturation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Saturation refers to a state in which a market, economy, or system reaches its maximum capacity or limit, often leading to increased competition and potential for growth or expansion."
-        },
-        {
-          "keyword": "noise",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "noise refers to unwanted or disruptive sounds, often considered as disruptive or unpleasant, affecting environments, systems, or processes."
-        },
-        {
-          "keyword": "torsion",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Torsion refers to the twisting or rotational deformation observed in various contexts such as laser plume direction, prosthetic foot behavior, tibial torsion in children, and mechanical testing of materials."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
-    },
-    {
-      "keyword": "psoriasis",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disorder",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
-    },
-    {
-      "keyword": "disease",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "hypertension",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
-        },
-        {
-          "keyword": "tuberculosis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
-        },
-        {
-          "keyword": "2019",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "norovirus",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
-        }
-      ],
-      "duplicate": false,
-      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
     }
   ],
-  "definition": "Onercept is a recombinant human soluble p55 tumour necrosis factor receptor used as a therapeutic agent to inhibit TNF-\u03b1 in the treatment of inflammatory conditions such as psoriasis and Crohn's disease."
+  "definition": "Onercept is a soluble tumor necrosis factor binding protein used in the treatment of inflammatory conditions such as Crohn's disease and psoriasis."
 }

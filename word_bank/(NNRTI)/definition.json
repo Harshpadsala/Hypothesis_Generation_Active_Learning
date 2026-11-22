@@ -1,13 +1,18 @@
 {
   "keyword": "(NNRTI)",
-  "definition": "(NNRTI) mutations emerge quickly after therapy began and increased significantly in patients treated for more than 6 months, with the most frequent mutations being K103N,V106A,Y181C,G190A.",
+  "search_phrase": "NNRTI",
+  "search_forms": [
+    "(NNRTI)",
+    "NNRTI"
+  ],
+  "definition": "NNRTI refers to non-nucleoside reverse transcriptase inhibitors, a class of antiretroviral drugs used in highly active antiretroviral therapy (HAART) for HIV-1 treatment, often as a first-line therapy and associated with a high incidence of drug-resistant mutations.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "mutations",
-    "therapy",
-    "patients",
-    "treated",
-    "frequent"
+    "inhibitors",
+    "drugs",
+    "HIV-1",
+    "HAART",
+    "mutations"
   ]
 }

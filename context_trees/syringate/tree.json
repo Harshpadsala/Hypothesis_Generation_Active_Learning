@@ -50,32 +50,18 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "flavan-3-ol",
+          "keyword": "O-demethylases",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A flavan-3-ol is a type of flavonoid compound predominantly found in cocoa and chocolate, known for its beneficial effects on platelet function and potential health benefits such as improved endothelial cell function, blood pressure control, and antioxidant properties."
+          "definition": "O-demethylases are enzymes that catalyze the demethylation of various substrates, including vanillate and syringate, into protocatechuate (PCA) and 3-O-methylgallate (3MGA), respectively, as well as participating in the degradation pathways of these compounds in Sphingomonas paucimobilis SYK-6 and other organisms."
         },
         {
-          "keyword": "methanol",
+          "keyword": "SYK-6",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Methanol is a chemical solvent and a simple alcohol used in various biological extraction and chromatography processes, as well as a precursor to formaldehyde and other chemicals."
-        },
-        {
-          "keyword": "pyruvate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pyruvate is a key intermediate in several metabolic pathways, including glycolysis and the citric acid cycle."
-        },
-        {
-          "keyword": "enzymes",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+          "definition": "SYK-6 is a bacterial strain capable of degrading lignin-derived aromatic compounds, including the conversion of vanillate and syringate to protocatechuate and 3-O-methylgallate, respectively, via specific enzymatic pathways."
         },
         {
           "keyword": "metabolism",
@@ -83,10 +69,17 @@
           "children": [],
           "duplicate": true,
           "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
         }
       ],
       "duplicate": false,
-      "definition": "3-O-methylgallate is a flavan-3-ol derivative that undergoes spontaneous cyclization at pH 7 to release methanol, and is metabolized to pyruvate, with its degradation pathways involving multiple enzymes."
+      "definition": "3-O-methylgallate is a metabolite formed by the demethylation of vanillate and syringate by O-demethylases in Sphingomonas paucimobilis SYK-6, and is further metabolized through multiple pathways involving specific enzymes."
     },
     {
       "keyword": "bacteria",

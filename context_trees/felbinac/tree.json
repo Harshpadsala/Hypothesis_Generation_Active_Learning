@@ -3,102 +3,9 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "(NSAID)",
+      "keyword": "drug",
       "depth": 2,
       "children": [
-        {
-          "keyword": "non-steroidal",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "non-steroidal refers to drugs that reduce inflammation without containing steroids"
-        },
-        {
-          "keyword": "anti-inflammatory",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
-        },
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        },
-        {
-          "keyword": "injury",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
-        },
-        {
-          "keyword": "ulcers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Ulcers are open sores or lesions that develop when the skin or mucous membranes are eroded away, often due to prolonged pressure or underlying disease, and can be found in various locations such as the stomach, intestines, and extremities."
-        }
-      ],
-      "duplicate": false,
-      "definition": "NSAID refers to non-steroidal anti-inflammatory drugs, which are commonly used medications that can cause various forms of gastric mucosal injury, including peptic ulcers, especially when used in combination with other risk factors such as Helicobacter pylori infection."
-    },
-    {
-      "keyword": "(CAPs)",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "Sequences",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Sequences refer to ordered lists of elements, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
-        },
-        {
-          "keyword": "markers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Markers are used as reference points or indicators in various scientific and technological contexts, such as in genetic marker testing, microfluidic particle sorting, liquid biopsy analysis, and vehicle navigation systems."
-        },
-        {
-          "keyword": "identification",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Identification is the process of recognizing, detecting, or establishing the nature or characteristics of something, particularly in the context of locating specific features, substances, or conditions in various fields such as medical diagnostics, material science, and data analysis."
-        },
-        {
-          "keyword": "studies",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "studies are comprehensive examinations or investigations into particular subjects or issues, often involving analysis, experimentation, and synthesis of information"
-        },
-        {
-          "keyword": "selection",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "selection is the process of choosing a particular option or path from a set of possibilities, often based on specific criteria or characteristics, in various contexts such as signal selection, data processing, or decision-making."
-        }
-      ],
-      "duplicate": false,
-      "definition": "(CAPs) refers to Cleaved Amplified Polymorphic Sequences, molecular markers developed for use in cultivar identification and genetic diversity studies, as well as for marker-assisted selection in breeding programs."
-    },
-    {
-      "keyword": "analgesic",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "relief",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Relief refers to the alleviation of distress, pain, or difficulty, often through the provision of services or solutions in various contexts such as disaster response, healthcare, and technology."
-        },
         {
           "keyword": "substance",
           "depth": 3,
@@ -107,52 +14,174 @@
           "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
         },
         {
-          "keyword": "formulations",
+          "keyword": "diagnose",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Formulations refer to different methodologies and structures applied in various biomedical and pharmaceutical contexts, such as embedding pixel-wise contextual attention mechanisms in neural networks, creating lipid nanoparticle formulations for siRNA delivery, establishing methods for tracking performance, and developing cosmetic formulations for hair growth."
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         },
         {
-          "keyword": "management",
+          "keyword": "treat",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Management encompasses the coordination and organization of activities in various domains, including sports injury prevention and treatment, data management systems, and strategic business competitive advantages."
+          "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent is a method or strategy employed to avert or hinder a particular event, condition, or undesired outcome from occurring."
         }
       ],
       "duplicate": false,
-      "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
     },
     {
-      "keyword": "anti-inflammatory",
+      "keyword": "application",
       "depth": 2,
       "children": [
         {
-          "keyword": "inflammation",
+          "keyword": "transform",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+          "definition": "Transform refers to the process of changing in form, structure, or appearance, often to improve or adapt, as observed in election simulations, field transformation, material composites, and medical procedures."
         },
         {
-          "keyword": "cytokines",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         },
         {
-          "keyword": "pro-inflammatory",
+          "keyword": "signals",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pro-inflammatory refers to processes, substances, or conditions that promote inflammation, characterized by increased levels of pro-inflammatory cytokines such as TNF-\u03b1, IL-1\u03b2, IL-6, and IL-18."
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
         }
       ],
       "duplicate": false,
-      "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+      "definition": "Application refers to the use of Fourier transform for efficient regeneration of multilevel multidimensional signals in designing regenerative transmission systems."
+    },
+    {
+      "keyword": "permeability",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tunneling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tunneling refers to the process of creating a passageway through or within a material, often used in various contexts such as endoscopic procedures, material science, and electronics."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Flow refers to the movement or transfer of substances, energy, or information, often described in the context of processes such as fluid dynamics, data transmission, or biological systems."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport refers to the movement of goods, people, or information from one place to another, often facilitated by various systems such as public transport, road networks, or logistics."
+        },
+        {
+          "keyword": "diffusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diffusion refers to the process by which substances, such as riboflavin in corneal cross-linking, spread from areas of higher concentration to areas of lower concentration, both before and during UVA treatment."
+        },
+        {
+          "keyword": "conductivity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conductivity in various contexts includes thermal, hydraulic, and electrical forms, with applications in telework limitations, material properties, and medical treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Permeability refers to the property of materials that allows fluids or gases to pass through them, characterized by the ability of substances to diffuse or flow through pores or interstices, as evidenced in various contexts such as the diffusion of quantum particles, vascular response to inflammation, traffic flow in urban environments, and the transport of solutes in vegetated channels."
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption is the process by which one substance becomes incorporated into another, as demonstrated by various contexts including the uptake of ethanol by blood, the percutaneous absorption of compounds in skin assays, the absorption of infrared energy by samples, the absorption of light by Brownian motions, the absorption of progesterone in serum, the absorption of light by zooplankters, the absorption of power by DC-link capacitance, the absorption of light by fireflies, the absorption of progesterone by the body, the absorption of power by power systems, the absorption of light by ordinals, the absorption of power by DC-link, the absorption of light by fingertips, the absorption of LDL-C by individuals with diabetes, and the absorption of power by power systems."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "distribution is the process of allocating or dispersing resources, information, or entities across different locations, systems, or groups"
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "models",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "superintegrable",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A superintegrable system has more integrals of motion than degrees of freedom, with quasi-periodic motions around tori of dimension less than the degrees of freedom."
+        },
+        {
+          "keyword": "problem",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Problem is a significant issue or challenge that requires attention, solution, or adjustment."
+        },
+        {
+          "keyword": "oscillator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An oscillator is a system that exhibits periodic motion or fluctuations, often characterized by a regular repetition of a cycle, which can be described by mathematical models such as the simple harmonic oscillator or more complex systems like coupled oscillators."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Models are mathematical or computational representations used to simulate and analyze systems, such as the Kepler problem, harmonic oscillator with rational frequencies, and the rational Calogero-Moser system, which are examples of maximally superintegrable systems."
     }
   ],
-  "definition": "Felbinac is a non-steroidal anti-inflammatory drug (NSAID) that inhibits compound action potentials (CAPs) and has no effect on CAP peak amplitudes at certain concentrations, and is used in various pharmaceutical formulations and studies for its analgesic and anti-inflammatory properties."
+  "definition": "felbinac is a non-steroidal anti-inflammatory drug (NSAID) that is used topically for the treatment of pain and inflammation, and has been studied for its percutaneous permeability, pharmacokinetics, and effects on various biological models."
 }

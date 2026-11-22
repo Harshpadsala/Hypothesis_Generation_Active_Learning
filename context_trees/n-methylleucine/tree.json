@@ -32,34 +32,77 @@
       "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
     },
     {
-      "keyword": "methylation",
+      "keyword": "group",
       "depth": 2,
       "children": [
         {
-          "keyword": "epigenetic",
+          "keyword": "nodes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Epigenetic refers to changes in gene expression or cellular phenotype caused by mechanisms other than changes in the underlying DNA sequence, such as DNA methylation and histone modification."
+          "definition": "Nodes are points in a graph representing devices in a DC-MG, interconnected by resistive power lines, and are crucial in determining the topology and electrical characteristics of the system."
         },
         {
-          "keyword": "chromatin",
+          "keyword": "networks",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Chromatin structure and dynamics are influenced by genetic features, epigenetic modifications, and transcription factor activity, affecting gene expression and cellular processes."
+          "definition": "Networks refer to interconnected systems that can be found in various engineering applications, biological tissues, and communication technologies, characterized by their complex microstructure, anisotropic properties, and potential for large deformation."
+        },
+        {
+          "keyword": "dissemination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dissemination is the act of spreading or distributing information, knowledge, or products widely or to a large number of people."
         }
       ],
       "duplicate": false,
-      "definition": "Methylation is an epigenetic alteration that regulates gene expression without changing the DNA sequence, involving the addition of methyl groups to DNA, affecting its accessibility and chromatin structure."
+      "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
     },
     {
-      "keyword": "oxytocin",
+      "keyword": "leucine",
       "depth": 2,
-      "children": [],
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "code",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Code is a systematic method of arranging written language, numbers, or symbols according to a set of agreed-upon rules for communication, particularly in computing and data processing."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways are utilized for semantic and topological mapping, generating intersections, pathways, dead ends, and routes to unexplored frontiers, which can be used for robot global navigation."
+        },
+        {
+          "keyword": "sequences",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sequences refer to ordered lists of elements or events, often used to describe processes, patterns, or arrangements in various scientific and technical contexts."
+        }
+      ],
       "duplicate": false,
-      "definition": null
+      "definition": "Leucine is an amino acid that is encoded by specific triplets in the genetic code and is involved in various biological processes such as protein synthesis, metabolic pathways, and as a component in delivery sequences."
     }
   ],
-  "definition": "N-methylleucine is an amino acid where the amino group at the N-position is methylated, as demonstrated in the synthesis of analogs for studying oxytocin's biologically active conformation."
+  "definition": "N-methylleucine is an amino acid residue characterized by the presence of an N-methyl group attached to a leucine side chain, as demonstrated in various biochemical studies involving its identification and structural analysis."
 }

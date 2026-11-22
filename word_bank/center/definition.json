@@ -1,10 +1,15 @@
 {
   "keyword": "center",
-  "definition": "A point around which periodic solutions or limit cycles of a dynamical system can bifurcate, often associated with stability and the structure of solutions.",
+  "search_phrase": "center",
+  "search_forms": [
+    "center"
+  ],
+  "definition": "Center refers to a fixed point or region around which certain dynamical systems, such as differential equations or Hamiltonian systems, exhibit specific behaviors like limit cycle bifurcations or stability.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "cycles",
-    "bifurcation"
-  ]
+    "systems",
+    "cycles"
+  ],
+  "fix": "07 few-shot retry"
 }

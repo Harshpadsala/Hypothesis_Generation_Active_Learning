@@ -1,12 +1,15 @@
 {
   "keyword": "terrors",
-  "definition": "Terror refers to intense fear or dread, often associated with nightmares, sleep disturbances, and parasomnias, as well as metaphorically with global threats and conflicts.",
+  "search_phrase": "terrors",
+  "search_forms": [
+    "terrors"
+  ],
+  "definition": "Terrors are complex sleep disorders reflecting partial arousals from sleep, including conditions such as sleepwalking, sleep terrors, and nightmares.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "fear",
-    "nightmares",
-    "disturbances",
-    "parasomnias"
-  ]
+    "disorders",
+    "nightmares"
+  ],
+  "fix": "07 few-shot retry"
 }

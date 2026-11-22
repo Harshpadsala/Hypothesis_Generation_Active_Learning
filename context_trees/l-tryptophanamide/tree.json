@@ -3,40 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "N-acetyl-l-tryptophanamide",
+      "keyword": "metabolite",
       "depth": 2,
       "children": [
         {
-          "keyword": "fluorescence",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
-        },
-        {
-          "keyword": "acid",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
-        {
-          "keyword": "quenching",
+          "keyword": "metabolism",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Quenching refers to the process of rapidly cooling a material or system to alter its properties, such as hardening steel, reducing transmission fluctuations in power grids, or inhibiting microbial growth in various contexts."
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
         },
         {
-          "keyword": "intensity",
+          "keyword": "substance",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Intensity refers to the degree or magnitude of a particular phenomenon, often measured in terms of concentration, strength, or vigor, and can be applied across various contexts such as medical conditions, environmental factors, or performance metrics."
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+        },
+        {
+          "keyword": "energy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
         }
       ],
       "duplicate": false,
-      "definition": "N-acetyl-l-tryptophanamide is a compound whose tryptophan fluorescence is altered upon interaction with fatty acids, as demonstrated by quenching and changes in emission intensity curve shape in the presence of oleic acid."
+      "definition": "A metabolite is a substance produced during metabolism, which is the set of life-sustaining chemical reactions in organisms, involving the conversion of food/fuel to energy, building blocks for growth and repair, and the elimination of nitrogenous wastes."
     },
     {
       "keyword": "fluorescence",
@@ -68,106 +75,41 @@
       "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
     },
     {
-      "keyword": "protein",
+      "keyword": "tryptophan",
       "depth": 2,
       "children": [
         {
-          "keyword": "interactions",
+          "keyword": "acid",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interactions refer to the various forms of engagement or influence between entities, such as the coupling between components in a system, the exchange of signals in communication networks, or the mutual effects observed in biological or chemical processes."
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
         },
         {
-          "keyword": "reactions",
+          "keyword": "serotonin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Reactions refer to the responses or changes that occur as a result of various stimuli or interventions in different fields such as biology, chemistry, physics, and technology."
+          "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
         },
         {
-          "keyword": "replication",
+          "keyword": "pathway",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Replication refers to the process of creating identical copies of DNA, RNA, or cellular structures, as well as the application of this process in various fields such as virology, genetic engineering, and machine learning."
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
         },
         {
-          "keyword": "transcription",
+          "keyword": "neurotherapy",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
-        },
-        {
-          "keyword": "response",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+          "definition": "Neurotherapy is a treatment approach that involves the use of EEG output to help individuals learn to affect their brain frequencies, often associated with biofeedback techniques, and has been documented for treating various conditions including ADHD."
         }
       ],
       "duplicate": false,
-      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-    },
-    {
-      "keyword": "acid",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "neutralization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
-        },
-        {
-          "keyword": "pH",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
-        },
-        {
-          "keyword": "rate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-    },
-    {
-      "keyword": "infection",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "microorganisms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
-        },
-        {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "multiplication",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Multiplication refers to the process of increasing in number or quantity, as observed in various biological and physical contexts such as cell multiplication, swarm operation, and wave growth."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+      "definition": "Tryptophan is an essential amino acid that is a precursor to serotonin, a neurotransmitter, and is involved in various metabolic pathways, including the kynurenine pathway relevant to neurotherapy."
     }
   ],
-  "definition": "N-acetyl-l-tryptophanamide, a compound involved in viral infection mechanisms and fluorescence studies of proteins and nucleic acids."
+  "definition": "l-tryptophanamide is a metabolite that is differentially distributed between PCV and CNV, and is involved in fluorescence studies and enzymatic reactions related to tryptophan."
 }

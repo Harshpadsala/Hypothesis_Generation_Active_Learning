@@ -1,12 +1,17 @@
 {
   "keyword": "pUL56",
-  "definition": "pUL56 is a subunit of the viral terminase complex in herpesviruses that interacts with pUL89 and is targeted by the terminase inhibitor Letermovir, preventing the cleavage of long DNA concatomers and leading to the production of noninfectious particles.",
+  "search_phrase": "pUL56",
+  "search_forms": [
+    "pUL56"
+  ],
+  "definition": "pUL56 is a viral terminase subunit essential for herpesvirus DNA processing and packaging, interacting with pUL89 and potentially pUL51, and implicated in the downregulation of cell surface MHC-I.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "terminase",
-    "Letermovir",
-    "cleavage",
-    "concatomers"
+    "pUL89",
+    "MHC-I",
+    "processing",
+    "packaging"
   ]
 }

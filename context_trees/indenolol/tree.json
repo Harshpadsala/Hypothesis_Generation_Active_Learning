@@ -3,33 +3,47 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "antagonist",
+      "keyword": "agent",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "intermediary",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "Intermediary refers to an entity or process that facilitates or serves as a link between two points, often acting as a conduit or a bridge in various contexts such as communication, transactions, or biological pathways."
         },
         {
-          "keyword": "opposition",
+          "keyword": "representative",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Opposition refers to a stance or action taken against something, often involving resistance or disagreement, and is used in various contexts such as personal choices, scientific methods, and historical events."
+          "definition": "Representative samples, methods, or data are selected to accurately reflect the characteristics of a larger population or process."
         },
         {
-          "keyword": "resistance",
+          "keyword": "legal",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+          "definition": "Legal pertains to the system of rules that are created and enforced through social or governmental institutions to regulate behavior, with the main function of protecting and promoting the land and property interests of individuals and organizations, and resolving disputes."
+        },
+        {
+          "keyword": "business",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Business is a fundamental economic entity that encompasses strategies for competition, financial management, and sustainability, often involving innovation, market expansion, and adherence to regulations."
+        },
+        {
+          "keyword": "government",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The government is responsible for administering public health initiatives, setting health policies, and implementing strategic partnerships for sustainable development, including the provision of local health centers, payment of health providers by results, establishment of affordable health insurance schemes, and appointment of volunteer Community Health Workers."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
+      "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
     },
     {
       "keyword": "antihypertensive",
@@ -46,7 +60,7 @@
           "keyword": "pressure",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         }
       ],
@@ -54,63 +68,70 @@
       "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
     },
     {
-      "keyword": "blocking",
+      "keyword": "pressure",
       "depth": 2,
       "children": [
         {
-          "keyword": "positioning",
+          "keyword": "dynamics",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Positioning refers to the strategic placement or alignment of objects, systems, or elements in a specific location or orientation, often to optimize performance, accuracy, or functionality."
+          "definition": "Dynamics refers to the study and application of principles governing the motion of objects, including the behavior of systems under various forces and the resulting changes in position, velocity, and acceleration, as well as the design and analysis of systems like RFQs and MPCs that must account for uncertainties and nonconvex optimization problems."
         },
         {
-          "keyword": "censorship",
+          "keyword": "stress",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Censorship refers to the suppression or prohibition of speech, communication, or information which may be considered objectionable, harmful, sensitive, or inconvenient as determined by governments, media outlets, authorities, or other controlling bodies."
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
         },
         {
-          "keyword": "progression",
+          "keyword": "congestion",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
+          "definition": "Congestion refers to the state of being overcrowded or blocked, often leading to traffic delays, increased pressure on infrastructure, and in medical contexts, impaired organ function due to fluid accumulation."
         },
         {
-          "keyword": "intervention",
+          "keyword": "infrastructure",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Intervention is a process or action taken to prevent, manage, or ameliorate a particular situation or condition, typically without direct human involvement."
+          "definition": "The term 'infrastructure' refers to the fundamental facilities and systems serving a country, city, or area, including the services and facilities necessary for its economy to function, such as transportation, communication, sewage, water, and electric systems"
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring involves the continuous observation and assessment of various parameters, such as physiological responses, system states, or environmental conditions, often using specific tools or technologies to gather data for analysis or decision-making."
         }
       ],
       "duplicate": false,
-      "definition": "Blocking is the act of obstructing or hindering progress, access, or communication, as seen in various contexts such as character positioning in a play, internet censorship, and the prevention of disease progression through medical intervention."
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
     },
     {
-      "keyword": "agonist",
+      "keyword": "bronchoconstriction",
       "depth": 2,
       "children": [
         {
-          "keyword": "glutamate",
+          "keyword": "obstruction",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+          "definition": "Obstruction refers to a blockage or hindrance that impedes progress or function, as exemplified by airflow obstruction in COPD, signal obstruction in communication systems, or physical blockage in medical procedures such as laryngeal stenosis or coronary artery obstruction."
         },
         {
-          "keyword": "receptor",
+          "keyword": "asthma",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
         }
       ],
       "duplicate": false,
-      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+      "definition": "Bronchoconstriction refers to the narrowing of the airways in the lungs due to the contraction of the smooth muscle, often resulting in wheezing, coughing, and difficulty breathing, and is associated with conditions such as asthma and allergic reactions."
     }
   ],
-  "definition": "Indenolol is a beta-adrenergic receptor antagonist with both beta 1-adrenoceptor blocking and beta 2-adrenoceptor agonist properties, used as an antihypertensive agent."
+  "definition": "Indenolol is a beta-adrenergic blocking agent with antihypertensive properties, used to reduce blood pressure without significantly affecting bronchoconstriction."
 }

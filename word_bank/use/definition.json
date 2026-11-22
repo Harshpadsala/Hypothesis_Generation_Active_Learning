@@ -1,13 +1,18 @@
 {
   "keyword": "use",
-  "definition": "The application of a superconducting quantum interference device (SQUID) as an accelerometer to measure acceleration by recording wave function phase changes due to transverse acceleration or vibrations.",
+  "search_phrase": "use",
+  "search_forms": [
+    "use"
+  ],
+  "definition": "use refers to the application of superconducting quantum interference devices (SQUID) as accelerometers in electronic interferometry for acceleration measurement",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "(SQUID)",
-    "accelerometer",
-    "change",
-    "acceleration",
-    "vibrations"
-  ]
+    "accelerometers",
+    "interferometry",
+    "pairs",
+    "acceleration"
+  ],
+  "fix": "07 few-shot retry"
 }

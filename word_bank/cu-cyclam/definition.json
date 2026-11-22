@@ -1,12 +1,16 @@
 {
   "keyword": "cu-cyclam",
-  "definition": "cu-cyclam is a radiopeptide specifically targeting \u03b1V\u03b23 integrin, used for imaging and therapy in tumoral neovessels and ovarian cancer cells.",
+  "search_phrase": "cu-cyclam",
+  "search_forms": [
+    "cu-cyclam"
+  ],
+  "definition": "cu-cyclam is a potential theranostic compound for positron emission tomography (PET) of tumor angiogenesis and for internal radiotherapy, utilizing the multiple decay modes of (64)Cu, with a focus on reducing renal accumulation.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "radiopeptide",
-    "integrin",
-    "neovessels",
-    "cancer"
+    "theranostic",
+    "(PET)",
+    "(64)Cu",
+    "accumulation"
   ]
 }

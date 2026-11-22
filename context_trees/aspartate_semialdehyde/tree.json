@@ -1,7 +1,159 @@
 {
   "keyword": "aspartate_semialdehyde",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "semialdehyde",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "atom",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An atom with n unpaired electrons has an effective magnetic moment of (1) \u03bceff=n(n+2)\u03bcB, where (In the spirit of order-of-magnitude calculations, I will use single-digit precision for all quantities) (2) \u03bcB=Bohrmagneton=9\u00d710\u221224JT, For iron atoms, n is at most 5, and a complex of 40 aligned Fe atoms would therefore have a magnetic moment of at best (3) m=40\u00d75(5+2)\u03bcB=2\u00d710\u221221JT."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Semialdehyde is a functional group in organic chemistry characterized by a carbonyl group (C=O) attached to a hydrogen atom and another carbon atom."
+    },
+    {
+      "keyword": "enzyme",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "catalyst",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyst accelerates or precipitates processes such as the implementation of Convolutional Neural Networks on embedded devices, the selection of optimal edge servers using the Cuckoo search method, and the facilitation of secure transactions in blockchain protocols."
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "reaction is the act of responding or adjusting to a stimulus or situation, as observed in various contexts such as vehicular communication systems, wildlife behavior, surgical procedures, and network traffic classification."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A substrate is a surface or material upon which an organism grows or a chemical reaction takes place."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+    },
+    {
+      "keyword": "NADPH-dependent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "NADPH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "NADPH is a reduced nicotinamide adenine dinucleotide phosphate, utilized as a coenzyme in various biochemical reactions, including those involving NADPH oxidase."
+        },
+        {
+          "keyword": "reduction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reduction refers to the decrease in size or amount, as observed in the decrease of a soft tissue mass with surfing, the narrowing of spectral separation in laser output, and the decrease of computational load in array design."
+        },
+        {
+          "keyword": "\u03b1-ketoglutarate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "\u03b1-ketoglutarate is a metabolic intermediate involved in the tricarboxylic acid cycle, acting as a substrate for enzymes like isocitrate dehydrogenase and \u03b1-ketoglutarate dehydrogenase, and is crucial for processes such as energy production, amino acid synthesis, and epigenetic regulation."
+        },
+        {
+          "keyword": "2-hydroxyglutarate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2-hydroxyglutarate is an oncometabolite produced by mutant isocitrate dehydrogenase enzymes 1 and 2, which inhibits \u03b1-ketoglutarate\u2013dependent enzymes, leading to hypermethylation and inhibition of genes responsible for terminal differentiation."
+        },
+        {
+          "keyword": "folate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Folate is a water-soluble B vitamin that is crucial for DNA synthesis, cell division, and growth, and is involved in the metabolism of homocysteine."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NADPH-dependent refers to biological processes and enzymes that utilize NADPH as a reducing agent, often in reactions such as the reduction of \u03b1-ketoglutarate to 2-hydroxyglutarate in IDH1/2-mutant tumors, the reduction of folate in folate metabolism, the reduction of sulfur-containing cyclic ketimines, and the reduction of malonic dialdehyde in lipid peroxidation."
+    },
+    {
+      "keyword": "dephosphorylation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phosphatase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A protein phosphatase that triggers mitotic exit by dephosphorylating multiple targets, playing a control and timing function in the FEAR pathway connecting chromosome separation to mitotic exit."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dephosphorylation is a biochemical process involving the removal of a phosphate group from a molecule by a phosphatase enzyme."
+    },
+    {
+      "keyword": "phosphate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+        },
+        {
+          "keyword": "additive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Additive refers to the combination of effects, such as the additive harm from both industrial pollution exposures and drug-related exposures, or the additive benefits of combining different treatment modalities like hypnosis and cognitive-behavioral therapy."
+        },
+        {
+          "keyword": "study",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Study involves examining various aspects such as anomalies in B-meson decays, homogenization of nonlinear elliptic equations, security issues of cloud-based image detectors, topological invariants in string theory, weakly associative algebras, metamaterials with magnetic cores, radiation generation by quantum medium, existence of exceptional points in metamaterials, higher-spin gravity, Bloch-Zener oscillation in frustrated sawtooth lattices, low-frequency noise in SQUIDs, beam steering in antenna arrays, properties of limit space of inverse sequence, and solutions to Schr\u00f6dinger equations with Landau operators."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphate is a chemical compound that is used in various applications, including as an anticoagulant in medical settings, as a food additive, and in the context of environmental and ecological studies."
+    }
+  ],
+  "definition": "aspartate semialdehyde is an enzyme that catalyzes the NADPH-dependent reductive dephosphorylation of \u03b2-aspartyl phosphate to produce the key intermediate aspartate semialdehyde, playing a critical role in the aspartate biosynthetic pathway essential for microbial viability and representing a validated target for antimicrobial drug design."
 }

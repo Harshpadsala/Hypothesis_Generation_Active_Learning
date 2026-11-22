@@ -46,9 +46,59 @@
       "definition": "Theophylline is a bronchodilator used in the treatment of respiratory diseases such as asthma and COPD, and has been studied for its effects on various biological processes including DNA replication, cyclic AMP levels, and as a potential disruptor of irisin dimerization."
     },
     {
+      "keyword": "amphetamine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stimulant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A stimulant is a substance that increases activity in the body or brain, often used to enhance alertness, attention, and energy, or as a treatment for certain medical conditions."
+        },
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder refers to the state of confusion or uncertainty in communication networks, often resulting from network constraints such as data packet loss, network-induced delay, and disorder of received packets, leading to performance degradation in control systems."
+        },
+        {
+          "keyword": "complications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complications refer to the various challenges, difficulties, and uncertainties encountered in different scientific and technological contexts, such as in digital circuit applications, magnetic nanosystems, agricultural robotics, climate change impacts, and remote sensing."
+        },
+        {
+          "keyword": "related",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'related' signifies a connection or association between different entities, concepts, or occurrences, often indicating a cause-effect relationship, similarity, or a shared characteristic."
+        },
+        {
+          "keyword": "cathinone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cathinone is an active ingredient in the leaves of the Khat shrub, structurally similar to amphetamines, causing enhanced wakefulness, physical energy, and focused concentration."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Amphetamine is a central nervous system stimulant that is used in the treatment of attention deficit hyperactivity disorder and has been associated with cardiac complications when abused, structurally related to cathinone and cathine found in khat, and implicated in the development of certain cancers and neurological effects."
+    },
+    {
       "keyword": "drug",
       "depth": 2,
       "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
+        },
         {
           "keyword": "diagnose",
           "depth": 3,
@@ -57,25 +107,18 @@
           "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
         },
         {
-          "keyword": "cure",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
-        },
-        {
-          "keyword": "mitigate",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Mitigate refers to the action of reducing the severity, seriousness, or painfulness of something; to make less severe or less problematic."
-        },
-        {
           "keyword": "treat",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "The term 'treat' is used in various contexts within the evidence to describe the approach or methodology applied to specific problems, equations, or systems in different scientific and engineering disciplines."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
         },
         {
           "keyword": "prevent",
@@ -86,44 +129,51 @@
         }
       ],
       "duplicate": false,
-      "definition": "A substance used to diagnose, cure, mitigate, treat, or prevent a disease or used humanely for growth promotion in animals."
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
     },
     {
-      "keyword": "stimulant",
+      "keyword": "substance",
       "depth": 2,
       "children": [
         {
-          "keyword": "alertness",
+          "keyword": "material",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Alertness refers to the state of being vigilant and responsive to stimuli, often associated with wakefulness and cognitive function."
+          "definition": "material refers to substances used in various contexts such as key management in group applications, cryptographic protocols, and the extraction of TLS key material in memory."
         },
         {
-          "keyword": "attention",
+          "keyword": "chemical",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Attention is a cognitive process that involves the selective concentration on a specific aspect of information while ignoring other perceivable information. It is crucial for various mental functions and is often associated with conditions like attention deficit disorder."
+          "definition": "Chemical refers to substances with a definite composition and properties that can participate in chemical reactions, often used in various contexts such as environmental monitoring, medical treatments, and industrial processes."
         },
         {
-          "keyword": "energy",
+          "keyword": "phytoplankton",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Energy, in the context of biomedical and environmental studies, refers to the capacity to perform work or produce change; it is a fundamental concept in understanding phenomena such as logarithmic capacity in Dirichlet spaces, energy balance in obesity, and energy requirements in dietary and nutritional assessments."
+          "definition": "Phytoplankton are marine microorganisms that propel by shape deformation, consisting of rotational forward movement or cyclic beating with distinct spatiotemporal patterns, achieving actuation through rotary motors like in Escherichia coli, dynein motors that produce bending waves like in sperms and in ciliated protozoa, and whole body deformations as observed for marine phytoplankton Eutreptiella gymnastica, with directional swimming regarded as a forward motion by shape deformation at very small Reynolds numbers."
         },
         {
-          "keyword": "conditions",
+          "keyword": "schemes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+          "definition": "Schemes refer to various structured plans or methods implemented in different contexts such as legal nominations, medical treatments, research methodologies, and governmental policies."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
         }
       ],
       "duplicate": false,
-      "definition": "A stimulant is a substance that increases activity in the body or brain, often used to enhance alertness, attention, and energy, or as a treatment for certain medical conditions."
+      "definition": "Substance is a material or chemical that can be part of a system, process, or product, often with specific properties or roles, such as a toxic substance affecting phytoplankton, a potential function in control schemes, a component in biological processes, or a medium for transmission in HVAC systems."
     }
   ],
-  "definition": "Fenethylline, also known as Captagon, is a synthetic theophylline derivative of amphetamine used for its stimulant effects and associated with recreational abuse, particularly in the Middle East."
+  "definition": "Fenethylline, commonly known as 'captagon', is a theophylline derivative of amphetamine with stimulant effects, widely used as a recreational drug and controlled under certain jurisdictions."
 }

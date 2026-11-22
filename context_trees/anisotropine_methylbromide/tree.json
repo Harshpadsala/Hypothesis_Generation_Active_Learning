@@ -1,7 +1,65 @@
 {
   "keyword": "anisotropine_methylbromide",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "excretion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "urine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
+        },
+        {
+          "keyword": "products",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Products are items that are manufactured, grown, or extracted from the earth, water, air, and other sources, and are offered for sale."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The body of a system or text, often referring to the main part or content, which in the context of literature and research, encompasses the core findings, methodologies, and discussions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+    },
+    {
+      "keyword": "administration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hosting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hosting is the act of providing space, accommodation, or environment for events, activities, or living, as demonstrated by various instances such as ants hosting on trees, a radio show hosting guests, and international events hosted in cities like Atlanta and Lord\u2019s Cricket Ground."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance is the effectiveness of a system or process in achieving desired results, often evaluated in terms of efficiency, quality, or output, particularly in relation to specific criteria or standards."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Security refers to measures taken to protect against threats, maintain safety, and ensure stability in various contexts such as personal, national, and technological domains."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Administration refers to the management and oversight of shared hosting environments, addressing performance and security challenges."
+    }
+  ],
+  "definition": "Anisotropine methylbromide is a compound whose urinary excretion is studied after oral administration."
 }

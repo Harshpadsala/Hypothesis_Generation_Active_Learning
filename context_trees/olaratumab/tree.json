@@ -29,32 +29,18 @@
       "depth": 2,
       "children": [
         {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "cancer",
+          "keyword": "inhibitor",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
         },
         {
-          "keyword": "metastasis",
+          "keyword": "angiogenesis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Metastasis is the spread of cancer cells from the original site to other parts of the body, forming new secondary tumors."
-        },
-        {
-          "keyword": "stage",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Stage refers to a specific phase or period within a sequence of events or development, often characterized by distinct features or conditions."
+          "definition": "Angiogenesis is the formation of new blood vessels involving the migration, growth, and differentiation of endothelial cells, which line the inside wall of blood vessels, controlled by chemical signals in the body."
         },
         {
           "keyword": "development",
@@ -62,10 +48,24 @@
           "children": [],
           "duplicate": false,
           "definition": "development refers to the advancement or progress in various scientific, technological, and theoretical contexts, such as the creation of new methods, models, or systems in fields like physics and quantum communications."
+        },
+        {
+          "keyword": "multiforme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Multiforme is a term used in the context of various medical conditions and research, including a species named L. multiforme, a type of skin lesion with similarities to Tinea, Erythema migrans, Erythema exsudativum multiforme, and Erythema anulare centrifugum, and a subtype of glioblastoma multiforme."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
         }
       ],
       "duplicate": false,
-      "definition": "(PDGFR\u03b1) is a protein significantly expressed in colorectal cancer and correlates with lymph node metastasis and Duke stage, playing a role in the development, invasion, and metastasis of colorectal cancer."
+      "definition": "PDGFR\u03b1 is a receptor that is targeted by lenvatinib, a tyrosine kinase inhibitor, and is implicated in tumor angiogenesis, midface development, and is amplified in glioblastoma multiforme."
     }
   ],
   "definition": "Olaratumab is a fully human monoclonal antibody specific for platelet-derived growth factor receptor alpha (PDGFR\u03b1), used in combination with doxorubicin for the treatment of advanced soft tissue sarcoma."

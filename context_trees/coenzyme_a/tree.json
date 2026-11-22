@@ -1,7 +1,14 @@
 {
   "keyword": "coenzyme_a",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acetylation",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Acetylation refers to the chemical process involving the addition of an acetyl group to a molecule, typically a protein or histone, affecting its function and regulation."
+    }
+  ],
+  "definition": "Acetyl-coenzyme A is a coenzyme involved in the transfer of acetyl groups in biochemical reactions, particularly in the processes of N-terminal acetylation and \u03b5-lysine acetylation."
 }

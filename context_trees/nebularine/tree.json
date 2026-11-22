@@ -3,6 +3,107 @@
   "depth": 1,
   "children": [
     {
+      "keyword": "nucleoside",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
+        },
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A nucleoside is a base sugar linked by a phosphate group, serving as a building block for nucleotides."
+    },
+    {
+      "keyword": "cysteine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bonds are connections that can be applied to market data analysis, medical procedures for clearing tubal obstructions, and are integral to various biological structures and processes, as well as being a focus of computational models and chemical descriptions."
+        },
+        {
+          "keyword": "folding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Folding refers to the complex chaotic behaviors exhibited by forced oscillators at the edge of chaos, including folding loci, spiral dynamics, and tight compressing dynamics, as observed through high-dimensional Poincar\u00e9 maps and coordinate transformations."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cysteine is an amino acid that is incorporated into proteins, often stabilized by disulfide bonds, and used in various biological processes and applications such as protein folding, enzyme function, and as a component in certain mediums."
+    },
+    {
+      "keyword": "purine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Purine is a heterocyclic aromatic organic compound that forms the building blocks of DNA and RNA, and is involved in various metabolic pathways, including purine nucleotide degradation and synthesis."
+    },
+    {
       "keyword": "riboside",
       "depth": 2,
       "children": [
@@ -32,134 +133,34 @@
       "definition": "Nicotinamide riboside is a precursor of nicotinamide adenine dinucleotide (NAD+) that has been found to promote tissue regeneration and has effects on mitochondrial oxidative respiration and complex I activity."
     },
     {
-      "keyword": "bond",
+      "keyword": "phosphate",
       "depth": 2,
       "children": [
         {
-          "keyword": "connection",
+          "keyword": "anticoagulant",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+          "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
         },
         {
-          "keyword": "link",
+          "keyword": "additive",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Link is a connection or relationship between entities, as used in various contexts such as optical interconnects, magnetic flux generation, and historical migration patterns."
+          "definition": "Additive refers to the combination of effects, such as the additive harm from both industrial pollution exposures and drug-related exposures, or the additive benefits of combining different treatment modalities like hypnosis and cognitive-behavioral therapy."
         },
         {
-          "keyword": "entities",
+          "keyword": "study",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Entities refer to distinct components, structures, or units such as micro bumps in TSV interposer packages, entities in a three-dimensional finite element mode, or different weights in control design algorithms."
-        },
-        {
-          "keyword": "boards",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Printed circuit boards are utilized in various applications, including high-bit-rate optical interconnection and sensor fabrication, with potential scalability and low production costs."
-        },
-        {
-          "keyword": "robots",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Robots are becoming more incorporated into our society to perform routine tasks in research and the workforce, offering consistency, repetition, and longevity."
+          "definition": "Study involves examining various aspects such as anomalies in B-meson decays, homogenization of nonlinear elliptic equations, security issues of cloud-based image detectors, topological invariants in string theory, weakly associative algebras, metamaterials with magnetic cores, radiation generation by quantum medium, existence of exceptional points in metamaterials, higher-spin gravity, Bloch-Zener oscillation in frustrated sawtooth lattices, low-frequency noise in SQUIDs, beam steering in antenna arrays, properties of limit space of inverse sequence, and solutions to Schr\u00f6dinger equations with Landau operators."
         }
       ],
       "duplicate": false,
-      "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
-    },
-    {
-      "keyword": "2-aminopurine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "fluorescence",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fluorescence is a technique used in various biological and medical applications to visualize and measure the properties of substances, including cellular structures, genetic material, and chemical reactions."
-        },
-        {
-          "keyword": "flipping",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "flipping is the process involving the reversal or inversion of a state, condition, or direction, as applied in various contexts such as changing oxygen gradient direction in experiments, altering the order of elements in a structure, or switching roles in a system."
-        },
-        {
-          "keyword": "inhibitor",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
-        },
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
-        },
-        {
-          "keyword": "repair",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Repair refers to the process of restoring or returning something to a normal state or condition, particularly in the context of medical procedures, equipment maintenance, and protocol development."
-        }
-      ],
-      "duplicate": false,
-      "definition": "2-aminopurine is a fluorescent analog used to detect base flipping in solution and is an inhibitor of protein kinases such as double-stranded RNA-activated kinase, affecting processes like heat shock protein expression and DNA repair."
-    },
-    {
-      "keyword": "2-aminoadenine",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "base",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Base is a foundational concept used in various mathematical and physical contexts, including the expansion of rational numbers, the construction of symmetric wells in Schr\u00f6dinger equations, and the characterization of function fields."
-        },
-        {
-          "keyword": "DNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
-        },
-        {
-          "keyword": "RNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
-        },
-        {
-          "keyword": "thymine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Thymine is one of the four nitrogenous bases in DNA, pairing with adenine through hydrogen bonding."
-        },
-        {
-          "keyword": "pairing",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Pairing is the process of connecting or matching two or more elements, such as in the formation of axisymmetric toroidal vortices, counter-rotating streamwise vortices, or matching control loops in system design."
-        }
-      ],
-      "duplicate": false,
-      "definition": "2-aminoadenine is a modified base used in DNA and RNA that pairs with thymine and is incorporated to alter base recognition and stability."
+      "definition": "Phosphate is a chemical compound that is used in various applications, including as an anticoagulant in medical settings, as a food additive, and in the context of environmental and ecological studies."
     }
   ],
-  "definition": "Nebularine is a purine riboside (2-aminopurine) that forms a base pair with purine, typically exhibiting one hydrogen bond, unlike uracil which forms two or three hydrogen bonds when paired with 2-aminopurine or 2-aminoadenine."
+  "definition": "Nebularine is a naturally occurring nucleoside with structural features suggestive of a universal base, synthesized by Streptomyces yokosukanensis, and exhibits cytotoxic effects in vitro and in vivo, with its intracellular phosphate levels regulated by its presence and high extracellular phosphate concentrations."
 }

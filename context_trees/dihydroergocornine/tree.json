@@ -3,171 +3,92 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "alkaloid",
+      "keyword": "sympatholytic",
       "depth": 2,
       "children": [
         {
-          "keyword": "compound",
+          "keyword": "drug",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
         },
         {
-          "keyword": "atoms",
+          "keyword": "receptors",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Atoms are the fundamental constituents of matter, forming the basic building blocks of molecules and compounds, and are involved in various scientific processes such as nuclear reactions, molecular configurations, and chemical bonding."
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
         },
-        {
-          "keyword": "plants",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Plants are utilized by the Mambruk bird for nesting material, with 32 species from 25 families identified, predominantly woody plants, climb plants, herbs, shrubs, and various parts like leaves, twigs, and branches."
-        },
-        {
-          "keyword": "medicine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Medicine is a field that encompasses the application of scientific knowledge, including biology, chemistry, and physics, for the diagnosis, treatment, and prevention of disease."
-        },
-        {
-          "keyword": "drugs",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Alkaloid is an organic compound class consisting of basic carbon structures with one or more ionizable hydrogen atoms, often found in plants and used in traditional medicine, and some synthetic drugs, such as ergot alkaloids for treating various conditions."
-    },
-    {
-      "keyword": "blocking",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "positioning",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Positioning refers to the strategic placement or alignment of objects, systems, or elements in a specific location or orientation, often to optimize performance, accuracy, or functionality."
-        },
-        {
-          "keyword": "censorship",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Censorship refers to the suppression or prohibition of speech, communication, or information which may be considered objectionable, harmful, sensitive, or inconvenient as determined by governments, media outlets, authorities, or other controlling bodies."
-        },
-        {
-          "keyword": "progression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Progression refers to a systematic, sequential advancement or development, often involving a series of stages or steps, as seen in various scientific, mathematical, and engineering contexts."
-        },
-        {
-          "keyword": "intervention",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Intervention is a process or action taken to prevent, manage, or ameliorate a particular situation or condition, typically without direct human involvement."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Blocking is the act of obstructing or hindering progress, access, or communication, as seen in various contexts such as character positioning in a play, internet censorship, and the prevention of disease progression through medical intervention."
-    },
-    {
-      "keyword": "hypotensive",
-      "depth": 2,
-      "children": [
         {
           "keyword": "pressure",
           "depth": 3,
           "children": [],
           "duplicate": false,
           "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
         }
       ],
       "duplicate": false,
-      "definition": "Refers to a condition characterized by abnormally low blood pressure, which can lead to symptoms such as dizziness, fainting, and in severe cases, shock or organ damage."
+      "definition": "A sympatholytic agent is a drug that inhibits the postganglionic functioning of the sympathetic nervous system, often by blocking adrenergic receptors, leading to decreased blood pressure and heart rate."
     },
     {
-      "keyword": "muscle",
+      "keyword": "vasodilator",
       "depth": 2,
       "children": [
         {
-          "keyword": "tissue",
+          "keyword": "pressure",
           "depth": 3,
           "children": [],
-          "duplicate": false,
-          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
-        },
-        {
-          "keyword": "contract",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A legally binding agreement between parties that is enforceable by law."
-        },
-        {
-          "keyword": "fibers",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fibers are structures that appear in various contexts such as twistor lines in complex projective space, nerve fibers in the compound action potential, hollow fibers in cell retention systems, and components of optical communication systems and artificial turf fill materials."
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
         }
       ],
       "duplicate": false,
-      "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
     },
     {
-      "keyword": "diseases",
+      "keyword": "adrenolytic",
       "depth": 2,
       "children": [
         {
-          "keyword": "function",
+          "keyword": "adrenaline",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+          "definition": "Adrenaline is a hormone and neurotransmitter involved in the fight-or-flight response, characterized by increased heart rate, blood pressure, and energy availability, as well as being a key player in various physiological processes and diagnostic relevance."
         },
         {
-          "keyword": "disorders",
+          "keyword": "pheochromocytoma",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+          "definition": "Pheochromocytoma is a neuro-endocrine tumor which secretes catecholamines and is associated with adrenergic activity, particularly in cases where adrenal activity is extremely high."
         },
         {
-          "keyword": "procedures",
+          "keyword": "syndrome",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Procedures are systematic actions, series of steps, or methods employed to achieve a particular end, often in a scientific or technical context, such as controlling decoherence in quantum systems, growing epitaxial films, or conducting clinical trials."
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
         },
         {
-          "keyword": "electroencephalography",
+          "keyword": "Mitotane",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Electroencephalography is a technique that measures electrical activity in the brain."
-        },
-        {
-          "keyword": "phonocardiography",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Phonocardiography is a non-invasive diagnostic tool used to assess cardiac function by recording and analyzing heart sounds and murmurs, often in conjunction with other methods such as electrocardiography and echocardiography."
+          "definition": "Mitotane is an adrenal cortex-specific cytotoxic drug used in the therapy of adrenocortical carcinoma (ACC), which inhibits steroidogenesis and has antisecretory effects on adrenal cells."
         }
       ],
       "duplicate": false,
-      "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+      "definition": "Adrenolytic refers to agents that inhibit the action of adrenaline, often used in the treatment of conditions like pheochromocytoma and Cushing's syndrome."
     }
   ],
-  "definition": "dihydroergocornine is a hydrogenated ergot alkaloid derivative primarily known for its adrenergic blocking and hypotensive effects without significant direct constriction on smooth muscle, used in the treatment of peripheral vascular diseases and cognitive impairment."
+  "definition": "A dihydrogenated derivative of ergot alkaloids, dihydroergocornine exhibits sympatholytic and adrenolytic properties with minimal direct constrictor action on smooth muscle and is used for its vasodilatory effects without significantly lowering arterial pressure."
 }

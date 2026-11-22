@@ -1,7 +1,137 @@
 {
   "keyword": "glycolic_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "urine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        },
+        {
+          "keyword": "urination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Urination is the process of expelling urine from the urinary bladder through the urethra, typically characterized by increased frequency, especially in pathological conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Urine is a liquid by-product of metabolism in humans and other vertebrates, excreted by the kidneys through urination."
+    },
+    {
+      "keyword": "acidosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acidity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acidity refers to the level of hydrogen ion concentration in a solution, affecting processes such as soil chemistry, respiratory function, and food preservation."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "hypoventilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoventilation is a respiratory condition characterized by reduced airflow and ventilation leading to elevated Pco2, hypoxemia, and often associated with conditions such as obesity hypoventilation syndrome, congenital central hypoventilation syndrome, and respiratory acidosis."
+        },
+        {
+          "keyword": "hypoxemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoxemia is a condition characterized by low blood oxygen levels, often associated with severe pneumonia, respiratory distress, and requiring oxygen therapy, particularly in cases like portal-venous congestion and acute respiratory distress syndrome."
+        },
+        {
+          "keyword": "potassium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Potassium plays a critical role in cardiovascular function, affecting heart rate, blood pressure, and ventricular depolarization, and is involved in the pathophysiology of conditions like cirrhosis and portal hypertension, as well as in the immune response and electrolyte balance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acidosis is a condition characterized by an excessive acidity in the body fluids, often resulting from metabolic processes such as hypoventilation, hypoxemia, and shifts of potassium into cells, leading to a decrease in blood pH below the normal range."
+    },
+    {
+      "keyword": "poisoning",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "outcomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Poisoning refers to the harmful effects caused by the ingestion, inhalation, or absorption of toxic substances, leading to adverse health outcomes."
+    }
+  ],
+  "definition": "Glycolic acid is a metabolite that is elevated in urine following exposure to ethylene glycol and is associated with metabolic acidosis resulting from ethylene glycol poisoning."
 }

@@ -1,11 +1,15 @@
 {
   "keyword": "preservative",
-  "definition": "A substance used to prevent decay, spoilage, or decomposition, often applied in various contexts such as food preservation, blood processing, and material treatment to maintain stability and prevent microbial growth.",
+  "search_phrase": "preservative",
+  "search_forms": [
+    "preservative"
+  ],
+  "definition": "Preservative is a substance used to prevent the spoilage of perishable items by inhibiting the growth of microorganisms or by slowing down chemical decomposition.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "preservation",
-    "processing",
-    "growth"
-  ]
+    "microorganisms",
+    "decomposition"
+  ],
+  "fix": "07 few-shot retry"
 }

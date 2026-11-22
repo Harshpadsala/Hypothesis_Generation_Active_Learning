@@ -1,7 +1,108 @@
 {
   "keyword": "lithium_succinate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "dermatitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "(Th2)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Th2 cells are a subset of T helper cells that produce anti-inflammatory cytokines IL-4 and IL-10, typically associated with allergic responses and characterized by a Th2 cytokine response."
+        },
+        {
+          "keyword": "impairment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impairment is a condition or action that limits, reduces, or hinders the normal function, performance, or quality of a system, process, or individual, often leading to a decrease in efficiency or effectiveness."
+        },
+        {
+          "keyword": "pruritus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pruritus is a sensation of itching that can be associated with various conditions, including allergic reactions, chronic diseases, and as a side effect of certain medications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dermatitis is a chronic inflammatory skin disease characterized by T helper 2 cell (Th2)-shifted abnormal immunity, skin barrier impairment, and pruritus."
+    },
+    {
+      "keyword": "antifungal",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        },
+        {
+          "keyword": "inhibit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'inhibit' refers to actions or mechanisms that restrict, delay, or prevent certain processes or behaviors, such as the use of detailed models in optimisation due to capacity limitations and computational time, the prevention of premature convergence in algorithms through chaos mechanism, the reduction of air leakage in suction technology, the restraint of corporate investment due to high development costs, the suppression of electromagnetic wave propagation in structures, the adjustment of state variables to minimize errors, and the control of vibration in engineering."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        },
+        {
+          "keyword": "therapies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapies encompass the use of stem cells for cardiac diseases, optimization of cancer therapies through mathematical models, development of novel mathematical models for CML hematopoiesis and TKI treatment, exploration of drug effects on postprandial glucose levels and carotid artery atherosclerosis, and the application of various medical and surgical therapies for conditions such as NOWS, chronic HBV infection, and breast cancer."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antifungal refers to substances or treatments that inhibit the growth of or destroy fungi, often used in the context of medical therapies for fungal infections."
+    },
+    {
+      "keyword": "treatment",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "improve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "improve is the application of high impedance surface (HIS) designed to enhance the performance of transmit receiver isolation in radars, reducing mutual coupling by up to 15 dB."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+    }
+  ],
+  "definition": "Lithium succinate is a compound used in the treatment of seborrhoeic dermatitis and has demonstrated antifungal properties."
 }

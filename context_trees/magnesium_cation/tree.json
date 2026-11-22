@@ -1,7 +1,145 @@
 {
   "keyword": "magnesium_cation",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "cation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ion is the quintessential mechanism for dealing with complexity in design and control systems, particularly in automated planning and large search spaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cation is a positively charged ion, which is crucial in various biological and chemical processes."
+    },
+    {
+      "keyword": "magnesium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "device",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A tool or instrument used for a specific purpose, such as a glass perfusion device for maintaining sterility or a respiratory signal capture device for monitoring abdomen respiratory signals."
+        },
+        {
+          "keyword": "conductivities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conductivities refer to the ability of a material to transmit electricity, heat, or fluid, as demonstrated in various studies involving electrical, thermal, and hydraulic conductivities in different contexts such as immunization strategies, battery discharge capacities, hydraulic conductivities in geological formations, and the electrical properties of nanomaterials."
+        },
+        {
+          "keyword": "intake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intake is the process of consuming food or liquid, as well as the measurement of energy intake in biological systems or the intake of substances in industrial processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Magnesium is a chemical element that is used to achieve n- and p-type conductivities in GaN-based devices and is present in various biological processes and food items."
+    },
+    {
+      "keyword": "chlorophylls",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "photosynthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Photosynthesis is a biological process in which plants, algae, and some bacteria convert light energy, usually from the sun, into chemical energy in the form of glucose or other sugars, using carbon dioxide and water, and releasing oxygen as a byproduct."
+        },
+        {
+          "keyword": "carotenoids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carotenoids are pigments found in various fruits and vegetables, including sweet bell peppers and carrots, that are responsible for their characteristic colors and have nutritional and health benefits, such as acting as antioxidants and precursors to vitamin A."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chlorophylls are pigments involved in photosynthesis, whose levels and ratios can indicate photosynthetic performance and are affected by environmental factors such as water supply and pollution."
+    },
+    {
+      "keyword": "membranes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "programs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Programs are a series of planned tasks in various fields such as research, development, and management."
+        },
+        {
+          "keyword": "holes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Holes refer to openings or gaps in various contexts such as in materials, biological systems, or abstract concepts like security vulnerabilities."
+        },
+        {
+          "keyword": "inconsistencies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inconsistencies refer to discrepancies, variations, or deviations from standard or expected patterns, often leading to errors, uncertainties, or the need for further investigation in various fields such as modeling, data processing, and scientific research."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Membranes are structures that model incomplete functional programs as expressions with holes, representing missing expressions or types, and operate as barriers around static and dynamic type inconsistencies in type theory."
+    },
+    {
+      "keyword": "\u0394pH",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "force",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "force is a physical quantity that represents the interaction between objects, capable of causing an object to change its velocity, direction, or shape"
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
+        },
+        {
+          "keyword": "gradient",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gradient refers to the essential factor determining the viability and success of an aqueduct, as well as the water pressure for domestic and public use, which is crucial in determining the location of the castellum."
+        },
+        {
+          "keyword": "difference",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The concept of 'difference' in various contexts includes the reduction of oscillation frequency difference between FF and SS corner in signal processing, the distinction between heuristic search methods in security protocols, the variance in user-item relationships in recommendation systems, and the separation of network types based on their operational characteristics."
+        },
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "potential refers to the capacity or possibility for something to happen or be developed in the future, as demonstrated in various applications and studies across different fields."
+        }
+      ],
+      "duplicate": false,
+      "definition": "\u0394pH refers to the pH difference across a biological membrane, which is a critical component of the proton motive force used in processes such as ATP synthesis and various transport mechanisms."
+    }
+  ],
+  "definition": "Magnesium cation is a divalent cation essential for various intracellular functions, particularly in chloroplasts and cyanobacteria, where it is central to chlorophylls and required for counterbalancing light-induced generation of \u0394pH across thylakoid membranes."
 }

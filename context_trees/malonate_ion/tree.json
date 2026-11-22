@@ -1,7 +1,94 @@
 {
   "keyword": "malonate_ion",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "anion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ion is the quintessential mechanism for dealing with complexity in design and control systems, particularly in automated planning and large search spaces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An anion is a negatively charged ion, typically involved in physiological processes such as redox regulation in cerebral oxygen sensing and anion transport in various biological systems."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "bond",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "link",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Link is a connection or relationship between entities, as used in various contexts such as optical interconnects, magnetic flux generation, and historical migration patterns."
+        },
+        {
+          "keyword": "entities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Entities refer to distinct components, structures, or units such as micro bumps in TSV interposer packages, entities in a three-dimensional finite element mode, or different weights in control design algorithms."
+        },
+        {
+          "keyword": "boards",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Printed circuit boards are utilized in various applications, including high-bit-rate optical interconnection and sensor fabrication, with potential scalability and low production costs."
+        },
+        {
+          "keyword": "robots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Robots are becoming more incorporated into our society to perform routine tasks in research and the workforce, offering consistency, repetition, and longevity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "bond is a connection or link between entities, such as circuit boards, mobile robots, or ultrasonic guided wave methods, often used to model systems, facilitate communication, or ensure stability and performance."
+    }
+  ],
+  "definition": "Malonate ion is a monobasic anion derived from malonic acid, characterized by an intramolecular hydrogen bond linking its carboxy-groups."
 }

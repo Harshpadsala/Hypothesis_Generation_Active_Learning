@@ -1,13 +1,15 @@
 {
   "keyword": "\u03c3s",
-  "definition": "\u03c3s is an alternative transcriptional sigma factor (RpoS) that associates with RNA polymerase and controls the expression of numerous genes, particularly those involved in stress response and stationary phase, and is subject to posttranslational regulation by systems such as CrsR-CrsA in Shewanella oneidensis.",
+  "search_phrase": "\u03c3s",
+  "search_forms": [
+    "\u03c3s"
+  ],
+  "definition": "In bacteria, \u03c3s refers to the alternative sigma factor RpoS (sigma S), which regulates the expression of stationary phase and stress-response genes, including those for curli proteins.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
-    "polymerase",
-    "response",
-    "phase",
-    "regulation",
-    "CrsR-CrsA"
+    "RpoS",
+    "genes",
+    "proteins"
   ]
 }

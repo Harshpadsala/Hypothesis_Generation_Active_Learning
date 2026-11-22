@@ -10,7 +10,7 @@
           "keyword": "radicals",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Radicals are mathematical objects used in radical technology for modeling complex automated systems, with principles of intellectualization including diverse goal setting, necessary information, and system redundancy."
         },
         {
@@ -32,91 +32,142 @@
       "definition": "An antioxidant is a substance that can prevent or slow damage to cells caused by free radicals, often by donating an electron to stabilize the free radical without becoming destabilized itself."
     },
     {
-      "keyword": "scavenger",
-      "depth": 2,
-      "children": [],
-      "duplicate": false,
-      "definition": "A scavenger is a cell or molecule that captures and neutralizes harmful substances, such as free radicals or pathogens, often playing a role in immune response or environmental cleanup."
-    },
-    {
-      "keyword": "lipid-lowering",
+      "keyword": "antiplatelet",
       "depth": 2,
       "children": [
         {
-          "keyword": "statins",
+          "keyword": "aggregation",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Statins are cholesterol-lowering medications that include substances such as fat and cholesterol, used in the treatment of atherosclerosis, and have been proven effective against atherosclerotic diseases."
+          "definition": "Aggregation refers to the process of combining multiple elements, data, or entities into a single collective unit, often to simplify analysis or improve efficiency, as seen in the aggregation of archaeological, art historical, and literary evidence for ideal royal women's dress ensembles, or in the modeling of platelet aggregation in medical studies."
         },
         {
-          "keyword": "A\u2013reductase",
+          "keyword": "aspirin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A\u2013reductase is a known side effect of lipid-lowering drugs, particularly HMG\u2013coenzyme A\u2013reductase inhibitors, which can cause a reduction in muscular strength."
+          "definition": "Aspirin is a medication used for preventing heart attacks, strokes, and blood clots in those who have already had these conditions, and for treating pain or fever."
         },
         {
-          "keyword": "levels",
+          "keyword": "clopidogrel",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'levels' refers to various quantifiable stages or degrees in different contexts, such as security levels in communication protocols, energy spectra in quantum systems, or classification levels in cipher systems."
-        },
-        {
-          "keyword": "blood",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+          "definition": "Clopidogrel is an antiplatelet medication that blocks the ADP receptor on platelets, reducing their ability to aggregate and form clots, and is used in the treatment and prevention of thrombotic events."
         }
       ],
       "duplicate": false,
-      "definition": "Lipid-lowering refers to the reduction of lipid levels in the blood, typically achieved through the use of medications such as statins, which inhibit the enzyme HMG\u2013coenzyme A\u2013reductase, and have been shown to improve cardiovascular outcomes."
+      "definition": "Antiplatelet refers to agents that inhibit platelet aggregation, such as aspirin and clopidogrel, used to prevent thrombosis and bleeding events in various clinical settings including pediatric patients with LVADs and cardiovascular interventions."
     },
     {
-      "keyword": "radicals",
+      "keyword": "prostatic",
       "depth": 2,
       "children": [
         {
-          "keyword": "technology",
+          "keyword": "gland",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Technology is the experimental method aimed at balancing emotional-aesthetic design data with technical-productive industry data, particularly in architecture and industrial culture, and encompassing the development of systems like driving automation and intelligent management platforms using machine learning and sensor technology."
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
         },
         {
-          "keyword": "objects",
+          "keyword": "(BPH)",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Objects are entities that can be identified, catalogued, and analyzed for their characteristics, usage, and impact in various contexts such as injury patterns in films, medical diagnoses, and mechanical systems."
+          "definition": "BPH is a common urological condition in aging men characterized by prostate growth causing urinary obstruction."
         },
         {
-          "keyword": "schemes",
+          "keyword": "cancer",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Schemes refer to various structured plans or methods implemented in different contexts such as legal nominations, medical treatments, research methodologies, and governmental policies."
-        },
-        {
-          "keyword": "systems",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
-        },
-        {
-          "keyword": "intellectualization",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Intellectualization is a psychological defense mechanism involving the reliance on reasoning and analysis to avoid emotional stress, often seen in individuals coping with complex situations such as organ donation and transplantation, religious competition, and societal changes."
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         }
       ],
       "duplicate": false,
-      "definition": "Radicals are mathematical objects used in radical technology for modeling complex automated systems, with principles of intellectualization including diverse goal setting, necessary information, and system redundancy."
+      "definition": "The prostatic gland, which is involved in the production of seminal fluid and affected in conditions such as benign prostatic hyperplasia (BPH) and prostate cancer."
+    },
+    {
+      "keyword": "(VCAM-1)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "integrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Integrin is a cell surface receptor that mediates adhesion and signaling between cells and the extracellular matrix, playing a crucial role in processes such as cell migration, proliferation, and survival."
+        },
+        {
+          "keyword": "VLA-4",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "VLA-4, also known as very late antigen 4 and \u03b14\u03b21 integrin, is expressed on immune and nonimmune cells and mediates adhesion to vascular cell adhesion molecule-1 (VCAM-1) and fibronectin, playing a crucial role in cell migration and immune cell homing."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, with properties such as electropermeabilization, involvement in photovoltaic cell function, and division patterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "VCAM-1 is an adhesion molecule that serves as the receptor for the leukocyte-associated integrin, VLA-4, and is involved in the adhesion cascade that orchestrates leukocyte attachment and diapedesis during tissue inflammation."
+    },
+    {
+      "keyword": "pH-responsive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nanoparticles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanoparticles are small particles used in various applications, including drug delivery, diagnostics, and material science, characterized by their ability to cross biological barriers and interact with biological systems."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Changes refer to alterations in various systems, protocols, or conditions, including modifications in network protocols, variations in experimental parameters affecting film properties, acceleration and deceleration of helium atoms, shifts in ECG parameters predicting heart failure outcomes, and transformations in quantum systems."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is the act of making something available or free, especially information, goods, or services, or the act of setting something free or letting go."
+        },
+        {
+          "keyword": "microenvironment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The microenvironment refers to the immediate physical and biochemical surroundings of cells, including factors such as cytokines, cellular interactions, and extracellular matrix components, which influence cellular functions and behaviors."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+        }
+      ],
+      "duplicate": false,
+      "definition": "pH-responsive materials and nanoparticles are designed to undergo conformational changes or release their payload in response to acidic conditions, typically found in tumor microenvironments, facilitating targeted drug delivery."
     }
   ],
-  "definition": "Succinobucol is a lipid-lowering drug with potent antioxidant effects, known for attenuating the production of oxygen free radicals and acting as a direct superoxide anion scavenger."
+  "definition": "Succinobucol is a derivative of probucol with improved partitioning into cells and potent extracellular antioxidant activity, exhibiting antiplatelet effects and potential in the treatment of atherosclerotic disease and metastasis."
 }

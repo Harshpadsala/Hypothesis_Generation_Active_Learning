@@ -1,12 +1,15 @@
 {
   "keyword": "triglyceride",
-  "definition": "A lipid molecule that is an ester formed from glycerol and three fatty acid groups, often measured in blood to assess metabolic health and associated with various diseases.",
+  "search_phrase": "triglyceride",
+  "search_forms": [
+    "triglyceride"
+  ],
+  "definition": "Triglyceride is a type of fat found in the blood, used as a primary form of energy storage in the body.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
     "lipid",
-    "ester",
-    "glycerol",
-    "acid"
-  ]
+    "blood"
+  ],
+  "fix": "07 few-shot retry"
 }

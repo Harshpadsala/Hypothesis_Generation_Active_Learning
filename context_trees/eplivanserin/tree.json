@@ -25,16 +25,38 @@
       "definition": "serotonin is a neurotransmitter that is involved in the regulation of mood, anxiety, and other physiological processes, and its precursor 5-HTP can replenish serotonin to reverse behavioral deficits associated with its depletion"
     },
     {
-      "keyword": "antagonist",
+      "keyword": "receptor",
       "depth": 2,
       "children": [
         {
-          "keyword": "conflict",
+          "keyword": "protein",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Conflict refers to a situation where there are opposing forces or ideas, such as the conflict between low natural frequency and large loading capacity in vibration isolation energy harvesting systems, or the conflict between high relative Mach number and low efficiency in transonic fan redesign."
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
         },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals refer to various forms of communication and information transmission, including biological, optical, and electrical signals, as well as those used in medical diagnostics and therapeutic interventions."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
         {
           "keyword": "opposition",
           "depth": 3,
@@ -48,46 +70,17 @@
           "children": [],
           "duplicate": false,
           "definition": "Resistance refers to the ability of systems, methods, or protocols to withstand or maintain functionality in the face of unfavorable factors such as blur, illumination changes, geometric distortion, attacks, and other disruptions."
+        },
+        {
+          "keyword": "pharmacology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacology is the study of drugs and their effects on biological systems, including the mechanisms of action, therapeutic uses, and side effects."
         }
       ],
       "duplicate": false,
-      "definition": "An entity that opposes or hinders the protagonist or main idea, often causing conflict or resistance."
-    },
-    {
-      "keyword": "insomnia",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disorders",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
-        },
-        {
-          "keyword": "fatigue",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Fatigue is a state of physical and/or mental weariness resulting from overwork or stress, often leading to decreased performance and potential for breakage or damage in various contexts such as industrial control systems, medical conditions, and psychological effects."
-        },
-        {
-          "keyword": "anxiety",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
-        },
-        {
-          "keyword": "depression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Insomnia is characterized by symptoms such as fatigue, anxiety, depression, and difficulty in falling or staying asleep, often impacting the quality of life of patients."
+      "definition": "Antagonist is an agent or force that opposes or is contrary to something, often characterized by resistance or opposition in various contexts such as literature, pharmacology, or urban development."
     },
     {
       "keyword": "maintenance",
@@ -131,6 +124,42 @@
       ],
       "duplicate": false,
       "definition": "maintenance is the process of preserving and maintaining an operational state or condition, often involving regular checks, repairs, and updates to prevent deterioration or failure."
+    },
+    {
+      "keyword": "insomnia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        },
+        {
+          "keyword": "fatigue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fatigue is a state of physical and/or mental weariness resulting from overwork or stress, often leading to decreased performance and potential for breakage or damage in various contexts such as industrial control systems, medical conditions, and psychological effects."
+        },
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a general concern or worry, often related to specific situations such as vehicle range, safety, or performance issues."
+        },
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Insomnia is characterized by symptoms such as fatigue, anxiety, depression, and difficulty in falling or staying asleep, often impacting the quality of life of patients."
     }
   ],
   "definition": "Eplivanserin is a serotonin 5HT2A receptor antagonist being developed for sleep maintenance in patients with chronic insomnia."

@@ -32,64 +32,6 @@
       "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
     },
     {
-      "keyword": "methyltransferase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        },
-        {
-          "keyword": "group",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A group refers to a collection of spatially dispersed dedicated nodes known as sensor nodes, which are integral in wireless sensor networks for efficient and secure data dissemination."
-        },
-        {
-          "keyword": "substrates",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Substrates are organic matters utilized by microbial fuel cells to generate electricity through the metabolism of aquatic microorganisms, serving as the chemical energy source for the conversion process."
-        },
-        {
-          "keyword": "expression",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Methyltransferase is an enzyme that catalyzes the transfer of a methyl group to specific substrates, affecting gene expression and cellular processes."
-    },
-    {
-      "keyword": "synthase",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "enzyme",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
-        },
-        {
-          "keyword": "synthesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Synthase is an enzyme that catalyzes the synthesis of complex molecules from simpler ones."
-    },
-    {
       "keyword": "acne",
       "depth": 2,
       "children": [
@@ -160,7 +102,93 @@
       ],
       "duplicate": false,
       "definition": "Brucellosis is a globally significant zoonotic disease that can develop recurrent fever and focal complications in humans, including arthritis and neurobrucellosis, with an increasing incidence reported in various regions."
+    },
+    {
+      "keyword": "disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+    },
+    {
+      "keyword": "trials",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "experiments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+        },
+        {
+          "keyword": "data",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Data concerning the polymer molecular structure and choice of suitable photo-initiators for the fabrication of the devices are presented in this paper."
+        },
+        {
+          "keyword": "analysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analysis is the process of examining and evaluating data or information to gain understanding, typically involving theoretical and experimental examination to demonstrate security, efficiency, or other characteristics in various contexts such as cloud computing, photonic devices, and quantum systems."
+        },
+        {
+          "keyword": "hypothesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hypothesis is a proposed explanation made as a starting point for further investigation"
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Method is a systematic, structured approach employed to achieve a particular goal or to investigate a specific question."
+        }
+      ],
+      "duplicate": false,
+      "definition": "trials are a series of experiments conducted to obtain data for analysis or to test a hypothesis, method, or technology"
     }
   ],
-  "definition": "Metacycline is an antibiotic compound with high affinity for methyltransferase KsgA and pseudouridine synthase RsuA, used in the treatment of various conditions including acne and brucellosis, and has been studied for its efficacy and safety in clinical trials."
+  "definition": "Metacycline is an antibiotic compound used in the treatment of various conditions, including acne, brucellosis, and Lyme disease, and has been studied for its efficacy and safety in clinical trials."
 }

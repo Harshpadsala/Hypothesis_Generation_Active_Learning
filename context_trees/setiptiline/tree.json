@@ -53,12 +53,41 @@
           "keyword": "binding",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
         }
       ],
       "duplicate": false,
       "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "binding",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "connection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Connection is a link or relationship between entities, such as a water main connection in historical infrastructure or the physiological link between the SCN and the pineal gland regulating melatonin release."
+        },
+        {
+          "keyword": "contiguous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contiguous refers to things that are adjacent or connected in a continuous sequence without interruption"
+        },
+        {
+          "keyword": "interaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interaction refers to the phenomenon where different elements, such as components of a system or agents within a network, influence each other, leading to effects such as oscillation in power systems, communication network topology changes, or signal processing in devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Binding refers to the process of connecting or fastening two or more entities, often used in the context of securing components, establishing relationships, or ensuring continuity in various systems and processes."
     },
     {
       "keyword": "anti-migraine",
@@ -104,5 +133,5 @@
       "definition": "anti-migraine refers to drugs and compounds that are used to prevent or alleviate migraine headaches."
     }
   ],
-  "definition": "Setiptiline is a tetracyclic antidepressant that exhibits agonism at 5-HT 1e receptors, distinct from similar drug scaffolds, and is associated with clinically observed anti-migraine properties."
+  "definition": "Setiptiline is a tetracyclic antidepressant that exhibits agonist-like binding at 5-HT1e receptors, distinct from similar drug scaffolds in inactive-state 5-HTR structures, and is associated with anti-migraine properties."
 }

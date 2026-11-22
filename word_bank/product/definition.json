@@ -1,12 +1,16 @@
 {
   "keyword": "product",
-  "definition": "A result or outcome of a process, such as a physical object, a service, or a combination of both, that is offered for sale or exchange.",
+  "search_phrase": "product",
+  "search_forms": [
+    "product"
+  ],
+  "definition": "Product refers to various components and systems developed for specific applications and purposes, such as integrated microwave photonic Hilbert transformers, silicon slot photonic crystal waveguides, and active RX antenna technologies.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "object",
-    "service",
-    "sale",
-    "exchange"
-  ]
+    "transformer",
+    "waveguides",
+    "technologies"
+  ],
+  "fix": "07 few-shot retry"
 }

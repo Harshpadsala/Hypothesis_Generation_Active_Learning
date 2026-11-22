@@ -46,77 +46,135 @@
       "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
     },
     {
-      "keyword": "NNRTI",
+      "keyword": "profile",
       "depth": 2,
       "children": [
         {
-          "keyword": "antiretroviral",
+          "keyword": "attributes",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Antiretroviral refers to drugs used in highly active antiretroviral therapy to suppress the replication of HIV, leading to a reduction in viral load and improvement in immune function."
+          "definition": "Attributes refer to the inherent or designed characteristics, such as performance, efficiency, and design specifications, that define the functionality, suitability, and effectiveness of various devices, systems, or biological entities."
         },
         {
-          "keyword": "HIV",
+          "keyword": "achievements",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
-        },
-        {
-          "keyword": "inhibitor",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+          "definition": "Achievements refer to significant accomplishments or successful results, often in the context of research, development, or progress in various fields."
         }
       ],
       "duplicate": false,
-      "definition": "NNRTI is a class of antiretroviral drugs used to treat HIV infection, characterized by non-nucleoside reverse transcriptase inhibition."
+      "definition": "profile is a detailed description or characteristic representation of an individual, situation, or concept, often used to assess or highlight specific attributes or achievements."
     },
     {
-      "keyword": "antiviral",
+      "keyword": "mutations",
       "depth": 2,
       "children": [
         {
-          "keyword": "drugs",
+          "keyword": "sequence",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Drugs are substances used to diagnose, treat, or prevent disease, and they can be misused to conduct illegal activities such as smuggling, carrying explosives, or causing disruptions to airport operations."
+          "definition": "Sequence refers to an ordered series of events, processes, or items arranged in a particular order."
         },
         {
-          "keyword": "interferon",
+          "keyword": "variations",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
+          "definition": "Variations refer to the multitude of different forms, methods, or outcomes that can exist within a particular context, often coexisting or merging and then separating, such as in spiritual practices, dialysis adequacy, analytic function composition, IoT transaction safety, RFID reader design, Bergman spaces, Shakespeare's character adaptations, blockchain consensus protocols, and more."
         },
         {
-          "keyword": "ribavirin",
+          "keyword": "traits",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Ribavirin is an antiviral agent used in combination with pegylated interferon and/or sofosbuvir for the treatment of chronic hepatitis C, and it plays a role in the treatment of severe coronavirus disease 2019 infection."
+          "definition": "Traits refer to inherent characteristics, properties, or features that define or distinguish an entity, system, or process."
         },
         {
-          "keyword": "lopinavir",
+          "keyword": "states",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Lopinavir is a protease inhibitor used in combination with ritonavir to treat HIV-1 and has been considered for potential therapeutic use in COVID-19."
-        },
-        {
-          "keyword": "ritonavir",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "ritonavir is a protease inhibitor used in combination with other antiretroviral drugs to treat HIV/AIDS and is also a component of lopinavir/ritonavir, a medication considered for COVID-19 treatment."
+          "definition": "States refer to the different conditions or phases that a system or entity can exist in, such as the structural states of running tunnels affecting safety, or the various completion states of cable forces in bridge construction."
         }
       ],
       "duplicate": false,
-      "definition": "Antiviral refers to treatments or substances that inhibit the growth or replication of viruses, often used in the context of medications for viral infections."
+      "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+    },
+    {
+      "keyword": "vitro",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "environment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The environment encompasses various scientific and technological contexts including molecular information processing, supramolecular structures in cell nuclei, electromagnetic wave diffraction in slot-coupled systems, magnetic field considerations in astrophysics, and the design of SQUID systems in different settings."
+        },
+        {
+          "keyword": "experiments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Experiments are methodical procedures carried out to test a hypothesis, examine the validity of a theory, or determine the quality of something."
+        },
+        {
+          "keyword": "tube",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "tube is a cylindrical structure used in various contexts such as hypersurfaces in quaternionic projective space, components in electrical circuits, and containers for biological samples."
+        },
+        {
+          "keyword": "dish",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dish is a flat container used for serving or holding food, as depicted in various cultural and culinary contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "vitro refers to experiments conducted in a controlled artificial environment outside a living organism, typically in a test tube or petri dish."
+    },
+    {
+      "keyword": "toxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are described using fractional calculus, which provides a powerful tool for capturing memory and heredetary effects and for modelling dynamical processes in infinite-dimensional real-world problems, offering advantages over integer-order models."
+        },
+        {
+          "keyword": "harm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The term 'effects' refers to the various outcomes, impacts, or changes observed as a result of specific actions, conditions, or interventions in different contexts, such as in medical treatments, technological applications, or environmental conditions."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Toxicity refers to the degree to which a chemical substance or a particular form of energy can cause harm to an organism, including the adverse effects of chemicals, drugs, and other potentially harmful substances on living organisms."
     }
   ],
-  "definition": "capravirine is a non-nucleoside reverse transcriptase inhibitor (NNRTI) active against efavirenz and nevirapine resistant strains, currently under clinical evaluation for its potential to provide profound and durable virological suppression and to overcome acquired decreases in susceptibility."
+  "definition": "Capravirine is a nonnucleoside reverse-transcriptase inhibitor (NNRTI) with a unique resistance profile, requiring multiple mutations for HIV-1 to develop resistance in vitro, and less toxic than some other compounds."
 }

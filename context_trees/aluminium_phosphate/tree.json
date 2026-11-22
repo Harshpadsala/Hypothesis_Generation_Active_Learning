@@ -1,7 +1,180 @@
 {
   "keyword": "aluminium_phosphate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "adjuvant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "radiotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiotherapy is a crucial component of comprehensive cancer care, involving the use of high-energy radiation to kill cancer cells, often used in conjunction with surgery, chemotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "outcomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Outcomes refer to the results and findings derived from various scientific and engineering methods, models, and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adjuvant refers to additional treatment, such as chemotherapy or radiotherapy, given after the primary treatment to increase the chances of a cure, particularly in the context of cancer where it is used to improve survival outcomes."
+    },
+    {
+      "keyword": "vaccine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "preparation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Preparation is the act of making ready or preparing something, often in advance, for a specific purpose or event."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "immunity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunity refers to the inherent resistance or protection against various forms of interference, disturbances, or adverse conditions, as demonstrated in various medical devices, measurement methods, and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vaccine is a biological preparation that provides active acquired immunity to a particular infectious disease by stimulating the body's immune response."
+    },
+    {
+      "keyword": "ulcer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "break",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Break refers to the act of separating or interrupting continuity, as exemplified by the decomposition of angular and linear velocities of a robot's wheel into their components on the X and Y axes."
+        },
+        {
+          "keyword": "continuity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Continuity refers to the uninterrupted progression or consistency of a process, condition, or characteristic, often emphasized in the context of care, systems, or biological processes."
+        },
+        {
+          "keyword": "surface",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The exterior boundary or outermost layer of an object or structure, as referenced in various contexts such as lymphocyte infiltration in seminoma tissue, flag placement on the lunar surface during the Apollo 11 mission, and the exterior of buildings and devices."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "complications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complications refer to the various challenges, difficulties, and uncertainties encountered in different scientific and technological contexts, such as in digital circuit applications, magnetic nanosystems, agricultural robotics, climate change impacts, and remote sensing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ulcer is a break in the continuity of a body surface, such as the skin or mucous membrane, often associated with inflammation and sometimes leading to complications like infection or bleeding."
+    },
+    {
+      "keyword": "solubilization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phosphorus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphorus is a chemical element that is essential for life, involved in various biological processes such as DNA, RNA, and ATP synthesis, and is a key component of agricultural fertilizers, with applications ranging from water quality prediction models to micromotor fabrication and soil nutrient analysis."
+        },
+        {
+          "keyword": "zinc",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Zinc is an essential micronutrient for plants and animals, involved in various biological processes such as enzyme function, growth, and development, and is a component of numerous proteins and enzymes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Solubilization is the process of dissolving substances, particularly insoluble forms of phosphorus and zinc into forms accessible to plants, enhancing their absorption and promoting growth."
+    },
+    {
+      "keyword": "azithromycin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic refers to a compound that potentiates the action of antibiotics against drug-resistant strains and might be useful lead compounds for an EPI discovery program."
+        },
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "COPD",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chronic obstructive pulmonary disease (COPD) is a preventable and curable condition that is a leading cause of chronic morbidity and mortality worldwide, characterized by difficulty in breathing and airflow obstruction, often resulting in increased CO2 concentration and hypercapnic respiratory failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Azithromycin is an antibiotic used in the treatment of various infections, including respiratory tract infections, skin infections, and sexually transmitted infections, and has been shown to be effective in the management of conditions such as chronic laryngitis and myofibroblastic tumors of the larynx, with potential benefits in chronic inflammation and COPD."
+    }
+  ],
+  "definition": "Aluminium phosphate is used as an adjuvant in vaccines, in the treatment of duodenal ulcers, and in the solubilization of phosphates, with applications ranging from immunization to pharmaceutical formulations and environmental treatment."
 }

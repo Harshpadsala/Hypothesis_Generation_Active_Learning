@@ -1,12 +1,16 @@
 {
   "keyword": "WYMV-infection",
-  "definition": "WYMV-infection refers to the metabolic changes in wheat that are similar between genetically modified (GM) and wheat with WYMV-inoculation (GMV), as well as between wheat with WYMV-inoculation (WTV) and non-inoculated wheat (WT), indicating a consistent alteration in wheat metabolism due to WYMV-infection.",
+  "search_phrase": "WYMV-infection",
+  "search_forms": [
+    "WYMV-infection"
+  ],
+  "definition": "WYMV-infection refers to the condition where wheat is infected by the Wheat yellow mosaic virus, leading to metabolic profiling changes detectable by gas chromatography-mass spectrometry.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
+    "Wheat",
+    "virus",
     "profiling",
-    "analysis",
-    "modification",
-    "metabolites"
+    "spectrometry"
   ]
 }

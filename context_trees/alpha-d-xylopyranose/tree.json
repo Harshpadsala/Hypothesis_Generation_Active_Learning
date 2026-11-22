@@ -3,78 +3,143 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "sugar",
+      "keyword": "monosaccharide",
       "depth": 2,
       "children": [
         {
-          "keyword": "crystalline",
+          "keyword": "sugar",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Crystalline refers to a structured, solid state of matter characterized by a well-ordered arrangement of atoms or molecules, often resulting in a rigid and fixed shape."
+          "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
         },
         {
-          "keyword": "sweetener",
+          "keyword": "molecule",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A sweetener is a substance used to impart sweetness, often employed as a sugar substitute in foods and beverages, with various types including artificial sweeteners like aspartame and sucralose, and natural alternatives like stevia."
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
         }
       ],
       "duplicate": false,
-      "definition": "Sugar is a sweet crystalline substance used as a food sweetener and in various industrial processes."
+      "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
     },
     {
-      "keyword": "stereoisomer",
+      "keyword": "synthesis",
       "depth": 2,
       "children": [
         {
-          "keyword": "formula",
+          "keyword": "compounds",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A mathematical expression that defines a relationship between variables, specifically used for calculating estimates, describing physical properties, or representing relationships in biological processes."
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
         },
         {
-          "keyword": "orientation",
+          "keyword": "methods",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Orientation refers to the alignment or positioning of an object or system, often in a specific direction or path, and is a critical factor in various scientific and technical contexts such as graph theory, medical diagnostics, and network management."
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
         },
         {
-          "keyword": "atoms",
+          "keyword": "systems",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Atoms are the fundamental constituents of matter, forming the basic building blocks of molecules and compounds, and are involved in various scientific processes such as nuclear reactions, molecular configurations, and chemical bonding."
+          "definition": "Systems are integral configurations that can be applied in various fields such as medical consultation, wireless communication, and molecular genetic studies."
         }
       ],
       "duplicate": false,
-      "definition": "A stereoisomer is a molecule that has the same molecular formula and sequence of bonded atoms as another molecule but a different three-dimensional orientation of the atoms in space."
+      "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
     },
     {
-      "keyword": "center",
+      "keyword": "oligosaccharides",
       "depth": 2,
       "children": [
         {
-          "keyword": "cycles",
+          "keyword": "carbohydrates",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "cycles refer to repeated or periodic events or processes, such as menstrual cycles, cycles of fertility treatments, or the cyclical nature of certain biological or environmental phenomena"
+          "definition": "Carbohydrates are organic compounds that provide most calories and are important in helping to maintain normoglycemia, particularly in conditions like chronic liver disease where gluconeogenesis and glycogen storage capacity are reduced."
         },
         {
-          "keyword": "bifurcation",
+          "keyword": "foods",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Bifurcation refers to the splitting of a structure into two parts, as observed in various contexts such as arterial bifurcation, modeling of nonlinear systems, and the splitting of RFID TAGs communication paths."
+          "definition": "Foods are consumable items that are widely consumed and accepted, often containing added ingredients to enhance health, and are subject to various processing and preservation methods to extend shelf life."
+        },
+        {
+          "keyword": "glycoproteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoproteins are organic molecules, mainly obtained from plant sources, that serve as natural polymers and are involved in various biological processes such as immune response, tissue abnormalities, and enzyme activity."
+        },
+        {
+          "keyword": "polysaccharides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polysaccharides are major constituents extracted from A. membranaceus, comprising saponins, flavonoids, and various identified polysaccharides, and are integral components of the extracellular matrix proteins (ECMs) and various plant and fungal tissues, playing roles in material exchange, immune response, and structural integrity."
         }
       ],
       "duplicate": false,
-      "definition": "A point around which periodic solutions or limit cycles of a dynamical system can bifurcate, often associated with stability and the structure of solutions."
+      "definition": "Oligosaccharides are complex carbohydrates that serve various functions, including as components of human milk oligosaccharides, in fermented food products, and as part of the structure of glycoproteins and polysaccharides."
+    },
+    {
+      "keyword": "branched",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "organization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organization refers to the structured arrangement of elements within an entity, including its management, operational systems, and hierarchical setup."
+        },
+        {
+          "keyword": "remodeling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Referring to the process of altering or adjusting structures, systems, or identities to improve performance, address issues, or adapt to new conditions, remodeling often involves iterative control design and the transformation of model uncertainty."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "molecules are considered to form the binary tree structure of the step leader in the lightning mechanism"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Branched structures are observed in various biological contexts, including dendritic organization in neurons, vascular remodeling, and the formation of complex lipid and glycolipid molecules."
+    },
+    {
+      "keyword": "end",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "trial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A trial is a methodological approach involving testing, experimentation, or evaluation to determine the efficacy, safety, or functionality of a concept, product, or process in various contexts such as medical research, engineering, or legal proceedings."
+        },
+        {
+          "keyword": "study",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Study involves examining various aspects such as anomalies in B-meson decays, homogenization of nonlinear elliptic equations, security issues of cloud-based image detectors, topological invariants in string theory, weakly associative algebras, metamaterials with magnetic cores, radiation generation by quantum medium, existence of exceptional points in metamaterials, higher-spin gravity, Bloch-Zener oscillation in frustrated sawtooth lattices, low-frequency noise in SQUIDs, beam steering in antenna arrays, properties of limit space of inverse sequence, and solutions to Schr\u00f6dinger equations with Landau operators."
+        }
+      ],
+      "duplicate": false,
+      "definition": "End refers to the final point or stage in a process, often associated with the conclusion or termination of a trial or study."
     }
   ],
-  "definition": "alpha-d-xylopyranose refers to a specific stereoisomer of the d-xylopyranose sugar unit with an alpha configuration at its anomeric center."
+  "definition": "alpha-d-xylopyranose is a specific monosaccharide unit that serves as a building block for the synthesis of branched oligosaccharides with a 2,3-di-O-(alpha-l-Ara(f))-beta-d-Xyl(p) block unit at the terminal non-reducing end."
 }

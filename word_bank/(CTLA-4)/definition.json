@@ -1,13 +1,16 @@
 {
   "keyword": "(CTLA-4)",
-  "definition": "CTLA-4 is a genetic polymorphism associated with osteosarcoma risk and is involved in the regulation of immune responses, particularly the expression of CTLA-4 and Foxp3 in regulatory T cells, which can be influenced by HMGB1 and TLR4.",
+  "search_phrase": "CTLA-4",
+  "search_forms": [
+    "(CTLA-4)",
+    "CTLA-4"
+  ],
+  "definition": "CTLA-4 is a T-cell receptor that negatively regulates immune responses and is targeted by immune checkpoint inhibitors such as monoclonal antibodies to treat advanced malignancies.",
   "context_level_used": "intermediate",
-  "keyword_verified": false,
+  "keyword_verified": true,
   "children": [
-    "polymorphism",
-    "osteosarcoma",
-    "responses",
-    "CTLA-4",
-    "Foxp3"
+    "receptor",
+    "inhibitors",
+    "antibodies"
   ]
 }

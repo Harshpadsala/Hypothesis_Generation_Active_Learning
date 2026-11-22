@@ -3,22 +3,15 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "tyrosine",
+      "keyword": "L-tyrosine",
       "depth": 2,
       "children": [
         {
-          "keyword": "acid",
+          "keyword": "melanin",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
-        {
-          "keyword": "protein",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+          "definition": "Melanin is a pigment produced by melanocytes in the skin, responsible for skin color, and implicated in various skin conditions and disorders, including melanoma, albinism, and pigmentation changes due to environmental factors."
         },
         {
           "keyword": "neurotransmitter",
@@ -28,116 +21,108 @@
           "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
         },
         {
-          "keyword": "inhibitors",
+          "keyword": "pathway",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inhibitors are substances that suppress or hinder certain processes, such as the action of enzymes, the growth of microorganisms, or the function of specific proteins."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Tyrosine is a key amino acid involved in various biological processes, including as a component of proteins, a precursor for neurotransmitters, and a target for tyrosine kinase inhibitors in cancer treatment."
-    },
-    {
-      "keyword": "monophosphate",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "dehydrogenase",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dehydrogenase is an enzyme that catalyzes the removal of hydrogen from a substrate, often accompanied by the reduction of an acceptor molecule."
+          "definition": "Pathway is a route or direction followed by something, especially a long or intended course of action, such as a methodological approach for data sharing or achieving a goal like surgery."
         },
         {
-          "keyword": "docking",
+          "keyword": "enzyme",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Docking refers to the process of connecting or interacting with real signals of living things to achieve interaction with a living body, optimization of the body\u2019s main program, and transfer of the body\u2019s main program, serving as an upgrade substitute for brain\u2013computer interface technology."
-        },
-        {
-          "keyword": "metalloproteinases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Matrix metalloproteinases are fundamental to the normal development of animals and key regulators for the remodeling and repair of the skeleton, involved in cleaving antagonists of the BMP subfamily of transforming growth factor \u03b2 signaling molecules."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Cyclic adenosine 3\u2032,5\u2032-monophosphate is involved in the suppression of interleukin 1-induced synthesis of matrix metalloproteinases in human uterine cervical fibroblasts and shows strong binding affinity in molecular docking studies on H. pylori inosine 5\u2032-monophosphate dehydrogenase."
-    },
-    {
-      "keyword": "aminoacylation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "synthetases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Synthetases are enzymes that catalyze the esterification of specific cognate amino acids onto tRNAs, playing a key role in the initiation of protein synthesis."
-        },
-        {
-          "keyword": "tRNA",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "tRNA is involved in protein synthesis, acting by competitively inhibiting isoleucyl tRNA synthetase to prevent incorporation of the amino acid isoleucine into growing polypeptide chains, and is essential for the translation process as it carries specific amino acids to the ribosome."
-        },
-        {
-          "keyword": "synthesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Aminoacylation is the enzymatic process by which amino acids are attached to their corresponding tRNA molecules, catalyzed by aminoacyl-tRNA synthetases, essential for protein synthesis."
-    },
-    {
-      "keyword": "tRNA",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "synthesis",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
-        },
-        {
-          "keyword": "translation",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Translation refers to the process of converting text or speech from one language into another."
-        },
-        {
-          "keyword": "ribosome",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A ribosome is a molecular machine that translates mRNA into protein, involving stages of initiation, elongation, and termination, and is composed of rRNA and proteins, with distinct regions for binding mRNA and tRNAs."
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
           "keyword": "acid",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
-        },
+        }
+      ],
+      "duplicate": false,
+      "definition": "L-tyrosine is involved in the biosynthesis of melanin, exhibits enzyme activity in various pathways, and is a precursor to neurotransmitters such as dopamine and norepinephrine, with implications in studies ranging from metabolic alterations in ASD to its role in skin pigmentation and potential therapeutic applications."
+    },
+    {
+      "keyword": "L-tyrosyladenylate",
+      "depth": 2,
+      "children": [
         {
           "keyword": "synthetase",
           "depth": 3,
           "children": [],
           "duplicate": true,
           "definition": "Synthetase is an enzyme that catalyzes the attachment of an amino acid to a tRNA molecule during protein synthesis."
+        },
+        {
+          "keyword": "dialysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Dialysis is a medical treatment that involves the removal of waste products and excess fluid from the blood when the kidneys are unable to do so, typically using a machine or a membrane to facilitate diffusion across a semi-permeable barrier."
+        },
+        {
+          "keyword": "filtration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Filtration is a process used to separate substances based on their size, utilizing membranes or filters to remove particulate matter or specific components from a fluid or gas."
+        },
+        {
+          "keyword": "spectroscopy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectroscopy is a technique used for the identification and quantification of substances by measuring their interaction with electromagnetic radiation."
         }
       ],
       "duplicate": false,
-      "definition": "tRNA is involved in protein synthesis, acting by competitively inhibiting isoleucyl tRNA synthetase to prevent incorporation of the amino acid isoleucine into growing polypeptide chains, and is essential for the translation process as it carries specific amino acids to the ribosome."
+      "definition": "L-tyrosyladenylate is a molecule that interacts with tyrosyl-tRNA synthetase from Bacillus stearothermophilus, as studied by equilibrium dialysis, gel filtration, and fluorescence spectroscopy."
+    },
+    {
+      "keyword": "tRNA-Tyr",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "tRNA is involved in protein synthesis, acting by competitively inhibiting isoleucyl tRNA synthetase to prevent incorporation of the amino acid isoleucine into growing polypeptide chains, and is essential for the translation process as it carries specific amino acids to the ribosome."
+        },
+        {
+          "keyword": "export",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Export is the act of sending goods or services to another country for sale."
+        },
+        {
+          "keyword": "RNAs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNAs are a diverse class of non-coding RNA molecules that play various roles in gene regulation, including microRNAs (miRNAs) and small interfering RNAs (siRNAs), which are involved in post-transcriptional gene silencing."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Response is the outcome or result following a particular action or treatment, often evaluated in terms of effectiveness or reaction."
+        },
+        {
+          "keyword": "genome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The genome is a complete set of nucleic acid sequences for an organism, encoded as DNA, which includes all the information required to build and maintain that organism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "tRNA-Tyr is involved in the nuclear export and processing mechanisms that are distinct from those of other small RNAs, and it plays a role in the cellular response to stress and in the mitochondrial genome's evolutionary history."
     },
     {
       "keyword": "synthetase",
@@ -147,7 +132,7 @@
           "keyword": "enzyme",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
         },
         {
@@ -168,13 +153,49 @@
           "keyword": "synthesis",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "Synthesis is the process of combining different elements to create a coherent whole, often used in scientific and technical contexts to describe the creation of new compounds, methods, or systems."
         }
       ],
       "duplicate": false,
       "definition": "Synthetase is an enzyme that catalyzes the attachment of an amino acid to a tRNA molecule during protein synthesis."
+    },
+    {
+      "keyword": "dialysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "removal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Removal is the act of eliminating or taking away something, often resulting in a decrease in quantity or value."
+        },
+        {
+          "keyword": "purification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Purification is the process of removing impurities or contaminants to achieve a desired level of cleanliness or purity, often applied in various contexts such as water treatment, ELISA test development, and quantum communication protocols."
+        },
+        {
+          "keyword": "filtration",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Filtration is a process used to separate substances based on their size, utilizing membranes or filters to remove particulate matter or specific components from a fluid or gas."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dialysis is a medical treatment that involves the removal of waste products and excess fluid from the blood when the kidneys are unable to do so, typically using a machine or a membrane to facilitate diffusion across a semi-permeable barrier."
     }
   ],
-  "definition": "Tyrosyladenylate is a molecular intermediate formed during the aminoacylation of tRNA by tyrosyl-tRNA synthetase, characterized by the presence of a tyrosine residue linked to an adenosine monophosphate."
+  "definition": "Tyrosyladenylate is a molecule formed by the interaction of L-tyrosine, L-tyrosyladenylate, and tRNA-Tyr with tyrosyl-tRNA synthetase from Bacillus stearothermophilus, as studied by equilibrium dialysis, gel filtration, and fluorescence spectroscopy."
 }

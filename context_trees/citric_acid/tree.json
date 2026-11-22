@@ -1,7 +1,115 @@
 {
   "keyword": "citric_acid",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutralization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralization is the process of rendering an antigen or substance ineffective, typically through the use of antibodies or chemical agents, as demonstrated in immunohistochemical staining where antibody specificity is tested and immunoreactivity is abolished after peptide neutralization, and in the neutralization of HSP70 by an AIF-derived peptide, and in the neutralization of SARS-CoV-2 by antibodies."
+        },
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a logarithmic scale used to specify the acidity or basicity of an aqueous solution, with values typically ranging from 0 to 14."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acid is a substance that can donate a proton (H+) in a chemical reaction, typically characterized by a pH less than 7, and is involved in processes such as the acid\u2013base neutralization in a tank where the liquid level and pH are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "anticoagulant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants are medications used to prevent or treat blood clots, with specific considerations for their use in patients with contraindications such as high INR levels, large wounds, or peripheral arterial disease."
+        },
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing is the manipulation or alteration of data, images, or signals to extract meaningful information or to prepare for further analysis."
+        },
+        {
+          "keyword": "viability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "viability refers to the capacity to maintain or restore functionality, structure, or life, as demonstrated in various contexts such as cell survival under stress, the operational potential of technologies, and the success of systems like aqueducts and electrical grids."
+        },
+        {
+          "keyword": "storage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Storage refers to the preservation of items, such as blood samples in biobanks, culled duck meatballs, eggs, and historical artifacts, in controlled conditions to maintain their integrity over time."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+    },
+    {
+      "keyword": "(ACD)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "MRI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "MRI refers to magnetic resonance imaging, a medical imaging technique used to visualize detailed internal structures, often involving the use of contrast agents and high-speed data transfer rates suitable for various applications."
+        },
+        {
+          "keyword": "segmenting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Segmenting refers to the process of dividing data, images, or signals into smaller parts for analysis across various medical and technological applications."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "U-Net",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "U-Net is a deep learning architecture utilized for image segmentation tasks, including medical image analysis, vessel trajectory reconstruction, and detection of anatomical structures."
+        },
+        {
+          "keyword": "SAT",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SAT is a technique used for evaluating the sealing of microfluidic systems and detecting sub-micron level delamination nondestructively."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ACD refers to a technique used in MRI for segmenting subcutaneous adipose tissue and a network based on 3D U-Net for segmenting SAT and VAT in adults with overweight/obesity."
+    }
+  ],
+  "definition": "Citric acid is used in conjunction with sodium citrate and dextrose to make the anticoagulant solution called acid citrate dextrose (ACD), which is one of the earliest anticoagulants used for blood collection and storage."
 }

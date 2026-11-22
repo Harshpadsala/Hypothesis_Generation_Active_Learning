@@ -105,7 +105,7 @@
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A predistorter is a model used to invert the effects of power amplifiers, particularly in communication devices, to reconstruct an amplified version of the input signal and reduce interference in adjacent channels."
+          "definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
         },
         {
           "keyword": "spectroscopy",

@@ -3,98 +3,26 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "fluorouracil",
+      "keyword": "prodrug",
       "depth": 2,
       "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
         {
           "keyword": "agent",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "An entity that acts or intervenes in a situation with the intent to influence or control outcomes, such as facilitating property transactions, managing affairs, or targeting antigens."
-        },
-        {
-          "keyword": "cancer",
-          "depth": 3,
-          "children": [],
-          "duplicate": true,
-          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
-        },
-        {
-          "keyword": "carcinoma",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
-        },
-        {
-          "keyword": "leucovorin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Leucovorin, also known as folinic acid, is used in chemotherapy regimens, particularly in combination with 5-fluorouracil, oxaliplatin, and irinotecan, to enhance the effectiveness of these drugs and rescue patients from methotrexate toxicity."
-        },
-        {
-          "keyword": "cisplatin",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Cisplatin is a chemotherapy drug used in the treatment of various cancers, known for its cytotoxic effects on tumor cells and its potential to cause side effects such as nephrotoxicity and peripheral neuropathy."
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
         }
       ],
       "duplicate": false,
-      "definition": "fluorouracil is a chemotherapeutic agent used in the treatment of various cancers, including colorectal and hepatocellular carcinoma, often in combination with other drugs like leucovorin or cisplatin."
-    },
-    {
-      "keyword": "pediatric",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "children",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Children are the offspring of parents, typically from birth to adolescence."
-        },
-        {
-          "keyword": "adolescents",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Adolescents are individuals ranging from young to older adolescents, often involved in various studies and interventions related to health, nutrition, and psychological development."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Pediatric pertains to medical care and treatment of children and adolescents"
-    },
-    {
-      "keyword": "cancer",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "diseases",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
-        },
-        {
-          "keyword": "growth",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Growth refers to the increase in size, number, value, or extent of something, often described in the context of physical expansion, population growth, or the progression of diseases or mathematical solutions."
-        },
-        {
-          "keyword": "spread",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "spread refers to the dissemination or extension of something over an area or among a group of people"
-        }
-      ],
-      "duplicate": false,
-      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
     },
     {
       "keyword": "chemotherapy",
@@ -104,7 +32,7 @@
           "keyword": "cancer",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
         },
         {
@@ -126,15 +54,29 @@
       "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
     },
     {
-      "keyword": "dosing",
+      "keyword": "(5-FU)",
       "depth": 2,
       "children": [
         {
-          "keyword": "pharmacometrics",
+          "keyword": "5-Fluorouracil",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Pharmacometrics is a discipline that encompasses mathematical and statistical approaches, including quantitative systems pharmacology, physiological-based pharmacokinetics, and compartmental modeling, to yield predictive models and mechanistic insight into the pharmacokinetic/pharmacodynamic (PK/PD) profile of a drug."
+          "definition": "5-Fluorouracil is an effective antitumor agent used in treating various cancers, which requires intracellular conversion to form cytotoxic nucleotides."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent acts as an intermediary or representative, often in legal, business, or governmental contexts, facilitating interactions or transactions between parties."
+        },
+        {
+          "keyword": "antineoplastic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antineoplastic agents are drugs used to treat cancer by inhibiting the growth of malignant cells, often with significant side effects such as ototoxicity and nephrotoxicity."
         },
         {
           "keyword": "effect",
@@ -144,23 +86,16 @@
           "definition": "Effect is the impact or influence of a particular factor or action, as demonstrated by changes in physiological parameters or outcomes in response to treatments or interventions in various studies."
         },
         {
-          "keyword": "designs",
+          "keyword": "cytotoxic",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Designs refer to the specific arrangements or plans for creating or making something, often with a focus on functionality, aesthetics, or both, as seen in various contexts such as beadwork patterns, microcredit program structures, and truck platoon communication systems."
-        },
-        {
-          "keyword": "paradigms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Paradigms are foundational frameworks or models that guide research, methodology, and interpretation within various scientific and professional fields."
+          "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
         }
       ],
       "duplicate": false,
-      "definition": "Dosing is the process of administering the correct amount of a substance at the appropriate times to achieve a therapeutic effect, often involving optimization of trial designs and proposing dosing paradigms to maximize treatment efficacy."
+      "definition": "5-FU is a chemotherapeutic agent used in the treatment of various cancers, including gastrointestinal, breast, head and neck, and colorectal cancers, often in combination with other drugs or as part of chemotherapy regimens."
     }
   ],
-  "definition": "Levoleucovorin is a stereoisomer of leucovorin, used primarily in pediatric patients but also in combination chemotherapy with fluorouracil for the palliative treatment of advanced metastatic colorectal cancer, and cannot be substituted in a one-to-one ratio with leucovorin due to differing dosing requirements."
+  "definition": "levoleucovorin is a folate-based prodrug used in combination chemotherapy with fluorouracil (5-FU) for the palliative treatment of advanced metastatic colorectal cancer."
 }

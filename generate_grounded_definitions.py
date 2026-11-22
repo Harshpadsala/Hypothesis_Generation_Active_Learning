@@ -35,6 +35,8 @@ words of a related phrase may be listed as separate single words, and an organ
 named in the definition is listed as a term)
 Updated: 2026-10-16 (MAX_EVIDENCE_CHARS raised from 1500 to 2000)
 Updated: 2026-10-16 (rule 5, generic words bullet and single words bullet shortened)
+Updated: 2026-11-01 (output that fails to parse only because of junk inside
+supporting_claims is kept with supporting_claims emptied; see drop_supporting_claims)
 """
 
 import os
@@ -505,6 +507,30 @@ def extract_json_object(text):
     return None
 
 
+def drop_supporting_claims(json_str):
+    """Replace the supporting_claims list in `json_str` with an empty list.
+
+    CHANGE (2026-11-01): the model sometimes copies citation text into
+    supporting_claims, e.g. [26209797, 34. Pande AC, Crockatt J, ...],
+    which makes the whole object invalid JSON and threw away a good
+    definition and its technical_keywords (gabapentin, metabolome,
+    malfunction). supporting_claims is the last field, so everything
+    from its opening "[" to the last "]" in the object is replaced.
+
+    Parameters
+    ----------
+    json_str : str
+
+    Returns
+    -------
+    str or None
+        The JSON text with "supporting_claims": [], or None if there is
+        no supporting_claims list to replace.
+    """
+    replaced, n = re.subn(r'"supporting_claims"\s*:\s*\[.*\]', '"supporting_claims": []', json_str, flags=re.DOTALL)
+    return replaced if n else None
+
+
 def _run_one_generation_attempt(model, tokenizer, device, user_prompt, generation_args):
     """Run a single generate-decode-parse attempt, no retry logic.
 
@@ -520,7 +546,8 @@ def _run_one_generation_attempt(model, tokenizer, device, user_prompt, generatio
     -------
     dict
         raw_response, parsed (GroundedDefinition or None), parse_error
-        (str or None), generation_seconds (float or None).
+        (str or None), generation_seconds (float or None),
+        supporting_claims_dropped (bool, see drop_supporting_claims).
     """
     messages = [
         {"role": "system", "content": SYSTEM_PROMPT},
@@ -558,6 +585,7 @@ def _run_one_generation_attempt(model, tokenizer, device, user_prompt, generatio
     json_str = extract_json_object(raw_response)
     parsed = None
     parse_error = None
+    supporting_claims_dropped = False
 
     if json_str is None:
         parse_error = "No JSON object found in response."
@@ -566,12 +594,23 @@ def _run_one_generation_attempt(model, tokenizer, device, user_prompt, generatio
             parsed = GroundedDefinition.model_validate_json(json_str)
         except ValidationError as e:
             parse_error = str(e)
+            # CHANGE (2026-11-01): keep keyword, definition and technical_keywords
+            # when only supporting_claims is broken (see drop_supporting_claims).
+            without_claims = drop_supporting_claims(json_str)
+            if without_claims is not None:
+                try:
+                    parsed = GroundedDefinition.model_validate_json(without_claims)
+                    parse_error = None
+                    supporting_claims_dropped = True
+                except ValidationError:
+                    pass  # broken elsewhere too: keep the original error
 
     return {
         "raw_response": raw_response,
         "parsed": parsed,
         "parse_error": parse_error,
         "generation_seconds": generation_seconds,
+        "supporting_claims_dropped": supporting_claims_dropped,
     }
 
 
@@ -753,6 +792,7 @@ def serialize_result(model_name, keyword, context_level, result):
         "generation_seconds": result["generation_seconds"],
         "keyword_verified": result["keyword_verified"],
         "retries_used": result["retries_used"],
+        "supporting_claims_dropped": result.get("supporting_claims_dropped", False),  # CHANGE (2026-11-01)
     }
 
 

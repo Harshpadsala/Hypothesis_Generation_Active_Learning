@@ -1,13 +1,16 @@
 {
   "keyword": "(MSSA)",
-  "definition": "Methicillin-susceptible Staphylococcus aureus (MSSA) is a type of Staphylococcus aureus that is susceptible to methicillin and is identified in a significant proportion of invasive CA-SA infection cases, often presenting with pneumonia and septicemia, and is associated with a high percentage of cases requiring antibiotic combination therapy.",
+  "search_phrase": "MSSA",
+  "search_forms": [
+    "(MSSA)",
+    "MSSA"
+  ],
+  "definition": "MSSA refers to Methicillin-susceptible Staphylococcus aureus, a common cause of various infections, typically sensitive to antibiotics such as anti-staphylococcal penicillins and first-generation cephalosporins.",
   "context_level_used": "intermediate",
   "keyword_verified": true,
   "children": [
     "Methicillin-susceptible",
     "aureus",
-    "infection",
-    "Pneumonia",
-    "Septicemia"
+    "antibiotics"
   ]
 }

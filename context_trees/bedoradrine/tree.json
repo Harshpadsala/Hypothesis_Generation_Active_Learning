@@ -54,35 +54,6 @@
       "definition": "Intravenous refers to the administration of substances directly into a vein."
     },
     {
-      "keyword": "exacerbation",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "disease",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
-        },
-        {
-          "keyword": "symptoms",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
-        },
-        {
-          "keyword": "severity",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Severity refers to the intensity or seriousness of a condition, event, or phenomenon, often used to describe the impact or consequences on health, economic, or environmental aspects."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Exacerbation refers to the worsening or increase in severity of a disease or its symptoms."
-    },
-    {
       "keyword": "asthma",
       "depth": 2,
       "children": [
@@ -90,7 +61,7 @@
           "keyword": "disease",
           "depth": 3,
           "children": [],
-          "duplicate": true,
+          "duplicate": false,
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
@@ -124,6 +95,35 @@
       ],
       "duplicate": false,
       "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+    },
+    {
+      "keyword": "exacerbation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "severity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Severity refers to the intensity or seriousness of a condition, event, or phenomenon, often used to describe the impact or consequences on health, economic, or environmental aspects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Exacerbation refers to the worsening or increase in severity of a disease or its symptoms."
     }
   ],
   "definition": "Bedoradrine is a highly selective beta2-adrenergic agonist administered via intravenous infusion in development for the treatment of acute exacerbation of asthma."

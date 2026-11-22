@@ -1,7 +1,130 @@
 {
   "keyword": "hydrocortisone_acetate",
   "depth": 1,
-  "children": [],
-  "status": "failed",
-  "definition": null
+  "children": [
+    {
+      "keyword": "steroid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hormone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hormone is a biochemical substance produced in the body that circulates to target organs to regulate physiological functions, often characterized by its role in signaling and regulatory processes."
+        },
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a complex structure or mixture used in various contexts such as channel capacity in communications, encryption methods, guidance systems, vibration control, and system design, often involving combination, mixture, or complex structures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A steroid is a type of organic compound that acts as a hormone in the body, influencing various physiological processes and can be used therapeutically to manage conditions such as asthma, inflammation, and autoimmune diseases."
+    },
+    {
+      "keyword": "anti-inflammatory",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "cytokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+        },
+        {
+          "keyword": "pro-inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pro-inflammatory refers to processes, substances, or conditions that promote inflammation, characterized by increased levels of pro-inflammatory cytokines such as TNF-\u03b1, IL-1\u03b2, IL-6, and IL-18."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "conditions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "traces",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "traces refers to the documented development, impact, or results in various contexts such as amphibious warfare, tilting algebras, neurological firing patterns, velocity measurements, and historical human habitation sites."
+        },
+        {
+          "keyword": "intensities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intensities refer to the magnitude or strength of a phenomenon, often quantified in terms such as signal intensity in imaging, noise intensity in control systems, or the intensity of substances in biological assays."
+        },
+        {
+          "keyword": "saturation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Saturation refers to a state in which a market, economy, or system reaches its maximum capacity or limit, often leading to increased competition and potential for growth or expansion."
+        },
+        {
+          "keyword": "noise",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "noise refers to unwanted or disruptive sounds, often considered as disruptive or unpleasant, affecting environments, systems, or processes."
+        },
+        {
+          "keyword": "torsion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Torsion refers to the twisting or rotational deformation observed in various contexts such as laser plume direction, prosthetic foot behavior, tibial torsion in children, and mechanical testing of materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conditions are specific circumstances or requirements that must be met for a particular event or situation to occur or be valid."
+    },
+    {
+      "keyword": "disorders",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+    }
+  ],
+  "definition": "Hydrocortisone acetate is a steroid compound used in various medical treatments, including as an anti-inflammatory agent, in hormone replacement therapy, and in the management of skin conditions and joint disorders."
 }

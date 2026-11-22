@@ -3,105 +3,33 @@
   "depth": 1,
   "children": [
     {
-      "keyword": "invasive",
+      "keyword": "infection",
       "depth": 2,
       "children": [
         {
-          "keyword": "operation",
+          "keyword": "microorganisms",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Operation refers to an action performed to achieve a specific purpose, particularly in a medical context, which may involve surgical intervention or a series of procedural steps."
+          "definition": "Microorganisms are suitable for in vivo study using non-damaging techniques like ODT, which allows high-accuracy shape extraction and dynamics study, and are involved in various processes such as antimicrobial resistance, diffusion in complex media, and environmental impacts."
         },
         {
-          "keyword": "signal",
+          "keyword": "disease",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "A communicative action or event that conveys information, initiates a process, or indicates a change, often used to trigger responses or actions in various contexts such as communication, biological processes, or mechanical systems."
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
-          "keyword": "instant",
+          "keyword": "multiplication",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The term 'instant' refers to occurrences or actions that happen immediately or within a very short time frame."
+          "definition": "Multiplication refers to the process of increasing in number or quantity, as observed in various biological and physical contexts such as cell multiplication, swarm operation, and wave growth."
         }
       ],
       "duplicate": false,
-      "definition": "Invasive refers to methods or techniques that require entering the body or damaging tissue, potentially altering the steady-state operation unless the injected signal's value is zero at the switching instant."
-    },
-    {
-      "keyword": "Entamoeba",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "protozoan",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Protozoan is a single-celled eukaryotic organism that can cause diseases such as malaria, leishmaniasis, and Chagas' disease"
-        },
-        {
-          "keyword": "amoebiasis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A disease caused by the protozoan Entamoeba histolytica, which can lead to dysentery and invasive extraintestinal infection in humans."
-        },
-        {
-          "keyword": "intestine",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The intestine is a biological organ involved in the digestion and absorption of nutrients, where bile aids in the digestion of dietary fats, and is the site for the laying of eggs by adult flukes, and is also a focus for imaging and capsule endoscopy."
-        },
-        {
-          "keyword": "liver",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "The liver is an organ where adult flukes lay their eggs, and bile produced here aids in the digestion of dietary fats, with potential transmission of D. dendriticum eggs from the liver to the intestine."
-        },
-        {
-          "keyword": "dysentery",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Dysentery is a type of gastroenteritis involving inflammation of the intestine, particularly the colon, that results in severe diarrhea with the presence of blood and mucus in the feces, often caused by Shigella or other pathogens."
-        }
-      ],
-      "duplicate": false,
-      "definition": "Entamoeba is a protozoan parasite that causes amoebiasis, a disease affecting the intestine and the liver, often asymptomatic but may cause dysentery and invasive extraintestinal infection in humans."
-    },
-    {
-      "keyword": "gastrointestinal",
-      "depth": 2,
-      "children": [
-        {
-          "keyword": "endoscopy",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Endoscopy is a medical procedure that utilizes an endoscope to visualize internal body parts for diagnostic and therapeutic purposes."
-        },
-        {
-          "keyword": "peristalsis",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "Peristalsis is the involuntary constriction and relaxation of the muscles of the intestine or other canal, creating wave-like movements that push the contents of the canal forward"
-        },
-        {
-          "keyword": "tract",
-          "depth": 3,
-          "children": [],
-          "duplicate": false,
-          "definition": "A tract of land, as referenced in various legal, geographical, and scientific contexts involving land ownership, geographical features, and medical conditions."
-        }
-      ],
-      "duplicate": false,
-      "definition": "The gastrointestinal tract is imaged by capsule endoscopy, which is passively moved through the tract by peristalsis, and is used for diagnosis and intervention planning."
+      "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
     },
     {
       "keyword": "lesions",
@@ -125,7 +53,7 @@
           "keyword": "disease",
           "depth": 3,
           "children": [],
-          "duplicate": false,
+          "duplicate": true,
           "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
         },
         {
@@ -147,34 +75,34 @@
       "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
     },
     {
-      "keyword": "colitis",
+      "keyword": "area",
       "depth": 2,
       "children": [
         {
-          "keyword": "inflammatory",
+          "keyword": "curve",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "Inflammatory refers to a biological response or process characterized by swelling, redness, heat, and often pain, typically resulting from infection, injury, or autoimmune reactions, and can affect various tissues and organs."
+          "definition": "A curve is a geometric shape that can represent a road's bend, a breast's inward curve, or a river's meandering path, typically characterized by a continuous and smooth line that deviates from a straight path."
         },
         {
-          "keyword": "colon",
+          "keyword": "fibrosis",
           "depth": 3,
           "children": [],
           "duplicate": false,
-          "definition": "The colon is a significant anatomical structure involved in the digestive process, often studied in relation to diseases such as cancer, and is a site for medical procedures like colonoscopy."
+          "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
         },
         {
-          "keyword": "disease",
+          "keyword": "2D-MRE",
           "depth": 3,
           "children": [],
-          "duplicate": true,
-          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+          "duplicate": false,
+          "definition": "2D-MRE is a diagnostic imaging technique that accurately predicts advanced fibrosis in patients with nonalcoholic fatty liver disease (NAFLD) by measuring liver stiffness."
         }
       ],
       "duplicate": false,
-      "definition": "Colitis is a chronic inflammatory condition of the colon, often associated with ulcerative colitis and Crohn's disease, characterized by symptoms such as abdominal pain, diarrhea, and rectal bleeding."
+      "definition": "The area under the ROC curve for 2D-MRE discriminating advanced fibrosis from stage 0-2 fibrosis was 0.924, with a threshold of >3.63 kPa."
     }
   ],
-  "definition": "Entamoebiasis is an invasive disease caused by Entamoeba species, characterized by gastrointestinal lesions, including hyperplastic to ulcerative colitis, and can affect both humans and animals such as apes and toads."
+  "definition": "Entamoebiasis is a parasitic infection characterized by gastrointestinal lesions and potential extraintestinal manifestations, including skin lesions in the anal area, which can contribute to its diagnosis."
 }
