@@ -1,0 +1,122 @@
+{
+  "keyword": "elacestrant",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "(ER)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "proliferation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proliferation in a biomedical context refers to the rapid increase or spread of cells, particularly in the context of tumor growth and cellular processes."
+        },
+        {
+          "keyword": "differentiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Differentiation in a biomedical context refers to the process by which unspecialized cells, such as stem cells, become specialized to perform specific functions, as evidenced by the identification of antigens on malignant T cells in Sézary syndrome and mycosis fungoides."
+        },
+        {
+          "keyword": "immunohistochemistry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunohistochemistry is a technique used to visualize the presence and location of specific proteins within tissue sections using antibodies."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Levels refer to quantised values used in the quantisation process to estimate gene expression from pooled cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Estrogen receptor(ER) is associated with the proliferation and differentiation of breast cancer cells, and its expression is correlated with clinicopathological features and prognosis."
+    },
+    {
+      "keyword": "(SERD)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "degrader",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A degrader is a molecule that targets specific proteins for degradation, often utilizing the proteasome pathway."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "pathway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathway refers to a sequence of processes or a course of action in a system, often used in the context of biological systems or signaling processes."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "SERD is a selective estrogen receptor degrader that antagonizes and degrades the estrogen receptor (ER), inhibiting the ER signaling pathway, and is used in the treatment of hormone receptor-positive metastatic breast cancer."
+    },
+    {
+      "keyword": "mutations",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sequence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sequence refers to a series of events or processes occurring in a particular order, often used in the context of genetic or molecular biology."
+        },
+        {
+          "keyword": "variations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variations refer to the different forms or modifications observed in biological and medical contexts, such as in genetic makeup, protocol adaptations, and system behaviors."
+        },
+        {
+          "keyword": "traits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Traits in a medical context refer to morphological and inherent characteristics of biological systems or materials that influence their function and behavior, such as the structure, composition, and response to stimuli."
+        },
+        {
+          "keyword": "states",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "States refer to different configurations or conditions in a system, often used in the context of system operations or disease progression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+    }
+  ],
+  "definition": "Elacestrant is an oral selective estrogen receptor (ER) degrader approved for the treatment of advanced or metastatic breast cancer that is positive for estrogen receptors (ER), negative for HER2, and carries ESR1 mutations, particularly in cases where the disease has progressed despite prior endocrine therapy."
+}

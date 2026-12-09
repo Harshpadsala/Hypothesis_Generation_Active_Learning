@@ -1,0 +1,130 @@
+{
+  "keyword": "urelumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "CD137",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "4-1BB",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "4-1BB is a tumor necrosis factor receptor superfamily member that functions as a potent co-stimulatory molecule on activated T cells and is involved in the regulation of immune responses."
+        },
+        {
+          "keyword": "TNFRSF",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TNFRSF is a large superfamily of membrane-bound and secreted proteins that regulate inflammation and other functions, and includes members that interact with ligands like BAFF, CD27L, and TNF, initiating intracellular signaling pathways."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD137, also known as 4-1BB and TNFRSF9, is a member of the tumor necrosis factor receptor superfamily originally identified as a costimulatory molecule expressed by activated T cells and NK cells, and also expressed by follicular dendritic cells, monocytes, mast cells, granulocytes, and endothelial cells."
+    },
+    {
+      "keyword": "T-cells",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "intercalation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intercalation refers to the insertion of molecules between the planes of graphite in graphite intercalation compounds (GICs), affecting their structure and properties."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, activity refers to various physiological and diagnostic assessments and measurements, such as evaluating fibrinogen levels and plasminogen activator inhibitor 1 (PAI-1) activity in studies related to thyroidism and cardiovascular health."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to the intricate processes and considerations involved in the medical and biomedical analysis of diseases, treatments, and physiological systems."
+        },
+        {
+          "keyword": "cross-priming",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cross-priming is a mechanism by which dendritic cells present extracellular antigens to CD8+ T cells through MHC class I molecules, requiring cognate CD4+ T cell help, and is essential for inducing CD8+ cytotoxic T lymphocyte responses in both viral infections and cancer."
+        }
+      ],
+      "duplicate": false,
+      "definition": "T-cells are immune cells that can interact with DNA through groove binding or intercalation, exhibit cytotoxic activity against cancer cells, and are involved in immune responses such as cross-priming of tumor-specific effector T-cells and recognition of antigens presented by the major histocompatibility complex."
+    },
+    {
+      "keyword": "hepatotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hepatotoxins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hepatotoxins are potent hepatocellular toxins, including cyanotoxins produced by cyanobacteria, which can cause liver damage and are associated with conditions such as hepatocellular carcinoma and non-alcoholic fatty liver disease."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the harm or injury to biological tissues or structures, often resulting from various factors such as oxidative stress, physical impact, or system instability, leading to physiological dysfunction or cellular damage."
+        },
+        {
+          "keyword": "dose-related",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dose-related refers to effects or responses that vary in intensity or magnitude with the amount of a substance administered, as observed in pharmacological responses, growth measurements, and histopathological changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hepatotoxicity refers to liver damage caused by chemicals, including idiosyncratic hepatotoxins that are not dose-related and can occur at varying times during or after drug administration."
+    }
+  ],
+  "definition": "Urelumab is a humanized monoclonal antibody binding to CD137, which upon Fc-clustering leads to activation of T-cells and has shown clinical efficacy but has been hampered by hepatotoxicity at doses above 1 mg/kg, suggesting potential safety concerns at higher doses."
+}

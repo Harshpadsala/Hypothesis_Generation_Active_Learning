@@ -1,0 +1,159 @@
+{
+  "keyword": "vincristine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "disease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "tuberculosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "norovirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Norovirus is the leading cause of acute gastroenteritis and is spread by fecal shedding that can persist for weeks to months after symptom resolution."
+        }
+      ],
+      "duplicate": false,
+      "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+    },
+    {
+      "keyword": "lymphoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "lymphocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+    },
+    {
+      "keyword": "VAMP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is used in the context of controlling power outputs in a grid system and adjusting energy in response to maintain system frequency."
+        }
+      ],
+      "duplicate": false,
+      "definition": "VAMP refers to vesicle-associated membrane protein, a family of proteins essential for vesicle fusion and neurotransmitter release."
+    }
+  ],
+  "definition": "Vincristine is a chemotherapy medication used in the treatment of various types of cancer, including Hodgkin's disease, non-Hodgkin's lymphoma, and as part of combination chemotherapy regimens such as VAMP and R-CHOP."
+}

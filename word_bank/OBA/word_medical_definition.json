@@ -1,0 +1,21 @@
+{
+  "keyword": "OBA",
+  "search_phrase": "OBA",
+  "search_forms": [
+    "OBA"
+  ],
+  "definition": "OBA refers to a method that constructs series vector observations for optical initial attitude alignment without requiring coarse alignment and is effective with any initial large misalignment angle.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "alignment",
+    "observations",
+    "angle"
+  ],
+  "supporting_claims": [
+    7565311
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "OBA refers to a method that compares frequentist designs with Bayesian adaptive designs based on criteria such as power and computes frequentist p-values, specifically considering the dynamic programming solution of the optimization of a utility function defined by the number of successes in a patient horizon."
+}

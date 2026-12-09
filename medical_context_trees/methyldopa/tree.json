@@ -1,0 +1,80 @@
+{
+  "keyword": "methyldopa",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antihypertensive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "pregnancy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mellitus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+        },
+        {
+          "keyword": "ultrasound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ultrasound is a diagnostic imaging technique using high-frequency sound waves to produce images of structures within the body, commonly used for examining the abdomen, heart, blood vessels, and other organs, and for guiding needle placement in minimally invasive procedures."
+        },
+        {
+          "keyword": "malformation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malformation refers to an abnormal structure or position of an organ or tissue, often present from birth and potentially associated with genetic syndromes or environmental factors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pregnancy is a condition in which a female's uterus supports the development of an embryo and fetus, as evidenced by ultrasound detection of fetal malformations and gestational diabetes mellitus."
+    }
+  ],
+  "definition": "Methyldopa is an antihypertensive medication frequently used for hypertension management during pregnancy, resulting in a significant reduction in hypertensive disorders of pregnancy (HDP) burden."
+}

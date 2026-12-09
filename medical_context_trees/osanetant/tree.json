@@ -1,0 +1,130 @@
+{
+  "keyword": "osanetant",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "interferes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, interferes refers to the disruption or alteration of normal biological processes or signal transmission, such as the interference of a shock wave with a simple expansion wave, the interference of RF energy with WiFi signals, or the interference of signal-to-interference-plus-noise ratio in communication systems."
+        },
+        {
+          "keyword": "inhibits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, 'inhibits' refers to the action of preventing or restraining a particular process or function, such as the suppression of cell proliferation, signal transduction, or the occurrence of a pathological condition."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, an antagonist is a substance that interferes with or inhibits the physiological action of another, often by binding to its receptor."
+    },
+    {
+      "keyword": "neurons",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "brain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
+        },
+        {
+          "keyword": "terminals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the medical and biomedical context, terminals refer to specific points or structures such as nerve endings, electrical terminals, or interfaces in various biological and technological systems."
+        },
+        {
+          "keyword": "α-synuclein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "α-synuclein is a presynaptic protein implicated in Parkinson's disease and other neurodegenerative diseases, characterized by its role in synaptic transmission and its propensity to aggregate into pathological forms such as Lewy bodies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neurons are highly conserved cells abundant in the brain, especially in presynaptic terminals, with functions that are still not completely understood, and are implicated in various diseases and behaviors."
+    },
+    {
+      "keyword": "senktide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "agonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is used in the context of controlling power outputs in a grid system and adjusting energy in response to maintain system frequency."
+        },
+        {
+          "keyword": "estrogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Estrogen is a steroid hormone that plays a critical role in the development and regulation of the female reproductive system and secondary sexual characteristics, and is involved in various physiological processes including bone density maintenance, cardiovascular health, and immune system modulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Senktide is a selective neurokinin-3 receptor (NK3-R) agonist that induces contraction in guinea pig colonic and iris sphincter muscles and stimulates LH release in the presence of estrogen."
+    },
+    {
+      "keyword": "noncompetitive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "modulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Modulation in a medical context refers to the adjustment or control of a biological or physiological process, such as the regulation of gene expression by RNA interference, the inhibition of protein-protein interactions, or the control of signal transduction pathways."
+        },
+        {
+          "keyword": "diffusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diffusion refers to the process by which substances, such as riboflavin in corneal cross-linking, spread from areas of higher concentration to areas of lower concentration, both before and during UVA treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Noncompetitive interactions or mechanisms in biological processes and pharmacological interactions do not compete with the substrate or ligand for binding sites, often involving allosteric modulation or passive diffusion."
+    }
+  ],
+  "definition": "Osanetant is a neurokinin (NK3) receptor antagonist that blocks the senktide-induced increase in firing rates of dopamine neurons, indicating its potent blocker of NK3 receptor-mediated responses with noncompetitive properties in guinea pig."
+}

@@ -1,0 +1,24 @@
+{
+  "keyword": "adaptations",
+  "search_phrase": "adaptations",
+  "search_forms": [
+    "adaptations"
+  ],
+  "definition": "Adaptations in the medical context refer to modifications made to cope with uncertainties in disturbance signals and system parameters, such as the development of a bank of resonant filters tuned at the frequencies of harmonics under compensation, or the application of a synchronous power controller strategy in HVDC converters for inertia emulation.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "filters",
+    "harmonics",
+    "controller",
+    "converter",
+    "emulation"
+  ],
+  "supporting_claims": [
+    30298074,
+    3363771
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Adaptations are introduced to cope with uncertainties in disturbance signals and system parameters, including the use of resonant filters tuned at harmonic frequencies and an equivalent single delay line representation."
+}

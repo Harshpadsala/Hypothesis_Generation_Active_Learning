@@ -1,0 +1,101 @@
+{
+  "keyword": "mifamurtide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "osteosarcoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "resection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resection refers to the surgical removal of part of an organ or tissue, often performed to treat disease or injury."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Osteosarcoma is the most common primary bone cancer, whose standard treatment includes pre-operative chemotherapy followed by resection, with chemotherapy response used for prognosis and management."
+    },
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "(QALY)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "years",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In recent years, significant advances have been made in the field of non-commutative group-based cryptography, wireless sensor networks, and chaotic behavior in physical systems."
+        },
+        {
+          "keyword": "score",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Score is used to measure the similarity between signatures for user verification, with a threshold determining acceptance or rejection."
+        }
+      ],
+      "duplicate": false,
+      "definition": "QALY is a measure that accounts for both the quantity and quality of life gained from healthcare interventions, calculated by multiplying the number of life years gained by a utility score rating the quality of those years on a scale from 0 to 1."
+    },
+    {
+      "keyword": "rate",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+    }
+  ],
+  "definition": "Mifamurtide is a drug approved for the treatment of non-metastatic osteosarcoma in patients aged 2-30, particularly in combination with chemotherapy, and its cost-effectiveness is influenced by discount rates applied to long-term health benefits."
+}

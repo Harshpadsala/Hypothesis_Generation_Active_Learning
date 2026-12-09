@@ -1,0 +1,94 @@
+{
+  "keyword": "inosine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "nucleoside",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar in a medical context refers to glucose, a critical blood sugar component that, when elevated, is associated with various health conditions such as diabetes."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, group refers to a collection of mobile robots working together to autonomously monitor surveillance videos for unusual activities, triggering alarms as needed."
+        },
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A nucleoside is a base sugar linked by a phosphate group, serving as a building block for nucleotides."
+    },
+    {
+      "keyword": "editing",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to the substance or mixture used in various biomedical and material science applications, such as in keying material for cryptographic protocols and in the physical structure of electrodes in electrical resistance measurements."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Editing in a medical context refers to the process of modifying genetic material, specifically through the use of CRISPR-Cas9-based gene editing techniques for potential therapeutic applications in human diseases."
+    },
+    {
+      "keyword": "deamination",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "adenosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenosine is a nucleoside that is a key component in the synthesis of adenosine triphosphate (ATP), used as an energy source in cells, and involved in various physiological processes including signaling, metabolism, and as a therapeutic agent in conditions like asthma, diabetes, and cancer."
+        },
+        {
+          "keyword": "inosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Inosine is a naturally occurring purine nucleoside that is involved in RNA editing and metabolic processes."
+        },
+        {
+          "keyword": "deaminase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A deaminase is an enzyme that functions to remove an amino group from a molecule, often resulting in the conversion of amino acids to their corresponding keto acids."
+        },
+        {
+          "keyword": "oxidases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxidases are enzymes that facilitate superoxide anion generation, often as a source of reactive oxygen species (ROS), and play roles in various physiological and pathological processes, including vascular function and oxidative stress."
+        },
+        {
+          "keyword": "amines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amines are organic compounds characterized by the presence of one or more amine groups (-NH2), which are derivatives of ammonia where one or more hydrogen atoms have been replaced by organic substituents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Deamination is a biochemical process involving the removal of an amino group from a molecule, typically an amino acid or nucleotide, resulting in the formation of a carbonyl group; exemplified by the deamination of adenosine to inosine catalyzed by enzymes like adenosine deaminase (ADA) and the oxidative deamination of biogenic and dietary amines by monoamine oxidases (MAOs)."
+    }
+  ],
+  "definition": "Inosine is a naturally occurring purine nucleoside that is involved in RNA editing and metabolic processes."
+}

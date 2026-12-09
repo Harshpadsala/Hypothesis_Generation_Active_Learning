@@ -1,0 +1,23 @@
+{
+  "keyword": "PKC",
+  "search_phrase": "PKC",
+  "search_forms": [
+    "PKC"
+  ],
+  "definition": "PKC refers to a cryptographic protocol used in RFID authentication technology, offering better security than symmetric-key cryptography for large-scale applications while considering the limitations of RFID tags.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "cryptography",
+    "authentication",
+    "protocol",
+    "Cryptography"
+  ],
+  "supporting_claims": [
+    25944199,
+    30409940
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "PKC is a method of public key cryptography built upon elliptic curves on finite fields, used for secure communication in various applications including wireless sensor networks and smart city environments."
+}

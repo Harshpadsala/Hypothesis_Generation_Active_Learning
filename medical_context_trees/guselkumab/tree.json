@@ -1,0 +1,152 @@
+{
+  "keyword": "guselkumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "IL-23",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytokine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+        },
+        {
+          "keyword": "Th17",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Th17 cells are a subset of CD4+ helper T cells that produce IL-17 and are involved in inflammatory responses and are characterized by the expression of RORγT and NLPR6, with differentiation influenced by STAT1, STAT5a, and Tbx21."
+        },
+        {
+          "keyword": "immunity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunity refers to the inherent resistance to external perturbations, such as electromagnetic interference, as demonstrated in various medical devices and sensors."
+        },
+        {
+          "keyword": "dectin-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dectin-1 is a type II transmembrane C-type lectin-like receptor that specifically recognizes β-glucans found in fungal cell walls to act as a major pattern recognition receptor (PRR)."
+        },
+        {
+          "keyword": "fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IL-23 is a cytokine responsible for the upregulation of the Th17 branch of cell-mediated adaptive immunity, particularly induced by extracellular fungi at dectin-1 pattern recognition receptors."
+    },
+    {
+      "keyword": "subunit",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication in a medical context refers to the process of generating multiple copies of a specific DNA sequence, often used in studies to analyze genetic variations and gene expression."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to the intricate processes and considerations involved in the medical and biomedical analysis of diseases, treatments, and physiological systems."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A subunit is a distinct functional or structural component of a larger complex, often essential for the complex's viability or function, as exemplified by the pol-is subunit in DNA replication and the Elongator complex in yeast."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "psoriasis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder in medical context refers to a state of functional or structural abnormality or interruption that impairs the normal physiological function of an organism, organ, or system."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+    }
+  ],
+  "definition": "Guselkumab is a human monoclonal antibody that targets the p19 subunit of IL-23, inhibiting its interaction with the IL-23 receptor, and is used for the treatment of adults with moderate to severe plaque psoriasis."
+}

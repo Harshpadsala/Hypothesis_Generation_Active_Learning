@@ -1,0 +1,152 @@
+{
+  "keyword": "capecitabine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "5-fluorouracil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "inhibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "5-fluorouracil is a chemotherapeutic agent used in various cancer treatments, including in combination with other drugs like oxaliplatin and irinotecan, and is involved in the synthesis of DNA and RNA inhibition."
+    },
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "oxaliplatin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "crosslinking",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Crosslinking in a biomedical context refers to the formation of covalent bonds between polymer chains, influencing the physical properties of materials such as proteins and DNA, and is utilized in various applications including the stabilization of hemoglobin-based oxygen carriers and the modification of polymer microspheres for enhanced performance in medical applications."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxaliplatin is a chemotherapeutic agent used to treat various types of cancers, including sarcomas, some carcinomas, lymphomas, and germ cell tumors, by binding to and causing crosslinking of DNA, triggering apoptosis."
+    },
+    {
+      "keyword": "gemcitabine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "gemcitabine is a chemotherapy drug used to treat various cancers, including pancreatic cancer, and is associated with specific pharmacokinetic properties and potential interactions with other drugs."
+    }
+  ],
+  "definition": "Capecitabine is a prodrug metabolite of 5-fluorouracil used in chemotherapy regimens for various cancers, including stage II colon cancer, advanced pancreatic ductal adenocarcinoma, and gastric cancer, often in combination with other agents like oxaliplatin, gemcitabine, or as part of clinical trials."
+}

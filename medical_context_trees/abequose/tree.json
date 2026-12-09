@@ -1,0 +1,115 @@
+{
+  "keyword": "abequose",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "O-antigen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "polysaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polysaccharide is a complex carbohydrate consisting of a long chain of monosaccharide units, often found in the cell walls of fungi and bacteria, and used in various industrial and pharmaceutical applications."
+        },
+        {
+          "keyword": "lipopolysaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lipopolysaccharide is a component of the outer membrane of Gram-negative bacteria that can induce inflammatory responses and is recognized by Toll-like receptor 4 (TLR4), leading to the activation of NF-kB and the production of inflammatory cytokines."
+        },
+        {
+          "keyword": "serotyping",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Serotyping is the process of identifying and classifying bacteria or viruses based on their distinct surface antigens, typically using specific antibodies or molecular methods."
+        },
+        {
+          "keyword": "adsorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adsorption refers to the process where molecules, ions, or particles from a substance (such as gases, liquids, or dissolved solids) adhere to the surface of a solid or liquid"
+        }
+      ],
+      "duplicate": false,
+      "definition": "O-antigen is a polysaccharide component of the lipopolysaccharide (LPS) in the outer membrane of Gram-negative bacteria, which elicits strong immune responses and is involved in bacterial serotyping and phage adsorption."
+    },
+    {
+      "keyword": "acetylation",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Acetylation refers to the chemical process involving the addition of an acetyl group to a molecule, typically a protein or histone, affecting its function and regulation."
+    },
+    {
+      "keyword": "periplasm",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "maturation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Maturation refers to the developmental process leading to the attainment of full functional capability, often observed in hematopoietic cell development and the progression of physiological systems."
+        },
+        {
+          "keyword": "chitooligosaccharides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chitooligosaccharides are oligomers of N-acetylglucosamine, perceived by plants as signals for symbiotic or pathogenic interactions, and involved in various biological processes including immune response modulation and fungal disease protection."
+        },
+        {
+          "keyword": "uptake",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Uptake refers to the absorption or internalization of substances, such as gases or nutrients, within the body or cells."
+        },
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport in a medical context refers to the movement of substances, such as cells, nutrients, or waste products, within the body or across cellular membranes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The periplasm is a space located between the inner and outer membranes of Gram-negative bacteria, involved in processes such as protein maturation, signal transduction, and transport of molecules like DNA and chitooligosaccharides."
+    },
+    {
+      "keyword": "LPS",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lipopolysaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Lipopolysaccharide is a component of the outer membrane of Gram-negative bacteria that can induce inflammatory responses and is recognized by Toll-like receptor 4 (TLR4), leading to the activation of NF-kB and the production of inflammatory cytokines."
+        },
+        {
+          "keyword": "TLR4",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TLR4 is a toll-like receptor identified as a critical component of the innate immune system that recognizes bacterial components and initiates inflammatory responses."
+        },
+        {
+          "keyword": "immunity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunity refers to the inherent resistance to external perturbations, such as electromagnetic interference, as demonstrated in various medical devices and sensors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "LPS refers to lipopolysaccharide, a bacteria-specific molecule that triggers immune response by binding to TLR4 on innate immune cells."
+    }
+  ],
+  "definition": "Abequose is a 3,6-dideoxy-d-xylohexose sugar that is incorporated into the O-antigenic side chains of certain Salmonella strains and is recognized by specific antibodies, with its acetylation occurring during LPS synthesis and before export to the outer membrane, typically in the periplasm of Gram-negative bacteria."
+}

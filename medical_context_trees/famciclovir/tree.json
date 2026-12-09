@@ -1,0 +1,115 @@
+{
+  "keyword": "famciclovir",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "medication",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        },
+        {
+          "keyword": "administered",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administered is the action of delivering or applying something, often in a formal or official capacity, such as a vaccine, medication, or treatment protocol."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treat involves applying specific criteria or methods to address or manage various conditions, problems, or systems, often with a focus on achieving a desired outcome or stability."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "oral",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oral refers to the administration of medication by mouth, as opposed to other routes such as intravenous or topical."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+    },
+    {
+      "keyword": "virus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "infect",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infect is the process by which disease-causing agents, such as viruses, bacteria, or parasites, enter and multiply within a host organism, potentially causing harm."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "replicate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, replicate refers to the ability of developed MMC models to mimic the typical behavior of MMC under various operating scenarios."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+    },
+    {
+      "keyword": "zoster",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "ganglia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ganglia refers to a collection of nerve cell bodies, typically linked by synapses, forming a discrete discrete cluster in the peripheral nervous system and often associated with a specific function or region."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Herpes zoster, also known as shingles, is a viral infection caused by the reactivation of the varicella-zoster virus, leading to a painful rash and blisters, often affecting the sensory nerve ganglia."
+    }
+  ],
+  "definition": "famciclovir is an antiviral medication used to treat herpes simplex virus infections and herpes zoster (shingles), with a recommended dosage of 750 mg/day for seven days."
+}

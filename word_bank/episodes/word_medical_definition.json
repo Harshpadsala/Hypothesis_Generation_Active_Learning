@@ -1,0 +1,33 @@
+{
+  "keyword": "episodes",
+  "search_phrase": "episodes",
+  "search_forms": [
+    "episodes"
+  ],
+  "definition": "Episodes in a medical context refer to distinct occurrences of symptoms or clinical events, such as seizures, episodes of endocarditis, or acute kidney injury requiring dialysis.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "seizures",
+    "endocarditis",
+    "injury",
+    "dialysis"
+  ],
+  "supporting_claims": [
+    16950185,
+    30492801,
+    2336587,
+    12705884,
+    5378926,
+    8987216,
+    17235937,
+    31648374,
+    4091896,
+    15859432,
+    25451282,
+    31648374
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Episodes are a recurrent event or series of events, often used in various contexts such as medical conditions, television shows, and scientific studies."
+}

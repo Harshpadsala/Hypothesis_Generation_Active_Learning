@@ -1,0 +1,79 @@
+{
+  "keyword": "d-eritadenine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "hydrolase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "hydrolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hydrolysis is a chemical reaction involving the breaking of bonds in molecules through the addition of water, often catalyzed by enzymes, and is essential in processes such as the breakdown of carbohydrates into glucose, the degradation of cellulose, and the metabolism of various biochemical pathways."
+        },
+        {
+          "keyword": "peptidoglycan",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Peptidoglycan is a structural component of bacterial cell walls, crucial for their survival and involved in innate immune recognition."
+        },
+        {
+          "keyword": "adenosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenosine is a nucleoside that is a key component in the synthesis of adenosine triphosphate (ATP), used as an energy source in cells, and involved in various physiological processes including signaling, metabolism, and as a therapeutic agent in conditions like asthma, diabetes, and cancer."
+        },
+        {
+          "keyword": "deoxyadenosine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deoxyadenosine is a nucleoside analog used in various biological assays and has been implicated in DNA adduct formation and carcinogenicity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A hydrolase is an enzyme that catalyzes the hydrolysis of chemical bonds, as evidenced by its involvement in the degradation of peptidoglycan in bacteria and the breakdown of various substrates such as adenosine, 2′-deoxyadenosine, and sacculi into small fragments."
+    },
+    {
+      "keyword": "L-homocysteine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "methyltransferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methyltransferase is an enzyme that catalyzes the transfer of a methyl group to specific substrates, affecting gene expression and cellular processes."
+        },
+        {
+          "keyword": "S-adenosyl-l-methionine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "S-adenosyl-l-methionine is a naturally occurring molecule that acts as a methyl group donor and enzyme activator in various biochemical reactions, participating in essential processes for normal cellular growth and function."
+        },
+        {
+          "keyword": "S-adenosyl-l-homocysteine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "S-adenosyl-l-homocysteine is involved in gene transcription regulation via classical and nongenomic mechanisms, and is a by-product of S-adenosyl-l-methionine methylation, with roles in transmethylation reactions and as a substrate for S-adenosyl-l-homocysteine hydrolase."
+        }
+      ],
+      "duplicate": false,
+      "definition": "L-homocysteine is a substrate for DNA methyltransferases, specifically showing high specificity to NAD and l-penicillamine, and is involved in the methylation process where it acts as a methyl donor, being converted to S-adenosyl-L-homocysteine."
+    }
+  ],
+  "definition": "d-eritadenine is a compound that inhibits the enzymatic activity of AdoHcy hydrolase, leading to increased levels of L-homocysteine."
+}

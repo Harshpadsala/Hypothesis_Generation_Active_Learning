@@ -1,0 +1,36 @@
+{
+  "keyword": "residence",
+  "search_phrase": "residence",
+  "search_forms": [
+    "residence"
+  ],
+  "definition": "Residence refers to the place where a patient stays or is located for medical care or observation.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "patient",
+    "stay",
+    "care",
+    "observation"
+  ],
+  "supporting_claims": [
+    13665708,
+    33242711,
+    4160396,
+    19589254,
+    30070692,
+    28257086,
+    2410629,
+    31671145,
+    4091378,
+    30238254,
+    33896879,
+    1840611,
+    27835585,
+    12707416,
+    5257011
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Residence refers to the duration of time an individual lives in a particular location, which is positively correlated with and predictive of their perceptual performance in language comprehension tasks."
+}

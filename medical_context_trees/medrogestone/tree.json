@@ -1,0 +1,131 @@
+{
+  "keyword": "medrogestone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    },
+    {
+      "keyword": "profiles",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "vaccination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccination is the administration of preparations to stimulate an individual's immune response against diseases, often to prevent the onset of specific infectious diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Profiles in a medical context refer to distinct immune cell populations identified by FlowSOM following COVID-19 vaccination."
+    },
+    {
+      "keyword": "symptoms",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fever",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
+        },
+        {
+          "keyword": "cough",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
+        },
+        {
+          "keyword": "fatigue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fatigue is a state of persistent tiredness or weakness resulting from physical or mental exertion, illness, or stress, often accompanied by a decline in physical and cognitive performance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+    },
+    {
+      "keyword": "tolerance",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance in a medical context refers to the effectiveness and efficiency of a procedure, treatment, or system in achieving its intended outcomes, as evidenced by studies on system modelling, controller design, stability analysis, and other aspects of Networked Control Systems (NCSs)."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are the necessary circumstances or requirements that must be met for a particular outcome or situation, often used in the context of disease states or physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tolerance in a medical context refers to the ability of a device or system to function correctly within specified limits of variation, including fabrication tolerances and environmental conditions."
+    }
+  ],
+  "definition": "Medrogestone is a progestational agent used in hormone replacement therapy and studied for its effects on lipid profiles, climacteric symptoms, and endometrial tolerance, with limited side effects and high patient compliance."
+}

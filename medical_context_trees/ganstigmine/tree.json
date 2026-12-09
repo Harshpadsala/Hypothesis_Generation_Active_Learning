@@ -1,0 +1,65 @@
+{
+  "keyword": "ganstigmine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "3D-QSAR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "three-dimensional",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Three-dimensional imaging and analysis are used in medical studies to assess structures, functions, and treatments with high spatial precision and in relation to defined functional conditions."
+        },
+        {
+          "keyword": "descriptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Descriptors are used in various medical and biomedical contexts to quantify and categorize specific characteristics, such as in the analysis of patient data, treatment effects, and disease states."
+        },
+        {
+          "keyword": "relationships",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of medical research, relationships refer to the connections and interactions between various biological, chemical, or physical factors that are studied to understand their impact on health, disease processes, or therapeutic outcomes."
+        },
+        {
+          "keyword": "docking",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Docking in a biomedical context refers to the molecular interaction between proteins and other molecules, often involving the formation of hydrogen bonds and non-covalent bonds essential for biochemical reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "3D-QSAR is a computational method that uses three-dimensional grid-independent descriptors to establish quantitative structure-activity relationships for predicting the potency and selectivity of molecules, often validated through molecular docking studies."
+    },
+    {
+      "keyword": "analysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transport",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transport in a medical context refers to the movement of substances, such as cells, nutrients, or waste products, within the body or across cellular membranes."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems refer to organized and structured arrangements, often involving multiple components working together, which can be applied to various aspects of medical and biological contexts such as clinical computing systems, molecular genetic studies, and patient-computer dialogues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Analysis in a medical context refers to the examination of data or processes, particularly in the study of the dynamics of photon transport in waveguiding systems involving a two-level system, leading to strong effective optical nonlinearity on the few-photon level."
+    }
+  ],
+  "definition": "Ganstigmine is a compound used in 3D-QSAR studies as a template for developing dynamic QSAR models based on comparative molecular field analysis and comparative molecular similarity indices analysis."
+}

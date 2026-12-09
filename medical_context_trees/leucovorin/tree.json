@@ -1,0 +1,180 @@
+{
+  "keyword": "leucovorin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "5-fluorouracil",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "inhibition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inhibition refers to the process of slowing down or stopping a particular biological function, chemical reaction, or activity, often through the introduction of a substance or mechanism that interferes with the normal process."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "5-fluorouracil is a chemotherapeutic agent used in various cancer treatments, including in combination with other drugs like oxaliplatin and irinotecan, and is involved in the synthesis of DNA and RNA inhibition."
+    },
+    {
+      "keyword": "oxaliplatin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "crosslinking",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Crosslinking in a biomedical context refers to the formation of covalent bonds between polymer chains, influencing the physical properties of materials such as proteins and DNA, and is utilized in various applications including the stabilization of hemoglobin-based oxygen carriers and the modification of polymer microspheres for enhanced performance in medical applications."
+        },
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oxaliplatin is a chemotherapeutic agent used to treat various types of cancers, including sarcomas, some carcinomas, lymphomas, and germ cell tumors, by binding to and causing crosslinking of DNA, triggering apoptosis."
+    },
+    {
+      "keyword": "irinotecan",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "dysfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
+        },
+        {
+          "keyword": "autophagy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Autophagy is a cellular degradation process involving the lysosomal breakdown of cellular components, regulated by a signaling system and playing roles in cell growth, aging, stress resistance, and disease processes."
+        },
+        {
+          "keyword": "steatohepatitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nonalcoholic steatohepatitis (NASH) is a progressive form of nonalcoholic fatty liver disease (NAFLD) characterized by hepatocellular injury and inflammation, which may progress to fibrosis and cirrhosis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Irinotecan is a topoisomerase I inhibitor used in chemotherapy regimens for colorectal and other cancers, known to induce mitochondrial dysfunction and impaired autophagy, potentially leading to steatohepatitis."
+    },
+    {
+      "keyword": "methotrexate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "arthritis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
+        },
+        {
+          "keyword": "psoriasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "antineoplastic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antineoplastic agents are drugs used to treat cancer by inhibiting the growth of malignant cells, often with significant side effects such as ototoxicity and nephrotoxicity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Methotrexate is a medication used in the treatment of various conditions, including rheumatoid arthritis, psoriasis, and certain types of cancer, often in combination with other drugs or as part of chemotherapy."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a measure used to characterize the acidity or alkalinity of a solution, relevant in the context of soil and groundwater quality assessment for groundwater recharge-discharge areas."
+        },
+        {
+          "keyword": "neutralisation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralisation is the process of reducing or eliminating the acidity or alkalinity of a substance, often through the addition of a base, or the use of neutralising agents such as antacids or buffering systems."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, acid refers to substances involved in the acid–base neutralisation process, where the liquid level and pH of the liquid in a well stirred neutralisation tank are determined by the flow rate of acid and base."
+    }
+  ],
+  "definition": "Leucovorin, also known as folinic acid, is used in chemotherapy regimens, particularly in combination with 5-fluorouracil, oxaliplatin, and irinotecan, to enhance the effectiveness of these drugs and rescue patients from methotrexate toxicity."
+}

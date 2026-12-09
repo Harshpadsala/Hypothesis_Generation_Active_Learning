@@ -1,0 +1,144 @@
+{
+  "keyword": "tigecycline",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "baumannii",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "settings",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Settings in a medical context refer to specific conditions or environments relevant to public health outcomes and interventions, such as blood pressure and child health in low- and middle-income countries."
+        },
+        {
+          "keyword": "profiles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Profiles in a medical context refer to distinct immune cell populations identified by FlowSOM following COVID-19 vaccination."
+        }
+      ],
+      "duplicate": false,
+      "definition": "baumannii is a bacterium frequently associated with hospital-acquired infections and known for its multidrug resistance, particularly in the context of Acinetobacter baumannii strains isolated from various clinical settings and their resistance profiles."
+    },
+    {
+      "keyword": "multidrug-resistant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Multidrug-resistant refers to organisms, particularly bacteria, that have developed resistance to multiple antimicrobial drugs, making them difficult to treat with standard antibiotic therapies."
+    },
+    {
+      "keyword": "(MIC)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concentration refers to the process of increasing the amount of a substance in a given volume, often used in the context of drug release from coated stents."
+        },
+        {
+          "keyword": "antimicrobial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+        },
+        {
+          "keyword": "microorganism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A microorganism is an organism that can cause infections such as gonorrhea, tuberculosis, and opportunistic infections in immunocompromised patients, and is also involved in processes like bioremediation of hydrocarbon contamination and the degradation of pollutants like phenol."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "incubation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Incubation refers to the period before the onset of symptoms, during which an individual may be infectious or a process may be developing, as exemplified by the need for more time to let subconscious thoughts develop or the delay in the appearance of symptoms despite exposure to pathogens."
+        }
+      ],
+      "duplicate": false,
+      "definition": "(MIC) is the minimal inhibitory concentration, the lowest concentration of an antimicrobial that will inhibit the visible growth of a microorganism after overnight incubation."
+    }
+  ],
+  "definition": "Tigecycline is an antibiotic that has shown high sensitivity in Gram-negative bacteria, including Acinetobacter baumannii, with MIC50/MIC90 values of 4 µg/mL, and is used in treatment regimens for infections caused by multidrug-resistant organisms."
+}

@@ -1,0 +1,72 @@
+{
+  "keyword": "medulloblastoma",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "tumor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "benign",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Benign refers to non-cancerous growths or conditions, particularly in the context of breast masses and thyroid conditions."
+        },
+        {
+          "keyword": "malignant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malignant refers to a condition or process that is harmful, progressive, and potentially life-threatening, often used to describe cancerous growths or aggressive diseases."
+        },
+        {
+          "keyword": "invade",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, invade refers to the process where pathogens, cancer cells, or other harmful entities penetrate and enter into the tissues or cells of the body, often leading to conditions such as infection, inflammation, or cancer."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A tumor is an abnormal mass of tissue that arises from uncontrolled cell growth, which can be benign or malignant, and may invade nearby tissues or spread to other parts of the body."
+    },
+    {
+      "keyword": "astrocytoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "astrocyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Astrocyte refers to a type of glial cell in the brain that plays a critical role in maintaining ionic homeostasis, energy metabolism, and neuroinflammation, often exhibiting reactive changes in response to injury or disease."
+        },
+        {
+          "keyword": "malignant",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Malignant refers to a condition or process that is harmful, progressive, and potentially life-threatening, often used to describe cancerous growths or aggressive diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "astrocytoma is a type of malignant brain tumor characterized by the proliferation of astrocytes"
+    }
+  ],
+  "definition": "Medulloblastoma is a common central nervous system tumor in children with extensive heterogeneity and different prognoses, and the first case report describes an adult medulloblastoma coexisting with anaplastic astrocytoma."
+}

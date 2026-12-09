@@ -1,0 +1,137 @@
+{
+  "keyword": "lercanidipine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "dihydropyridine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blockers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blockers are pharmaceutical agents used to inhibit specific biological processes, such as ion channel activity, and are employed in the treatment of cardiovascular diseases and other conditions."
+        },
+        {
+          "keyword": "amlodipine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Amlodipine is a calcium channel blocker used in the treatment of hypertension and angina."
+        },
+        {
+          "keyword": "nitrendipine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nitrendipine is a dihydropyridine calcium channel blocker used in the treatment of hypertension and various other cardiovascular conditions."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dihydropyridine refers to a class of calcium channel blockers, including amlodipine and nitrendipine, used in the treatment of hypertension and angina, and associated with specific effects on cardiac function and potential interactions with other medications."
+    },
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "remodeling",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, remodeling refers to the process of altering the structure and function of tissues and organs, often as a response to stress, injury, or disease, to restore or improve their function."
+    }
+  ],
+  "definition": "Lercanidipine is a dihydropyridine calcium channel blocker used to treat hypertension and has been studied for its effects on blood pressure, myocardial remodeling, and potential as a therapeutic agent in various conditions."
+}

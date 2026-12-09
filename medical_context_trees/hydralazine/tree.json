@@ -1,0 +1,66 @@
+{
+  "keyword": "hydralazine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antihypertensive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
+    },
+    {
+      "keyword": "vasodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+    },
+    {
+      "keyword": "failure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inefficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inefficiency in medical contexts refers to suboptimal performance or outcomes, such as inadequate removal of smear layer in root canal treatment, ineffective antidoping processes, and inefficient management systems leading to increased crime inclination or health system challenges."
+        },
+        {
+          "keyword": "malfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malfunction in a medical context refers to a failure or improper operation of a biological or mechanical system, leading to inadequate performance or dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+    }
+  ],
+  "definition": "Hydralazine is an antihypertensive drug that acts as a direct vasodilator, relaxing arteriolar smooth muscle to lower blood pressure, and is used in the treatment of hypertension and heart failure, with potential side effects including drug-induced lupus erythematosus."
+}

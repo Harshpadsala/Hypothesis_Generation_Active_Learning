@@ -1,0 +1,144 @@
+{
+  "keyword": "hexadecyl_octanoate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "ligand",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "binds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, binds refers to the process of connecting or associating elements, such as in the binding of data and ownership in DOSA architecture or the binding of applications to users in ubiquitous computing environments."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to the intricate processes and considerations involved in the medical and biomedical analysis of diseases, treatments, and physiological systems."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
+    },
+    {
+      "keyword": "homodimer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Complex refers to the intricate processes and considerations involved in the medical and biomedical analysis of diseases, treatments, and physiological systems."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, bonds refer to chemical linkages, such as disulfide bonds, which are critical for maintaining the structural integrity of proteins and are essential in various biological processes including immune response and enzyme function."
+        },
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Molecules are considered to form the binary tree structure of the step leader in the lightning mechanism."
+        },
+        {
+          "keyword": "associate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of medical control methods, 'associate' refers to the division of the HST control method into two separate stages linked with the shoot-through states, where the DC-link voltage is varied between zero and BF·Vd, with BF calculated by (8)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A homodimer is a molecular complex formed by two identical molecules, typically by non-covalent bonds, that associate to form a unit."
+    },
+    {
+      "keyword": "EthR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "regulator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, a regulator refers to a biological or chemical entity that controls or modulates specific processes or functions within living organisms, such as gene expression, cellular signaling, or metabolic pathways."
+        },
+        {
+          "keyword": "family",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In the context of sensor networks, a family of smart sensors is described, adhering to the IEEE 1451 standards."
+        },
+        {
+          "keyword": "ethB",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The ethB gene encodes a cytochrome P450 monooxygenase involved in the biodegradation of ethyl tert-butyl ether (ETBE), as demonstrated by its increased expression in response to ETBE exposure, its presence in strains capable of ETBE degradation, and its role in the successful bioremediation of ETBE in various studies."
+        },
+        {
+          "keyword": "promoter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a biomedical context, a promoter is an organic or inorganic compound that enhances a specific biological process, such as enzyme activity, gene expression, or chemical reactions, often used in research to modulate these processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EthR is a transcription regulator of the GntR family that represses ethB expression by direct interaction with the ethB promoter region."
+    },
+    {
+      "keyword": "family",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "network",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the medical context, a network refers to a system of interconnected elements such as hospitals, laboratories, and service stations that are organized to provide healthcare services, as evidenced in the establishment of a nationwide network for infectious disease control during the Anti-Japanese War period."
+        },
+        {
+          "keyword": "sensors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensors are devices used in medical and biomedical contexts to collect physiological data, such as in monitoring indoor air quality, gait analysis, and detecting bruxism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of sensor networks, a family of smart sensors is described, adhering to the IEEE 1451 standards."
+    }
+  ],
+  "definition": "hexadecyl octanoate is a ligand identified in the crystal structure of EthR, a homodimer with an entirely helical structure similar to TetR family members."
+}

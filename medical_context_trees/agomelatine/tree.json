@@ -1,0 +1,65 @@
+{
+  "keyword": "agomelatine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antidepressant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "neurotransmitters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmitters are chemical messengers that neurons use to communicate with each other, triggering the release of neurotransmitters upon electrical signals, which then bind to receptor proteins on nearby neurons to propagate information."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antidepressant is a medication used to treat depression by altering brain chemistry, typically by increasing levels of neurotransmitters."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    }
+  ],
+  "definition": "Agomelatine is a melatonergic antidepressant, approved for the treatment of Major Depressive Disorder (MDD) in Europe and Australia, but not in the United States, and functions as an antagonist at 5-HT2C receptors and an agonist at MT1/MT2 melatonin receptors."
+}

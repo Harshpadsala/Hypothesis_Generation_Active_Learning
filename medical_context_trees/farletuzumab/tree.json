@@ -1,0 +1,51 @@
+{
+  "keyword": "farletuzumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "receptor-alpha",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "alpha",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "alpha is a continuous function, which conforms to the condition that the limit of the integral of N(alpha) over an interval approaches positive or negative infinity, indicating a Nussbaum-type function used in control systems and optimization problems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "receptor-alpha is a protein that plays a critical role in various biological processes and diseases, including the modulation of immune responses, thyroid hormone signaling, and the development of certain cancers."
+    }
+  ],
+  "definition": "farletuzumab is a humanized monoclonal antibody that binds to folate receptor-alpha, overexpressed in several types of cancer tumors, creating a route for targeting cancer treatments such as eribulin to improve efficacy and reduce toxic side effects."
+}

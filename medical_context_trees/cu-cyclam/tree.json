@@ -1,0 +1,151 @@
+{
+  "keyword": "cu-cyclam",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "theranostic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nanomedicine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nanomedicine is a field at the intersection of nanotechnology and medicine that utilizes nanoscale materials for therapeutic and diagnostic applications, including targeted drug delivery and improved treatment efficacy."
+        },
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications in the medical context refer to the practical use and implementation of various methods, technologies, and strategies in healthcare and biomedical research."
+        },
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery refers to the process of childbirth and the associated medical management and monitoring."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Theranostic refers to the combined use of therapeutic and diagnostic applications, particularly involving the use of nanomedicine to create hybrid materials for site-specific drug delivery and imaging."
+    },
+    {
+      "keyword": "(PET)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Tomography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tomography is a diagnostic imaging technique that involves the reconstruction of three-dimensional images from a series of two-dimensional projections, typically using X-ray computed tomography or magnetic resonance imaging, to evaluate internal structures such as the spine, vitreoretinal diseases, and atherosclerotic plaques."
+        },
+        {
+          "keyword": "brain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
+        },
+        {
+          "keyword": "dementia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dementia is a progressive degenerative dementia, which appears with intellectual deterioration and neuroses, leading to impaired daily living activities."
+        },
+        {
+          "keyword": "seizures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+        },
+        {
+          "keyword": "disorders",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Positron Emission Tomography (PET) is a non-invasive imaging technique used to diagnose diseases associated with the brain, such as dementia, seizures, psychiatric disorders, and sleep apnea."
+    },
+    {
+      "keyword": "(64)Cu",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "64Cu",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "64Cu is used for radiolabeling peptides and antibodies for positron emission tomography imaging, demonstrating high tumor uptake and retention, and is involved in studies of copper transport and therapeutic applications."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "peptides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Peptides are short chains of amino acids that play key roles in biological processes, including acting as hormones, neurotransmitters, and immune system components."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents in a multi-agent reinforcement learning approach are used to control power systems and achieve consensus among distributed agents."
+        },
+        {
+          "keyword": "hypoxia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoxia refers to a condition characterized by an inadequate supply of oxygen to tissues, leading to cellular dysfunction and potential organ damage."
+        }
+      ],
+      "duplicate": false,
+      "definition": "(64)Cu is utilized for intracranial infusion of radiolabeled peptides targeting IL13Rα2 in glioblastoma models, integrated into photothermal agents, and as a tracer in PET imaging studies for various applications including tumor hypoxia, inflammation, and copper metabolism."
+    },
+    {
+      "keyword": "accumulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ratio",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ratio refers to the quantitative relationship between two numbers, often used to compare measurements or values in medical studies and analyses."
+        },
+        {
+          "keyword": "filter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, filter refers to a process used in laboratory settings to separate components, such as the use of a filter in densitometry to determine the amount of prethrombin-2 produced or in ultrasonography to diagnose various pathologies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of radar signal processing, accumulation refers to the coherent combination of N pulses to improve signal-to-noise ratio (SNR) equivalent to the M2 filter."
+    }
+  ],
+  "definition": "cu-cyclam is a potential theranostic compound for positron emission tomography (PET) of tumor angiogenesis and for internal radiotherapy, utilizing the multiple decay modes of (64)Cu, with a focus on reducing renal accumulation."
+}

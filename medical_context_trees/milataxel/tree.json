@@ -1,0 +1,101 @@
+{
+  "keyword": "milataxel",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "taxane",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "paclitaxel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Paclitaxel is a chemotherapeutic drug derived from Yew (Taxus species) trees, used in combination with other agents like carboplatin and cisplatin, and known for its production by endophytic fungi associated with yew trees."
+        },
+        {
+          "keyword": "docetaxel",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Docetaxel is a chemotherapy drug used in the treatment of various cancers, including breast cancer, prostate cancer, and ovarian cancer, and is known to cause side effects such as gastrointestinal disturbances and hematological toxicities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Taxane is a class of chemotherapy agents, including paclitaxel and docetaxel, used in the treatment of various cancers, including breast cancer and ovarian cancer."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "trials",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "research",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Research in the medical context involves the systematic investigation to establish facts or principles or to answer questions."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures in the medical context refer to systematic arrangements of actions undertaken to achieve a desired health outcome, such as controlling decoherence in quantum systems to preserve entanglement or fabricating thin-film materials through specific growth and deposition methods."
+        },
+        {
+          "keyword": "interventions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interventions refer to actions taken to manage, alter, or improve a health condition or system function, often involving medical, technological, or behavioral strategies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Trials are experimental procedures conducted to test the safety and efficacy of medical interventions, devices, or treatments."
+    }
+  ],
+  "definition": "Milataxel is a taxane-based compound under clinical trials for breast cancer treatment, known for its potential to provide durable responses in heavily pretreated patients."
+}

@@ -1,0 +1,122 @@
+{
+  "keyword": "flurbiprofen",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treat involves applying specific criteria or methods to address or manage various conditions, problems, or systems, often with a focus on achieving a desired outcome or stability."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent refers to the strategies and measures implemented to avert or hinder the onset or progression of medical conditions, such as the use of antibiotics to avert bacterial infections or the design of systems to prevent bridge defects in simulations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "analgesic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "relief",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relief in a medical context refers to the alleviation of pain and discomfort, as well as the provision of assistance and support in various applications such as disaster relief and medical treatment."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "formulations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formulations refer to different methods and approaches used in the development, analysis, and application of various biomedical and pharmaceutical products and processes, such as drug delivery systems, diagnostic techniques, and therapeutic formulations."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management in a medical context refers to the administration and organization of healthcare services, including the planning, directing, and coordination of medical and health services to meet the health needs of targeted populations, patients, or conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+    },
+    {
+      "keyword": "NSAID",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "antipyretic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A drug with analgesic and antipyretic effects, commonly used to reduce fever."
+        },
+        {
+          "keyword": "anti-inflammatory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anti-inflammatory refers to substances or interventions that reduce inflammation, a biological response to stimuli such as pathogens, damaged cells, or irritants, often characterized by redness, swelling, heat, and pain."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NSAID is a non-steroidal anti-inflammatory drug with analgesic, antipyretic, and anti-inflammatory properties."
+    }
+  ],
+  "definition": "Flurbiprofen is a nonsteroidal anti-inflammatory drug (NSAID) used for postoperative analgesia and cancer analgesia, with studies investigating its efficacy and impact on various conditions."
+}

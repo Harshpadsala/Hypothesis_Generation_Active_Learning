@@ -1,0 +1,87 @@
+{
+  "keyword": "lexatumumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "(TRAIL-R2)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "apoptosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "TRAIL-R2, also known as DR5 or TRICK2, is a death receptor that, upon binding with TRAIL-related apoptosis-inducing ligand (TRAIL), induces apoptosis in cancer cells."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes and stages of growth, maturation, and progression in biological systems, as evidenced by research on the developmental stages of substantia nigra dopaminergic neurons and the developmental history of rocket propulsion systems."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to the controlled adjustment of processes or parameters to achieve desired outcomes, such as optimizing the conversion route in battery cycling or controlling the density of sluice gates for water flow."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    }
+  ],
+  "definition": "Lexatumumab is a fully human agonistic monoclonal antibody that targets and activates the tumor necrosis factor-related apoptosis-inducing ligand receptor 2 (TRAIL-R2), also known as DR5, with potential antitumor activity."
+}

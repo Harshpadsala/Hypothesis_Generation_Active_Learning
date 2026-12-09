@@ -1,0 +1,159 @@
+{
+  "keyword": "dalteparin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "anticoagulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "formation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formation in a medical context refers to the process of creating map grids and converting text data sets to attribute words using SuperMap DeskPro for enhanced data processing in geographical information systems."
+        },
+        {
+          "keyword": "medications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medications are substances used for preventing, alleviating, or curing disease or relieving pain."
+        },
+        {
+          "keyword": "fibrillation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticoagulation refers to the use of medications to prevent blood clot formation, typically prescribed for conditions such as atrial fibrillation and deep vein thrombosis."
+    },
+    {
+      "keyword": "subcutaneously",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration in a medical context refers to the management and oversight of healthcare services, including the implementation of treatment protocols and monitoring of patient conditions."
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "skin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Skin is involved in the study of leukocyte and lymphocyte subsets distribution in peripheral blood of individuals with pulmonary tuberculosis and Tuberculin Skin Test (TST) results."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Subcutaneously refers to the administration of substances directly into the subcutaneous tissue layer beneath the skin."
+    },
+    {
+      "keyword": "oral",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Administration in a medical context refers to the management and oversight of healthcare services, including the implementation of treatment protocols and monitoring of patient conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Oral refers to the administration of medication by mouth, as opposed to other routes such as intravenous or topical."
+    },
+    {
+      "keyword": "INR",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Ratio",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ratio refers to the quantitative relationship between two or more values, often used in medical contexts to describe measurements such as the ratio of disease occurrence or the ratio of treatment effects."
+        },
+        {
+          "keyword": "anticoagulants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants are medications used to prevent or treat blood clots, with specific considerations for their use in patients with contraindications such as high INR levels, large wounds, or peripheral arterial disease."
+        },
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a factor considered in the analysis of particle acceleration and shock structure associated with a relativistic jet propagating into an unmagnetized plasma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "INR refers to the International Normalized Ratio, a standardized measure used to determine the effectiveness of anticoagulants and monitor blood clotting time."
+    },
+    {
+      "keyword": "warfarin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+        },
+        {
+          "keyword": "thrombosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Thrombosis is a disease of an arterial wall characterized by lipid retention, oxidation, modification, chronic inflammation, stenosis, or thrombotic occlusion, often associated with hypercholesterolemia and atherosclerosis."
+        },
+        {
+          "keyword": "poison",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, poison refers to substances that can cause harm or death when introduced into a biological system, often leading to symptoms such as inflammation, toxicity, or other adverse health effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Warfarin is an anticoagulant medication used to prevent and treat thrombosis and is also an effective rat poison, with its mechanism involving the inhibition of vitamin K-dependent coagulation factors."
+    }
+  ],
+  "definition": "Dalteparin is administered subcutaneously and orally for anticoagulation, with a typical dosage of 10,000 U/kg once daily and an INR target of 2.0."
+}

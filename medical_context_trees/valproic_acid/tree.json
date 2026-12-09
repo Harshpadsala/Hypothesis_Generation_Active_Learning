@@ -1,0 +1,116 @@
+{
+  "keyword": "valproic_acid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a measure used to characterize the acidity or alkalinity of a solution, relevant in the context of soil and groundwater quality assessment for groundwater recharge-discharge areas."
+        },
+        {
+          "keyword": "neutralisation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralisation is the process of reducing or eliminating the acidity or alkalinity of a substance, often through the addition of a base, or the use of neutralising agents such as antacids or buffering systems."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, acid refers to substances involved in the acid–base neutralisation process, where the liquid level and pH of the liquid in a well stirred neutralisation tank are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "seizures",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+    },
+    {
+      "keyword": "episodes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "seizures",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+        },
+        {
+          "keyword": "endocarditis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Endocarditis is an infection of the endocardium, typically involving the heart valves, which can lead to valve dysfunction and systemic complications."
+        },
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+        },
+        {
+          "keyword": "dialysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dialysis is a medical treatment that involves the removal of waste products and excess fluid from the blood when the kidneys are unable to do so, typically using a machine or a membrane to facilitate diffusion across a semi-permeable barrier."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Episodes in a medical context refer to distinct occurrences of symptoms or clinical events, such as seizures, episodes of endocarditis, or acute kidney injury requiring dialysis."
+    },
+    {
+      "keyword": "gain",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "weight",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "weight refers to the measurement of the body mass of individuals, which is used to assess health and nutritional status."
+        },
+        {
+          "keyword": "rates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rates refer to the frequency or occurrence of specific events or conditions, such as the incidence of IC following abdominal aortic aneurysm repair, in medical contexts."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a medical context refer to the specific roles or operations that biological components or systems perform, such as waveguide functions in photonic devices or the functions of hematopoietic stem cells in bone marrow."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gain in the context of medical or biomedical research refers to the improvement or increase in a specific health-related parameter, such as weight, survival rates, or regularity of internal functions."
+    }
+  ],
+  "definition": "Valproic acid is a medication used in the treatment of seizures and manic episodes, known to induce weight gain and has a mechanism of action thought to be mediated via increasing the inhibitory action of gamma-aminobutyric acid."
+}

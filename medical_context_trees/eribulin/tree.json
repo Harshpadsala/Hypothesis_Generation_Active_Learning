@@ -1,0 +1,101 @@
+{
+  "keyword": "eribulin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "dynamics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "chemokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemokines are a large family of structurally homologous cytokines that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes through peripheral lymphoid tissues, playing a critical role in the defense against intracellular bacteria by orchestrating cell traffic and recirculation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dynamics in the context of immune response to Mycobacterium tuberculosis involves the formation and maintenance of granulomas, primarily mediated by chemokines."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "metastatic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "tumors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tumors are characterized by uncontrolled cell division and the potential to metastasize, often causing pressure on surrounding tissues such as the stomach."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metastatic refers to the spread of cancer cells from the original site to distant parts of the body, forming new tumors in organs or tissues not originally involved."
+    }
+  ],
+  "definition": "Eribulin is a synthetic analogue of halichondrin B which inhibits microtubule dynamics and is approved for the treatment of metastatic breast cancer."
+}

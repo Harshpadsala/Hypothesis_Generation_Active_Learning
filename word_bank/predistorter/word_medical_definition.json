@@ -1,0 +1,35 @@
+{
+  "keyword": "predistorter",
+  "search_phrase": "predistorter",
+  "search_forms": [
+    "predistorter"
+  ],
+  "definition": "A predistorter is a system implemented to compensate for the nonlinear distortion of power amplifiers in communication systems.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "distortion",
+    "amplifiers",
+    "function"
+  ],
+  "supporting_claims": [
+    90808,
+    1227277,
+    2123004,
+    2482005,
+    3204173,
+    5099334,
+    7139774,
+    7396438,
+    8118527,
+    10484490,
+    12516030,
+    13535865,
+    13677410,
+    17320396,
+    21601633
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "A predistorter is a device or algorithm used to compensate for the nonlinear distortion and memory effects of power amplifiers in communication systems, often employing models like Hammerstein or Volterra series, and utilizing techniques such as adaptive identification algorithms, rational function-based predistortion, and indirect learning architectures."
+}

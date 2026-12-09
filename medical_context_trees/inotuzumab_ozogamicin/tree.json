@@ -1,0 +1,72 @@
+{
+  "keyword": "inotuzumab_ozogamicin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "calicheamicin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "cytotoxic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
+        },
+        {
+          "keyword": "internalization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Internalization is the process by which substances, such as proteins, particles, or molecules, are brought into the cellular interior through various pathways, including endocytosis, receptor-mediated mechanisms, and direct uptake."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Calicheamicin is a cytotoxic antibiotic conjugated to a humanized anti-CD33 monoclonal antibody, used in the treatment of relapsed acute myeloid leukemia (AML) and B-cell non-Hodgkin lymphoma (NHL), which exerts its anti-leukemic effect upon internalization and release of the drug, targeting CD33 antigen on leukemic cells."
+    }
+  ],
+  "definition": "Inotuzumab ozogamicin is a humanized anti-CD22 monoclonal antibody paired with the cytotoxic agent calicheamicin, approved for the treatment of relapsed B-cell precursor acute lymphoblastic leukemia (ALL), demonstrating improved complete remission rates compared to standard-of-care chemotherapy."
+}

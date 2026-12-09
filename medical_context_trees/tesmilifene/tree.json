@@ -1,0 +1,152 @@
+{
+  "keyword": "tesmilifene",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "cytotoxicity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "viability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Viability refers to the capability of cells, systems, or structures to maintain functionality, survival, or success under specific conditions or interventions."
+        },
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cytotoxicity refers to the quality of being toxic to cells, often evaluated by the reduction in cell viability or induction of cell death."
+    },
+    {
+      "keyword": "antineoplastic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "osteotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteotoxicity refers to the toxic effects on bone tissue, often indicated by a decrease in bone mineral density and disruption of bone formation processes."
+        },
+        {
+          "keyword": "nephrotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+        },
+        {
+          "keyword": "mitochondria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mitochondria are organelles responsible for energy generation in the form of ATP, with roles in cellular respiration, calcium uptake, and regulation of apoptosis."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis in a biomedical context refers to the combination of genes most strongly implicated in NDD causation encoding for proteins involved in synaptic architecture, neuro-transmitter synthesis, oxytocin receptors, and cation trafficking."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antineoplastic agents are drugs used to treat cancer by inhibiting the growth of malignant cells, often with significant side effects such as ototoxicity and nephrotoxicity."
+    },
+    {
+      "keyword": "survival",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression in a medical context refers to the systematic approach to solving problems or advancing in a sequence, such as the iterative process in system identification or the development of control room designs."
+        },
+        {
+          "keyword": "efficacy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficacy is demonstrated as the performance and effectiveness of a method, technique, or treatment in achieving its intended purpose, as shown through simulation results and experimental validation in various biomedical and engineering contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Survival in a medical context refers to the continued existence and functioning of an organism, tissue, or cell, often associated with the duration until death or the occurrence of a specific event, such as disease progression or treatment efficacy."
+    },
+    {
+      "keyword": "chemopotentiating",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effects refer to the outcomes and impacts observed in various studies, such as the influence of racism on health disparities, the performance of stabilization algorithms on video quality, and the impact of transmission parameters on network security and efficiency."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents in a multi-agent reinforcement learning approach are used to control power systems and achieve consensus among distributed agents."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways refer to the routes or channels through which various substances, signals, or information flow within biological systems, often playing critical roles in processes such as nutrient transport, cellular signaling, and disease mechanisms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemopotentiating refers to the enhancement of the cytotoxic effects of chemotherapeutic agents, often through the modulation of specific cellular pathways or mechanisms."
+    }
+  ],
+  "definition": "N,N-Diethyl-2-[4-(phenylmethyl)phenoxy]ethanamine (DPPE; tesmilifene) is a novel agent that augments chemotherapy cytotoxicity in vitro and in vivo, showing increased response in combination with doxorubicin in metastatic breast cancer, and is a chemopotentiating agent that conferred a significant improvement in overall survival in clinical trials."
+}

@@ -1,0 +1,19 @@
+{
+  "keyword": "(DHFR)",
+  "search_phrase": "DHFR",
+  "search_forms": [
+    "(DHFR)",
+    "DHFR"
+  ],
+  "definition": "DHFR is an enzyme involved in the folate biosynthesis pathway and a target for anticancer and antibiotic therapies such as methotrexate and trimethoprim.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "enzyme",
+    "biosynthesis",
+    "methotrexate",
+    "trimethoprim"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

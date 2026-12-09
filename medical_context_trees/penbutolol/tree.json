@@ -1,0 +1,80 @@
+{
+  "keyword": "penbutolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "failure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inefficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inefficiency in medical contexts refers to suboptimal performance or outcomes, such as inadequate removal of smear layer in root canal treatment, ineffective antidoping processes, and inefficient management systems leading to increased crime inclination or health system challenges."
+        },
+        {
+          "keyword": "malfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malfunction in a medical context refers to a failure or improper operation of a biological or mechanical system, leading to inadequate performance or dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+    }
+  ],
+  "definition": "Penbutolol is a non-cardioselective beta-adrenergic blocker used in the treatment of hypertension and heart failure, which reduces heart rate, cardiac output, and blood pressure."
+}

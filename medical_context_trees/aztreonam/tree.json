@@ -1,0 +1,137 @@
+{
+  "keyword": "aztreonam",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "coli",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "coli refers to Escherichia coli, a bacterium that can cause colibacillosis, a disease characterized by symptoms such as bloody diarrhea, hemolytic uremic syndrome (HUS), and thrombotic thrombocytopenic purpura (TTP), especially in the postpartum period and in association with various triggers including pregnancy"
+    },
+    {
+      "keyword": "aeruginosa",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aeruginosa refers to Pseudomonas aeruginosa, a Gram-negative bacterium frequently associated with hospital-acquired infections and known for its resistance to antibiotics."
+    },
+    {
+      "keyword": "β-lactam",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "transpeptidases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transpeptidases are enzymes that catalyze the cross-linking of peptide side chains in bacterial cell walls, crucial for cell wall synthesis and integrity, and are targeted by β-lactam antibiotics."
+        },
+        {
+          "keyword": "wall",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wall refers to a physical structure that can be part of a building or enclosure, often used as a boundary or barrier within a space."
+        },
+        {
+          "keyword": "d-alanyl4-d-alanine5",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "d-alanyl4-d-alanine5 is a structural component of bacterial cell wall precursors that acts as a substrate for dd-transpeptidases, targeted by β-lactam antibiotics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "β-lactam antibiotics are the most commonly used to treat severe infections and act as suicide substrates of the dd-transpeptidases that catalyze the last cross-linking step of bacterial cell wall assembly due to their structural similarity to the d-alanyl4-d-alanine5 extremity of bacterial cell wall precursors."
+    },
+    {
+      "keyword": "tetracycline",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        },
+        {
+          "keyword": "effectiveness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effectiveness in a medical context refers to the degree to which a specific intervention, procedure, technique, or service achieves its intended outcomes or impacts health-related endpoints."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tetracycline is an antibiotic that has been used to treat various bacterial infections and has shown resistance in certain bacterial strains, with varying degrees of effectiveness against different pathogens."
+    }
+  ],
+  "definition": "Aztreonam is an antibiotic that exhibits high sensitivity in Escherichia coli and Pseudomonas aeruginosa, particularly effective against strains resistant to other β-lactams and with a high resistance rate to tetracycline, penicillin, and cephalosporins."
+}

@@ -1,0 +1,151 @@
+{
+  "keyword": "bambuterol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "bronchodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "airway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The airway is a critical anatomical structure involved in respiration, where air is directed into and out of the lungs, and is also a focus for medical interventions such as airway management and advanced airway management scenarios."
+        },
+        {
+          "keyword": "muscle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+        },
+        {
+          "keyword": "relaxation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relaxation in medical context refers to the physiological and psychological state characterized by reduced tension and stress, often achieved through various techniques or interventions to promote a sense of calm and well-being."
+        },
+        {
+          "keyword": "lungs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A bronchodilator is a medication that relaxes muscles of the airways, increasing airflow to the lungs, and is used in the treatment of obstructive airway diseases such as asthma and chronic obstructive pulmonary disease."
+    },
+    {
+      "keyword": "terbutaline",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agonist",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+        },
+        {
+          "keyword": "asthma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Asthma is a chronic disease characterized by the narrowing of air passages in the lungs due to inflammation and muscle tightening."
+        },
+        {
+          "keyword": "tocolytic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A tocolytic agent is a pharmacological treatment used to inhibit uterine contractions, primarily in the management of preterm labor."
+        },
+        {
+          "keyword": "relaxation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Relaxation in medical context refers to the physiological and psychological state characterized by reduced tension and stress, often achieved through various techniques or interventions to promote a sense of calm and well-being."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Terbutaline is a β2-adrenoceptor agonist used in the treatment of asthma, as a tocolytic agent to inhibit preterm labor, and in the management of certain cardiac conditions."
+    },
+    {
+      "keyword": "(BChE)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Butyrylcholinesterase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Butyrylcholinesterase, also known as pseudocholinesterase, is an enzyme that hydrolyzes higher choline esters and is involved in the degradation of acetylcholine, playing a role in synaptic transmission and acting as a biomarker for pesticide exposure."
+        },
+        {
+          "keyword": "alpha-glycoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An alpha-glycoprotein is a regulatory protein found in the nervous system and liver, with serum levels reduced in various clinical conditions such as liver damage, inflammation, injury, infection, malnutrition, and malignant disease."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Levels refer to quantised values used in the quantisation process to estimate gene expression from pooled cells."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, activity refers to various physiological and diagnostic assessments and measurements, such as evaluating fibrinogen levels and plasminogen activator inhibitor 1 (PAI-1) activity in studies related to thyroidism and cardiovascular health."
+        },
+        {
+          "keyword": "patients",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Butyrylcholinesterase (BChE) is an alpha-glycoprotein synthesized in the liver, with serum levels correlated with disease activity in cancer patients, and found in higher quantities in Alzheimer plaques than in non-demented brains, potentially playing a role in the pathology of Alzheimer's disease."
+    }
+  ],
+  "definition": "Bambuterol is a prodrug of the bronchodilator terbutaline and one of the most selective butyrylcholinesterase (BChE) inhibitors."
+}

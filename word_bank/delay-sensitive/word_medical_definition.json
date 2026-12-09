@@ -1,0 +1,31 @@
+{
+  "keyword": "delay-sensitive",
+  "search_phrase": "delay-sensitive",
+  "search_forms": [
+    "delay-sensitive"
+  ],
+  "definition": "Delay-sensitive refers to applications and processes in medical and biomedical contexts that require timely data transmission and processing to maintain quality of service and system stability, particularly in scenarios such as acute stroke management, teleoperation systems, and vehicular networks.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "management",
+    "systems",
+    "networks"
+  ],
+  "supporting_claims": [
+    16847466,
+    30300551,
+    33000202,
+    20332033,
+    27836071,
+    11115255,
+    241606,
+    28077041,
+    17862539,
+    24463011,
+    21145777
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Delay-sensitive refers to applications and tasks that require timely execution and are adversely affected by network delays, often necessitating specialized strategies for resource allocation and task scheduling to maintain performance."
+}

@@ -1,0 +1,130 @@
+{
+  "keyword": "tertomotide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "gemcitabine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "gemcitabine is a chemotherapy drug used to treat various cancers, including pancreatic cancer, and is associated with specific pharmacokinetic properties and potential interactions with other drugs."
+    },
+    {
+      "keyword": "capecitabine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "5-fluorouracil",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "5-fluorouracil is a chemotherapeutic agent used in various cancer treatments, including in combination with other drugs like oxaliplatin and irinotecan, and is involved in the synthesis of DNA and RNA inhibition."
+        },
+        {
+          "keyword": "prodrug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "oxaliplatin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxaliplatin is a chemotherapeutic agent used to treat various types of cancers, including sarcomas, some carcinomas, lymphomas, and germ cell tumors, by binding to and causing crosslinking of DNA, triggering apoptosis."
+        },
+        {
+          "keyword": "gemcitabine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "gemcitabine is a chemotherapy drug used to treat various cancers, including pancreatic cancer, and is associated with specific pharmacokinetic properties and potential interactions with other drugs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Capecitabine is a prodrug metabolite of 5-fluorouracil used in chemotherapy regimens for various cancers, including stage II colon cancer, advanced pancreatic ductal adenocarcinoma, and gastric cancer, often in combination with other agents like oxaliplatin, gemcitabine, or as part of clinical trials."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "resectable",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "removal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Removal in a medical context refers to the process of extracting or eliminating tissue, cells, or substances, such as in the extraction of EWAT (epididymal white adipose tissue) for analysis."
+        },
+        {
+          "keyword": "intent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The intent in a medical context refers to the planned or desired outcome of a therapeutic intervention or study, such as achieving a specific response or effect in patients or experimental conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resectable refers to tumors or lesions that can be surgically removed, often with curative intent."
+    }
+  ],
+  "definition": "Tertomotide is a therapeutic agent used in combination with gemcitabine and capecitabine for the treatment of borderline resectable pancreatic cancer."
+}

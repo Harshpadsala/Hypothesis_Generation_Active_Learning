@@ -1,0 +1,116 @@
+{
+  "keyword": "osteosarcoma",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "resection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "surgical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Surgical refers to procedures involving incision of the body tissues to treat disease, injury, or deformity."
+        },
+        {
+          "keyword": "removal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Removal in a medical context refers to the process of extracting or eliminating tissue, cells, or substances, such as in the extraction of EWAT (epididymal white adipose tissue) for analysis."
+        },
+        {
+          "keyword": "organ",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An anatomical structure within the body that performs a specific function, such as a sensory organ, a component of the circulatory system, or a part of the musculoskeletal system."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resection refers to the surgical removal of part of an organ or tissue, often performed to treat disease or injury."
+    },
+    {
+      "keyword": "response",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemokines are a large family of structurally homologous cytokines that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes through peripheral lymphoid tissues, playing a critical role in the defense against intracellular bacteria by orchestrating cell traffic and recirculation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+    }
+  ],
+  "definition": "Osteosarcoma is the most common primary bone cancer, whose standard treatment includes pre-operative chemotherapy followed by resection, with chemotherapy response used for prognosis and management."
+}

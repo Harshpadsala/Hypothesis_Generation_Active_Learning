@@ -1,0 +1,18 @@
+{
+  "keyword": "disinfectant",
+  "search_phrase": "disinfectant",
+  "search_forms": [
+    "disinfectant"
+  ],
+  "definition": "Disinfectant is a chemical or physical agent used to eliminate or reduce harmful microorganisms on inanimate objects and surfaces to a level that is not harmful to health.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "agent",
+    "microorganisms",
+    "objects",
+    "surfaces"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

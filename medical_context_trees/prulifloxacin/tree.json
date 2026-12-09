@@ -1,0 +1,159 @@
+{
+  "keyword": "prulifloxacin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "ulifloxacin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "prulifloxacin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Prulifloxacin is a prodrug whose active compound, ulifloxacin, is derived from its transformation after oral administration and intestinal absorption, with pharmacokinetic parameters including Cmax, Tmax, AUC, and t1/2 measured in healthy volunteers."
+        },
+        {
+          "keyword": "prodrug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+        },
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "Gram-positive",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-positive bacteria are a major cause of neonatal sepsis and meningitis, and include species such as Staphylococcus aureus and coagulase-negative Staphylococci, Streptococci, and Enterococci."
+        },
+        {
+          "keyword": "Gram-negative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gram-negative bacteria are characterized by a cell wall structure with a thin peptidoglycan layer located in the periplasmic space between the inner and outer membranes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ulivofloxacin is an active metabolite of prulifloxacin, a prodrug with broad-spectrum antibacterial activity against Gram-positive and Gram-negative bacteria, anaerobe, Legionella, chlamydia, and other pathogens."
+    },
+    {
+      "keyword": "pharmacokinetics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "absorption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Absorption in medical contexts refers to the uptake and incorporation of substances, such as nutrients, drugs, or light, into the body's systems or tissues."
+        },
+        {
+          "keyword": "distribution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Distribution in a medical context refers to the spread or allocation of resources, such as the distribution of entanglement over long distances for remote quantum networks."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "excretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Excretion refers to the process of eliminating waste products from the body, particularly through urine and feces."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+    },
+    {
+      "keyword": "Cmax",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concentration refers to the process of increasing the amount of a substance in a given volume, often used in the context of drug release from coated stents."
+        },
+        {
+          "keyword": "plasma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cmax refers to the maximum concentration achieved in plasma following a single dose."
+    },
+    {
+      "keyword": "Tmax",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a factor considered in the analysis of particle acceleration and shock structure associated with a relativistic jet propagating into an unmagnetized plasma."
+        },
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Concentration refers to the process of increasing the amount of a substance in a given volume, often used in the context of drug release from coated stents."
+        },
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tmax refers to the time at which the maximum concentration of a substance in the blood is reached following administration."
+    }
+  ],
+  "definition": "Prulifloxacin is a prodrug whose active compound, ulifloxacin, is derived from its transformation after oral administration and intestinal absorption, with pharmacokinetic parameters including Cmax, Tmax, AUC, and t1/2 measured in healthy volunteers."
+}

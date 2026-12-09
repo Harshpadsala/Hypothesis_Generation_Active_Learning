@@ -1,0 +1,109 @@
+{
+  "keyword": "amikacin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "aeruginosa",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aeruginosa refers to Pseudomonas aeruginosa, a Gram-negative bacterium frequently associated with hospital-acquired infections and known for its resistance to antibiotics."
+    },
+    {
+      "keyword": "tension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, flow refers to the movement of fluids or cells within biological systems, such as the circulation of blood or the migration of lymphocytes."
+        },
+        {
+          "keyword": "contraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contraction refers to the process of muscle shortening and generating force, often observed in isometric muscle contractions."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tension in medical context refers to the physiological state of stress or strain within the body, often associated with muscle contraction, blood flow dynamics, or psychological stress."
+    },
+    {
+      "keyword": "therapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cryotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cryotherapy is a treatment modality that involves the application of extreme cold to destroy abnormal or diseased tissue, reduce inflammation, and provide physical support, often used in various medical conditions including cancer, skin lesions, and joint issues."
+        },
+        {
+          "keyword": "vasoconstriction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+    }
+  ],
+  "definition": "Amikacin is an antibiotic used in the treatment of various infections, particularly those caused by Pseudomonas aeruginosa, and is known for its ability to decrease surface tension, potentially increasing the efficiency and safety of topical antimicrobial therapy."
+}

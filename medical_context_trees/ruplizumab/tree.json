@@ -1,0 +1,137 @@
+{
+  "keyword": "ruplizumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "ligand",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "binds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, binds refers to the process of connecting or associating elements, such as in the binding of data and ownership in DOSA architecture or the binding of applications to users in ubiquitous computing environments."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to the intricate processes and considerations involved in the medical and biomedical analysis of diseases, treatments, and physiological systems."
+        },
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
+    },
+    {
+      "keyword": "autoimmune",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, attacks refer to deliberate cyber-attacks on microgrids that compromise their security due to high reliance on communication networks."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Autoimmune refers to a condition where the immune system mistakenly attacks the body's own cells, tissues, or organs, as evidenced by diseases like vitiligo, alopecia areata, autoimmune diabetes mellitus, systemic lupus erythematosus, and autoimmune enteropathy."
+    },
+    {
+      "keyword": "conditions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "physiological",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Physiological refers to the functions and activities of living organisms, including the body's responses and processes such as metabolism, growth, and adaptation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conditions are the necessary circumstances or requirements that must be met for a particular outcome or situation, often used in the context of disease states or physiological processes."
+    }
+  ],
+  "definition": "Ruplizumab is a monoclonal antibody targeting CD40 ligand (CD40L) used in the treatment of autoimmune and inflammatory conditions."
+}

@@ -1,0 +1,159 @@
+{
+  "keyword": "mitomycin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "fibrosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "scarring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Scarring refers to the process of forming fibrous tissue in an organ or area of the body as a natural part of healing after an injury or surgery, which can lead to fibrosis, strictures, and stenosis."
+        },
+        {
+          "keyword": "dysfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fibrosis refers to the formation of excess fibrous connective tissue in an organ or tissue in reparative or reactive processes, often resulting in scarring and organ dysfunction."
+    },
+    {
+      "keyword": "proliferation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "tumor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A tumor is an abnormal mass of tissue that arises from uncontrolled cell growth, which can be benign or malignant, and may invade nearby tissues or spread to other parts of the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Proliferation in a biomedical context refers to the rapid increase or spread of cells, particularly in the context of tumor growth and cellular processes."
+    },
+    {
+      "keyword": "surgery",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedure is a set of established steps followed in a particular sequence to achieve a desired result, often used in medical and scientific contexts."
+        },
+        {
+          "keyword": "manipulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Manipulation in a medical context refers to the deliberate alteration or management of physiological processes, such as hormone transport or cellular signaling pathways, to achieve desired therapeutic outcomes."
+        },
+        {
+          "keyword": "body",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, the body refers to the physical structure of a human or animal, encompassing all physiological systems and organs."
+        },
+        {
+          "keyword": "incision",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Incision refers to a surgical cut made in the body for various medical procedures, such as opening the abdomen for surgery or accessing internal organs."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Surgery is a medical procedure involving the manipulation of parts of the body, either through incision or other methods, to treat a condition, injury, or disease."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    }
+  ],
+  "definition": "Mitomycin is a chemotherapeutic agent used to prevent fibrosis and inhibit cell proliferation, particularly in the context of glaucoma surgery and bladder cancer treatment, and has been studied for its effects on DNA damage, cell cycle checkpoints, and repair mechanisms."
+}

@@ -1,0 +1,37 @@
+{
+  "keyword": "triggers",
+  "search_phrase": "triggers",
+  "search_forms": [
+    "triggers"
+  ],
+  "definition": "Triggers are events or conditions that initiate a particular process or response in a biomedical context, such as the onset of a disease, a physiological response, or the activation of a therapeutic intervention.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "event",
+    "response",
+    "onset",
+    "disease",
+    "physiological"
+  ],
+  "supporting_claims": [
+    24966246,
+    24143152,
+    22592912,
+    12040238,
+    34081314,
+    25236101,
+    34185704,
+    10022218,
+    542299,
+    15912532,
+    28127770,
+    14291245,
+    7395362,
+    2687484,
+    8508635
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Triggers are events or conditions that initiate a process, response, or change, such as instabilities, system activations, or biological responses."
+}

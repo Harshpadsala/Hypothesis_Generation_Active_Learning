@@ -1,0 +1,151 @@
+{
+  "keyword": "daratumumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "CD38",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "hydrolase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A hydrolase is an enzyme that catalyzes the hydrolysis of chemical bonds, as evidenced by its involvement in the degradation of peptidoglycan in bacteria and the breakdown of various substrates such as adenosine, 2′-deoxyadenosine, and sacculi into small fragments."
+        },
+        {
+          "keyword": "cyclase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adenylyl cyclase is an enzyme that converts adenosine triphosphate (ATP) to cyclic adenosine monophosphate (cAMP), a second messenger mediating a range of cellular activities."
+        },
+        {
+          "keyword": "cADPR",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cADPR is a cyclic ADP-ribose molecule involved in various cellular signaling pathways, including Ca2+ mobilization and insulin secretion."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD38 is a cell surface hydrolase and cyclase whose activation generates cADPR, a putative activator of the ryanodine receptor, and is expressed on a variety of immune cells, including B cells, T cells, and natural killer cells."
+    },
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "myeloma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "proteasomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteasomes are complex structures in cells responsible for degrading ubiquitinated proteins, with roles in processes such as ER-associated degradation (ERAD) and immune responses, and are targeted by specific inhibitors like bortezomib for therapeutic purposes."
+        },
+        {
+          "keyword": "abnormalities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormalities in the central nervous system of mammals, particularly involving dopamine levels, lead to multiple dysfunctions and numerous diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Multiple myeloma is a type of blood cancer characterized by excessive proliferation of plasma cells, associated with elevated levels of circulating proteasomes and specific cytogenetic abnormalities."
+    },
+    {
+      "keyword": "amyloidosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "fibrils",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrils are short, fibrous protein aggregates that can form in various biological contexts, characterized by their role in tissue structure, disease pathology, and material properties."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "heart",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The heart is involved in the formation of adult magnetocardiograms for clinical applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Amyloidosis is a systemic disease characterized by the deposition of insoluble protein fibrils in tissues, often affecting organs such as the kidneys and heart, and can present with various clinical manifestations including renal syndrome and cardiac dysfunction."
+    }
+  ],
+  "definition": "Daratumumab is a CD38-specific monoclonal antibody used in the treatment of multiple myeloma and light-chain amyloidosis."
+}

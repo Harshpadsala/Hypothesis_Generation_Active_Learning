@@ -1,0 +1,115 @@
+{
+  "keyword": "lopinavir",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "inhibitor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reaction refers to the body's response to stressors, including psychological stress, which can manifest as an increase in heart rate or the urge to 'turn up the music' during tense situations."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are real specimens studied using non-damaging techniques like ODT for high accuracy shape extraction and dynamics study, and are involved in processes such as antimicrobial resistance and environmental decomposition."
+        },
+        {
+          "keyword": "etching",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Etching in a medical context refers to the use of chemical processes to remove material from the surface of a biological specimen, often for the purpose of creating a pattern or revealing underlying structures for microscopic examination."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+    },
+    {
+      "keyword": "HIV-1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "AIDS",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AIDS is a critical condition that arises from an inadequate blood flow through the body's organs, often due to blood loss, infection, or severe allergic reaction, leading to organ failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HIV-1 is a type of human immunodeficiency virus that causes AIDS by attacking the immune system."
+    },
+    {
+      "keyword": "COVID-19",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pandemic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pandemic is a widespread occurrence of an infectious disease affecting a large number of people in a community at the same time"
+        },
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "health",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Health encompasses physical, mental, and social well-being, and is influenced by social determinants and intersecting trauma, violence, substance use, and pain, particularly among marginalized populations."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are the necessary circumstances or requirements that must be met for a particular outcome or situation, often used in the context of disease states or physiological processes."
+        },
+        {
+          "keyword": "lockdowns",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lockdowns are measures implemented to restrict the movement of people to control the spread of COVID-19, including social distancing, travel restrictions, and banning of mass gatherings."
+        }
+      ],
+      "duplicate": false,
+      "definition": "COVID-19 is a global pandemic caused by the SARS-CoV-2 virus, impacting human health, socio-economic conditions, and leading to widespread implementation of lockdowns and health measures."
+    }
+  ],
+  "definition": "Lopinavir is a protease inhibitor used in combination with ritonavir to treat HIV-1 and has been considered for potential therapeutic use in COVID-19."
+}

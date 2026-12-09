@@ -1,0 +1,108 @@
+{
+  "keyword": "pyrithiamine_pyrophosphate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "riboswitch",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
+        },
+        {
+          "keyword": "ligand",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A ligand is a molecule that binds to another, typically larger, molecule, often a protein, forming a complex that is necessary for a biological function."
+        },
+        {
+          "keyword": "aptamer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An aptamer is a synthetic single-stranded oligonucleotide that binds specifically to a target molecule of interest with high affinity and is utilized in various applications such as biosensing, therapeutics, and molecular imaging."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Changes refer to alterations in the ECG parameters over time that have prognostic value in patients with heart failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A riboswitch is a cis-regulatory element in mRNA that modifies gene expression in response to specific ligand concentrations, often involving conformational changes within its aptamer domain."
+    },
+    {
+      "keyword": "TPP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "riboswitch",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A riboswitch is a cis-regulatory element in mRNA that modifies gene expression in response to specific ligand concentrations, often involving conformational changes within its aptamer domain."
+        },
+        {
+          "keyword": "aptamer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An aptamer is a synthetic single-stranded oligonucleotide that binds specifically to a target molecule of interest with high affinity and is utilized in various applications such as biosensing, therapeutics, and molecular imaging."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Changes refer to alterations in the ECG parameters over time that have prognostic value in patients with heart failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "TPP refers to a riboswitch that modifies gene expression in response to thiamine pyrophosphate concentration through conformational changes within its aptamer domain."
+    },
+    {
+      "keyword": "antimicrobial",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibacterial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibacterial refers to substances or agents that inhibit the growth or destroy bacteria, as demonstrated by the antibacterial activity of lipopeptides produced by Bacillus amyloliquefaciens Lx-11, the antibacterial properties of chitosan, and the antibacterial efficacy of ozone therapy compared to antibiotic medications."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "complexes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complexes in a biomedical context refer to arrangements of cells, tissues, or organs that are studied for their collective functions and interactions, particularly in cancer research and genetic mutation models."
+        },
+        {
+          "keyword": "AcrAB-TolC",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "AcrAB-TolC is a tripartite multidrug efflux system in Escherichia coli that extrudes various substrates including antibiotics, dyes, and steroids, with AcrB as the inner membrane pump component."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+    }
+  ],
+  "definition": "Pyrithiamine pyrophosphate is a riboswitch-targeting antimicrobial compound that recognizes TPP in an extended conformation, stabilizing secondary and tertiary structure elements to modulate the synthesis of thiamine metabolic genes."
+}

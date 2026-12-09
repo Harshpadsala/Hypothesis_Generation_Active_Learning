@@ -1,0 +1,94 @@
+{
+  "keyword": "acetylcholine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "neurotransmitter",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "impulses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrical impulses in biological systems and semiconductor devices, characterized by their frequency-based signal transmission rather than voltage, influencing muscle contraction and neural activity."
+        },
+        {
+          "keyword": "synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are the junctions between neurons where neurotransmitters are released to propagate nerve signals, characterized by their role in neurotransmission, their involvement in various physiological processes such as learning and memory, and their susceptibility to disruption by neurotoxins like neonicotinoids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+    },
+    {
+      "keyword": "contraction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "muscle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Muscle is a tissue that contracts to produce force and movement in the body, consisting of bundles of cells called muscle fibers."
+        },
+        {
+          "keyword": "force",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Force is applied in medical contexts to manipulate or measure physiological responses, such as in the use of hemostatic forceps to control bleeding or in the analysis of blood flow dynamics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Contraction refers to the process of muscle shortening and generating force, often observed in isometric muscle contractions."
+    },
+    {
+      "keyword": "toxin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "poisonous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Poisonous refers to substances or organisms that can cause harm or death when introduced into a living organism."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "organisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organisms are diverse entities that encompass a vast array of unicellular eukaryotes and other life forms, inhabiting virtually all environments and displaying a wide variety of shapes and forms, such as ciliates, flagellates, algae, and parasites."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Toxin is a harmful or poisonous substance, typically one produced within living cells or organisms."
+    }
+  ],
+  "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
+}

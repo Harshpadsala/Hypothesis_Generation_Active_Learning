@@ -1,0 +1,94 @@
+{
+  "keyword": "dihydroergocornine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "sympatholytic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "receptors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Receptors are specialized structures on the cell surface or within cells that bind to specific molecules, initiating a cellular response, as evidenced by their involvement in processes such as immune response, sensory perception, and pharmacodynamics."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A sympatholytic agent is a drug that inhibits the postganglionic functioning of the sympathetic nervous system, often by blocking adrenergic receptors, leading to decreased blood pressure and heart rate."
+    },
+    {
+      "keyword": "vasodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+    },
+    {
+      "keyword": "adrenolytic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "adrenaline",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adrenaline is a hormone and neurotransmitter involved in the fight-or-flight response, characterized by increased heart rate, blood pressure, and energy availability, as well as being a key player in various physiological processes and diagnostic relevance."
+        },
+        {
+          "keyword": "pheochromocytoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pheochromocytoma is a neuro-endocrine tumor which secretes catecholamines and is associated with adrenergic activity, particularly in cases where adrenal activity is extremely high."
+        },
+        {
+          "keyword": "syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+        },
+        {
+          "keyword": "Mitotane",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mitotane is an adrenal cortex-specific cytotoxic drug used in the therapy of adrenocortical carcinoma (ACC), which inhibits steroidogenesis and has antisecretory effects on adrenal cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adrenolytic refers to agents that inhibit the action of adrenaline, often used in the treatment of conditions like pheochromocytoma and Cushing's syndrome."
+    }
+  ],
+  "definition": "A dihydrogenated derivative of ergot alkaloids, dihydroergocornine exhibits sympatholytic and adrenolytic properties with minimal direct constrictor action on smooth muscle and is used for its vasodilatory effects without significantly lowering arterial pressure."
+}

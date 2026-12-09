@@ -1,0 +1,152 @@
+{
+  "keyword": "(r)-atenolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "chiral",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Molecules are considered to form the binary tree structure of the step leader in the lightning mechanism."
+        },
+        {
+          "keyword": "enantiomers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enantiomers are stereoisomers that are mirror images of each other and cannot be superimposed, often exhibiting different biological activities."
+        },
+        {
+          "keyword": "activities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activities in the context of medical research refer to the experimental and analytical procedures undertaken to study and understand biological phenomena, device fabrication, and treatment effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chiral refers to molecules that have non-superimposable mirror images, often existing in two forms known as enantiomers, which can have different biological activities and interactions."
+    },
+    {
+      "keyword": "enantiomer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stereoisomer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stereoisomer refers to different spatial arrangements of atoms in molecules that have the same molecular formula, often affecting biological activity and interactions."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, activity refers to various physiological and diagnostic assessments and measurements, such as evaluating fibrinogen levels and plasminogen activator inhibitor 1 (PAI-1) activity in studies related to thyroidism and cardiovascular health."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An enantiomer is a stereoisomer that is a non-superimposable mirror image of another molecule, often exhibiting different biological activity or properties."
+    },
+    {
+      "keyword": "HPLC",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chromatography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromatography is a separation technique used in biomedical research to isolate and identify specific compounds within a mixture, as evidenced by its application in purifying neurotoxin from Naja atra venom, analyzing the effects of various substances on cell membrane permeability, and determining the presence of bioactive compounds in Pithecellobium dulce (PDU) extracts."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "liquid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Liquid refers to a state of matter involved in various biological and medical processes, such as being a medium for nutritional supplements, a component in chemical reactions, and a substance used in medical treatments and diagnostics."
+        },
+        {
+          "keyword": "separation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Separation in medical context refers to the process of creating a distinct division or distinction, often for therapeutic or diagnostic purposes."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification in a medical context refers to the process of recognizing and determining the nature of specific conditions, such as the identification of HIV-1 envelope glycoprotein in serum, or the identification of CMA associated with Papuan's Pometia pinnata at Arboretum."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HPLC is a method used for the separation, identification, and quantification of components in a mixture, utilizing high pressure to push a fluid through a column filled with a solid adsorbent material."
+    },
+    {
+      "keyword": "OD-H",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "phase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phase refers to a distinct step or period in a biological or medical process, such as the progression of a disease or the stages of a clinical trial."
+        },
+        {
+          "keyword": "chromatography",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chromatography is a separation technique used in biomedical research to isolate and identify specific compounds within a mixture, as evidenced by its application in purifying neurotoxin from Naja atra venom, analyzing the effects of various substances on cell membrane permeability, and determining the presence of bioactive compounds in Pithecellobium dulce (PDU) extracts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "OD-H refers to a type of chiral stationary phase used in high performance liquid chromatography for the enantioseparation of various compounds."
+    },
+    {
+      "keyword": "purities",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "HPLC",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "HPLC is a method used for the separation, identification, and quantification of components in a mixture, utilizing high pressure to push a fluid through a column filled with a solid adsorbent material."
+        },
+        {
+          "keyword": "spectrometry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Purities refer to the degree of purity of substances, such as proteins, peptides, and phospholipids, as determined by analytical methods like reverse phase HPLC, mass spectrometry, and NMR, in biomedical research."
+    }
+  ],
+  "definition": "(r)-atenolol is a chiral enantiomer of atenolol that can be separated and analyzed using HPLC with a Chiralpak OD-H column under specific conditions, achieving high enantiomeric purities."
+}

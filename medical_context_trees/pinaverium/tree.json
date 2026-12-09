@@ -1,0 +1,79 @@
+{
+  "keyword": "pinaverium",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, signs refer to observable indications of a disease or abnormality."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality in medical context refers to a deviation from the normal structure or function of an organ or organ system, often associated with disease or dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    }
+  ],
+  "definition": "pinaverium is a calcium channel blocker used in the treatment of irritable bowel syndrome (IBS)"
+}

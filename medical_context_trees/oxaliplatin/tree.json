@@ -1,0 +1,123 @@
+{
+  "keyword": "oxaliplatin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "drugs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drones are utilized in various applications, including material transportation, pesticide spraying, structure inspection, and aerial base stations for wireless communication, facing challenges such as limited flight time and vulnerability to cyber attacks."
+        },
+        {
+          "keyword": "activities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Activities in the context of medical research refer to the experimental and analytical procedures undertaken to study and understand biological phenomena, device fabrication, and treatment effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+    },
+    {
+      "keyword": "crosslinking",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chains",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chains refer to various systems and structures such as kinematic chains in human motion, image acquisition chains in stereo imaging, pulsatile flow chains in blood flow analysis, DVB-T signal chains in communication systems, EVA graft copolymer chains in polymer modification, and parallel processing chains in motion simulators and neural networks."
+        },
+        {
+          "keyword": "carriers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, carriers refer to individuals who possess and can potentially transmit a specific genetic mutation without exhibiting symptoms of the associated genetic disorder."
+        },
+        {
+          "keyword": "microspheres",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microspheres are small spherical particles, often used in medical and scientific applications, including drug delivery systems, cell labeling, and as contrast agents in imaging techniques."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Crosslinking in a biomedical context refers to the formation of covalent bonds between polymer chains, influencing the physical properties of materials such as proteins and DNA, and is utilized in various applications including the stabilization of hemoglobin-based oxygen carriers and the modification of polymer microspheres for enhanced performance in medical applications."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes and stages of growth, maturation, and progression in biological systems, as evidenced by research on the developmental stages of substantia nigra dopaminergic neurons and the developmental history of rocket propulsion systems."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to the controlled adjustment of processes or parameters to achieve desired outcomes, such as optimizing the conversion route in battery cycling or controlling the density of sluice gates for water flow."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    }
+  ],
+  "definition": "Oxaliplatin is a chemotherapeutic agent used to treat various types of cancers, including sarcomas, some carcinomas, lymphomas, and germ cell tumors, by binding to and causing crosslinking of DNA, triggering apoptosis."
+}

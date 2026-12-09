@@ -1,0 +1,131 @@
+{
+  "keyword": "pentobarbital",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "barbiturate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sedative",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A sedative is a substance that has a calming effect, often used to induce sleep or reduce anxiety, and can include drugs like Haldol, Lorazepam, and chloral hydrate."
+        },
+        {
+          "keyword": "anesthetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An anesthetic is a substance that induces insensitivity to pain, often used to facilitate surgical procedures."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "epilepticus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Status epilepticus is a neurological condition characterized by prolonged seizures or a series of seizures without full recovery of consciousness between them, often associated with metabolic acidosis, shock, severe anaemia, hypoglycaemia, impaired consciousness, raised intracranial pressure, and a high risk of mortality."
+        },
+        {
+          "keyword": "anoxia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anoxia refers to conditions of deficient oxygen supply, leading to cellular and tissue damage, and is associated with various clinical and experimental scenarios such as cardiac failure, diabetic cardiomyopathy, and perinatal complications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Barbiturate is a class of drugs used for their sedative and anesthetic properties, often administered to induce coma or manage status epilepticus, and has been shown to protect the brain against anoxia and ischemia while lowering intracranial pressure."
+    },
+    {
+      "keyword": "mRNA",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, acid refers to substances involved in the acid–base neutralisation process, where the liquid level and pH of the liquid in a well stirred neutralisation tank are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis in a biomedical context refers to the combination of genes most strongly implicated in NDD causation encoding for proteins involved in synaptic architecture, neuro-transmitter synthesis, oxytocin receptors, and cation trafficking."
+        }
+      ],
+      "duplicate": false,
+      "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
+    },
+    {
+      "keyword": "anesthesia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures in the medical context refer to systematic arrangements of actions undertaken to achieve a desired health outcome, such as controlling decoherence in quantum systems to preserve entanglement or fabricating thin-film materials through specific growth and deposition methods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+    },
+    {
+      "keyword": "hemodynamic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, flow refers to the movement of fluids or cells within biological systems, such as the circulation of blood or the migration of lymphocytes."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "hemodynamic refers to the dynamics of blood flow within the circulatory system, encompassing aspects such as blood pressure, flow rates, and the response of blood vessels to various stimuli."
+    },
+    {
+      "keyword": "respiratory",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oxygen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxygen is essential for combustion processes, cellular respiration, and is used in medical treatments such as oxygen therapy and cardiopulmonary resuscitation."
+        },
+        {
+          "keyword": "dioxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dioxide, specifically carbon dioxide, is involved in physiological processes such as hemostasis and is monitored during physiological experiments for its effects on oxygen uptake, carbon dioxide output, and heart rate."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Respiratory refers to the system and processes involved in the intake of oxygen and expulsion of carbon dioxide from the body, often affected by conditions such as infections, diseases, and environmental factors."
+    }
+  ],
+  "definition": "Pentobarbital is a barbiturate that, when administered, stabilizes labile mRNAs and is used for anesthesia in various animal models, inducing hypnosis and affecting hemodynamic and respiratory parameters."
+}

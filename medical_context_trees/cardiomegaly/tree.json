@@ -1,0 +1,44 @@
+{
+  "keyword": "cardiomegaly",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "heart",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "applications",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Applications in the medical context refer to the practical use and implementation of various methods, technologies, and strategies in healthcare and biomedical research."
+        }
+      ],
+      "duplicate": false,
+      "definition": "The heart is involved in the formation of adult magnetocardiograms for clinical applications."
+    },
+    {
+      "keyword": "X-ray",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the process and effects of energy release in the form of waves or particles, particularly as it pertains to medical imaging, treatment, and monitoring of exposure levels in biological systems."
+        },
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "X-ray refers to a diagnostic imaging technique that produces images of the internal structures of the body using electromagnetic radiation, particularly useful for visualizing bones, lungs, and heart, and is employed in various medical and scientific applications."
+    }
+  ],
+  "definition": "Cardiomegaly is a condition characterized by an enlarged heart, often diagnosed through imaging such as chest X-rays, and associated with various clinical presentations including heart failure, murmurs, and cardiac decompensation."
+}

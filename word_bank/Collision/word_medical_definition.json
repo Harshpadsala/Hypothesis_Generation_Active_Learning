@@ -1,0 +1,21 @@
+{
+  "keyword": "Collision",
+  "search_phrase": "Collision",
+  "search_forms": [
+    "Collision"
+  ],
+  "definition": "Collision in a medical context refers to instances where obstacle avoidance constraints are considered in model predictive control to prevent physical impacts and disturbances.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "avoidance",
+    "control",
+    "optimization"
+  ],
+  "supporting_claims": [
+    22493652
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "A collision is a direct consideration of intrinsically nonconvex obstacle avoidance constraints in model predictive control (MPC) that leads to a nonconvex optimization problem."
+}

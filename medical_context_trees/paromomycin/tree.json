@@ -1,0 +1,108 @@
+{
+  "keyword": "paromomycin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "aminoglycoside",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "nephrotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nephrotoxicity refers to kidney damage caused by exposure to toxic substances, including drugs like vancomycin, cisplatin, and certain antifungal agents, as well as by conditions such as dehydration, hypovolemia, rhabdomyolysis, systemic inflammation, and oxidative stress."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aminoglycosides are a group of antibiotics used to treat Gram-negative bacterial infections, but their use is limited due to nephrotoxicity induced by oxidative stress in the kidneys."
+    },
+    {
+      "keyword": "ribosome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "translation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Translation in a medical context refers to the process of converting genetic information encoded by mRNA into proteins, which is critical for proper cellular function."
+        },
+        {
+          "keyword": "rRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "rRNA is a ribosomal RNA component that exhibits species-specific structural features and differences in sequence and protein composition, as demonstrated by its comparison with Bacillus subtilis 50S in studies using 2DTM."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "initiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Initiation in a medical context refers to the beginning or commencement of a biological process or treatment, such as the start of a drug regimen or a therapeutic intervention."
+        },
+        {
+          "keyword": "elongation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elongation refers to the process of increasing length, particularly observed in cell growth, plasma shape control, and signal transduction pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A ribosome is a molecular machine that translates mRNA into protein, involving stages of initiation, elongation, and termination, and is composed of rRNA and proteins, with distinct regions for binding mRNA and tRNAs."
+    },
+    {
+      "keyword": "translation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis in a biomedical context refers to the combination of genes most strongly implicated in NDD causation encoding for proteins involved in synaptic architecture, neuro-transmitter synthesis, oxytocin receptors, and cation trafficking."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Translation in a medical context refers to the process of converting genetic information encoded by mRNA into proteins, which is critical for proper cellular function."
+    }
+  ],
+  "definition": "Paromomycin is an aminoglycoside-type antibiotic that interferes with the recognition of cognate codon-anti-codon binding within the ribosomes during translation."
+}

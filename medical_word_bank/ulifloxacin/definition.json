@@ -1,0 +1,19 @@
+{
+  "keyword": "ulifloxacin",
+  "search_phrase": "ulifloxacin",
+  "search_forms": [
+    "ulifloxacin"
+  ],
+  "definition": "Ulivofloxacin is an active metabolite of prulifloxacin, a prodrug with broad-spectrum antibacterial activity against Gram-positive and Gram-negative bacteria, anaerobe, Legionella, chlamydia, and other pathogens.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "prulifloxacin",
+    "prodrug",
+    "antibacterial",
+    "Gram-positive",
+    "Gram-negative"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

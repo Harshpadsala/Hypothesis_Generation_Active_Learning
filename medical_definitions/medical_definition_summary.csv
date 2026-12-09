@@ -1,0 +1,14 @@
+stage,item,count,file
+word bank,keywords in the word bank with a definition,11728,word_bank/<k>/definition.json
+word bank,"root keywords (not labelled, keep original definition)",3579,"diseases.txt, prep_drugs.txt"
+word bank,non-root keywords labelled,8149,annotate_definition_domain.py
+1. Qwen2.5-7B labels,strictly_medical (kept as is),5034,medical_definitions/definition_domain_labels.csv
+1. Qwen2.5-7B labels,generic (sent to regeneration),3115,medical_definitions/definition_domain_labels.csv
+1. Qwen2.5-7B labels,unparsed,0,medical_definitions/definition_domain_labels.csv
+2. Phi-3.5 regeneration,generic keywords processed,3115,regenerate_medical_definitions.py
+2. Phi-3.5 regeneration,"defined: medical definition generated, passed all checks",3058,word_bank/<k>/word_medical_definition.json
+2. Phi-3.5 regeneration,no_medical_evidence: model found no medical evidence,22,medical_definitions/medical_definition_problems.csv
+2. Phi-3.5 regeneration,too_few_children: fewer than 2 technical keywords after 5 retries,27,medical_definitions/medical_definition_problems.csv
+2. Phi-3.5 regeneration,keyword_missing: keyword not in first 8 words after 5 retries,8,medical_definitions/medical_definition_problems.csv
+3. medical word bank,keywords using the new medical definition,3058,medical_word_bank/<k>/definition.json
+3. medical word bank,keywords using the original definition,8670,medical_word_bank/<k>/definition.json

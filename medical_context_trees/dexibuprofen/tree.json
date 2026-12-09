@@ -1,0 +1,173 @@
+{
+  "keyword": "dexibuprofen",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treat involves applying specific criteria or methods to address or manage various conditions, problems, or systems, often with a focus on achieving a desired outcome or stability."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent refers to the strategies and measures implemented to avert or hinder the onset or progression of medical conditions, such as the use of antibiotics to avert bacterial infections or the design of systems to prevent bridge defects in simulations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "analgesic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "relief",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relief in a medical context refers to the alleviation of pain and discomfort, as well as the provision of assistance and support in various applications such as disaster relief and medical treatment."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "formulations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formulations refer to different methods and approaches used in the development, analysis, and application of various biomedical and pharmaceutical products and processes, such as drug delivery systems, diagnostic techniques, and therapeutic formulations."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management in a medical context refers to the administration and organization of healthcare services, including the planning, directing, and coordination of medical and health services to meet the health needs of targeted populations, patients, or conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+    },
+    {
+      "keyword": "antipyretic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A drug with analgesic and antipyretic effects, commonly used to reduce fever."
+    },
+    {
+      "keyword": "potent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interventions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interventions refer to actions taken to manage, alter, or improve a health condition or system function, often involving medical, technological, or behavioral strategies."
+        },
+        {
+          "keyword": "methods",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methods include analytical research with a cross-sectional approach, characterization based on conductance-temperature spectroscopy, quantum cryptography application, synthetic dimensions in artificial photonic systems, and dynamic quantum network routing using SDN OpenFlow protocol."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance in a medical context refers to the effectiveness and efficiency of a procedure, treatment, or system in achieving its intended outcomes, as evidenced by studies on system modelling, controller design, stability analysis, and other aspects of Networked Control Systems (NCSs)."
+        },
+        {
+          "keyword": "accuracy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Accuracy refers to the precision and correctness of measurements and diagnostic methods in medical imaging and procedures."
+        },
+        {
+          "keyword": "diagnosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnosis is the process of identifying the nature of an illness or other problem by examination of the symptoms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Potent refers to a high degree of effectiveness or efficiency, particularly in the context of therapeutic interventions, diagnostic methods, or system performance in biomedical applications."
+    },
+    {
+      "keyword": "mixture",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "culture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Culture encompasses traditional knowledge, particularly in the context of indigenous medical systems, and is integral to the classification and intervention strategies within these systems."
+        },
+        {
+          "keyword": "media",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of the provided evidence, 'media' refers to the various platforms and methods used for communication and data dissemination within the biomedical field, such as publications, data storage, and experimental setups."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a biomedical context, 'mixture' refers to a combination of different substances or elements, such as in cell culture media, where COS-7 cells are grown in a mixture of Dulbecco's modified Eagle's medium supplemented with serum, penicillin, and streptomycin."
+    }
+  ],
+  "definition": "Dexibuprofen is a non-steroidal anti-inflammatory drug (NSAID) with analgesic and antipyretic properties, known to be more potent than its racemic mixture counterpart ibuprofen, and exhibits advantages such as lower toxicity, greater clinical efficacy, and lesser variability in therapeutic effects."
+}

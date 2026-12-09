@@ -1,0 +1,108 @@
+{
+  "keyword": "thimerosal",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "preservative",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antimicrobial",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antimicrobial refers to substances or agents that inhibit the growth or destroy microorganisms, including bacteria, viruses, fungi, and protozoans, often used in treatments for infections and in the development of antibacterial coatings and materials."
+        },
+        {
+          "keyword": "pharmaceutical",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The pharmaceutical sector involves the development, production, and distribution of drugs and medications for therapeutic, preventive, and diagnostic use in healthcare."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Preservative is a substance used to prevent the spoilage of food, pharmaceutical products, and other materials by inhibiting the growth of microorganisms or delaying the oxidation process."
+    },
+    {
+      "keyword": "vaccines",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        },
+        {
+          "keyword": "immunity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunity refers to the inherent resistance to external perturbations, such as electromagnetic interference, as demonstrated in various medical devices and sensors."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vaccines are substances used to stimulate the production of antibodies and provide immunity to specific diseases."
+    },
+    {
+      "keyword": "allergies",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "FcεRI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "FcεRI is a high-affinity Immunoglobulin E receptor involved in allergic reactions and anaphylaxis."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "issues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Issues in the context of medical and biomedical research refer to challenges and considerations in experimental design, data interpretation, and theoretical modeling."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Allergies are immune responses that result from the aggregation of antigens and IgE antibodies bound to cell-surface receptors, FcεRI, often leading to symptoms such as respiratory issues, skin reactions, and gastrointestinal distress."
+    }
+  ],
+  "definition": "Thimerosal is a mercury-based preservative used in vaccines and other pharmaceutical formulations, known for its role in enabling vaccines to be packaged in multidose bottles, particularly in developing countries, and its association with contact allergies and concerns regarding its safety."
+}

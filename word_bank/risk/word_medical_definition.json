@@ -1,0 +1,32 @@
+{
+  "keyword": "risk",
+  "search_phrase": "risk",
+  "search_forms": [
+    "risk"
+  ],
+  "definition": "Risk refers to the potential for actuator saturation in control systems, the likelihood of division by zero in control signals, and the possibility of adverse effects due to unaddressed issues in high-order boost-type converters.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "saturation",
+    "zero",
+    "converters"
+  ],
+  "supporting_claims": [
+    389614,
+    23266983,
+    26154381,
+    30699157,
+    626820,
+    33710228,
+    17154367,
+    4872653,
+    31520838,
+    24392289,
+    18200036,
+    19209412
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Risk refers to the potential for actuator saturation in control systems, the possibility of division by zero in control signals, the threat of faults in components due to heavy workloads, the risk of undiagnosed health conditions due to inconvenient diagnostic processes, the risk of thermal runaway in lithium-ion batteries, the risk of low-frequency oscillation in amplifier conditions, the risk of inaccuracies in control gains due to shaft inertia, the risk of privacy violations in contact tracing, the risk of explosion in high operating voltage lithium batteries, and the risk of unpredictable outcomes in spacecraft autonomy testing."
+}

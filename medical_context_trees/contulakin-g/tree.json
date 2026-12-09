@@ -1,0 +1,130 @@
+{
+  "keyword": "contulakin-g",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "glycopeptide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "peptide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Peptide refers to a chain of amino acids that can be involved in various biological processes such as antibacterial, antiviral, and antifungal activities, as well as in the modulation of immune responses and the function of enzymes like ferroxidase."
+        },
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar in a medical context refers to glucose, a critical blood sugar component that, when elevated, is associated with various health conditions such as diabetes."
+        },
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "pharmaceuticals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmaceuticals are products used for medical purposes, including drugs, vaccines, and other therapeutic agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glycopeptide is a molecular structure that includes a peptide linked to a sugar, often utilized in antibiotics and with roles in various biological processes and pharmaceuticals."
+    },
+    {
+      "keyword": "O-linked",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycosylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycosylation is a biochemical process involving the addition of sugar molecules to proteins, affecting their function and localization, associated with various pathologies in humans and diverse biological systems."
+        },
+        {
+          "keyword": "serine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Serine is involved in the phosphorylation of proteins, including those in the serine protease family and the Ca(2+)/calmodulin-dependent protein kinase II, and is associated with various biological processes and diseases."
+        },
+        {
+          "keyword": "threonine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Threonine is an amino acid that is involved in the phosphorylation process, as indicated by its presence in phosphorylated proteins and its role in the hexosamine biosynthetic pathway where it is transferred to serine or threonine residues of substrate proteins."
+        }
+      ],
+      "duplicate": false,
+      "definition": "O-linked glycosylation refers to the attachment of sugar molecules to the oxygen atom of serine or threonine amino acids in proteins."
+    },
+    {
+      "keyword": "disaccharide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "carbohydrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carbohydrate refers to a biological molecule consisting of carbon, hydrogen, and oxygen atoms that serves as a primary energy source and is involved in various biological processes, including glycolysis and carbohydrate metabolism."
+        },
+        {
+          "keyword": "monosaccharide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+        },
+        {
+          "keyword": "bond",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, bond refers to a modeling approach used to represent the interaction between system components to regulate system voltage and frequency in a wind/diesel hybrid power system, while extracting maximum power."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A disaccharide is a carbohydrate composed of two monosaccharide molecules linked by a glycosidic bond."
+    },
+    {
+      "keyword": "N-acetylgalactosaminyltransferase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycosyltransferase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycosyltransferase is an enzyme that catalyzes the transfer of sugar moieties from nucleotide sugars to acceptor molecules, playing a crucial role in the synthesis of glycoproteins, glycolipids, and proteoglycans, and is involved in various biological processes including blood group antigen synthesis, plant secondary metabolite biosynthesis, and arenavirus binding."
+        },
+        {
+          "keyword": "sulfate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sulfate is involved in various biomedical processes, including its role in the characterization of melanoma-associated chondroitin sulfate proteoglycan and its use in microfloupon devices for protein separation."
+        },
+        {
+          "keyword": "gangliosides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gangliosides are a class of sphingolipids present in the cell membranes of vertebrates, influencing cellular processes through effects on signal transduction, abundantly found in the brain, and playing a role in neurodevelopment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "N-acetylgalactosaminyltransferase is an enzyme predicted to have glycosyltransferase activity with low confidence and is related to well-annotated glycosyltransferases, playing a role in the synthesis of glycoconjugates such as chondroitin sulfate and gangliosides."
+    }
+  ],
+  "definition": "Contulakin-G is a 16-amino acid O-linked glycopeptide incorporating the disaccharide β-d-Galp-(1→3)-α-d-GalpNAc-(1→) attached to Thr10, recognized by mammalian uridine diphospho-N-acetyl-d-galactosamine:polypeptide N-acetylgalactosaminyltransferase T1."
+}

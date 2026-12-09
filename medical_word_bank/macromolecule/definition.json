@@ -1,0 +1,19 @@
+{
+  "keyword": "macromolecule",
+  "search_phrase": "macromolecule",
+  "search_forms": [
+    "macromolecule"
+  ],
+  "definition": "Macromolecule is a large molecule composed of thousands of covalently bonded atoms, typically forming complex structures such as proteins, nucleic acids, carbohydrates, or lipids.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "molecule",
+    "atoms",
+    "proteins",
+    "acids",
+    "carbohydrates"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

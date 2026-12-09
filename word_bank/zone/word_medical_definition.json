@@ -1,0 +1,20 @@
+{
+  "keyword": "zone",
+  "search_phrase": "zone",
+  "search_forms": [
+    "zone"
+  ],
+  "definition": "In the context of RFID systems, a zone refers to the interrogation zone where multiple tags communicate with the reader, necessitating effective anti-collision algorithms to identify tags within.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "RFID",
+    "algorithm"
+  ],
+  "supporting_claims": [
+    5965927
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "A designated area with specific characteristics or functions, such as an operational design zone for CMOS amplifiers, a flight zone for drones, or a region with particular properties like zero correlation in signal processing."
+}

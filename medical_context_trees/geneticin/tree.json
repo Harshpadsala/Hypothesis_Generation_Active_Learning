@@ -1,0 +1,87 @@
+{
+  "keyword": "geneticin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "G418",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+        },
+        {
+          "keyword": "selection",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "selection is the process of choosing a particular option or path from a set of possibilities, often based on specific criteria or characteristics, in various contexts such as signal selection, data processing, or decision-making."
+        },
+        {
+          "keyword": "culture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Culture encompasses traditional knowledge, particularly in the context of indigenous medical systems, and is integral to the classification and intervention strategies within these systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "G418 is a geneticin antibiotic used for selection in cell culture and gene transfer experiments."
+    },
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "selection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing in a medical context refers to the computational analysis of biomedical data, such as image processing for enhanced visualization and interpretation of medical images and signal processing for extracting meaningful information from physiological signals."
+        },
+        {
+          "keyword": "decision-making",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Decision-making in a medical context refers to the process of choosing appropriate treatment options or healthcare strategies based on clinical evidence, patient preferences, and situational factors to optimize patient outcomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "selection is the process of choosing a particular option or path from a set of possibilities, often based on specific criteria or characteristics, in various contexts such as signal selection, data processing, or decision-making."
+    }
+  ],
+  "definition": "Geneticin, also known as G418, is a selective antibiotic used for the maintenance and selection of stable cell lines by inhibiting protein synthesis."
+}

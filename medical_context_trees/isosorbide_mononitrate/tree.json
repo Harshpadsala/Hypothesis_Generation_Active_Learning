@@ -1,0 +1,102 @@
+{
+  "keyword": "isosorbide_mononitrate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "nitrate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nitrification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nitrification is a microbial process where ammonia is oxidized to nitrite and then to nitrate, often influenced by factors such as aeration rate, temperature, and the presence of nitrification inhibitors."
+        },
+        {
+          "keyword": "reductase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reductase is an enzyme that catalyzes the reduction of molecules, as indicated by its involvement in the reduction of glutathione and the inhibition of dihydrofolate reductase, affecting glutathione levels and DNA synthesis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nitrate is involved in various biomedical processes including nitrification, NOx measurement, and nitrate reductase activity."
+    },
+    {
+      "keyword": "vasodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+    },
+    {
+      "keyword": "disorders",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Disorders are conditions that disrupt normal physiological or psychological functions, manifesting as a wide range of symptoms and requiring various medical interventions across different organ systems."
+    },
+    {
+      "keyword": "pectoris",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infarction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pectoris is associated with angina pectoris, myocardial infarction, and other cardiovascular conditions involving blood flow disruption to the heart muscle."
+    },
+    {
+      "keyword": "tract",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intestine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The intestine is a biological organ involved in the digestion and absorption of nutrients, where bile aids in the digestion of dietary fats, and is the site for the laying of eggs by adult flukes, and is also a focus for imaging and capsule endoscopy."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "region",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A large (>60-Mb) region on chromosome 10q that segregates with Alzheimer Disease (AD)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In medical contexts, a tract refers to a distinct anatomical region or pathway in the body, such as the tract of the intestine or the tract involved in the spread of a disease like pneumonic plague."
+    }
+  ],
+  "definition": "Isosorbide mononitrate is a nitrate vasodilator used in the treatment of various cardiovascular disorders and prophylaxis of angina pectoris, which is poorly absorbed from the upper gastrointestinal tract, hence oral controlled-release formulation is desirable."
+}

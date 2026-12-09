@@ -1,0 +1,116 @@
+{
+  "keyword": "fucitol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "monosaccharide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sugar",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sugar in a medical context refers to glucose, a critical blood sugar component that, when elevated, is associated with various health conditions such as diabetes."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A monosaccharide is a simple sugar molecule that serves as a building block for more complex carbohydrates and can be found in various forms such as glucose, fructose, and galactose."
+    },
+    {
+      "keyword": "β-elimination",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reaction refers to the body's response to stressors, including psychological stress, which can manifest as an increase in heart rate or the urge to 'turn up the music' during tense situations."
+        },
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, group refers to a collection of mobile robots working together to autonomously monitor surveillance videos for unusual activities, triggering alarms as needed."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, bonds refer to chemical linkages, such as disulfide bonds, which are critical for maintaining the structural integrity of proteins and are essential in various biological processes including immune response and enzyme function."
+        },
+        {
+          "keyword": "phosphate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phosphate is a chemical compound that is used in various applications, including as an anticoagulant in medical settings, as a food additive, and in the context of environmental and ecological studies."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways refer to the routes or channels through which various substances, signals, or information flow within biological systems, often playing critical roles in processes such as nutrient transport, cellular signaling, and disease mechanisms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "β-elimination is a chemical reaction involving the removal of a functional group with the concomitant release of a smaller molecule, often observed in enzyme-catalyzed processes such as the cleavage of glycosidic bonds in polysaccharides and the removal of deoxyribose phosphate in DNA repair pathways."
+    },
+    {
+      "keyword": "chromatography",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "spectrometry",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chromatography is a separation technique used in biomedical research to isolate and identify specific compounds within a mixture, as evidenced by its application in purifying neurotoxin from Naja atra venom, analyzing the effects of various substances on cell membrane permeability, and determining the presence of bioactive compounds in Pithecellobium dulce (PDU) extracts."
+    },
+    {
+      "keyword": "GC-MS",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chromatography",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Chromatography is a separation technique used in biomedical research to isolate and identify specific compounds within a mixture, as evidenced by its application in purifying neurotoxin from Naja atra venom, analyzing the effects of various substances on cell membrane permeability, and determining the presence of bioactive compounds in Pithecellobium dulce (PDU) extracts."
+        },
+        {
+          "keyword": "spectrometry",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Spectrometry is a technique involving mass spectrometry and ion mobility spectrometry for analyzing biological samples, identifying proteins, and mapping molecular distributions."
+        },
+        {
+          "keyword": "compounds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compounds are chemical entities that can inhibit lipid peroxidation, exhibit anticancer activity, and are used in various applications such as antiseptics, disinfectants, and as components in bioprinting methods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "GC-MS is a technique that combines gas chromatography for separation of organic compounds with mass spectrometry for their detection and structural characterization, used for analyzing volatile organic compounds in biological samples."
+    }
+  ],
+  "definition": "Fucitol is a monosaccharide that can be released from the EGF repeat by alkali-induced β-elimination and is identified as a product in various analytical methods."
+}

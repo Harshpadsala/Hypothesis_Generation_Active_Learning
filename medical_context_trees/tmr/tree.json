@@ -1,0 +1,145 @@
+{
+  "keyword": "tmr",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "Ration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "age",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "chronological age refers to the length of time an individual has existed, typically measured in years from birth"
+        },
+        {
+          "keyword": "gender",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "gender is an attribute annotated in a challenging person Re-ID dataset, reflecting individual differences such as age and ethnicity."
+        },
+        {
+          "keyword": "violence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Violence in medical context refers to the occurrence of physical force intended to hurt, injure, or kill, leading to multicavitary high-velocity injuries such as stab wounds or gunshot wounds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ration is associated with the presence of HBT in 5.5%, predominantly between ages 0 to 19 years old, with higher values in males aged 15 to 19 years, and an etiological factor of Non-urban-violence occurring predominantly in this age group."
+    },
+    {
+      "keyword": "livestock",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "meat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Meat refers to animal flesh consumed as food, which is subject to various biomedical considerations such as contamination risks, nutritional value, and processing methods."
+        },
+        {
+          "keyword": "by-products",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "By-products are secondary materials generated during various biological and industrial processes, often containing valuable components or substances such as phenolics, sugars, organic acids, and bioactive compounds."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Livestock refers to domesticated animals raised in an agricultural setting for various products such as meat, milk, and other animal by-products."
+    },
+    {
+      "keyword": "mix",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "endoscopic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Endoscopic retrograde cholangiopancreatography and endoscopic submucosal dissection are minimally invasive surgical techniques used for diagnosis and treatment in gastrointestinal disorders."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In medical research, 'mix' refers to the combination of different substances or elements, such as the blending of proteins with lipiodol for improved visibility under fluoroscopy in endoscopic procedures."
+    },
+    {
+      "keyword": "nutrients",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vitamins",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vitamins are essential nutrients that are often obtained through diet or supplements, necessary for various body functions."
+        },
+        {
+          "keyword": "minerals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Minerals are inorganic substances found in the body that play roles in various physiological processes, including bone health and enzyme function."
+        },
+        {
+          "keyword": "carbohydrates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carbohydrates are organic compounds that provide most calories and are important in helping to maintain normoglycemia, particularly in conditions like chronic liver disease where gluconeogenesis and glycogen storage capacity are reduced."
+        },
+        {
+          "keyword": "proteins",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Proteins are biomolecules composed of amino acids that perform a vast array of functions within living organisms, including acting as enzymes, structural components, signaling molecules, and transporters."
+        },
+        {
+          "keyword": "fats",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fats are essential nutrients that aid in the digestion of dietary fats, are involved in the production of bile for fat digestion, and are associated with various health conditions and dietary preferences."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nutrients are substances that provide nourishment essential for the growth, maintenance, and repair of living organisms, often including vitamins, minerals, carbohydrates, proteins, and fats."
+    },
+    {
+      "keyword": "mixture",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "culture",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Culture encompasses traditional knowledge, particularly in the context of indigenous medical systems, and is integral to the classification and intervention strategies within these systems."
+        },
+        {
+          "keyword": "media",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of the provided evidence, 'media' refers to the various platforms and methods used for communication and data dissemination within the biomedical field, such as publications, data storage, and experimental setups."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a biomedical context, 'mixture' refers to a combination of different substances or elements, such as in cell culture media, where COS-7 cells are grown in a mixture of Dulbecco's modified Eagle's medium supplemented with serum, penicillin, and streptomycin."
+    }
+  ],
+  "definition": "A Total Mixed Ration (TMR) is a method of feeding livestock that combines all forages, grains, protein supplements, vitamins, and minerals into a single feed mix, ensuring each bite contains a uniform mixture of nutrients."
+}

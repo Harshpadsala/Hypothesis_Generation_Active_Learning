@@ -1,0 +1,109 @@
+{
+  "keyword": "olmesartan",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "(VDR)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "remodeling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, remodeling refers to the process of altering the structure and function of tissues and organs, often as a response to stress, injury, or disease, to restore or improve their function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "VDR is a nuclear receptor that regulates the transcription of target genes involved in calcium and phosphate metabolism, bone mineralization, and bone remodeling, and mediates the biological effects of vitamin D."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "Electrosmog",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the process and effects of energy release in the form of waves or particles, particularly as it pertains to medical imaging, treatment, and monitoring of exposure levels in biological systems."
+        },
+        {
+          "keyword": "suppression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Suppression in a medical context refers to the deliberate reduction or inhibition of a biological process, such as the hindrance of cell division, immune response, or gene expression."
+        },
+        {
+          "keyword": "Syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality, often used in the context of diagnosis or identification in various medical and scientific fields."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Electrosmog is a form of environmental electromagnetic radiation, particularly from mobile telecommunications systems, that is suspected to affect living species and potentially cause health issues such as immune system suppression and Electromagnetic Hypersensitivity Syndrome."
+    },
+    {
+      "keyword": "dynamics",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "chemokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemokines are a large family of structurally homologous cytokines that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes through peripheral lymphoid tissues, playing a critical role in the defense against intracellular bacteria by orchestrating cell traffic and recirculation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dynamics in the context of immune response to Mycobacterium tuberculosis involves the formation and maintenance of granulomas, primarily mediated by chemokines."
+    }
+  ],
+  "definition": "Olmesartan is a drug marketed for mild hypertension that acts as a high-affinity partial agonist for the Vitamin-D receptor (VDR), potentially reversing disease activity from VDR dysfunction, and exhibits a susceptibility to Electrosmog when structural instability of the activated VDR is observed."
+}

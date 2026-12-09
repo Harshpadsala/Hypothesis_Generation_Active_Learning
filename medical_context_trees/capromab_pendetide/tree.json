@@ -1,0 +1,152 @@
+{
+  "keyword": "capromab_pendetide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "immunoscintigraphy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "tumors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tumors are characterized by uncontrolled cell division and the potential to metastasize, often causing pressure on surrounding tissues such as the stomach."
+        },
+        {
+          "keyword": "radiotracers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiotracers are compounds used in positron emission tomography (PET) to visualize and quantify biological processes in vivo, often optimized for specific targets or pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunoscintigraphy is a diagnostic imaging technique that uses radiolabeled monoclonal antibodies to detect and localize tumors by visualizing the accumulation of radiotracers in cancerous tissues."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "antigen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+    },
+    {
+      "keyword": "prostatectomy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gland",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A gland is a structure in the body that secretes hormones or other substances for use in bodily functions or excretion."
+        },
+        {
+          "keyword": "vesicles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "vesicles are small, bilayer structures involved in intercellular communication, identified by protein markers such as CD9, CD63, and TSG101, and are known to be involved in various biological processes including the regulation of extracellular vesicle-mediated signaling."
+        },
+        {
+          "keyword": "nodes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nodes are points in a graph representing devices in a DC-MG model, interconnected by resistive power lines, and are crucial for understanding the electrical topology and behavior of the system."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Prostatectomy is a surgical procedure involving the complete extirpation of the prostate gland, sometimes accompanied by the seminal vesicles and iliac lymph nodes, typically performed to treat prostate cancer."
+    }
+  ],
+  "definition": "Capromab pendetide is a radiolabeled monoclonal antibody used in immunoscintigraphy to differentiate between local and distant recurrence of prostate cancer in patients with detectable prostate-specific antigen levels post-radical prostatectomy."
+}

@@ -1,0 +1,109 @@
+{
+  "keyword": "bradanicline",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "gating",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Channels refer to pathways, such as blood vessels and lymphatic channels, that are involved in fluid transport and cellular communication within the body."
+        },
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communication in the context of optical circuits is utilized for wavelength shifting and noise filtering purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gating in a medical context refers to the modulation of sensory signals, particularly the selective permeation of ions through channels in response to specific stimuli, which is crucial for processes such as sensory gating and neural communication."
+    },
+    {
+      "keyword": "cough",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "irritation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Irritation is a response characterized by vasodilation due to mechanical skin irritation, leading to increased blood volume and velocity."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
+    }
+  ],
+  "definition": "Bradanicline is a highly selective α7 nicotinic acetylcholine receptor agonist potentially effective for refractory chronic cough through sensory gating in the central nervous system."
+}

@@ -1,0 +1,21 @@
+{
+  "keyword": "score",
+  "search_phrase": "score",
+  "search_forms": [
+    "score"
+  ],
+  "definition": "Score is used to measure the similarity between signatures for user verification, with a threshold determining acceptance or rejection.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "signature",
+    "similarity",
+    "threshold"
+  ],
+  "supporting_claims": [
+    765237
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Score is a numerical value used to assess similarity, performance, or quality in various contexts such as medical assessments, system evaluations, and user satisfaction ratings."
+}

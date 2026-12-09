@@ -1,0 +1,33 @@
+{
+  "keyword": "AUC",
+  "search_phrase": "AUC",
+  "search_forms": [
+    "AUC"
+  ],
+  "definition": "AUC is a measure of overall exposure of body tissues to a drug, derived from the equation involving bioavailability, and used to evaluate the predictive efficiency of models integrating radiomics signature with clinical-radiologic parameters.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "curve",
+    "bioavailability",
+    "signature",
+    "parameters"
+  ],
+  "supporting_claims": [
+    5825257,
+    20485882,
+    6177846,
+    14780958,
+    371353,
+    29715544,
+    12839564,
+    6122124,
+    2750452,
+    808682,
+    8197857,
+    4045175
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "AUC is a measure of overall exposure of body tissues to a drug, derived from the equation involving bioavailability, and is used to evaluate diagnostic accuracy, predictive power of models, and prognostic signatures."
+}

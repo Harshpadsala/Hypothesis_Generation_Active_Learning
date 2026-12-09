@@ -1,0 +1,101 @@
+{
+  "keyword": "captodiame",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "medication",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        },
+        {
+          "keyword": "administered",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administered is the action of delivering or applying something, often in a formal or official capacity, such as a vaccine, medication, or treatment protocol."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treat involves applying specific criteria or methods to address or manage various conditions, problems, or systems, often with a focus on achieving a desired outcome or stability."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "oral",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oral refers to the administration of medication by mouth, as opposed to other routes such as intravenous or topical."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+    },
+    {
+      "keyword": "symptoms",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fever",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
+        },
+        {
+          "keyword": "cough",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
+        },
+        {
+          "keyword": "fatigue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fatigue is a state of persistent tiredness or weakness resulting from physical or mental exertion, illness, or stress, often accompanied by a decline in physical and cognitive performance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+    },
+    {
+      "keyword": "difference",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sharing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the medical context, sharing refers to the joint use or exchange of information, resources, or responsibilities among individuals or groups, often to enhance collaboration, improve outcomes, or manage health-related issues."
+        },
+        {
+          "keyword": "encryption",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Encryption in a medical context refers to the use of cryptographic techniques to secure data, such as patient information, in healthcare systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of medical data sharing, difference refers to the distinct approach of using a distributed cloud to enable cross-domain sharing of medical data while ensuring confidentiality and privacy through symmetric encryption and attribute encryption based on ciphertext policy (CP-ABE)."
+    }
+  ],
+  "definition": "Captodiame is a medication that showed a potential benefit in reducing benzodiazepine withdrawal symptoms at the end of intervention and longest follow-up, as indicated by mean difference in symptom scores."
+}

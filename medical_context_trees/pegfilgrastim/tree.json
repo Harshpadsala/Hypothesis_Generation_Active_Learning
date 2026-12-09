@@ -1,0 +1,122 @@
+{
+  "keyword": "pegfilgrastim",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "G-CSF",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytokine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+        },
+        {
+          "keyword": "granulocyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A granulocyte is a type of white blood cell characterized by the presence of granules in its cytoplasm, including neutrophils, basophils, and eosinophils, and their immediate precursors."
+        },
+        {
+          "keyword": "monocyte",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monocyte is a type of white blood cell that develops into macrophages and dendritic cells, playing a key role in the inflammatory response."
+        },
+        {
+          "keyword": "hematopoiesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "hematopoiesis is the process that generates distinct lineage-committed blood cells from a single multipotent hematopoietic stem cell, regulated by dynamic transcriptional programs and influenced by cytokines, growth factors, transcription factors, and chromatin remodeling"
+        },
+        {
+          "keyword": "neutropenia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Neutropenia is a condition characterized by an abnormally low count of neutrophils, a type of white blood cell, often leading to a heightened risk of infection and requiring interventions such as the use of myelopoietic growth factors or dose adjustments in treatments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "G-CSF is a cytokine that stimulates the production and differentiation of granulocytes and monocytes, and is used clinically to mobilize hematopoietic stem cells and support patients with neutropenia."
+    },
+    {
+      "keyword": "neutropenia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neutrophils",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutrophils are immune cells recruited to sites of inflammation in response to cytokines, playing a key role in the body's defense against pathogens."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the likelihood of division by zero in control signals, and the possibility of adverse effects due to unaddressed issues in high-order boost-type converters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Neutropenia is a condition characterized by an abnormally low count of neutrophils, a type of white blood cell, often leading to a heightened risk of infection and requiring interventions such as the use of myelopoietic growth factors or dose adjustments in treatments."
+    },
+    {
+      "keyword": "chemotherapy-induced",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nausea",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nausea is a symptom characterized by an unpleasant sensation often preceded by dizziness, typically leading to vomiting, and is commonly experienced in various medical conditions and as a side effect of treatments."
+        },
+        {
+          "keyword": "vomiting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vomiting is a forceful expulsion of stomach contents through the mouth, often as a response to various conditions such as gastrointestinal disturbances, infections, or intoxications."
+        },
+        {
+          "keyword": "neuropathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuropathy is a condition that affects the nerves, often associated with diabetes, leading to symptoms such as numbness, tingling, and pain, and can result in complications like foot ulcers and infections."
+        },
+        {
+          "keyword": "anemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+        },
+        {
+          "keyword": "cardiotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cardiotoxicity refers to the toxic effects of certain substances, particularly chemotherapeutic agents, on the heart, leading to conditions such as silent left ventricular dysfunction and reduced cardiac performance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy-induced refers to the adverse effects and complications that arise as a direct result of undergoing chemotherapy treatment, including nausea, vomiting, peripheral neuropathy, anemia, cardiotoxicity, and immunosuppression."
+    }
+  ],
+  "definition": "pegfilgrastim is a long-acting granulocyte colony-stimulating factor (G-CSF) used to prevent chemotherapy-induced neutropenia, administered subcutaneously once per cycle."
+}

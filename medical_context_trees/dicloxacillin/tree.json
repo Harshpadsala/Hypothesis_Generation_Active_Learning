@@ -1,0 +1,94 @@
+{
+  "keyword": "dicloxacillin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "cellulitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "dermis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The dermis is a layer of skin containing fibroblasts, receptors, and a protein matrix, crucial for dermatological conditions and treatments, with its low proliferation capacity and negative regulation of receptors being significant factors in various skin diseases."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cellulitis is a bacterial skin infection characterized by redness, swelling, warmth, and pain, often accompanied by fever and chills, typically resulting from the deep penetration of bacteria into the dermis and subcutaneous tissues."
+    },
+    {
+      "keyword": "(MSSA)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Methicillin-susceptible",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methicillin-susceptible Staphylococcus aureus (MSSA) refers to strains of Staphylococcus aureus that are sensitive to methicillin and other beta-lactam antibiotics."
+        },
+        {
+          "keyword": "aureus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Aureus is a genus of Gram-positive bacteria, including Staphylococcus aureus, which is known for its ability to cause a range of infections and is resistant to certain antibiotics."
+        },
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        }
+      ],
+      "duplicate": false,
+      "definition": "MSSA refers to Methicillin-susceptible Staphylococcus aureus, a common cause of various infections, typically sensitive to antibiotics such as anti-staphylococcal penicillins and first-generation cephalosporins."
+    }
+  ],
+  "definition": "Dicloxacillin is an antibiotic used to treat infections caused by susceptible bacteria, including cellulitis, and is effective against methicillin-sensitive Staphylococcus aureus (MSSA)."
+}

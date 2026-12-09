@@ -1,0 +1,25 @@
+{
+  "keyword": "expenses",
+  "search_phrase": "expenses",
+  "search_forms": [
+    "expenses"
+  ],
+  "definition": "Expenses in a medical context refer to the costs associated with healthcare services, including hospital stay, medical procedures, and treatments.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "costs",
+    "procedures",
+    "treatments"
+  ],
+  "supporting_claims": [
+    25519953,
+    2639590,
+    24525350,
+    20885514,
+    18658791
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Expenses encompass significant meeting costs such as travel, registration, and hotel, as well as time away from clinical practice, which are increasing concerns for surgical departments and faculty."
+}

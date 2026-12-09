@@ -1,0 +1,145 @@
+{
+  "keyword": "muscimol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "pressure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics in the context of immune response to Mycobacterium tuberculosis involves the formation and maintenance of granulomas, primarily mediated by chemokines."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "congestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Congestion in medical context refers to the accumulation or blockage leading to impaired function, as evidenced by lung congestion and fluid accumulation in tissues."
+        },
+        {
+          "keyword": "infrastructure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infrastructure refers to the underlying systems and facilities serving a country, city, or area, including services and buildings necessary for its economy to function, which in the context of healthcare, encompasses the facilities, services, and systems essential for health and medical care delivery."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring in a medical context involves the continuous observation and assessment of physiological parameters, such as vital signs and biochemical markers, to evaluate patient status, response to treatment, and progression of disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+    },
+    {
+      "keyword": "respiration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "exchange",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exchange in a medical context refers to the transfer or sharing of information, materials, or substances between entities, such as the sharing of pheromones between UAVs for increased information exchange."
+        },
+        {
+          "keyword": "movement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Movement in a medical context refers to the ability and range of motion of the jaw, including the slight movement between the front teeth and the immobility of the lower jaw due to lack of use."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Respiration is a biological process involving the exchange of gases, particularly the uptake of oxygen and release of carbon dioxide, and is influenced by factors such as mitochondrial activity and physical movement."
+    },
+    {
+      "keyword": "memory",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "concussions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concussions are a complex pathophysiological process affecting the brain, induced by traumatic biomechanical forces, often resulting in alteration of mental status or production of one or more of 25 recognized postconcussion symptoms, particularly prevalent in collision sports."
+        },
+        {
+          "keyword": "attention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Attention is a cognitive process that involves the selective concentration on a specific aspect of information while ignoring other perceivable information. It is crucial for various mental functions and is often associated with conditions like attention deficit disorder."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Memory, particularly in the context of concussions and mathematical problem-solving skills, can exhibit lasting impairments such as persistent memory loss and difficulties with attention and delayed memory, which may persist for months or affect performance."
+    }
+  ],
+  "definition": "muscimol is a GABA_A receptor agonist that modulates neuronal activity and influences various physiological processes such as blood pressure, respiration, and memory."
+}

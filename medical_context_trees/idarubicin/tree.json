@@ -1,0 +1,130 @@
+{
+  "keyword": "idarubicin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "leukemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "marrow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Marrow is the central substance of bones, where hematopoiesis occurs, and is a focus in studies of bone marrow transplantation and its effects on diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+    },
+    {
+      "keyword": "cytarabine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "leukemia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Acute myeloid leukemia is an aggressive disease characterized by the overproduction of immature myeloid cells that accumulate in blood and bone marrow."
+        },
+        {
+          "keyword": "lymphoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+        },
+        {
+          "keyword": "parameters",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Parameters are specific criteria or variables used to define, measure, or control a process or system, often determining the outcome or behavior within a given context."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cytarabine is a chemotherapeutic agent used in the treatment of various hematologic malignancies, including acute myeloid leukemia and non-Hodgkin's lymphoma, often in combination with other drugs, and is associated with specific hematological and biochemical parameters changes."
+    },
+    {
+      "keyword": "anthracycline",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "cardiotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cardiotoxicity refers to the toxic effects of certain substances, particularly chemotherapeutic agents, on the heart, leading to conditions such as silent left ventricular dysfunction and reduced cardiac performance."
+        },
+        {
+          "keyword": "doxorubicin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Doxorubicin is a chemotherapeutic agent used in various regimens for treating cancers such as Hodgkin's lymphoma and breast cancer, and is known for its cardiotoxicity and potential to cause hyperpigmentation."
+        },
+        {
+          "keyword": "daunorubicin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Daunorubicin is a potent anti-leukemia agent used in chemotherapy regimens, belonging to the anthracycline family of antibiotics, and known for its ability to intercalate between DNA nucleotides, inhibiting replication."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anthracycline is a class of chemotherapy drugs, including doxorubicin and daunorubicin, used to treat various human and canine cancers, but known for their potential to induce cardiotoxicity, particularly when used in higher cumulative doses or in combination with other chemotherapeutic agents."
+    }
+  ],
+  "definition": "Idarubicin is a chemotherapeutic agent used in the treatment of acute myeloid leukemia, often in combination with cytarabine, and is also utilized in various chemotherapy regimens for other types of leukemia and lymphomas."
+}

@@ -1,0 +1,130 @@
+{
+  "keyword": "debrisoquine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "P450",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "xenobiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Xenobiotics are synthetic or natural chemicals, including drugs, pesticides, and other compounds, that are not produced endogenously and can include goitrogenic substances, environmental pollutants, and compounds involved in drug metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+    },
+    {
+      "keyword": "CYP2D6",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "phenotypes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenotypes refer to observable characteristics of an organism, which result from the interaction of its genotype with the environment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CYP2D6 is a polymorphic enzyme involved in the metabolism of various drugs, including codeine to morphine, and is associated with different metabolizer phenotypes such as poor, extensive, and ultrarapid metabolizers."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion in a biomedical context refers to the transformation of a material state from solid to gaseous during shock wave detonation."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination in a medical context refers to the process of removing or neutralizing pathogens, such as the elimination of blood flukes causing schistosomiasis, or the removal of varices through endoscopic injection of cyanoacrylate."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "polymorphism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "forms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Forms refer to the various configurations and arrangements of structures or substances in a biomedical context, as observed in the development and analysis of photonic devices and materials."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Polymorphism in a biomedical context refers to the occurrence of different structural forms of a biological molecule, such as proteins or nucleic acids, which can result in variations in physical and chemical properties relevant to biological processes and disease states."
+    }
+  ],
+  "definition": "Debrisoquine is a probe drug used to phenotype human cytochrome P450 enzyme activity, specifically CYP2D6, with extensive variation in metabolism due to genetic polymorphism."
+}

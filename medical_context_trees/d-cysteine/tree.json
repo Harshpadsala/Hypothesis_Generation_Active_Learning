@@ -1,0 +1,109 @@
+{
+  "keyword": "d-cysteine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "peptidoglycan",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "wall",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wall refers to a physical structure that can be part of a building or enclosure, often used as a boundary or barrier within a space."
+        },
+        {
+          "keyword": "recognition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Recognition in a biomedical context refers to the identification and characterization of specific patterns, such as in the analysis of structural and fluid interactions, or the detection of diseases and pathogens, as demonstrated in various studies involving fluid-structure interaction, disease detection, and pattern recognition in medical imaging and diagnostics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Peptidoglycan is a structural component of bacterial cell walls, crucial for their survival and involved in innate immune recognition."
+    },
+    {
+      "keyword": "antagonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "interferes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, interferes refers to the disruption or alteration of normal biological processes or signal transmission, such as the interference of a shock wave with a simple expansion wave, the interference of RF energy with WiFi signals, or the interference of signal-to-interference-plus-noise ratio in communication systems."
+        },
+        {
+          "keyword": "inhibits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, 'inhibits' refers to the action of preventing or restraining a particular process or function, such as the suppression of cell proliferation, signal transduction, or the occurrence of a pathological condition."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, an antagonist is a substance that interferes with or inhibits the physiological action of another, often by binding to its receptor."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "production",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "waste",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waste refers to the management and disposal of radioactive and hazardous materials, particularly in the context of nuclear processes and waste treatment facilities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Production in a biomedical context refers to the generation of biogas from organic waste, specifically the conversion of animal, fruit, and vegetable waste into biogas."
+    },
+    {
+      "keyword": "sulfide",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Sulfide is involved in the formation of mineral deposits and has a role in the biogeochemical processes affecting the occurrence and enrichment of metal elements in stone-coal bearing formations."
+    }
+  ],
+  "definition": "d-cysteine is involved in generating a gradient of peptidoglycan growth rates in bacterial cells, acts as an antagonist converting full antagonists into agonists, reduces GSS-dependent 1-MeAde production, and is a component of compounds with potent insulin releasing effects, hydrogen sulfide production in plants, and enantioselective analysis of L- and D-Cysteine."
+}

@@ -1,0 +1,130 @@
+{
+  "keyword": "meclofenamic_acid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "(NSAID)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drug",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        }
+      ],
+      "duplicate": false,
+      "definition": "NSAIDs are a class of medications used for their analgesic, antipyretic, and anti-inflammatory properties, often involving the use of proton pump inhibitors for gastroprotection and COX-2 selective inhibitors for reduced gastrointestinal toxicity."
+    },
+    {
+      "keyword": "demethylase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "histone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Histone is a protein that associates with DNA in the cell nucleus, forming a complex called chromatin, which plays a critical role in gene regulation through post-translational modifications such as acetylation and methylation."
+        },
+        {
+          "keyword": "methylation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Methylation is an epigenetic alteration that regulates gene expression without changing the DNA sequence, involving the addition of methyl groups to DNA, affecting its accessibility and chromatin structure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A demethylase is an enzyme that removes methyl groups from molecules, such as histones or DNA, often playing a role in gene regulation and epigenetic modifications."
+    },
+    {
+      "keyword": "FTO",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "obesity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Obesity is a condition characterized by excess adipose deposition below the skin layer and in abdominal cavities, often associated with health problems such as diabetes, high blood pressure, respiratory ailments, and more."
+        },
+        {
+          "keyword": "m6A",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "N6-methyladenosine (m6A) is the most abundant mRNA internal modification that regulates gene expression through interactions with RNA-binding proteins and affects various biological processes."
+        },
+        {
+          "keyword": "demethylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A demethylase is an enzyme that removes methyl groups from molecules, such as histones or DNA, often playing a role in gene regulation and epigenetic modifications."
+        },
+        {
+          "keyword": "mRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "mRNA is a type of small nuclear ribonucleic acid that is transcribed from DNA and encodes for protein synthesis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "FTO is a gene associated with obesity, acting as a demethylase for N6-methyladenosine in mRNA, influencing lipid metabolism and body weight regulation."
+    },
+    {
+      "keyword": "ALKBH5",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "demethylase",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A demethylase is an enzyme that removes methyl groups from molecules, such as histones or DNA, often playing a role in gene regulation and epigenetic modifications."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing in a medical context refers to the computational analysis of biomedical data, such as image processing for enhanced visualization and interpretation of medical images and signal processing for extracting meaningful information from physiological signals."
+        },
+        {
+          "keyword": "decay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Decay in a medical context refers to the gradual deterioration or decomposition of biological tissues, often associated with processes such as bacterial excretion and the elimination of decay cavities in surgical procedures."
+        },
+        {
+          "keyword": "translation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Translation in a medical context refers to the process of converting genetic information encoded by mRNA into proteins, which is critical for proper cellular function."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ALKBH5 is an m6A demethylase that regulates RNA metabolism by affecting multiple events in RNA metabolism, such as pre-mRNA processing, mRNA decay, and translation, and is involved in axonal regeneration inhibition in an m6A-dependent manner."
+    }
+  ],
+  "definition": "Meclofenamic acid is a nonsteroidal anti-inflammatory drug (NSAID) approved for use in arthritis, analgesia, dysmenorrhea, and heavy menstrual blood loss, and it selectively inhibits FTO demethylation of m6A over ALKBH5."
+}

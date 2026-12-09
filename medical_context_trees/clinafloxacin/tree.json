@@ -1,0 +1,116 @@
+{
+  "keyword": "clinafloxacin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "fluoroquinolone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "pump",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, a pump refers to a device that moves fluids or gases by mechanical action, often used in procedures such as organ perfusion and dialysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fluoroquinolone is a class of broad-spectrum antibiotics used for prophylaxis of infection following transrectal prostate biopsy, associated with resistance mutations and efflux pumps like NorA in Staphylococcus aureus."
+    },
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "gyrase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fluoroquinolones",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fluoroquinolones are a class of antibiotics commonly used in human and veterinary medicine, associated with resistance mechanisms, environmental presence, and potential adverse effects such as tendinopathy and tendon rupture."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication in a medical context refers to the process of generating multiple copies of a specific DNA sequence, often used in studies to analyze genetic variations and gene expression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gyrase is an enzyme targeted by fluoroquinolones, involved in bacterial DNA replication, with mutations conferring antibiotic resistance."
+    },
+    {
+      "keyword": "IV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "intravenous",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intravenous refers to the administration of substances directly into a vein."
+        },
+        {
+          "keyword": "administration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administration in a medical context refers to the management and oversight of healthcare services, including the implementation of treatment protocols and monitoring of patient conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intravenous administration refers to the delivery of substances directly into the venous system."
+    }
+  ],
+  "definition": "Clinafloxacin is a fluoroquinolone antibiotic that exhibits activity against a range of bacteria, including drug-resistant strains, and targets DNA gyrase and topoisomerase IV, showing synergy with certain antibiotics and independent action with others."
+}

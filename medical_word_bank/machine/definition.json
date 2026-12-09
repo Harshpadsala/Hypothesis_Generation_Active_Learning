@@ -1,0 +1,18 @@
+{
+  "keyword": "machine",
+  "definition": "In the context of CNC machine, an adaptive fuzzy PID controller is designed to adjust PID parameters online using fuzzy reasoning for good adaptive ability.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "controller",
+    "reasoning",
+    "parameters",
+    "online"
+  ],
+  "search_forms": [
+    "machine"
+  ],
+  "search_phrase": "machine",
+  "source": "medical",
+  "old_definition": "A CNC machine consists of a sequence of variables associated with a domain, a set of constraints on these variables, and an objective function, represented by an incidence matrix called machine-part, which indicates the parts processed by different machines."
+}

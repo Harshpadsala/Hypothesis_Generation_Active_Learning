@@ -1,0 +1,122 @@
+{
+  "keyword": "omega_interferon",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "interferon",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytokine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+        },
+        {
+          "keyword": "infections",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "hepatitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hepatitis is a serious medical condition necessitating more effective treatment, characterized by chronic liver disease and associated with various viral infections such as hepatitis A, B, and C."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
+    },
+    {
+      "keyword": "antiviral",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "interferon",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
+        },
+        {
+          "keyword": "ribavirin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ribavirin is an antiviral agent used in combination with pegylated interferon and/or sofosbuvir for the treatment of chronic hepatitis C, and it plays a role in the treatment of severe coronavirus disease 2019 infection."
+        },
+        {
+          "keyword": "lopinavir",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lopinavir is a protease inhibitor used in combination with ritonavir to treat HIV-1 and has been considered for potential therapeutic use in COVID-19."
+        },
+        {
+          "keyword": "ritonavir",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ritonavir is a protease inhibitor used in combination with other antiretroviral drugs to treat HIV/AIDS and is also a component of lopinavir/ritonavir, a medication considered for COVID-19 treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antiviral refers to treatments or substances that inhibit the growth or replication of viruses, often used in the context of medications for viral infections."
+    },
+    {
+      "keyword": "dermatitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "(Th2)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Th2 cells are a subset of T helper cells that produce anti-inflammatory cytokines IL-4 and IL-10, typically associated with allergic responses and characterized by a Th2 cytokine response."
+        },
+        {
+          "keyword": "impairment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impairment in medical context refers to a reduction or abnormality in function of a body part or organ, often due to injury, disease, or other health conditions, leading to decreased ability to perform certain tasks or activities."
+        },
+        {
+          "keyword": "pruritus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pruritus is a sensation of itching that can be associated with various conditions, including allergic reactions, chronic diseases, and as a side effect of certain medications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dermatitis is a chronic inflammatory skin disease characterized by T helper 2 cell (Th2)-shifted abnormal immunity, skin barrier impairment, and pruritus."
+    }
+  ],
+  "definition": "Omega interferon is a naturally occurring human type 1 interferon that has demonstrated antiviral effects in hepatitis C genotypes I, 2, and 3, and is used in the treatment of canine atopic dermatitis."
+}

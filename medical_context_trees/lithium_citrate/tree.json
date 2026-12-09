@@ -1,0 +1,88 @@
+{
+  "keyword": "lithium_citrate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "lithium",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder in medical context refers to a state of functional or structural abnormality or interruption that impairs the normal physiological function of an organism, organ, or system."
+        },
+        {
+          "keyword": "batteries",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Batteries are devices used for storing electrical energy and are critical in various applications, including mobile electronics and energy storage systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lithium is used in medical treatments, specifically for bipolar disorder and as a component in lithium-ion batteries for energy storage."
+    },
+    {
+      "keyword": "cation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ion is the quintessential mechanism for dealing with complexity in biological systems, particularly in the context of ion cyclotron high-voltage power supply and ion transport in cellular processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cation is a positively charged ion, which is crucial in various biological and chemical processes."
+    },
+    {
+      "keyword": "anion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "ion",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Ion is the quintessential mechanism for dealing with complexity in biological systems, particularly in the context of ion cyclotron high-voltage power supply and ion transport in cellular processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An anion is a negatively charged ion, typically involved in physiological processes such as redox regulation in cerebral oxygen sensing and anion transport in various biological systems."
+    },
+    {
+      "keyword": "administration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "services",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Services in the context of demand-side generation technology and microgrids are proposed to enhance flexibility in providing a variety of services to end-users, including observability goals and efficient control of distributed generation systems."
+        },
+        {
+          "keyword": "protocols",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protocols are established procedures or sets of rules, often in healthcare, to ensure consistency and quality in medical practices, diagnosis, treatment, and patient care."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring in a medical context involves the continuous observation and assessment of physiological parameters, such as vital signs and biochemical markers, to evaluate patient status, response to treatment, and progression of disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Administration in a medical context refers to the management and oversight of healthcare services, including the implementation of treatment protocols and monitoring of patient conditions."
+    }
+  ],
+  "definition": "Lithium citrate is a salt used in pharmacological applications, typically administered orally as a liquid or capsule, and is a univalent cation that must be paired with an anion for administration."
+}

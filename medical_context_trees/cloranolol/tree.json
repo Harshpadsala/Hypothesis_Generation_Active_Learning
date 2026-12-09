@@ -1,0 +1,58 @@
+{
+  "keyword": "cloranolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "vasodilation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxide refers to a chemical compound consisting of oxygen and another element, often studied in the context of its electrical and chemical properties in semiconductor and fuel cell technologies."
+        },
+        {
+          "keyword": "peroxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Peroxide is a chemical used in various biomedical applications, including as an antimicrobial agent, in tissue staining, in the study of microcirculatory systems, and in the bleaching of materials, often in combination with other substances or catalysts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+    }
+  ],
+  "definition": "Cloranolol is a non-selective beta-adrenoceptor blocker that enhances vasodilation by releasing endothelium-relaxing factor."
+}

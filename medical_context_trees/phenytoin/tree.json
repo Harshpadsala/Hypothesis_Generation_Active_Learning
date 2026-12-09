@@ -1,0 +1,101 @@
+{
+  "keyword": "phenytoin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "anti-epileptic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder in medical context refers to a state of functional or structural abnormality or interruption that impairs the normal physiological function of an organism, organ, or system."
+        },
+        {
+          "keyword": "osteoarthritis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Osteoarthritis is a degenerative joint disease characterized by the progressive loss of cartilage and changes in bone, often leading to pain, stiffness, and functional impairment, commonly affecting the knee and hip joints."
+        },
+        {
+          "keyword": "photolysis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Photolysis is a chemical process induced by the absorption of light, leading to the decomposition of compounds, often used to study reactions in biological environments or for the generation of reactive species."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anti-epileptic drugs are used in the management of epilepsy, with some having side effects on bone and vitamin-D metabolism, and are also employed in conditions like PTSD, obesity, and as alternatives to surgery or other treatments."
+    },
+    {
+      "keyword": "seizures",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+    },
+    {
+      "keyword": "forms",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "waveguides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waveguides are structures used in various biomedical applications for guiding light, such as in optical fibers for communication, sensors, and integrated circuits."
+        },
+        {
+          "keyword": "cavity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cavity refers to a hollow or empty space within the body or an object, often highlighted in medical contexts such as the endometrial cavity with polyps and bone cavities affected by osteomyelitis."
+        },
+        {
+          "keyword": "antenna",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antenna refers to a sensory structure that acts as both a receiver and an emitter of signals, particularly in the context of skin and its neural organization."
+        },
+        {
+          "keyword": "peaks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Peaks in the context of medical and biomedical studies refer to significant points of data elevation or maximum values observed in various measurements, such as network utilization in telecom or concentration peaks in chemical analysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Forms refer to the various configurations and arrangements of structures or substances in a biomedical context, as observed in the development and analysis of photonic devices and materials."
+    }
+  ],
+  "definition": "Phenytoin is a medication used for its anti-epileptic properties to treat and prevent seizures, and is commercially available in various dosage forms."
+}

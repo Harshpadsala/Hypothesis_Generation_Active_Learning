@@ -1,0 +1,123 @@
+{
+  "keyword": "taribavirin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "ribavirin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "interferon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
+        },
+        {
+          "keyword": "sofosbuvir",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sofosbuvir is a nucleotide analog inhibitor of HCV NS5B polymerase used to treat chronic hepatitis C infection as a component of a combination of antiviral treatment regimen."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ribavirin is an antiviral agent used in combination with pegylated interferon and/or sofosbuvir for the treatment of chronic hepatitis C, and it plays a role in the treatment of severe coronavirus disease 2019 infection."
+    },
+    {
+      "keyword": "anemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficiency refers to a lack or shortage in a biomedical context, often addressed through various methods to improve or compensate for the missing element or function."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "delivery",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Delivery refers to the process of childbirth and the associated medical management and monitoring."
+        },
+        {
+          "keyword": "damage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Damage refers to the harm or injury to biological tissues or structures, often resulting from various factors such as oxidative stress, physical impact, or system instability, leading to physiological dysfunction or cellular damage."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anemia is a condition characterized by a deficiency in the number or quality of red blood cells, leading to insufficient oxygen delivery to body tissues, which can result in organ damage and potentially death."
+    },
+    {
+      "keyword": "weight-adjusted",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dosing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dosing is the process of administering the correct amount of a substance at the appropriate times to achieve a therapeutic effect, often involving optimization of trial designs and proposing dosing paradigms to maximize treatment efficacy."
+        },
+        {
+          "keyword": "weight",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "weight refers to the measurement of the body mass of individuals, which is used to assess health and nutritional status."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Weight-adjusted refers to dosing or measurements that are scaled according to an individual's body weight."
+    }
+  ],
+  "definition": "Taribavirin, a prodrug of ribavirin, has shown a lower incidence of anemia when compared with weight-adjusted ribavirin in patients with chronic hepatitis C."
+}

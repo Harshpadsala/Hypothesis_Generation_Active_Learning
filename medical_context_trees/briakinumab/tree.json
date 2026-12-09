@@ -1,0 +1,145 @@
+{
+  "keyword": "briakinumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "p40",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interleukin-12",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Interleukin-12 is a cytokine that plays a crucial role in the immune response, particularly in the promotion of Th1 responses and the production of interferon-gamma."
+        },
+        {
+          "keyword": "interleukin-23",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Interleukin-23 is a cytokine primarily secreted by activated dendritic cells, monocytes, and macrophages, implicated in the pathogenesis of various autoimmune diseases and critical for the development of T-helper cell subset producing interleukin-17."
+        },
+        {
+          "keyword": "ustekinumab",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ustekinumab is a biologic therapy used in the treatment of psoriatic arthritis, Crohn's disease, and other inflammatory conditions, characterized by its action as an anti-interleukin (IL) 12/23 monoclonal antibody."
+        }
+      ],
+      "duplicate": false,
+      "definition": "p40 is a subunit of cytokines interleukin-12 and interleukin-23, targeted by the monoclonal antibody ustekinumab for the treatment of certain inflammatory conditions."
+    },
+    {
+      "keyword": "interleukin-12",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytokine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "interferon-gamma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interferon-gamma is a cytokine that plays a role in immune response, associated with tuberculosis susceptibility, and involved in various biological processes such as inflammation, immune cell activation, and antiviral defense."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interleukin-12 is a cytokine that plays a crucial role in the immune response, particularly in the promotion of Th1 responses and the production of interferon-gamma."
+    },
+    {
+      "keyword": "interleukin-23",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cytokine",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A cytokine is a signaling molecule secreted by cells that influences the behavior of other cells, frequently playing a role in immune responses and inflammation."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "subset",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, subset refers to a specific portion or group within a larger set that is characterized by particular features or conditions."
+        },
+        {
+          "keyword": "interleukin-17",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interleukin-17 is a cytokine involved in inflammatory responses and linked to various diseases such as psoriasis, atherosclerosis, and autoimmune conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interleukin-23 is a cytokine primarily secreted by activated dendritic cells, monocytes, and macrophages, implicated in the pathogenesis of various autoimmune diseases and critical for the development of T-helper cell subset producing interleukin-17."
+    },
+    {
+      "keyword": "psoriasis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder in medical context refers to a state of functional or structural abnormality or interruption that impairs the normal physiological function of an organism, organ, or system."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Psoriasis is a chronic inflammatory skin disorder mediated by the immune response that affects a large number of people."
+    }
+  ],
+  "definition": "Briakinumab is a monoclonal antibody targeting the p40 subunit shared by interleukin-12 and interleukin-23, used in the treatment of psoriasis."
+}

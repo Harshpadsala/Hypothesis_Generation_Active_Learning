@@ -1,0 +1,137 @@
+{
+  "keyword": "syringate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "O-demethylation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, group refers to a collection of mobile robots working together to autonomously monitor surveillance videos for unusual activities, triggering alarms as needed."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "xenobiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Xenobiotics are synthetic or natural chemicals, including drugs, pesticides, and other compounds, that are not produced endogenously and can include goitrogenic substances, environmental pollutants, and compounds involved in drug metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "O-demethylation is a metabolic process involving the removal of a methyl group from a molecule, often catalyzed by cytochrome P450 enzymes, playing a significant role in the metabolism of various drugs and xenobiotics."
+    },
+    {
+      "keyword": "3-O-methylgallate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "O-demethylases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "O-demethylases are enzymes that catalyze the demethylation of various substrates, including vanillate and syringate, into protocatechuate (PCA) and 3-O-methylgallate (3MGA), respectively, as well as participating in the degradation pathways of these compounds in Sphingomonas paucimobilis SYK-6 and other organisms."
+        },
+        {
+          "keyword": "SYK-6",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SYK-6 is a bacterial strain capable of degrading lignin-derived aromatic compounds, including the conversion of vanillate and syringate to protocatechuate and 3-O-methylgallate, respectively, via specific enzymatic pathways."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "enzymes",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Enzymes, produced by living things, are compounds that catalyze chemical reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "3-O-methylgallate is a metabolite formed by the demethylation of vanillate and syringate by O-demethylases in Sphingomonas paucimobilis SYK-6, and is further metabolized through multiple pathways involving specific enzymes."
+    },
+    {
+      "keyword": "bacteria",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "single-celled",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Single-celled organisms are eukaryotic microorganisms that include yeast and amoeba, capable of adapting to environmental changes and performing various functions such as photosynthesis, nutrient acquisition, and genetic material manipulation."
+        },
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are real specimens studied using non-damaging techniques like ODT for high accuracy shape extraction and dynamics study, and are involved in processes such as antimicrobial resistance and environmental decomposition."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "algorithms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Algorithms are computational procedures used in various medical applications, including optimizing control systems, analyzing large datasets, and developing predictive models for patient outcomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+    },
+    {
+      "keyword": "source",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fields",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fields in a medical context refer to areas or regions within the body that are subject to particular clinical interest or investigation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Source refers to the origin or point from which something originates or emanates, particularly in the context of particle distributions or gravitational fields."
+    }
+  ],
+  "definition": "Syringate is a compound that undergoes O-demethylation to form 3-O-methylgallate and is involved in the metabolic processes of certain bacteria, with some capable of using it as an energy source."
+}

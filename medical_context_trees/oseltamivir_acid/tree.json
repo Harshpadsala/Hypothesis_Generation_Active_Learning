@@ -1,0 +1,130 @@
+{
+  "keyword": "oseltamivir_acid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "antiviral",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "interferon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
+        },
+        {
+          "keyword": "ribavirin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Ribavirin is an antiviral agent used in combination with pegylated interferon and/or sofosbuvir for the treatment of chronic hepatitis C, and it plays a role in the treatment of severe coronavirus disease 2019 infection."
+        },
+        {
+          "keyword": "lopinavir",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lopinavir is a protease inhibitor used in combination with ritonavir to treat HIV-1 and has been considered for potential therapeutic use in COVID-19."
+        },
+        {
+          "keyword": "ritonavir",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ritonavir is a protease inhibitor used in combination with other antiretroviral drugs to treat HIV/AIDS and is also a component of lopinavir/ritonavir, a medication considered for COVID-19 treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antiviral refers to treatments or substances that inhibit the growth or replication of viruses, often used in the context of medications for viral infections."
+    },
+    {
+      "keyword": "conversion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "state",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "State refers to the condition or situation of a biological system, often used in the context of health or disease progression."
+        },
+        {
+          "keyword": "solid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Solid refers to the use of solid-state technology for the fabrication and manipulation of artificial atoms in quantum systems."
+        },
+        {
+          "keyword": "detonation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Detonation refers to the rapid release of energy and the initiation of a shock wave in materials, particularly in the context of explosives and high-energy events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conversion in a biomedical context refers to the transformation of a material state from solid to gaseous during shock wave detonation."
+    },
+    {
+      "keyword": "oseltamivir",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "prodrug",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "carboxylate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carboxylate refers to a functional group in biochemistry, specifically the carboxylate ion (-COO-) which is involved in various biological processes such as protein-in-water heat engines and ethylene biosynthesis in plants."
+        }
+      ],
+      "duplicate": false,
+      "definition": "oseltamivir, known as Tamiflu, is a prodrug requiring ester hydrolysis for conversion to the active form, oseltamivir carboxylate, and is the first orally active neuraminidase inhibitor used for treating influenza."
+    }
+  ],
+  "definition": "oseltamivir acid is a prodrug that, upon metabolic conversion, yields the active antiviral agent oseltamivir, used in the treatment of influenza."
+}

@@ -1,0 +1,58 @@
+{
+  "keyword": "eperisone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "relaxant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anxiety",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anxiety is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms."
+        },
+        {
+          "keyword": "sedation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Relaxant refers to agents that induce relaxation, often used in medical procedures to reduce muscle tension or as a means to alleviate anxiety before surgery."
+    },
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    }
+  ],
+  "definition": "Eperisone is a centrally acting muscle relaxant that performs by blocking calcium channels, used in clinical practice for treating musculoskeletal symptoms and spasticity."
+}

@@ -1,0 +1,79 @@
+{
+  "keyword": "pyridostigmine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "gravis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cholera",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cholera is an acute, diarrheal infection of the intestine which spreads by the ingestion of contaminated water or food."
+        },
+        {
+          "keyword": "severe",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Severe is used to describe critical conditions, significant issues, and substantial effects in various biomedical and medical contexts, such as critical conditions arising from inadequate blood flow, severe capacity and voltage attenuation in battery materials, and severe dependence on communication networks making systems vulnerable to cyber-attacks."
+        },
+        {
+          "keyword": "steroids",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Steroids are compounds that regulate gene expression upon binding, used in various biological processes and pharmaceutical applications, including as components in drugs, antibiotics, and anabolic agents."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Gravis is associated with severe forms of cholera, myasthenia gravis, and other conditions, often requiring high-dose steroids or specific treatments."
+    },
+    {
+      "keyword": "anticholinesterase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acetylcholinesterase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetylcholinesterase is an enzyme that breaks down acetylcholine, a crucial neurotransmitter in the peripheral and central nervous systems, and its inhibition can lead to toxic effects similar to those of nerve agents like VX or Sarin."
+        },
+        {
+          "keyword": "acetylcholine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
+        },
+        {
+          "keyword": "gravis",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Gravis is associated with severe forms of cholera, myasthenia gravis, and other conditions, often requiring high-dose steroids or specific treatments."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticholinesterase refers to agents that inhibit the enzyme acetylcholinesterase, which breaks down acetylcholine, and are used in the treatment of conditions like myasthenia gravis and Alzheimer's disease."
+    }
+  ],
+  "definition": "Pyridostigmine is a reversible anticholinesterase used in the treatment of myasthenia gravis and as a prophylactic agent against nerve gas exposure."
+}

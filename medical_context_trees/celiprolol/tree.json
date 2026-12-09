@@ -1,0 +1,72 @@
+{
+  "keyword": "celiprolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "beta-blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "falls",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Falls refer to incidents where an individual unintentionally comes into contact with the ground or a surface lower than the one they are standing on, potentially leading to injury."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the likelihood of division by zero in control signals, and the possibility of adverse effects due to unaddressed issues in high-order boost-type converters."
+        },
+        {
+          "keyword": "metoprolol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metoprolol is a medication commonly used to reduce heart rate and blood pressure, typically administered orally or intravenously."
+        },
+        {
+          "keyword": "carvedilol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carvedilol is a nonselective beta-blocker with partial alpha-1 adrenergic antagonistic activity, used in the treatment of hypertension, heart failure, and other cardiovascular conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A nonselective beta-blocker associated with an increased risk of falls, especially when replacing metoprolol with carvedilol."
+    },
+    {
+      "keyword": "selective",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "Selective refers to processes or methods that target specific elements, such as harmonics in power systems or particular frequencies in signal processing, for optimization, filtering, or analysis."
+    },
+    {
+      "keyword": "vasodilating",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vasodilator",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+        },
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilating agent is a substance that induces vasodilation, the widening of blood vessels, which can decrease blood pressure and increase blood flow."
+    }
+  ],
+  "definition": "Celiprolol is a beta-1 selective beta-blocker with high intrinsic sympathomimetic activity, used in the treatment of hypertension and shown to have vasodilating properties."
+}

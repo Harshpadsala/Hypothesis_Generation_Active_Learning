@@ -1,0 +1,137 @@
+{
+  "keyword": "phenobarbital",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "epilepsy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "seizures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+        },
+        {
+          "keyword": "electroencephalogram",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An electroencephalogram is a recording of the electrical activity in the brain obtained through noninvasive electrodes mounted on the scalp, used to analyze brain states, differentiate seizure types, and assess sleep quality."
+        },
+        {
+          "keyword": "focal",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Focal refers to a specific point of interest or emphasis in various studies, particularly in system designs, performance evaluations, and medical conditions."
+        },
+        {
+          "keyword": "generalized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Generalized refers to a condition or characteristic that is widespread or affecting many aspects, as seen in the context of multicentric disease and generalized lymphadenopathy."
+        },
+        {
+          "keyword": "waves",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Waves in medical context refer to periodic oscillations that can be observed in various physiological and pathological processes, such as cardiac waveforms in atrial fibrillation and the propagation of electrical impulses in the heart."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+    },
+    {
+      "keyword": "metabolism",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "conversion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conversion in a biomedical context refers to the transformation of a material state from solid to gaseous during shock wave detonation."
+        },
+        {
+          "keyword": "elimination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Elimination in a medical context refers to the process of removing or neutralizing pathogens, such as the elimination of blood flukes causing schistosomiasis, or the removal of varices through endoscopic injection of cyanoacrylate."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+    },
+    {
+      "keyword": "P450",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "xenobiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Xenobiotics are synthetic or natural chemicals, including drugs, pesticides, and other compounds, that are not produced endogenously and can include goitrogenic substances, environmental pollutants, and compounds involved in drug metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+    },
+    {
+      "keyword": "interactions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics in the context of immune response to Mycobacterium tuberculosis involves the formation and maintenance of granulomas, primarily mediated by chemokines."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability in a medical context refers to the consistent performance and reliability of a system or process, such as the stability of an amplifier's port impedance matching or the stability of an RFID authentication protocol."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interactions in a biomedical context refer to the complex coupling and exchanges between various components of a system, such as cellular processes, physiological interactions, and electro-thermal dynamics, which can influence system stability and performance."
+    }
+  ],
+  "definition": "Phenobarbital is a medication used in the treatment of epilepsy and alcohol withdrawal, and is known to induce cytochrome P450 enzymes, affect drug metabolism, and has been associated with various drug interactions and side effects."
+}

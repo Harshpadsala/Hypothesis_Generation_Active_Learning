@@ -1,0 +1,116 @@
+{
+  "keyword": "midodrine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "hypotension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "changes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Changes refer to alterations in the ECG parameters over time that have prognostic value in patients with heart failure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypotension is a clinical condition characterized by a drop in systolic blood pressure (SBP) greater than 20 mmHg upon postural changes, often leading to symptoms such as dizziness or fainting."
+    },
+    {
+      "keyword": "vasoconstriction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vessels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vessels are structures that transport fluids within biological organisms and are integral to various systems such as cardiovascular, respiratory, and industrial applications."
+        },
+        {
+          "keyword": "wall",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "wall refers to a physical structure that can be part of a building or enclosure, often used as a boundary or barrier within a space."
+        },
+        {
+          "keyword": "hypoxia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypoxia refers to a condition characterized by an inadequate supply of oxygen to tissues, leading to cellular dysfunction and potential organ damage."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents in a multi-agent reinforcement learning approach are used to control power systems and achieve consensus among distributed agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vasoconstriction is the narrowing of blood vessels resulting from contraction of the muscular wall of the vessels, particularly in response to cold exposure, hypoxia, or certain pharmacological agents."
+    },
+    {
+      "keyword": "vasopressors",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "hypotension",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hypotension is a clinical condition characterized by a drop in systolic blood pressure (SBP) greater than 20 mmHg upon postural changes, often leading to symptoms such as dizziness or fainting."
+        },
+        {
+          "keyword": "perfusion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Perfusion is the process of delivering blood or other fluid to tissues and organs, often utilized in medical contexts such as organ perfusion, tissue preservation, and drug delivery systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Vasopressors are the treatment of choice for managing hypotension when other causes are excluded, often used in critical care settings to maintain adequate blood pressure and organ perfusion."
+    }
+  ],
+  "definition": "Midodrine is an oral α1-adrenergic agonist used primarily to treat orthostatic hypotension and as adjunctive support for the treatment of refractory hypotension in the intensive care unit, potentially reducing the need for intravenous vasopressors and promoting ICU discharge."
+}

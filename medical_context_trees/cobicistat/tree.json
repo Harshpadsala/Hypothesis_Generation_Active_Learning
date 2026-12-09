@@ -1,0 +1,115 @@
+{
+  "keyword": "cobicistat",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "P450",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "pharmacokinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pharmacokinetics is the study of the absorption, distribution, metabolism, and excretion of medications."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "xenobiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Xenobiotics are synthetic or natural chemicals, including drugs, pesticides, and other compounds, that are not produced endogenously and can include goitrogenic substances, environmental pollutants, and compounds involved in drug metabolism."
+        }
+      ],
+      "duplicate": false,
+      "definition": "P450 is an enzyme system, specifically cytochrome P450, involved in the metabolism of various substances including drugs and xenobiotics, and plays a role in the pharmacokinetics of numerous medications."
+    },
+    {
+      "keyword": "HIV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "Virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "measures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measures in a medical context refer to various assessments and parameters used to evaluate health, performance, or outcomes in clinical studies and patient care."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+    },
+    {
+      "keyword": "antiretroviral",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "HIV",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "load",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, load refers to the burden or stress placed on biological systems, such as the metabolic load on the pancreas or the mechanical load on the heart."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antiretroviral refers to drugs used in highly active antiretroviral therapy to suppress the replication of HIV, leading to a reduction in viral load and improvement in immune function."
+    }
+  ],
+  "definition": "Cobicistat is a pharmacological booster and inhibitor of the human liver cytochrome P450 (CYP) enzyme, used in combination with antiretroviral drugs like Atazanavir and Darunavir for the treatment of HIV."
+}

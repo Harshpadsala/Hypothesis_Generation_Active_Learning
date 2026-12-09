@@ -1,0 +1,108 @@
+{
+  "keyword": "necitumumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "IgG1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "immunoglobulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunoglobulin is a protein used in various diagnostic and therapeutic applications, including detection of specific antigens, measurement of immunoglobulin levels, and as a component of therapeutic agents like intravenous immunoglobulin."
+        },
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "IgG",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "IgG is a type of immunoglobulin that is produced in response to infection and is the most abundant antibody in the blood, playing a crucial role in the immune response."
+        },
+        {
+          "keyword": "therapeutic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapeutic refers to the treatment and management of diseases, conditions, or symptoms, often involving medical interventions, drugs, or procedures to alleviate or cure."
+        }
+      ],
+      "duplicate": false,
+      "definition": "IgG1 is a subclass of immunoglobulin G monoclonal antibody, often used in therapeutic applications and as a marker in diagnostic assays."
+    },
+    {
+      "keyword": "(EGFR)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        },
+        {
+          "keyword": "expression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An analytical expression for the local carrier density inside silicon and SiO2 films under surface-accumulation and inversion conditions, used to simulate the capacitance of modern MOS systems."
+        },
+        {
+          "keyword": "carcinoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production in a biomedical context refers to the generation of biogas from organic waste, specifically the conversion of animal, fruit, and vegetable waste into biogas."
+        }
+      ],
+      "duplicate": false,
+      "definition": "EGFR is a receptor that is expressed at higher levels in asthmatic animals than controls, and its expression is significantly correlated with the occurrence and development of hepatocellular carcinoma (HCC), and is associated with the prognosis of nasopharyngeal cancer (NPC), involved in airway mucin production, and targeted by anti-cancer agents."
+    }
+  ],
+  "definition": "Necitumumab is a fully humanized monoclonal antibody directed against the human epidermal growth factor receptor (EGFR), used in combination with chemotherapy for the treatment of advanced squamous non-small cell lung cancer (NSCLC)."
+}

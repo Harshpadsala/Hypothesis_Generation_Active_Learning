@@ -1,0 +1,138 @@
+{
+  "keyword": "physostigmine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "anticholinesterase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acetylcholinesterase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetylcholinesterase is an enzyme that breaks down acetylcholine, a crucial neurotransmitter in the peripheral and central nervous systems, and its inhibition can lead to toxic effects similar to those of nerve agents like VX or Sarin."
+        },
+        {
+          "keyword": "acetylcholine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Acetylcholine is a neurotransmitter that modulates neuronal circuits involved in high order cognitive operations and is essential for muscle contraction, with its release being blocked by botulinum toxin."
+        },
+        {
+          "keyword": "gravis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gravis is associated with severe forms of cholera, myasthenia gravis, and other conditions, often requiring high-dose steroids or specific treatments."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticholinesterase refers to agents that inhibit the enzyme acetylcholinesterase, which breaks down acetylcholine, and are used in the treatment of conditions like myasthenia gravis and Alzheimer's disease."
+    },
+    {
+      "keyword": "depolarization",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Potential refers to the capability or possibility of achieving a particular outcome or function in various scientific and technological contexts, such as the potential for enhanced wireless communication through VANETs or the potential of chaotic sequences in spread spectrum communications."
+        },
+        {
+          "keyword": "channels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Channels refer to pathways, such as blood vessels and lymphatic channels, that are involved in fluid transport and cellular communication within the body."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Depolarization refers to the reduction of the membrane potential difference in cells, often induced by ion channel activation, leading to a less negative or positive membrane potential."
+    },
+    {
+      "keyword": "potential",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "access",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Access in a medical context refers to the ability to reach or obtain necessary medical services, treatments, or information, often highlighting challenges in availability, cost, or physical reach."
+        },
+        {
+          "keyword": "communication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Communication in the context of optical circuits is utilized for wavelength shifting and noise filtering purposes."
+        },
+        {
+          "keyword": "sequence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sequence refers to a series of events or processes occurring in a particular order, often used in the context of genetic or molecular biology."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems refer to organized and structured arrangements, often involving multiple components working together, which can be applied to various aspects of medical and biological contexts such as clinical computing systems, molecular genetic studies, and patient-computer dialogues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Potential refers to the capability or possibility of achieving a particular outcome or function in various scientific and technological contexts, such as the potential for enhanced wireless communication through VANETs or the potential of chaotic sequences in spread spectrum communications."
+    },
+    {
+      "keyword": "seizures",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "epilepsy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Epilepsy is a neurological disorder characterized by recurrent seizures, which may manifest as focal or generalized seizures, and is often associated with EEG abnormalities such as vertex sharp transient waves, sharp waves, and composite waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Seizures are unplanned convulsions caused by a disorder in the central nervous system known as epilepsy."
+    },
+    {
+      "keyword": "state",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "health",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Health encompasses physical, mental, and social well-being, and is influenced by social determinants and intersecting trauma, violence, substance use, and pain, particularly among marginalized populations."
+        },
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression in a medical context refers to the systematic approach to solving problems or advancing in a sequence, such as the iterative process in system identification or the development of control room designs."
+        }
+      ],
+      "duplicate": false,
+      "definition": "State refers to the condition or situation of a biological system, often used in the context of health or disease progression."
+    }
+  ],
+  "definition": "Physostigmine is an anticholinesterase that can depolarize the resting membrane potential of cortical neurons, potentially increasing the propensity for seizures, and is used as an antidote for drug-induced hypoactive survival state and central anticholinergic syndrome."
+}

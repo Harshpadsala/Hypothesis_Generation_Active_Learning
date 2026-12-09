@@ -1,0 +1,33 @@
+{
+  "keyword": "intent",
+  "search_phrase": "intent",
+  "search_forms": [
+    "intent"
+  ],
+  "definition": "The intent in a medical context refers to the planned or desired outcome of a therapeutic intervention or study, such as achieving a specific response or effect in patients or experimental conditions.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "intervention",
+    "study",
+    "patients",
+    "conditions"
+  ],
+  "supporting_claims": [
+    3870527,
+    20307823,
+    7429096,
+    16412480,
+    10789977,
+    28000350,
+    16592640,
+    12136440,
+    21505555,
+    6879452,
+    9442129,
+    22055870
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Intent is the deliberate aim or plan behind an action, study, or device, often to achieve a specific outcome or fulfill a particular purpose."
+}

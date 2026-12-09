@@ -1,0 +1,137 @@
+{
+  "keyword": "keloid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "fibroblast",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        },
+        {
+          "keyword": "healing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Healing refers to the biological and physiological processes involved in the repair and regeneration of tissues and organs, including the restoration of normal function after injury or disease."
+        },
+        {
+          "keyword": "proliferation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Proliferation in a biomedical context refers to the rapid increase or spread of cells, particularly in the context of tumor growth and cellular processes."
+        },
+        {
+          "keyword": "differentiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Differentiation in a biomedical context refers to the process by which unspecialized cells, such as stem cells, become specialized to perform specific functions, as evidenced by the identification of antigens on malignant T cells in Sézary syndrome and mycosis fungoides."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair in a medical context refers to the process of restoring or returning something to its original state or functionality, particularly in relation to equipment, structures, or biological systems, often involving diagnostic methods to identify defects before they manifest as larger issues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A fibroblast is a cell type involved in wound healing, characterized by its ability to proliferate and differentiate, and its role in tissue repair and fibrosis."
+    },
+    {
+      "keyword": "collagen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "tissues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissues are biological structures that are composed of cells and are the building blocks of organs, playing various roles in the body's function and homeostasis."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Repair in a medical context refers to the process of restoring or returning something to its original state or functionality, particularly in relation to equipment, structures, or biological systems, often involving diagnostic methods to identify defects before they manifest as larger issues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Collagen is a protein that forms a major part of connective tissues in animals and is involved in the structure, function, and repair of various tissues, including skin, tendons, and bones."
+    },
+    {
+      "keyword": "scar",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "injury",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injury refers to physical harm or damage to the body, which can result from various causes such as accidents, violence, or medical conditions, and may require medical attention or lead to disability."
+        },
+        {
+          "keyword": "replacement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replacement in a medical context refers to the substitution of one biological component or function with another, often to restore or enhance functionality, such as in the case of organ transplants or the use of synthetic materials in medical devices."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Scar refers to fibrous tissue that replaces normal tissue after an injury."
+    },
+    {
+      "keyword": "formation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "grid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Grid is used in the context of cellular complexes optimization and topological constraints in cellular spaces corresponding to a Cartesian grid and an affine transformation."
+        },
+        {
+          "keyword": "set",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, 'set' refers to a specific configuration or arrangement used for analysis or measurement, such as a set of equations or parameters for optimization algorithms."
+        },
+        {
+          "keyword": "words",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In microfabrication, words refer to patterns such as bump arrays and numbers realized on polymer 3D micropatterns."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Formation in a medical context refers to the process of creating map grids and converting text data sets to attribute words using SuperMap DeskPro for enhanced data processing in geographical information systems."
+    }
+  ],
+  "definition": "A keloid is a type of scar that overgrows and expands in size, characterized by hyperplasia of fibroblast and collagen in the dermis, often resistant to treatment and can arise from various types of injury."
+}

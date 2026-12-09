@@ -1,0 +1,166 @@
+{
+  "keyword": "desmoteplase",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "stroke",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "deficit",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Deficit refers to a lack or shortage, as indicated by reduced growth rates of African mahogany plants in response to micrometeorological variables without water restriction."
+        },
+        {
+          "keyword": "supply",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Supply in a medical context refers to the provision of initial planting materials for potato cultivation, which has been constrained by inadequate availability, affecting productivity and industry expansion."
+        },
+        {
+          "keyword": "brain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The brain is the central organ of the human nervous system, responsible for processing sensory information, regulating bodily functions, and enabling cognition and consciousness."
+        },
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        },
+        {
+          "keyword": "disability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disability refers to a condition that significantly impairs one's ability to perform everyday activities, often due to health-related issues such as stroke, diabetes, or physical injuries like amputation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
+    },
+    {
+      "keyword": "mismatch",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "discrepancy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Discrepancy in medical context refers to differences or inconsistencies observed in clinical measurements, diagnostic results, or patient evaluations that may indicate errors, variations in patient conditions, or areas requiring further investigation or improvement."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mismatch in a medical context refers to a discrepancy or incompatibility, such as between observed and predicted values, or between different biological or clinical parameters."
+    },
+    {
+      "keyword": "MRI",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "imaging",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Imaging refers to the process of creating visual representations of the interior of a body for clinical or diagnostic purposes."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents in a multi-agent reinforcement learning approach are used to control power systems and achieve consensus among distributed agents."
+        },
+        {
+          "keyword": "transfer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transfer in a medical context refers to the movement or relocation of substances, materials, or biological entities within or between biological systems or during medical procedures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "MRI refers to magnetic resonance imaging, a medical imaging technique used to visualize detailed internal structures, often involving the use of contrast agents and high-speed data transfer rates suitable for various applications."
+    },
+    {
+      "keyword": "thrombolysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "clots",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Clots refer to blood clots, which are aggregates of blood components that can obstruct blood vessels, leading to conditions such as thrombosis, pulmonary embolism, and stroke."
+        },
+        {
+          "keyword": "intravenously",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intravenously refers to the administration of substances directly into a vein."
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "stroke",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "stroke is a sudden occurrence of neurological deficit due to a disturbance in the blood supply to the brain, often resulting in death or significant disability"
+        },
+        {
+          "keyword": "infarction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thrombolysis refers to the breakdown of blood clots using medication, typically administered intravenously, to restore blood flow in conditions such as acute ischemic stroke and myocardial infarction."
+    }
+  ],
+  "definition": "Desmoteplase is a fibrin-selective thrombolytic agent used in trials to treat acute ischemic stroke, particularly in patients with a perfusion-diffusion mismatch identified by MRI, within a 3 to 9-hour time window post-onset."
+}

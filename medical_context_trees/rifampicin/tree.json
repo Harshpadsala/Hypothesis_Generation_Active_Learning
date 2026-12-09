@@ -1,0 +1,144 @@
+{
+  "keyword": "rifampicin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "tuberculosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "NRAMP1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "NRAMP1, also known as natural resistance-associated macrophage protein 1, is a divalent cation transporter involved in host resistance to pathogens and susceptibility to infectious and autoimmune diseases."
+        },
+        {
+          "keyword": "rs17235409",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "rs17235409 is a polymorphism in the SLC11A1 gene associated with susceptibility to tuberculosis and interacting with the L4-Ugandan lineage, potentially influencing disease severity."
+        },
+        {
+          "keyword": "rs17235416",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "rs17235416 is a polymorphism within the SLC11A1 gene, studied across various populations for associations with diseases such as cutaneous leishmaniasis, type 1 diabetes, cystic fibrosis, and tuberculosis."
+        },
+        {
+          "keyword": "polymorphisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polymorphisms are variations in the DNA sequence that occur among individuals within a population."
+        },
+        {
+          "keyword": "genotypes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genotypes are distinct genetic variations that can be identified and associated with specific traits, diseases, or responses, such as exercise preference, athletic prowess, or susceptibility to certain conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Tuberculosis is associated with polymorphisms in the NRAMP1 gene, specifically rs17235409A/G and rs17235416TGTG/(-), which may increase susceptibility to the disease in the Han nationality of Chongqing."
+    },
+    {
+      "keyword": "persisters",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "dormant",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dormant refers to a state of inactivity or reduced activity, such as in seeds that remain inactive until conditions are favorable for germination or in bacteria that remain inactive until activated by environmental stimuli."
+        },
+        {
+          "keyword": "potential",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Potential refers to the capability or possibility of achieving a particular outcome or function in various scientific and technological contexts, such as the potential for enhanced wireless communication through VANETs or the potential of chaotic sequences in spread spectrum communications."
+        },
+        {
+          "keyword": "mutations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Persisters are dormant bacteria capable of surviving antibiotic treatment and can regain proliferative potential, as well as being a survival mechanism distinct from drug resistance acquired by genetic mutations."
+    },
+    {
+      "keyword": "strains",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "distortion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Distortion in a medical context refers to the alteration or deformation of structures, such as bones, organs, or cellular components, often due to various pathological conditions or external factors."
+        },
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Strains in a medical context refer to the distortion levels of a terfenol-D actuator when operation is restricted to linear material behavior."
+    }
+  ],
+  "definition": "Rifampicin is a broad-spectrum antibiotic used in the treatment of various bacterial pathogens, including tuberculosis, and is known to decrease the efficacy of other antibiotics due to the emergence of persisters or resistant strains."
+}

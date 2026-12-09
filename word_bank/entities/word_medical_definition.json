@@ -1,0 +1,25 @@
+{
+  "keyword": "entities",
+  "search_phrase": "entities",
+  "search_forms": [
+    "entities"
+  ],
+  "definition": "Entities are distinct components or units within biological systems or medical devices that are subject to analysis, manipulation, or interaction, such as cells, molecules, or parts of medical equipment like sensors and actuators.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "cells",
+    "molecules",
+    "sensors",
+    "actuators"
+  ],
+  "supporting_claims": [
+    32318356,
+    4194744,
+    7349563,
+    24691537
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Entities refer to distinct components, structures, or units such as micro bumps in TSV interposer packages, entities in a three-dimensional finite element mode, or different weights in control design algorithms."
+}

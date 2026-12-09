@@ -1,0 +1,109 @@
+{
+  "keyword": "riociguat",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "stimulator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stimulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stimulation in a medical context refers to the application of electrical impulses to neural tissues to modulate or elicit specific physiological responses, as demonstrated in studies involving deep brain stimulation for Parkinson's disease and the use of electrical impulses in auditory nerve fibre stimulation to improve hearing accuracy."
+        },
+        {
+          "keyword": "genes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genes are segments of DNA that are converted into decimal variables according to specific constraints and play a role in the encoding and regulation of biological functions, such as protein synthesis and gene expression."
+        },
+        {
+          "keyword": "cytokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cytokines are structurally homologous molecules that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes, particularly in the defense against intracellular bacteria"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Stimulator in a medical context refers to devices or methods used to initiate, enhance, or modify biological processes, such as neural stimulation or the activation of interferon genes."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "cGMP",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "messenger",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a biomedical context, a messenger refers to a molecule or particle that transmits information or signals within or between cells, such as messenger RNA (mRNA) or signaling molecules like adenylyl cyclase 5 (ADCY5) that regulate cellular activities."
+        },
+        {
+          "keyword": "neuroplasticity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neuroplasticity refers to the ability of the brain to form new neural pathways and synaptic connections, often in response to learning or experience, and is implicated in recovery from brain injury and adaptation to environmental changes."
+        },
+        {
+          "keyword": "vasodilation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vasodilation is the widening of blood vessels resulting from relaxation of the muscular walls of the vessels, primarily caused by the release of nitric oxide (NO) and hydrogen peroxide in response to blood flow or chemical agonists, which modulates oxygen consumption and prevents inflammation and atherosclerosis."
+        },
+        {
+          "keyword": "oxide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oxide refers to a chemical compound consisting of oxygen and another element, often studied in the context of its electrical and chemical properties in semiconductor and fuel cell technologies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cGMP is a second messenger involved in processes of neuroplasticity and vasodilation, and its levels are modulated by phosphodiesterase 5 inhibitors and nitric oxide."
+    },
+    {
+      "keyword": "vasodilator",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A vasodilator is a compound that induces dilation of blood vessels, thereby reducing blood pressure."
+    }
+  ],
+  "definition": "Riociguat is a soluble guanylate cyclase stimulator used in the treatment of pulmonary hypertension, including chronic thromboembolic pulmonary hypertension (CTEPH) and pulmonary arterial hypertension (PAH), that sensitizes guanylate cyclase to nitric oxide, enhancing cGMP production and exerting vasodilatory effects."
+}

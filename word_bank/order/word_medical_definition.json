@@ -1,0 +1,21 @@
+{
+  "keyword": "order",
+  "search_phrase": "order",
+  "search_forms": [
+    "order"
+  ],
+  "definition": "In a medical context, order refers to the process of requesting and conducting medical tests or procedures, such as CT scans without a physical examination.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "scans",
+    "tests",
+    "procedures"
+  ],
+  "supporting_claims": [
+    10070762
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Ordering CT scans without a physical examination and delegating the process to specific healthcare professionals."
+}

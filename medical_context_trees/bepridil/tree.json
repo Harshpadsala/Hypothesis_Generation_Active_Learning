@@ -1,0 +1,102 @@
+{
+  "keyword": "bepridil",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "pectoris",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infarction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infarction is a pathological condition characterized by localized tissue death due to a lack of blood supply, often associated with myocardial infarction and strokes."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pectoris is associated with angina pectoris, myocardial infarction, and other cardiovascular conditions involving blood flow disruption to the heart muscle."
+    },
+    {
+      "keyword": "failure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inefficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inefficiency in medical contexts refers to suboptimal performance or outcomes, such as inadequate removal of smear layer in root canal treatment, ineffective antidoping processes, and inefficient management systems leading to increased crime inclination or health system challenges."
+        },
+        {
+          "keyword": "malfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malfunction in a medical context refers to a failure or improper operation of a biological or mechanical system, leading to inadequate performance or dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+    }
+  ],
+  "definition": "Bepridil is a calcium channel blocker approved for clinical use in the United States, primarily for the treatment of hypertension and stable angina pectoris, and has been studied for use in patients with congestive heart failure."
+}

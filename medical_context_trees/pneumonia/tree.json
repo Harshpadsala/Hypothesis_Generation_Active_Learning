@@ -1,0 +1,145 @@
+{
+  "keyword": "pneumonia",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "infection",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are real specimens studied using non-damaging techniques like ODT for high accuracy shape extraction and dynamics study, and are involved in processes such as antimicrobial resistance and environmental decomposition."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "multiplication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Multiplication refers to the process of cell proliferation and the geometric motion of cell density in response to pressure-driven mechanisms in tumor growth models and in the maturation process of wound healing."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+    },
+    {
+      "keyword": "sacs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "vesicles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "vesicles are small, bilayer structures involved in intercellular communication, identified by protein markers such as CD9, CD63, and TSG101, and are known to be involved in various biological processes including the regulation of extracellular vesicle-mediated signaling."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sacs refer to hollow structures in the urinary system, specifically urinary bladders, where urine is stored before elimination."
+    },
+    {
+      "keyword": "lungs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "exchange",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Exchange in a medical context refers to the transfer or sharing of information, materials, or substances between entities, such as the sharing of pheromones between UAVs for increased information exchange."
+        },
+        {
+          "keyword": "pollution",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pollution is associated with increased child BMI and linked to exposure to particulate and nitrogen dioxide air pollution inside the home, secondhand smoke, and residence in densely populated areas."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lungs are organs responsible for gas exchange, affected by various diseases, conditions, and external factors such as pollution and infections."
+    },
+    {
+      "keyword": "phlegm",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "cough",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cough is a reflex action involving expelling air from the lungs through the mouth, typically as a response to irritation or infection in the throat or airways."
+        },
+        {
+          "keyword": "stasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stasis refers to a state of minimal or no movement, often associated with blood stasis, venous stasis, or metabolic suppression, and can be a pathological condition or a therapeutic state in various medical contexts."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "miRNAs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "miRNAs are small, noncoding RNA molecules (19-24 nucleotides) that regulate gene expression both at the level of messenger RNA degradation and translation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phlegm is associated with various respiratory and systemic conditions, often requiring differentiation and treatment approaches in traditional Chinese medicine and modern medical practices."
+    },
+    {
+      "keyword": "fever",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "temperature",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Temperature is a critical physiological variable that influences various biological processes and is monitored in medical contexts, such as in the assessment of fever, body heat distribution, and environmental effects on health."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "illness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Illness is a condition that affects the body, causing discomfort, dysfunction, or disease, often characterized by symptoms that are not precisely clear at each moment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
+    }
+  ],
+  "definition": "Pneumonia is an infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus, causing cough with phlegm or pus, fever, chills, and difficulty breathing."
+}

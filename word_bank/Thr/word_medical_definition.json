@@ -1,0 +1,21 @@
+{
+  "keyword": "Thr",
+  "search_phrase": "Thr",
+  "search_forms": [
+    "Thr"
+  ],
+  "definition": "Thr is used in the context of threshold values for event detection, comparing the short-term average of a function or its long-term average to determine if a trigger is declared.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "threshold",
+    "detection",
+    "average"
+  ],
+  "supporting_claims": [
+    1460763
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "A threshold value used in event detection systems for comparing the short-term average of a characteristic function against a long-term average to declare a trigger."
+}

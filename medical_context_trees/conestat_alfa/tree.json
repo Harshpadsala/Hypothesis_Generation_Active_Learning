@@ -1,0 +1,159 @@
+{
+  "keyword": "conestat_alfa",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "protein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions in a biomedical context refer to the complex coupling and exchanges between various components of a system, such as cellular processes, physiological interactions, and electro-thermal dynamics, which can influence system stability and performance."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions in a medical context refer to the physiological and biochemical responses of the body to various stimuli, including drug sensitization, stress, and environmental changes."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication in a medical context refers to the process of generating multiple copies of a specific DNA sequence, often used in studies to analyze genetic variations and gene expression."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+    },
+    {
+      "keyword": "C1INH",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "kallikrein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kallikrein is a serine protease involved in the activation of the kallikrein-kinin system, which plays roles in blood pressure regulation, inflammation, and tissue repair."
+        },
+        {
+          "keyword": "angioedema",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Hereditary angioedema is an autosomal dominant disease caused by a quantitative or functional defect in C1-esterase inhibitor (C1-INH), presenting with episodes of angioedema which can be life-threatening."
+        },
+        {
+          "keyword": "bradykinin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bradykinin is a peptide that mediates various physiological processes, including vasodilation and inflammation, and its effects can be modulated by factors such as endothelial presence and nitric oxide synthesis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "C1INH is a serine proteinase inhibitor that regulates plasma kallikrein and is deficient in hereditary angioedema, leading to overproduction of bradykinin and subsequent edema."
+    },
+    {
+      "keyword": "angioedema",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "C1-INH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "C1-INH is a serine protease inhibitor and major regulator of the contact activation pathway as well as the classical and lectin complement pathways, known to be a highly glycosylated plasma glycoprotein."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hereditary angioedema is an autosomal dominant disease caused by a quantitative or functional defect in C1-esterase inhibitor (C1-INH), presenting with episodes of angioedema which can be life-threatening."
+    },
+    {
+      "keyword": "HAE",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mapping",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mapping in a medical context refers to the process of creating a detailed representation of the spatial distribution of physiological or pathological features, such as the mapping of flagellar dynamics in swimming cells or the ventilation mapping in lung imaging."
+        },
+        {
+          "keyword": "distortion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Distortion in a medical context refers to the alteration or deformation of structures, such as bones, organs, or cellular components, often due to various pathological conditions or external factors."
+        },
+        {
+          "keyword": "pairs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, 'pairs' refers to two sets of paired observations or samples used in statistical tests or genetic analysis to compare distributions or genetic markers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HAE refers to a novel approach, the harmonic autoencoder, designed to approximate a harmonic mapping in a data-driven way for efficient data representation."
+    },
+    {
+      "keyword": "attacks",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cyber-attacks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cyber-attacks introduce potentially harmful threats to patients, device components, and functionality, often due to unauthorized manipulation of devices and protocols, or software bugs."
+        },
+        {
+          "keyword": "networks",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Networks in a medical context refer to interconnected systems or structures, such as neural networks implicated in brain activity and fibrous networks found in biological tissues, which are essential for various physiological functions and are studied for their complex properties and behaviors."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, attacks refer to deliberate cyber-attacks on microgrids that compromise their security due to high reliance on communication networks."
+    }
+  ],
+  "definition": "Conestat alfa (Ruconest, rhC1INH) is the first recombinant human C1 inhibitor protein (C1INH) for the treatment of acute attacks of hereditary angioedema (HAE)."
+}

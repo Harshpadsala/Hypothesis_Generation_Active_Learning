@@ -1,0 +1,109 @@
+{
+  "keyword": "fenretinide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "retinoid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Retinoid is a compound related to vitamin A that acts as a ligand for retinoic acid receptors and is involved in various biological processes including gene transcription and immune response modulation."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "chemoprevention",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemoprevention refers to the use of natural or synthetic substances to prevent the development or progression of cancer."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes and stages of growth, maturation, and progression in biological systems, as evidenced by research on the developmental stages of substantia nigra dopaminergic neurons and the developmental history of rocket propulsion systems."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to the controlled adjustment of processes or parameters to achieve desired outcomes, such as optimizing the conversion route in battery cycling or controlling the density of sluice gates for water flow."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    }
+  ],
+  "definition": "Fenretinide is a synthetic retinoid that has shown preventive activity in prostate cancer animal models and is being studied for the prevention of breast, ovarian, and lung cancers."
+}

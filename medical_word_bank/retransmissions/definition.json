@@ -1,0 +1,17 @@
+{
+  "keyword": "retransmissions",
+  "definition": "retransmissions are calculated based on transmission delay and total delay assumed, with a receiver waiting up to the maximum delay for a correct packet update.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "delay",
+    "packet",
+    "receiver"
+  ],
+  "search_forms": [
+    "retransmissions"
+  ],
+  "search_phrase": "retransmissions",
+  "source": "medical",
+  "old_definition": "Retransmissions refer to the process of sending data packets again in wireless communication networks to ensure successful data delivery, often used in protocols to handle errors, packet loss, and network congestion."
+}

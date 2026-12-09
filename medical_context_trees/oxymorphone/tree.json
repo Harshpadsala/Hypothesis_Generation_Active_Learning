@@ -1,0 +1,159 @@
+{
+  "keyword": "oxymorphone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "opioid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analgesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analgesia refers to the therapeutic relief of pain without loss of consciousness."
+        },
+        {
+          "keyword": "depression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Depression is a mental health condition characterized by persistent sadness, loss of interest, and various physical and cognitive symptoms, often associated with feelings of loneliness, anxiety, and decreased cognitive function."
+        },
+        {
+          "keyword": "addiction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Addiction is a persistent pattern of behaviors that is typically characterized by an overwhelming desire or compulsion to engage in a specific activity or consume a substance, often leading to negative consequences and requiring significant psychological or physiological dependence."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management in a medical context refers to the administration and organization of healthcare services, including the planning, directing, and coordination of medical and health services to meet the health needs of targeted populations, patients, or conditions."
+        },
+        {
+          "keyword": "treatments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatments refer to various methods and approaches applied in medical practice, research, and technology to enhance health outcomes, manage diseases, and improve patient care."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "interoception",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sensations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sensations are various physical and chemical stimuli that are perceived by the body, often associated with specific bodily experiences such as pain, temperature, or pressure, and can be influenced by factors like emotional state or mental activity."
+        },
+        {
+          "keyword": "homeostasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Homeostasis refers to the maintenance of stable internal physiological and chemical conditions necessary for survival, as demonstrated by its role in cellular processes, organismal health, and response to environmental changes."
+        },
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        },
+        {
+          "keyword": "self-awareness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Self-awareness in medical contexts is associated with cognitive functions, emotional evaluation, and psychosocial models, reflecting an individual's understanding of themselves and their environment, and is linked to outcomes in mental health, academic performance, and treatment engagement."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interoception is the sensitivity to visceral sensations, playing an important role in homeostasis and guiding motivated behavior, and is considered fundamental to self-awareness."
+    },
+    {
+      "keyword": "learning",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "knowledge",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Knowledge in the medical context refers to an understanding of anticoagulation status during dabigatran therapy to assess its anticoagulant effect."
+        },
+        {
+          "keyword": "skills",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Skills in the medical context refer to the application of various algorithms and novel approaches to address specific challenges, such as the formulation of the Artificial Hummingbird Algorithm for fault location in transmission lines."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Learning in a medical context refers to the process of acquiring new knowledge and skills, particularly in the development of mathematical knowledge and skills for undergraduate students."
+    }
+  ],
+  "definition": "Oxymorphone is a highly potent full agonist at the mu opioid receptor that could enhance drug-induced interoception and state-dependent oxycodone reward learning, with its pharmacological activity influenced by its metabolism into noroxycodone and oxymorphone."
+}

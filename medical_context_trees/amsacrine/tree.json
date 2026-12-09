@@ -1,0 +1,166 @@
+{
+  "keyword": "amsacrine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cytotoxic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "death",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+        },
+        {
+          "keyword": "chemicals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemicals are substances used in various biomedical contexts, including as reagents in assays, components in drug formulations, and environmental factors studied for their impact on health."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "radiation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Radiation refers to the process and effects of energy release in the form of waves or particles, particularly as it pertains to medical imaging, treatment, and monitoring of exposure levels in biological systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cytotoxic refers to the quality of being toxic to cells, often used to describe substances that can inhibit cell growth or induce cell death, such as certain chemicals, drugs, or radiation."
+    },
+    {
+      "keyword": "BRCA1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
+        },
+        {
+          "keyword": "cycle",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cycle refers to a series of recurring events or stages in the life of an individual or a process, as exemplified by the descriptions of menstrual cycle, hormone levels during menstrual cycle, and the life stages of Indigenous people crafting mounds."
+        },
+        {
+          "keyword": "tangles",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurofibrillary tangles, composed of paired helical filaments of hyperphosphorylated tau protein, are a hallmark of Alzheimer's disease and many other dementias, associated with neuron death and cognitive impairment."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "BRCA1 is a gene associated with breast cancer and is a known regulator of cell cycle, with specific localization to neurofibrillary tangles in Alzheimer's disease."
+    },
+    {
+      "keyword": "BRCA2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gene",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Gene is a unit of heredity that is transferred from parent to offspring and is responsible for the inherited characteristics of an organism."
+        },
+        {
+          "keyword": "repair",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Repair in a medical context refers to the process of restoring or returning something to its original state or functionality, particularly in relation to equipment, structures, or biological systems, often involving diagnostic methods to identify defects before they manifest as larger issues."
+        },
+        {
+          "keyword": "malignancies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malignancies refer to various forms of cancer, including hematologic, solid tumors, and malignant neoplasms that can arise in different organs and tissues, often characterized by uncontrolled cell growth and potential to invade or spread to other parts of the body."
+        },
+        {
+          "keyword": "mutations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+        }
+      ],
+      "duplicate": false,
+      "definition": "BRCA2 is a tumor suppressor gene encoding a large protein involved in DNA repair processes, associated with an increased risk of developing several malignancies, including breast and ovarian cancer, particularly when mutated."
+    },
+    {
+      "keyword": "breaks",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "topology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Topology in a medical context refers to the arrangement, structure, and relationships of biological systems or processes, such as the phylogenetic linkage and direction of transmission for a set of individuals inferred through genome analysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a Vehicular ad hoc network (VANET), breaks are periods when the topology of the network changes frequently, leading to path breaks that challenge the efficiency of data delivery for requesting nodes."
+    },
+    {
+      "keyword": "apoptosis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "developmental",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Developmental refers to processes and stages of growth, maturation, and progression in biological systems, as evidenced by research on the developmental stages of substantia nigra dopaminergic neurons and the developmental history of rocket propulsion systems."
+        },
+        {
+          "keyword": "regulated",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Regulated refers to the controlled adjustment of processes or parameters to achieve desired outcomes, such as optimizing the conversion route in battery cycling or controlling the density of sluice gates for water flow."
+        },
+        {
+          "keyword": "cytogenetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytogenetic refers to the study of chromosomes and their structure, function, and role in disease, particularly involving the detection of chromosomal aberrations and genetic alterations."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Apoptosis is a developmental and regulated process which may occur as a result of cytogenetic changes in the cell."
+    }
+  ],
+  "definition": "Amsacrine is a cytotoxic drug that is particularly sensitive to cells deficient in BRCA1 or BRCA2 proteins, causing increased sensitivity to double-strand DNA breaks and subsequent apoptosis, and used in various chemotherapeutic regimens for different types of cancer."
+}

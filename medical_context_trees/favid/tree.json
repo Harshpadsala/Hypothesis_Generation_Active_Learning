@@ -1,0 +1,101 @@
+{
+  "keyword": "favid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "immunotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "kinetics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kinetics refers to the study of rates of chemical processes, including the rates of reaction and the mechanisms by which reactions occur, as well as the motion and behavior of particles."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunotherapy is a treatment strategy that harnesses the patient’s T cell response against cancer, often involving the use of part of tumor tissue to enhance the immune response, with interactions between populations following biochemical reactions as modeled by Michaelis-Menten kinetics."
+    },
+    {
+      "keyword": "malignancies",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "immunotherapies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunotherapies are treatments that elicit an immune response against cancer, with their efficacy depending on the immunogenicity of the therapeutic agent and the duration of the immune response."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "PD-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PD-1 is a target for immune checkpoint inhibitors used in cancer therapy, including CTLA-4 and PD-L1, and is involved in T cell inhibition pathways for treating various malignancies."
+        },
+        {
+          "keyword": "pathways",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pathways refer to the routes or channels through which various substances, signals, or information flow within biological systems, often playing critical roles in processes such as nutrient transport, cellular signaling, and disease mechanisms."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Malignancies refer to various forms of cancer, including hematologic, solid tumors, and malignant neoplasms that can arise in different organs and tissues, often characterized by uncontrolled cell growth and potential to invade or spread to other parts of the body."
+    }
+  ],
+  "definition": "Favid is a recombinant antibody used in idiotype immunotherapy studies, particularly in the treatment of B cell malignancies."
+}

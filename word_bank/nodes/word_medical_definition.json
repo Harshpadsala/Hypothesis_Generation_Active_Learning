@@ -1,0 +1,22 @@
+{
+  "keyword": "nodes",
+  "search_phrase": "nodes",
+  "search_forms": [
+    "nodes"
+  ],
+  "definition": "Nodes are points in a graph representing devices in a DC-MG model, interconnected by resistive power lines, and are crucial for understanding the electrical topology and behavior of the system.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "graph",
+    "DC-MG",
+    "lines",
+    "topology"
+  ],
+  "supporting_claims": [
+    5262380
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Nodes are points in a graph representing devices in a DC-MG, interconnected by resistive power lines, and are crucial in determining the topology and electrical characteristics of the system."
+}

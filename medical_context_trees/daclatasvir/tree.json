@@ -1,0 +1,137 @@
+{
+  "keyword": "daclatasvir",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "virus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "infect",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infect is the process by which disease-causing agents, such as viruses, bacteria, or parasites, enter and multiply within a host organism, potentially causing harm."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "replicate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, replicate refers to the ability of developed MMC models to mimic the typical behavior of MMC under various operating scenarios."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+    },
+    {
+      "keyword": "response",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "chemokines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemokines are a large family of structurally homologous cytokines that recruit host defense cells to infection sites and regulate the traffic of lymphocytes and other leukocytes through peripheral lymphoid tissues, playing a critical role in the defense against intracellular bacteria by orchestrating cell traffic and recirculation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+    },
+    {
+      "keyword": "sofosbuvir",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "analog",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analog refers to a method or system used in electrophysiology data storage and description, including analog signals, segments, neural events, experimental events, and associated metadata."
+        },
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "polymerase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Polymerase is a molecular motor protein that copies DNA into RNA during transcription, as revealed by optical tweezers studies."
+        },
+        {
+          "keyword": "regimen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "regimen refers to a structured plan or schedule of medical treatment or exercise routines"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sofosbuvir is a nucleotide analog inhibitor of HCV NS5B polymerase used to treat chronic hepatitis C infection as a component of a combination of antiviral treatment regimen."
+    },
+    {
+      "keyword": "ribavirin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "interferon",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interferon is a cytokine used in the treatment of viral infections and hepatitis, and is involved in immune response modulation."
+        },
+        {
+          "keyword": "sofosbuvir",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Sofosbuvir is a nucleotide analog inhibitor of HCV NS5B polymerase used to treat chronic hepatitis C infection as a component of a combination of antiviral treatment regimen."
+        },
+        {
+          "keyword": "2019",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "2019 is the year referenced in various scientific and cultural publications and events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ribavirin is an antiviral agent used in combination with pegylated interferon and/or sofosbuvir for the treatment of chronic hepatitis C, and it plays a role in the treatment of severe coronavirus disease 2019 infection."
+    }
+  ],
+  "definition": "Daclatasvir is an anti-hepatitis C virus (HCV) drug that has shown efficacy in achieving sustained virologic response (SVR) when used in combination with other antivirals such as sofosbuvir and ribavirin, and is used in treatment regimens for HCV genotypes 1 and 3."
+}

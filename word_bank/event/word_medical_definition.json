@@ -1,0 +1,29 @@
+{
+  "keyword": "event",
+  "search_phrase": "event",
+  "search_forms": [
+    "event"
+  ],
+  "definition": "Event is a significant occurrence that has implications for health, such as a public health intervention to reduce exposure to SARS-CoV-2 or a historical health-related incident like the Sack of Rome.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "interventions",
+    "SARS-CoV-2",
+    "exposure",
+    "reduction",
+    "infections"
+  ],
+  "supporting_claims": [
+    30247838,
+    14939963,
+    2527192,
+    28034764,
+    16557891,
+    4061680,
+    26941012
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Event refers to significant occurrences that have historical, social, or cultural impacts, often documented and analyzed for their consequences and significance."
+}

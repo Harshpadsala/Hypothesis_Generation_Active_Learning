@@ -1,0 +1,115 @@
+{
+  "keyword": "palivizumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "virus",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "infect",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infect is the process by which disease-causing agents, such as viruses, bacteria, or parasites, enter and multiply within a host organism, potentially causing harm."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "replicate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, replicate refers to the ability of developed MMC models to mimic the typical behavior of MMC under various operating scenarios."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+    },
+    {
+      "keyword": "prophylaxis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are the necessary circumstances or requirements that must be met for a particular outcome or situation, often used in the context of disease states or physiological processes."
+        },
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures in the medical context refer to systematic arrangements of actions undertaken to achieve a desired health outcome, such as controlling decoherence in quantum systems to preserve entanglement or fabricating thin-film materials through specific growth and deposition methods."
+        },
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Prophylaxis refers to preventive treatment or measures taken to prevent disease, particularly in the context of various medical conditions and procedures such as HIV progression, graft-versus-host disease, cytokine expression post-spinal cord injury, and the use of antibiotics and anticoagulants in surgical settings."
+    }
+  ],
+  "definition": "Palivizumab is a humanized IgG1 monoclonal antibody developed for the prophylaxis of respiratory syncytial virus (RSV) in high-risk infants and children with preexisting conditions, such as prematurity with or without bronchopulmonary dysplasia."
+}

@@ -1,0 +1,20 @@
+{
+  "keyword": "(s)-hmg-coa",
+  "search_phrase": "(s)-hmg-coa",
+  "search_forms": [
+    "(s)-hmg-coa",
+    "s-hmg-coa"
+  ],
+  "definition": "(s)-hmg-coa refers to an enzyme that catalyzes the conversion of (S)-HMG-CoA to (R)-mevalonate, utilizing NADPH as a hydride donor, and is a key regulatory enzyme in the mevalonate pathway for isoprenoid biosynthesis.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "enzyme",
+    "catalyzes",
+    "HMG-CoA",
+    "mevalonate",
+    "NADPH"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

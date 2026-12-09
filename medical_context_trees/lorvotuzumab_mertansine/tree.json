@@ -1,0 +1,130 @@
+{
+  "keyword": "lorvotuzumab_mertansine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "conjugate",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biology",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biology is extensively investigated in various fields such as pharmacy, multi-agent systems, network control, and others, reflecting its importance and wide application in practical processes."
+        },
+        {
+          "keyword": "immunization",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Immunization is the process of administering a vaccine to stimulate an immune response and confer protection against specific diseases."
+        },
+        {
+          "keyword": "vaccines",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccines are substances used to stimulate the production of antibodies and provide immunity to specific diseases."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        },
+        {
+          "keyword": "dye",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dye is used in medical contexts for optical measurements and to assess mixing rates of chemical reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
+    },
+    {
+      "keyword": "CD56",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "Cytotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cytotoxicity refers to the quality of being toxic to cells, often measured by the ability to induce cell death or inhibit cell function."
+        },
+        {
+          "keyword": "checkpoints",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Checkpoints are surveillance mechanisms that monitor chromatin structures and arrest the cell cycle when DNA damage is detected, playing a key role in coordinating DNA replication, repair, and cell cycle checkpoints."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CD56 is a surface marker expressed on natural killer (NK) cells and is associated with NK cell cytotoxicity, progenitor status, and immune checkpoint expression."
+    },
+    {
+      "keyword": "maytansinoid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "conjugate",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Conjugate refers to a pair or set of elements that are linked or combined, often used in molecular biology for detection purposes, in immunization as vaccines combining weak antigens with strong carriers, or in optics to describe combined eye movements."
+        },
+        {
+          "keyword": "degradation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, degradation refers to the breakdown or deterioration of biological structures or functions, as evidenced by the reduction of NCC mRNA levels following PRR elimination, potentially due to altered transcription rates or increased mRNA degradation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Maytansinoid is a potent tubulin-targeting agent used in antibody-drug conjugates (ADCs) for cancer treatment, often linked to monoclonal antibodies through non-cleavable or cleavable linkers, and activated in targeted cancer cells by lysosomal degradation."
+    },
+    {
+      "keyword": "DM1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mellitus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        }
+      ],
+      "duplicate": false,
+      "definition": "DM1 is a type 1 diabetes mellitus characterized by the absence of insulin production."
+    }
+  ],
+  "definition": "Lorvotuzumab mertansine is an antibody-drug conjugate composed of a humanized anti-CD56 antibody, lorvotuzumab, linked to the cytotoxic maytansinoid DM1, targeting CD56-expressing cancer cells for treatment."
+}

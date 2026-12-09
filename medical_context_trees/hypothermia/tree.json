@@ -1,0 +1,80 @@
+{
+  "keyword": "hypothermia",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "temperature",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fever",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "fever is a symptom characterized by an elevated body temperature, often associated with infection or illness"
+        },
+        {
+          "keyword": "heat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Heat in a medical context refers to the thermal energy present in the body or its environment, which can affect physiological processes and is associated with conditions such as heat stroke, heat exhaustion, and thermal stress on tissues."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Temperature is a critical physiological variable that influences various biological processes and is monitored in medical contexts, such as in the assessment of fever, body heat distribution, and environmental effects on health."
+    },
+    {
+      "keyword": "loss",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "colitis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Colitis is a chronic inflammatory condition of the colon, often associated with ulcerative colitis and Crohn's disease, characterized by symptoms such as abdominal pain, diarrhea, and rectal bleeding."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Loss in medical context refers to a decrease in body weight, often associated with inflammatory bowel diseases such as Crohn's disease and ulcerative colitis, leading to symptoms like diarrhea, rectal bleeding, abdominal pain, fatigue, and decreased quality of life post-fracture."
+    },
+    {
+      "keyword": "thermoregulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "temperature",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Temperature is a critical physiological variable that influences various biological processes and is monitored in medical contexts, such as in the assessment of fever, body heat distribution, and environmental effects on health."
+        },
+        {
+          "keyword": "adjustments",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Adjustments in the context of medical studies refer to modifications made to experimental parameters, treatment protocols, or device settings to optimize outcomes, control variables, or improve the accuracy and reliability of results."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thermoregulation is the process involving the maintenance of optimal body temperature through physiological and behavioral adjustments, as exemplified by the evolution of cooking and clothing in humans, and the thermoregulatory behaviors observed in rodents and crocodiles."
+    }
+  ],
+  "definition": "Hypothermia is a medical condition where the body loses heat faster than it can produce, leading to a dangerously low body temperature, often requiring intervention such as warming measures or controlled environments."
+}

@@ -1,0 +1,20 @@
+{
+  "keyword": "(IC)",
+  "search_phrase": "IC",
+  "search_forms": [
+    "(IC)",
+    "IC"
+  ],
+  "definition": "IC is used in the context of both medical treatments and diagnostic procedures, specifically in antibiotic therapy duration for catheter-related infections and in the evaluation of pulmonary function in COPD patients, as well as in the study of gallbladder mucosa in cholelithiasis and in the assessment of breast neoplasms.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "therapy",
+    "function",
+    "COPD",
+    "cytology",
+    "neoplasms"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

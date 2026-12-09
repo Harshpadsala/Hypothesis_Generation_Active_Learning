@@ -1,0 +1,173 @@
+{
+  "keyword": "efavirenz",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "medication",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        },
+        {
+          "keyword": "administered",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Administered is the action of delivering or applying something, often in a formal or official capacity, such as a vaccine, medication, or treatment protocol."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treat involves applying specific criteria or methods to address or manage various conditions, problems, or systems, often with a focus on achieving a desired outcome or stability."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "oral",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Oral refers to the administration of medication by mouth, as opposed to other routes such as intravenous or topical."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+    },
+    {
+      "keyword": "HIV",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "Virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect organisms and cause disease, often spread through various means including direct contact, droplets, and aerosols, and can be combated with protective equipment and measures such as vaccination and quarantine."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "measures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Measures in a medical context refer to various assessments and parameters used to evaluate health, performance, or outcomes in clinical studies and patient care."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HIV is a deadly viral disease caused by the Human Immunodeficiency Virus, which destroys the immune system of the human body and currently has no definitive vaccine or treatment, but can be managed with antiretroviral therapy and prophylaxis measures."
+    },
+    {
+      "keyword": "mutations",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "sequence",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sequence refers to a series of events or processes occurring in a particular order, often used in the context of genetic or molecular biology."
+        },
+        {
+          "keyword": "variations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Variations refer to the different forms or modifications observed in biological and medical contexts, such as in genetic makeup, protocol adaptations, and system behaviors."
+        },
+        {
+          "keyword": "traits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Traits in a medical context refer to morphological and inherent characteristics of biological systems or materials that influence their function and behavior, such as the structure, composition, and response to stimuli."
+        },
+        {
+          "keyword": "states",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "States refer to different configurations or conditions in a system, often used in the context of system operations or disease progression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mutations refer to changes in the genetic sequence, which can lead to variations in traits and are associated with both normal biological processes and disease states."
+    },
+    {
+      "keyword": "profiles",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "vaccination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vaccination is the administration of preparations to stimulate an individual's immune response against diseases, often to prevent the onset of specific infectious diseases."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Profiles in a medical context refer to distinct immune cell populations identified by FlowSOM following COVID-19 vaccination."
+    },
+    {
+      "keyword": "concerns",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "healthcare",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Healthcare is a system that encompasses the provision of medical services, including the management of health systems, clinical trials infrastructure, and the integration of technology for monitoring and treatment, as well as addressing social and health inequities exacerbated by crises like COVID-19."
+        },
+        {
+          "keyword": "fears",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, fears refer to anxieties and concerns that may affect patients' mental health and perceptions, particularly in relation to illness, medical procedures, and healthcare experiences."
+        },
+        {
+          "keyword": "barriers",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Barriers in a medical context refer to challenges and obstacles in healthcare delivery and patient management, such as difficulties in accessing care, communication issues, and systemic inefficiencies affecting treatment and outcomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of healthcare, concerns refer to issues such as fears of involuntary hospitalization, embarrassment from using mental health services, and financial barriers to treatment."
+    }
+  ],
+  "definition": "Efavirenz is an antiretroviral medication used in the treatment of HIV infection, often associated with resistance mutations such as K103N and alterations in lipid profiles and metabolic concerns."
+}

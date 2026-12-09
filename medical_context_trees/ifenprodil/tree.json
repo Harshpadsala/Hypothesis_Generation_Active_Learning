@@ -1,0 +1,159 @@
+{
+  "keyword": "ifenprodil",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "subunit",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication in a medical context refers to the process of generating multiple copies of a specific DNA sequence, often used in studies to analyze genetic variations and gene expression."
+        },
+        {
+          "keyword": "complex",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Complex refers to the intricate processes and considerations involved in the medical and biomedical analysis of diseases, treatments, and physiological systems."
+        },
+        {
+          "keyword": "yeast",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Yeast, particularly Saccharomyces cerevisiae, is a model organism used in molecular biology research, with studies focusing on its transcription factors, cell cycle, and role in fermentation processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A subunit is a distinct functional or structural component of a larger complex, often essential for the complex's viability or function, as exemplified by the pol-is subunit in DNA replication and the Elongator complex in yeast."
+    },
+    {
+      "keyword": "Ca2+",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cation is a positively charged ion, which is crucial in various biological and chemical processes."
+        },
+        {
+          "keyword": "contraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Contraction refers to the process of muscle shortening and generating force, often observed in isometric muscle contractions."
+        },
+        {
+          "keyword": "release",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Release is used in the context of controlling power outputs in a grid system and adjusting energy in response to maintain system frequency."
+        },
+        {
+          "keyword": "activity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, activity refers to various physiological and diagnostic assessments and measurements, such as evaluating fibrinogen levels and plasminogen activator inhibitor 1 (PAI-1) activity in studies related to thyroidism and cardiovascular health."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ca2+ is a divalent cation that plays a critical role in various cellular processes, including muscle contraction, neurotransmitter release, and enzyme activity."
+    },
+    {
+      "keyword": "PSD95",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "density",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Density in a biomedical context refers to the concentration or amount of substance per unit volume, particularly in relation to cellular or tissue composition, as seen in studies of root architecture and nutrient absorption in Rosa Rugosa young seedlings under N,P,K-deficiency."
+        },
+        {
+          "keyword": "learning",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Learning in a medical context refers to the process of acquiring new knowledge and skills, particularly in the development of mathematical knowledge and skills for undergraduate students."
+        },
+        {
+          "keyword": "memory",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Memory, particularly in the context of concussions and mathematical problem-solving skills, can exhibit lasting impairments such as persistent memory loss and difficulties with attention and delayed memory, which may persist for months or affect performance."
+        },
+        {
+          "keyword": "neurotransmission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neurotransmission refers to the process of signal transmission between neurons through the release and reception of neurotransmitters, which can involve various neurotransmitters such as serotonin, dopamine, and glutamate, and is influenced by factors like exercise, stress, and pharmacological interventions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "PSD95 is a postsynaptic density protein that interacts with many other proteins and plays a pivotal role in learning and memory formation."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    }
+  ],
+  "definition": "ifenprodil selectively inhibits NMDA receptors containing the NR2B subunit, preventing increased intracellular Ca2+ and NR2B binding to PSD95, and is involved in various neurological processes including synaptic plasticity, pain modulation, and potential therapeutic effects in conditions like Parkinson's disease and alcohol dependence."
+}

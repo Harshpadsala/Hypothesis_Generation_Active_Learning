@@ -1,0 +1,19 @@
+{
+  "keyword": "TD(λ)",
+  "definition": "TD(λ) is a core algorithm of modern reinforcement learning, known for its equivalence to a clear and conceptually simple forward view and its online implementation in an inexpensive manner.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "learning",
+    "algorithm",
+    "view",
+    "implementation"
+  ],
+  "search_forms": [
+    "TD(λ)",
+    "TDλ"
+  ],
+  "search_phrase": "TD(λ)",
+  "source": "medical",
+  "old_definition": "TD(λ) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
+}

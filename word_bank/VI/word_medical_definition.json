@@ -1,0 +1,37 @@
+{
+  "keyword": "VI",
+  "search_phrase": "VI",
+  "search_forms": [
+    "VI"
+  ],
+  "definition": "Virtual Instrument in the context of data acquisition and processing.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "Instrument",
+    "Acquisition",
+    "TCP",
+    "AOI",
+    "Transform"
+  ],
+  "supporting_claims": [
+    4891646,
+    30742931,
+    9361360,
+    21553684,
+    26144026,
+    34707518,
+    15095615,
+    18378080,
+    14432252,
+    11045436,
+    7949901,
+    30143582,
+    4894917,
+    23544856,
+    21533954
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Virtual Instrument, a client in a TCP DAQ server that acquires data from sensors for processing"
+}

@@ -1,0 +1,23 @@
+{
+  "keyword": "AMP",
+  "search_phrase": "AMP",
+  "search_forms": [
+    "AMP"
+  ],
+  "definition": "AMP refers to an Application-specific integrated circuit tailored for low-power operation in mobile or handheld devices, enhancing performance and energy efficiency in hardware implementations such as HEVC decoders.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "circuit",
+    "low-power",
+    "implementation",
+    "decoder",
+    "engine"
+  ],
+  "supporting_claims": [
+    25326995
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "AMP refers to a low-power processing unit (System-on-Chip) optimized for mobile or handheld devices, particularly within the ARM big.LITTLE architecture, used in applications such as HEVC decoding."
+}

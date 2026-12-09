@@ -1,0 +1,151 @@
+{
+  "keyword": "sepsis",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "syndrome",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "signs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, signs refer to observable indications of a disease or abnormality."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "abnormality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormality in medical context refers to a deviation from the normal structure or function of an organ or organ system, often associated with disease or dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+    },
+    {
+      "keyword": "dysfunction",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "function",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Function is a concept in biology that regulates all cellular functions, potentially related to the biological function of DNA repair enzymes."
+        },
+        {
+          "keyword": "outcomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Outcomes refer to the results or findings obtained from various studies and simulations in the medical and biomedical contexts."
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
+    },
+    {
+      "keyword": "care",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "delay",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, delay refers to a postponement in the onset of treatment or therapeutic intervention that can affect patient outcomes and survival benefits, as evidenced by the impact on GVHD management and survival when treatment is postponed to day 14 post-BMT."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance in a medical context refers to the effectiveness and efficiency of a procedure, treatment, or system in achieving its intended outcomes, as evidenced by studies on system modelling, controller design, stability analysis, and other aspects of Networked Control Systems (NCSs)."
+        },
+        {
+          "keyword": "issues",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Issues in the context of medical and biomedical research refer to challenges and considerations in experimental design, data interpretation, and theoretical modeling."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Care is essential in the application of the principle of interchange of stabilities, particularly in problems where the wave number-growth rate relation contains transcendental functions, and in the control of systems with input delays and transient performance requirements."
+    },
+    {
+      "keyword": "protocols",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "healthcare",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Healthcare is a system that encompasses the provision of medical services, including the management of health systems, clinical trials infrastructure, and the integration of technology for monitoring and treatment, as well as addressing social and health inequities exacerbated by crises like COVID-19."
+        },
+        {
+          "keyword": "practices",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In many engineering practices, the main concern is about the system transient behaviour in a finite-time (FT) interval such as missile systems, rocket control systems and so on."
+        },
+        {
+          "keyword": "diagnosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnosis is the process of identifying the nature of an illness or other problem by examination of the symptoms."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        },
+        {
+          "keyword": "care",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Care is essential in the application of the principle of interchange of stabilities, particularly in problems where the wave number-growth rate relation contains transcendental functions, and in the control of systems with input delays and transient performance requirements."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protocols are established procedures or sets of rules, often in healthcare, to ensure consistency and quality in medical practices, diagnosis, treatment, and patient care."
+    }
+  ],
+  "definition": "Sepsis is a systemic inflammatory response syndrome that can lead to organ dysfunction and is associated with high mortality rates, often requiring intensive care and specific treatment protocols."
+}

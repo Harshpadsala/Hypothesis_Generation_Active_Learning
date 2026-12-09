@@ -1,0 +1,58 @@
+{
+  "keyword": "eplerenone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "aldosterone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "homeostasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Homeostasis refers to the maintenance of stable internal physiological and chemical conditions necessary for survival, as demonstrated by its role in cellular processes, organismal health, and response to environmental changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aldosterone is a hormone that plays a crucial role in the regulation of blood pressure and fluid homeostasis as part of the renin-angiotensin-aldosterone system (RAAS)."
+    }
+  ],
+  "definition": "Eplerenone is a selective aldosterone blocker used in the treatment of conditions such as primary aldosteronism, heart failure, and hypertension, often in combination with other antihypertensive agents."
+}

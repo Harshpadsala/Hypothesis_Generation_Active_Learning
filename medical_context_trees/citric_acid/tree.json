@@ -1,0 +1,115 @@
+{
+  "keyword": "citric_acid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a measure used to characterize the acidity or alkalinity of a solution, relevant in the context of soil and groundwater quality assessment for groundwater recharge-discharge areas."
+        },
+        {
+          "keyword": "neutralisation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralisation is the process of reducing or eliminating the acidity or alkalinity of a substance, often through the addition of a base, or the use of neutralising agents such as antacids or buffering systems."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, acid refers to substances involved in the acid–base neutralisation process, where the liquid level and pH of the liquid in a well stirred neutralisation tank are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "anticoagulant",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "anticoagulants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Anticoagulants are medications used to prevent or treat blood clots, with specific considerations for their use in patients with contraindications such as high INR levels, large wounds, or peripheral arterial disease."
+        },
+        {
+          "keyword": "processing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Processing in a medical context refers to the computational analysis of biomedical data, such as image processing for enhanced visualization and interpretation of medical images and signal processing for extracting meaningful information from physiological signals."
+        },
+        {
+          "keyword": "viability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Viability refers to the capability of cells, systems, or structures to maintain functionality, survival, or success under specific conditions or interventions."
+        },
+        {
+          "keyword": "storage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Storage refers to the preservation of biological samples, such as blood, for use in clinical and translational research projects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anticoagulants and preservatives are used in blood processing to prevent clotting and maintain cell viability and function during storage."
+    },
+    {
+      "keyword": "(ACD)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "MRI",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "MRI refers to magnetic resonance imaging, a medical imaging technique used to visualize detailed internal structures, often involving the use of contrast agents and high-speed data transfer rates suitable for various applications."
+        },
+        {
+          "keyword": "segmenting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Segmenting in a medical context involves dividing images, data, or processes into smaller parts for analysis, such as segmenting CT images into subimages for analysis of different components or segmenting blood vessels in retinal images for analysis."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "U-Net",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "U-Net is a deep learning architecture used for biomedical image segmentation."
+        },
+        {
+          "keyword": "SAT",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "SAT is a technique used for nondestructive detection of defects and localization of defects by inspecting the sample subsurface layer by layer simultaneously with an excellent penetration of ultrasonic waves."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ACD refers to a technique used in MRI for segmenting subcutaneous adipose tissue and a network based on 3D U-Net for segmenting SAT and VAT in adults with overweight/obesity."
+    }
+  ],
+  "definition": "Citric acid is used in conjunction with sodium citrate and dextrose to make the anticoagulant solution called acid citrate dextrose (ACD), which is one of the earliest anticoagulants used for blood collection and storage."
+}

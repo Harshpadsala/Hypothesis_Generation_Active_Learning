@@ -1,0 +1,17 @@
+{
+  "keyword": "degrader",
+  "search_phrase": "degrader",
+  "search_forms": [
+    "degrader"
+  ],
+  "definition": "A degrader is a molecule that targets specific proteins for degradation, often utilizing the proteasome pathway.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "proteasome",
+    "degradation",
+    "molecule"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

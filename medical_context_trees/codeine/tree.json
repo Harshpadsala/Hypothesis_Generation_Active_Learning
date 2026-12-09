@@ -1,0 +1,166 @@
+{
+  "keyword": "codeine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "CYP2D6",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        },
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "phenotypes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Phenotypes refer to observable characteristics of an organism, which result from the interaction of its genotype with the environment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CYP2D6 is a polymorphic enzyme involved in the metabolism of various drugs, including codeine to morphine, and is associated with different metabolizer phenotypes such as poor, extensive, and ultrarapid metabolizers."
+    },
+    {
+      "keyword": "morphine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "opioid",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Opioids are drugs that, in the context of the evidence, are associated with analgesia, respiratory depression, potential for addiction, and are used in various medical treatments, including pain management and as part of research studies."
+        },
+        {
+          "keyword": "analgesic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+        },
+        {
+          "keyword": "injection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Injection is the act of introducing a substance into the body through a needle puncture, typically for therapeutic or diagnostic purposes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Morphine is a potent opioid analgesic used for pain relief, often administered via injections, and has been associated with treatment for alcoholism, as well as being a significant component in the pharmaceutical industry and medical research."
+    },
+    {
+      "keyword": "analgesic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "relief",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relief in a medical context refers to the alleviation of pain and discomfort, as well as the provision of assistance and support in various applications such as disaster relief and medical treatment."
+        },
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "formulations",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formulations refer to different methods and approaches used in the development, analysis, and application of various biomedical and pharmaceutical products and processes, such as drug delivery systems, diagnostic techniques, and therapeutic formulations."
+        },
+        {
+          "keyword": "management",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Management in a medical context refers to the administration and organization of healthcare services, including the planning, directing, and coordination of medical and health services to meet the health needs of targeted populations, patients, or conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An analgesic is a substance that provides relief from pain, as demonstrated by its use in various analgesic formulations and pain management strategies."
+    },
+    {
+      "keyword": "defects",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "abnormalities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Abnormalities in the central nervous system of mammals, particularly involving dopamine levels, lead to multiple dysfunctions and numerous diseases."
+        },
+        {
+          "keyword": "systems",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Systems refer to organized and structured arrangements, often involving multiple components working together, which can be applied to various aspects of medical and biological contexts such as clinical computing systems, molecular genetic studies, and patient-computer dialogues."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "impairment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Impairment in medical context refers to a reduction or abnormality in function of a body part or organ, often due to injury, disease, or other health conditions, leading to decreased ability to perform certain tasks or activities."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Defects in medical context refer to abnormalities or malfunctions in biological systems or processes that can lead to disease or impairment."
+    }
+  ],
+  "definition": "Codeine is a prodrug extensively metabolized by CYP2D6 enzyme into morphine, used for analgesia, and has been associated with various adverse effects and potential risks, including respiratory depression, increased neural tube defects in babies, and potential for abuse."
+}

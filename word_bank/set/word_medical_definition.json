@@ -1,0 +1,22 @@
+{
+  "keyword": "set",
+  "search_phrase": "set",
+  "search_forms": [
+    "set"
+  ],
+  "definition": "In medical contexts, 'set' refers to a specific configuration or arrangement used for analysis or measurement, such as a set of equations or parameters for optimization algorithms.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "equations",
+    "parameters",
+    "algorithm"
+  ],
+  "supporting_claims": [
+    2900814,
+    31689444
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "educeRegion is a function that aggregates data within a specified region using a reducer, with parameters for geometry, scale, and optional settings for native resolution and maxPixels."
+}

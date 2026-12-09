@@ -1,0 +1,101 @@
+{
+  "keyword": "trastuzumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "protein",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "interactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Interactions in a biomedical context refer to the complex coupling and exchanges between various components of a system, such as cellular processes, physiological interactions, and electro-thermal dynamics, which can influence system stability and performance."
+        },
+        {
+          "keyword": "reactions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reactions in a medical context refer to the physiological and biochemical responses of the body to various stimuli, including drug sensitization, stress, and environmental changes."
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication in a medical context refers to the process of generating multiple copies of a specific DNA sequence, often used in studies to analyze genetic variations and gene expression."
+        },
+        {
+          "keyword": "transcription",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transcription is the process of copying genetic information from DNA to RNA, which plays a crucial role in gene expression and regulation."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+    },
+    {
+      "keyword": "domain",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "rings",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the medical context, rings refer to concentric circles observed in various biological structures, such as vascular rings in arterial pressure measurements and annular patterns in cardiac muscle or plant anatomy."
+        },
+        {
+          "keyword": "ring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, 'ring' refers to a circular structure, specifically a ring mount used for weapon accommodation, as seen in law enforcement equipment like the Shorland machine gun."
+        },
+        {
+          "keyword": "chemotaxis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotaxis is the process by which bacteria navigate toward or away from chemical stimuli, involving a network of sensors and motor proteins that detect environmental changes and direct bacterial movement."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Domain refers to a specific area of study or expertise, particularly in the context of mathematical rings and chemotaxis systems."
+    }
+  ],
+  "definition": "Trastuzumab is a humanized monoclonal antibody that specifically targets the extracellular domain of the HER2 protein, overexpressed in some breast cancers."
+}

@@ -1,0 +1,159 @@
+{
+  "keyword": "aldoxorubicin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "prodrug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "metabolized",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolized refers to the process by which substances such as glucose, drugs, or toxins are broken down into simpler forms in the body, often involving specific enzymes and pathways, to be utilized or excreted."
+        },
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A prodrug is a medication or compound that, after administration, is metabolized (i.e., converted within the body) into an active pharmacological agent."
+    },
+    {
+      "keyword": "doxorubicin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agent",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+        },
+        {
+          "keyword": "cardiotoxicity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cardiotoxicity refers to the toxic effects of certain substances, particularly chemotherapeutic agents, on the heart, leading to conditions such as silent left ventricular dysfunction and reduced cardiac performance."
+        },
+        {
+          "keyword": "hyperpigmentation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hyperpigmentation is characterized by areas of increased skin pigmentation, often resulting from conditions such as post-inflammatory hyperpigmentation, melasma, and various genetic disorders like McCune-Albright syndrome and neurofibromatosis type 1."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Doxorubicin is a chemotherapeutic agent used in various regimens for treating cancers such as Hodgkin's lymphoma and breast cancer, and is known for its cardiotoxicity and potential to cause hyperpigmentation."
+    },
+    {
+      "keyword": "albumin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "patients",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Patients are individuals receiving medical care or treatment, often in the context of specific conditions, studies, or healthcare systems."
+        },
+        {
+          "keyword": "food",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Food is a substance consumed by living organisms to provide energy, growth, and maintenance of life functions, and is derived from agricultural products, processed or unprocessed, and includes plant-based and animal-based sources."
+        },
+        {
+          "keyword": "tests",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tests are procedures conducted to evaluate the presence, cause, or extent of a disease or condition, often involving the use of diagnostic tools and assessments."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Albumin is a protein used in medical treatments for critically ill patients with shock, sepsis, and respiratory failure, and is also a component of vegan and vegetarian food alternatives, as well as a key substance in various diagnostic tests and research studies."
+    },
+    {
+      "keyword": "environments",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Performance in a medical context refers to the effectiveness and efficiency of a procedure, treatment, or system in achieving its intended outcomes, as evidenced by studies on system modelling, controller design, stability analysis, and other aspects of Networked Control Systems (NCSs)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Environments are settings or conditions in which biological and ecological processes, such as the spread of diseases or the performance of medical devices, are studied or occur."
+    },
+    {
+      "keyword": "efficacy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "validation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Validation in a medical context refers to the process of confirming the accuracy, reliability, and applicability of methods, results, or technologies in biomedical research and clinical practice."
+        },
+        {
+          "keyword": "performance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Performance in a medical context refers to the effectiveness and efficiency of a procedure, treatment, or system in achieving its intended outcomes, as evidenced by studies on system modelling, controller design, stability analysis, and other aspects of Networked Control Systems (NCSs)."
+        },
+        {
+          "keyword": "method",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "method is a quantitative quasi experimental design used in this research to assess the influence of learning models on students' activeness and learning outcomes."
+        },
+        {
+          "keyword": "technique",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Technique refers to a specific method or approach used in medical research and procedures, such as genetic testing with Next Generation Sequencing or the use of a particular surgical method like open-heart surgery."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Efficacy is demonstrated as the performance and effectiveness of a method, technique, or treatment in achieving its intended purpose, as shown through simulation results and experimental validation in various biomedical and engineering contexts."
+    }
+  ],
+  "definition": "aldoxorubicin is a prodrug of doxorubicin that covalently binds to albumin and is released in acidic tumor environments, demonstrating enhanced anti-tumor efficacy and reduced cardiotoxicity."
+}

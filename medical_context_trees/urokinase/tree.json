@@ -1,0 +1,137 @@
+{
+  "keyword": "urokinase",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "protease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cleavage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleavage in a biomedical context refers to the process of enzymatic or chemical breakdown of molecules, such as peptides during hydrolysis or the splitting of materials like wood or crystals in scientific studies."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, bonds refer to chemical linkages, such as disulfide bonds, which are critical for maintaining the structural integrity of proteins and are essential in various biological processes including immune response and enzyme function."
+        },
+        {
+          "keyword": "OPA1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "OPA1 is a mitochondrial protein that plays a fundamental role in the fusion of the inner membrane, organization of mitochondrial cristae, and apoptosis, and is associated with autosomal dominant optic atrophy when mutated."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protease is an enzyme that cleaves peptide bonds within proteins, as demonstrated by its role in the cleavage of insulin-like growth factor-binding protein (IGFBP)-3 and its involvement in the processing of the mitochondrial fusion protein OPA1."
+    },
+    {
+      "keyword": "fibrinolysis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fibrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+        },
+        {
+          "keyword": "plasmin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Plasmin is an enzyme that binds to fibrin polymers within a thrombus, converting plasminogen to plasmin, leading to subsequent degradation of fibrin polymers and the thrombus, and is involved in the fibrinolytic system responsible for the proteolytic degradation of fibrin and fibrinogen."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fibrinolysis is the process in which plasmin digests fibrin fibers, effectively regulating the size and duration of a clot."
+    },
+    {
+      "keyword": "plasminogen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fibrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+        },
+        {
+          "keyword": "plasmin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Plasmin is an enzyme that binds to fibrin polymers within a thrombus, converting plasminogen to plasmin, leading to subsequent degradation of fibrin polymers and the thrombus, and is involved in the fibrinolytic system responsible for the proteolytic degradation of fibrin and fibrinogen."
+        },
+        {
+          "keyword": "(PAI-1)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PAI-1 is plasminogen activator inhibitor-1, a protein that inhibits fibrinolysis and is involved in various pathological conditions such as diabetes, hypertension, and atherosclerosis."
+        },
+        {
+          "keyword": "(TAFI)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TAFI is a glycoprotein that, upon activation by the thrombin/thrombomodulin complex, cleaves C-terminal basic residues of fibrin, playing a role in the regulation of fibrinolysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasminogen is a precursor to plasmin, involved in the degradation of fibrin in blood clots, with its activity influenced by factors such as plasminogen activator inhibitor-1 (PAI-1) and thrombin activatable fibrinolysis inhibitor (TAFI)."
+    },
+    {
+      "keyword": "plasmin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "fibrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+        },
+        {
+          "keyword": "plasminogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Plasminogen is a precursor to plasmin, involved in the degradation of fibrin in blood clots, with its activity influenced by factors such as plasminogen activator inhibitor-1 (PAI-1) and thrombin activatable fibrinolysis inhibitor (TAFI)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasmin is an enzyme that binds to fibrin polymers within a thrombus, converting plasminogen to plasmin, leading to subsequent degradation of fibrin polymers and the thrombus, and is involved in the fibrinolytic system responsible for the proteolytic degradation of fibrin and fibrinogen."
+    }
+  ],
+  "definition": "Urokinase is a serine protease that, when activated, catalyzes the conversion of plasminogen to plasmin, playing a crucial role in fibrinolysis and tissue remodeling."
+}

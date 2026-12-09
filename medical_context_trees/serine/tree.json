@@ -1,0 +1,194 @@
+{
+  "keyword": "serine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "phosphorylation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "group",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, group refers to a collection of mobile robots working together to autonomously monitor surveillance videos for unusual activities, triggering alarms as needed."
+        },
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Phosphorylation is a biochemical process involving the addition of a phosphate group to a molecule, often regulating the function of proteins and enzymes."
+    },
+    {
+      "keyword": "protease",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "cleavage",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cleavage in a biomedical context refers to the process of enzymatic or chemical breakdown of molecules, such as peptides during hydrolysis or the splitting of materials like wood or crystals in scientific studies."
+        },
+        {
+          "keyword": "bonds",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, bonds refer to chemical linkages, such as disulfide bonds, which are critical for maintaining the structural integrity of proteins and are essential in various biological processes including immune response and enzyme function."
+        },
+        {
+          "keyword": "OPA1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "OPA1 is a mitochondrial protein that plays a fundamental role in the fusion of the inner membrane, organization of mitochondrial cristae, and apoptosis, and is associated with autosomal dominant optic atrophy when mutated."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Protease is an enzyme that cleaves peptide bonds within proteins, as demonstrated by its role in the cleavage of insulin-like growth factor-binding protein (IGFBP)-3 and its involvement in the processing of the mitochondrial fusion protein OPA1."
+    },
+    {
+      "keyword": "II",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "filter",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, filter refers to a process used in laboratory settings to separate components, such as the use of a filter in densitometry to determine the amount of prethrombin-2 produced or in ultrasonography to diagnose various pathologies."
+        },
+        {
+          "keyword": "bandwidth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bandwidth in a medical context refers to the range of frequencies used for signal transmission, particularly in relation to the capacity of communication systems and the quality of medical imaging or data transmission."
+        },
+        {
+          "keyword": "frequency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, frequency refers to the occurrence rate of a particular event or condition within a specified period, often used to describe the regularity of physiological processes or the incidence of medical findings."
+        }
+      ],
+      "duplicate": false,
+      "definition": "II refers to a dual-mode narrowband SIW filter with a 0.1 dB equal ripple Chebyshev filter of bandwidth 2% designed for operation at a mid-band frequency of f0 = 10 GHz."
+    },
+    {
+      "keyword": "pancreatitis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pancreas",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The pancreas is an organ that secretes insulin and is involved in glucose metabolism, often associated with conditions such as chronic pancreatitis, pancreatic cancer, and diabetes mellitus, and is a focus for research in minimally invasive surgical techniques and closed loop diabetic control systems."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "pain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pain is a sensation often described as discomfort or distress that can be physical, emotional, or psychological, typically associated with bodily harm or illness."
+        },
+        {
+          "keyword": "intervention",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Intervention in medical context refers to actions taken to prevent, manage, or treat a disease or condition, often involving various strategies and systems to optimize control and stabilization."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Acute pancreatitis is a condition characterized by the sudden inflammation of the pancreas, often presenting with severe abdominal pain and requiring medical intervention, as highlighted by patient experiences and clinical studies."
+    },
+    {
+      "keyword": "mutation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "alteration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Alteration in a biomedical context refers to changes in system parameters or conditions, such as in the design of control systems, sound propagation in ducts, or the behavior of finite state machines due to slight alterations."
+        },
+        {
+          "keyword": "nucleotides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nucleotides are the basic building blocks of DNA and RNA, consisting of a nitrogenous base, a five-carbon sugar (ribose or deoxyribose), and one or more phosphate groups, which encode genetic information and play a critical role in cellular processes."
+        },
+        {
+          "keyword": "information",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Information refers to data collected on the condition of the mangrove ecosystem used to analyze the Index of Important Value (INP)."
+        },
+        {
+          "keyword": "traits",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Traits in a medical context refer to morphological and inherent characteristics of biological systems or materials that influence their function and behavior, such as the structure, composition, and response to stimuli."
+        },
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a medical context refer to the specific roles or operations that biological components or systems perform, such as waveguide functions in photonic devices or the functions of hematopoietic stem cells in bone marrow."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Mutation refers to the process of genetic alteration where the sequence of nucleotides in DNA or RNA is changed, resulting in a variation in the genetic information, which can lead to changes in physical traits or functions."
+    }
+  ],
+  "definition": "Serine is involved in the phosphorylation of proteins, including those in the serine protease family and the Ca(2+)/calmodulin-dependent protein kinase II, and is associated with various biological processes and diseases."
+}

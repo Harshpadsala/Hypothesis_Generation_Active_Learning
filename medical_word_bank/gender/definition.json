@@ -1,0 +1,17 @@
+{
+  "keyword": "gender",
+  "definition": "gender is an attribute annotated in a challenging person Re-ID dataset, reflecting individual differences such as age and ethnicity.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "dataset",
+    "age",
+    "ethnicity"
+  ],
+  "search_forms": [
+    "gender"
+  ],
+  "search_phrase": "gender",
+  "source": "medical",
+  "old_definition": "gender is a person Re-ID dataset attribute annotated for person attributes including gender, sleeve, and backpack, presenting challenges due to clothing uniformity and potential obscuration by environmental factors"
+}

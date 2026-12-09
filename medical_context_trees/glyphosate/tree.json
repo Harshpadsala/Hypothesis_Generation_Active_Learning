@@ -1,0 +1,65 @@
+{
+  "keyword": "glyphosate",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "herbicide",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "compound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Compound refers to a method or system involving multiple components or elements, often used in the context of control strategies, signal processing, and system design in various biomedical and engineering applications."
+        },
+        {
+          "keyword": "plants",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plants are utilized by the mambruk bird in nesting material construction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Herbicide is a chemical compound used to control or eliminate unwanted plants."
+    },
+    {
+      "keyword": "Roundup",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "herbicide",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Herbicide is a chemical compound used to control or eliminate unwanted plants."
+        },
+        {
+          "keyword": "glyphosate",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Glyphosate is a widely used commercial herbicide, particularly in formulations of Monsanto’s Roundup, known for causing mild eye and skin irritation, and digestive and respiratory irritation when ingested, but not shown to cause reproductive damage or cancer in humans or wildlife."
+        },
+        {
+          "keyword": "effects",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Effects refer to the outcomes and impacts observed in various studies, such as the influence of racism on health disparities, the performance of stabilization algorithms on video quality, and the impact of transmission parameters on network security and efficiency."
+        },
+        {
+          "keyword": "microbiota",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microbiota is a complex community of microorganisms living in or on the human body that can influence health and disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Roundup, a herbicide, is associated with studies on its effects on various biological systems, including its impact on microbial communities, its use in agriculture, and its potential as a chemical stressor."
+    }
+  ],
+  "definition": "Glyphosate is a widely used commercial herbicide, particularly in formulations of Monsanto’s Roundup, known for causing mild eye and skin irritation, and digestive and respiratory irritation when ingested, but not shown to cause reproductive damage or cancer in humans or wildlife."
+}

@@ -1,0 +1,17 @@
+{
+  "keyword": "excipient",
+  "search_phrase": "excipient",
+  "search_forms": [
+    "excipient"
+  ],
+  "definition": "Excipient is a substance formulated alongside the active ingredient of a medication to serve as a carrier or diluent, often enhancing the drug's stability, bioavailability, or taste.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "stability",
+    "bioavailability",
+    "diluent"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

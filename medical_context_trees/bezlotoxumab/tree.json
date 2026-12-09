@@ -1,0 +1,51 @@
+{
+  "keyword": "bezlotoxumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "difficile",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "gastroenteritis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gastroenteritis is an infectious disease characterized by inflammation of the stomach and intestines, often resulting in symptoms such as vomiting, diarrhea, and abdominal pain."
+        },
+        {
+          "keyword": "transplantation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Clostridium difficile is the most common cause of gastroenteritis-related death in the United States and is associated with recurrent or refractory infections treated with fecal microbiota transplantation."
+    }
+  ],
+  "definition": "bezlotoxumab is a monoclonal antibody used to reduce the recurrence of Clostridium difficile infection by neutralizing C. difficile toxin B."
+}

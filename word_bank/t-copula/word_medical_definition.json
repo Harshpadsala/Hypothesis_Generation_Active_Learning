@@ -1,0 +1,30 @@
+{
+  "keyword": "t-copula",
+  "search_phrase": "t-copula",
+  "search_forms": [
+    "t-copula"
+  ],
+  "definition": "t-copula is used in financial analysis to model the dependency structure between price series, establish joint cumulative distribution functions, and capture non-normality and dynamic dependency in risk measures.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "copula",
+    "function",
+    "non-normality",
+    "dependency",
+    "series"
+  ],
+  "supporting_claims": [
+    21739499,
+    21998185,
+    24316787,
+    25627643,
+    27149412,
+    28388708,
+    28810346,
+    31407569
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "t-copula is a statistical model used to establish the joint cumulative distribution function for high-dimensional data, capturing non-normal error distributions and dynamic dependencies, often applied in financial analysis for risk hedge and portfolio optimization."
+}

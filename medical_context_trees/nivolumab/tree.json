@@ -1,0 +1,109 @@
+{
+  "keyword": "nivolumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "(PD)-1",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inhibitor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An inhibitor is a substance that slows or prevents a particular chemical reaction or the growth of microorganisms, often utilized in processes such as etching, corrosion resistance, and pharmaceuticals."
+        },
+        {
+          "keyword": "PD-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PD-1 is a target for immune checkpoint inhibitors used in cancer therapy, including CTLA-4 and PD-L1, and is involved in T cell inhibition pathways for treating various malignancies."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "(PD)-1 is an immune checkpoint inhibitor that binds to its receptor PD-1 expressed by T cells and other immune cells to regulate immune responses, ultimately preventing exacerbated activation and autoimmunity, and is often overexpressed in tumors correlating with poor prognosis."
+    },
+    {
+      "keyword": "evasion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "neoformans",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A yeast species, specifically Saccharomyces neoformans, known for causing infections in humans and animals, often tested for fermentation capabilities and visualized through drawings and microscopy."
+        },
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Evasion in a medical context refers to mechanisms by which pathogens, such as Cryptococcus neoformans, avoid or suppress the host immune response, facilitating infection and disease progression."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    }
+  ],
+  "definition": "Nivolumab is a monoclonal antibody that blocks the programmed cell death receptor (PD)-1, inhibiting tumor immune evasion and demonstrating efficacy in various cancers, including Hodgkin lymphoma, renal cell carcinoma, and melanoma."
+}

@@ -1,0 +1,19 @@
+{
+  "keyword": "drug",
+  "search_phrase": "drug",
+  "search_forms": [
+    "drug"
+  ],
+  "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "substance",
+    "diagnose",
+    "treat",
+    "cure",
+    "prevent"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

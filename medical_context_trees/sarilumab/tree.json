@@ -1,0 +1,130 @@
+{
+  "keyword": "sarilumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "arthritis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "joints",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Joints are structures that connect bones and facilitate movement, often susceptible to conditions like arthritis and experiencing wear and tear or damage."
+        },
+        {
+          "keyword": "articular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Refers to the joints in the body, particularly the knee joint where articular cartilage is present and can be affected by conditions such as osteoarthritis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
+    },
+    {
+      "keyword": "COVID-19",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pandemic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pandemic is a widespread occurrence of an infectious disease affecting a large number of people in a community at the same time"
+        },
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "health",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Health encompasses physical, mental, and social well-being, and is influenced by social determinants and intersecting trauma, violence, substance use, and pain, particularly among marginalized populations."
+        },
+        {
+          "keyword": "conditions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Conditions are the necessary circumstances or requirements that must be met for a particular outcome or situation, often used in the context of disease states or physiological processes."
+        },
+        {
+          "keyword": "lockdowns",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lockdowns are measures implemented to restrict the movement of people to control the spread of COVID-19, including social distancing, travel restrictions, and banning of mass gatherings."
+        }
+      ],
+      "duplicate": false,
+      "definition": "COVID-19 is a global pandemic caused by the SARS-CoV-2 virus, impacting human health, socio-economic conditions, and leading to widespread implementation of lockdowns and health measures."
+    }
+  ],
+  "definition": "Sarilumab is a human monoclonal antibody directed against the alpha subunit of the IL-6 receptor complex, used in the treatment of rheumatoid arthritis and under investigation for its potential benefits in reducing the inflammatory response associated with COVID-19."
+}

@@ -1,0 +1,35 @@
+{
+  "keyword": "E-value",
+  "search_phrase": "E-value",
+  "search_forms": [
+    "E-value"
+  ],
+  "definition": "E-value is a threshold used in sequence similarity searches to determine the significance of matches, with lower values indicating higher significance.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "similarity",
+    "BLAST",
+    "significance"
+  ],
+  "supporting_claims": [
+    29484717,
+    6954722,
+    30473653,
+    9077924,
+    7882749,
+    3751039,
+    2094458,
+    6955948,
+    34162078,
+    2739627,
+    26305005,
+    16531754,
+    8153761,
+    24753030,
+    12657667
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "E-value is a threshold value used in sequence similarity searches to determine the significance of matches, with lower values indicating higher significance."
+}

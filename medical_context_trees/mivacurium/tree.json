@@ -1,0 +1,108 @@
+{
+  "keyword": "mivacurium",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "cholinesterase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "organophosphorus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organophosphorus compounds are widely used insecticides, pesticides, and chemical weapons, associated with cases of poisoning, environmental contamination, and as potential antidotes."
+        },
+        {
+          "keyword": "pesticides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pesticides are chemicals used to control pests, including insects, weeds, and diseases, with potential health and environmental impacts."
+        },
+        {
+          "keyword": "snakebite",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Snakebite envenoming is a neglected tropical disease that leads to significant mortality, particularly in rural populations of tropical and subtropical countries, and is treated with antisnake venom serum (ASVS) as the only specific treatment."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cholinesterase is an enzyme that is inhibited by organophosphorus pesticides and is a target for antidotes in snakebite treatment, with clinical relevance in conditions such as Alzheimer's disease and Parkinson's disease."
+    },
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    }
+  ],
+  "definition": "Mivacurium is a short-acting non-depolarizing neuromuscular blocker hydrolyzed by plasma cholinesterase, used in anesthesia, with a reversal agent required to restore neuromuscular function."
+}

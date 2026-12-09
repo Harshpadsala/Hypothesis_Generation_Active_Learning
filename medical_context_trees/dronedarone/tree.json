@@ -1,0 +1,101 @@
+{
+  "keyword": "dronedarone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antiarrhythmic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents in a multi-agent reinforcement learning approach are used to control power systems and achieve consensus among distributed agents."
+        },
+        {
+          "keyword": "rhythms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Rhythms refer to the regular, periodic fluctuations observed in various biological and physiological processes, including circadian rhythms in body temperature, heart rhythms, and metabolic cycles."
+        },
+        {
+          "keyword": "suppress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, suppress refers to the action of reducing or inhibiting certain physiological processes or symptoms, such as the inhibition of hiccups, catecholamines, or the spread of redundant network traffic."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antiarrhythmic refers to a class of pharmaceutical agents used to suppress abnormal heart rhythms."
+    },
+    {
+      "keyword": "amiodarone",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antiarrhythmic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antiarrhythmic refers to a class of pharmaceutical agents used to suppress abnormal heart rhythms."
+        },
+        {
+          "keyword": "tachycardia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tachycardia is characterized by a sinus rhythm with a heart rate exceeding 100 beats per minute, as evidenced by ECG findings such as sinus tachycardia and abnormal axis deviation."
+        },
+        {
+          "keyword": "fibrillation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+        },
+        {
+          "keyword": "arrhythmias",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Arrhythmias are episodes of abnormal heart rhythms, which can include ventricular fibrillation and other forms of cardiac arrhythmias, often associated with conditions such as cardiac arrest and sudden cardiac death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Amiodarone is an antiarrhythmic drug used to treat and prevent various types of cardiac arrhythmias, including ventricular tachycardia and atrial fibrillation, and is also used in patients undergoing cardiac or pulmonary surgery to prevent atrial fibrillation."
+    },
+    {
+      "keyword": "fibrillation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, flow refers to the movement of fluids or cells within biological systems, such as the circulation of blood or the migration of lymphocytes."
+        },
+        {
+          "keyword": "arrhythmia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "arrhythmia refers to an irregular heartbeat, which can manifest as a variety of conditions including ventricular fibrillation and bradycardia, often associated with complications such as cardiac arrest and sudden death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fibrillation refers to an irregular and often rapid heart rate that commonly causes poor blood flow, leading to various symptoms and complications."
+    }
+  ],
+  "definition": "Dronedarone is a congener of amiodarone, structurally and functionally related but without the iodine moiety thought to be responsible for amiodarone's toxicity, designed to reduce extra-cardiac adverse effects in the treatment of atrial fibrillation."
+}

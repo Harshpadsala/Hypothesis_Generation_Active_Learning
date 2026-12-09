@@ -1,0 +1,101 @@
+{
+  "keyword": "apadenoson",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "adenosine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "nucleoside",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A nucleoside is a base sugar linked by a phosphate group, serving as a building block for nucleotides."
+        },
+        {
+          "keyword": "(ATP)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "(ATP) is a molecule that carries energy within cells and is involved in various biochemical processes, including muscle contraction and neurotransmission."
+        },
+        {
+          "keyword": "source",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Source refers to the origin or point from which something originates or emanates, particularly in the context of particle distributions or gravitational fields."
+        },
+        {
+          "keyword": "signaling",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of decentralized control, signaling refers to the implicit communication between controllers through control actions, resulting in complex communication and decision problems."
+        },
+        {
+          "keyword": "metabolism",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metabolism refers to the biochemical processes that occur within a living organism to maintain life, including the chemical reactions that convert food and nutrients into energy and building blocks for growth, as well as the elimination of waste products."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adenosine is a nucleoside that is a key component in the synthesis of adenosine triphosphate (ATP), used as an energy source in cells, and involved in various physiological processes including signaling, metabolism, and as a therapeutic agent in conditions like asthma, diabetes, and cancer."
+    },
+    {
+      "keyword": "receptor",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "signals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Signals in a biomedical context refer to the transmission of information through various mechanisms, such as electromagnetic waves for communication or biochemical signals for cellular processes."
+        },
+        {
+          "keyword": "binding",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of cellular processes, binding refers to the interaction between transcription factors and their binding sites on genomic DNA, which play a determining role in gene expression regulation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+    },
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    }
+  ],
+  "definition": "Apadenoson is a highly selective adenosine A2a receptor agonist with potential utility for pharmacologic stress myocardial perfusion imaging."
+}

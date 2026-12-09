@@ -1,0 +1,152 @@
+{
+  "keyword": "repaglinide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "sulfonylurea",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mellitus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+        },
+        {
+          "keyword": "secretion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Secretion is the process by which substances are produced and discharged from a cell or gland and released into the body, either into the bloodstream or into cavities inside the body."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Levels refer to quantised values used in the quantisation process to estimate gene expression from pooled cells."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sulfonylurea is a class of drugs used in the treatment of diabetes mellitus, often in combination with other medications, and is associated with the regulation of insulin secretion and blood glucose levels."
+    },
+    {
+      "keyword": "hyperglycemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glucose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glucose is a monosaccharide that serves as a primary energy source for cells, including heart cells, and is a component of EPS from Leuconstoc mesenteroides DL1 strain, as well as a key factor in glucose monitoring and regulation systems."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "bloodstream",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The bloodstream is the system of blood vessels through which blood circulates, delivering oxygen and nutrients to tissues and removing waste products."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hyperglycemia is a condition characterized by an excess of glucose in the bloodstream, typically resulting from insufficient insulin secretion or insulin resistance."
+    },
+    {
+      "keyword": "diabetes",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disorder",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Disorder in medical context refers to a state of functional or structural abnormality or interruption that impairs the normal physiological function of an organism, organ, or system."
+        },
+        {
+          "keyword": "levels",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Levels refer to quantised values used in the quantisation process to estimate gene expression from pooled cells."
+        },
+        {
+          "keyword": "insulin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Insulin is a hormone that regulates blood glucose levels by facilitating cellular glucose uptake and is involved in the pathogenesis of type 2 diabetes, often associated with insulin resistance."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        },
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Diabetes is a chronic metabolic disorder characterized by high blood glucose levels due to the body's inability to produce or use insulin effectively, leading to various complications such as retinopathy and increased risk of cardiovascular diseases."
+    },
+    {
+      "keyword": "meals",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "concentration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Concentration refers to the process of increasing the amount of a substance in a given volume, often used in the context of drug release from coated stents."
+        },
+        {
+          "keyword": "mellitus",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Mellitus is a chronic metabolic disease characterized by high blood sugar levels due to insufficient insulin production or cellular resistance to insulin."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Meals are consumed events that are part of daily nutritional intake and are associated with the regulation of blood glucose concentration in individuals with diabetes mellitus."
+    },
+    {
+      "keyword": "action",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lithography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lithography in a medical context refers to the fabrication of microstructures using patterned electric field distributions projected onto the surface of a dielectric film to generate growth and accumulation toward regions of highest field gradients."
+        },
+        {
+          "keyword": "pattern",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pattern refers to a specific arrangement or sequence of elements, such as in control systems or signal processing, that is critical for system stability, synchronization, or desired output characteristics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of lithography, action refers to the process of defining patterns in e-beam resists and by selective oxidation of semiconductor substrates under the STM tip, which can be transferred into the substrate with a dry etch."
+    }
+  ],
+  "definition": "Repaglinide is a sulfonylurea drug used to improve postprandial hyperglycemia in type 2 diabetes, administered prior to meals and associated with a shorter duration of action than sulphonylureas."
+}

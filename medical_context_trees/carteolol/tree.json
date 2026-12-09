@@ -1,0 +1,115 @@
+{
+  "keyword": "carteolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "pressure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics in the context of immune response to Mycobacterium tuberculosis involves the formation and maintenance of granulomas, primarily mediated by chemokines."
+        },
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "congestion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Congestion in medical context refers to the accumulation or blockage leading to impaired function, as evidenced by lung congestion and fluid accumulation in tissues."
+        },
+        {
+          "keyword": "infrastructure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infrastructure refers to the underlying systems and facilities serving a country, city, or area, including services and buildings necessary for its economy to function, which in the context of healthcare, encompasses the facilities, services, and systems essential for health and medical care delivery."
+        },
+        {
+          "keyword": "monitoring",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Monitoring in a medical context involves the continuous observation and assessment of physiological parameters, such as vital signs and biochemical markers, to evaluate patient status, response to treatment, and progression of disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+    },
+    {
+      "keyword": "glaucoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "nerve",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nerve refers to the central nerve for the interconnection of the industrial Internet, crucial for network services and data interaction in industrial manufacturing enterprises."
+        },
+        {
+          "keyword": "hypertension",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+        },
+        {
+          "keyword": "retinopathy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Retinopathy is a condition characterized by damage to the retina due to complications of diabetes, often leading to blindness."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Glaucoma is a leading cause of irreversible visual impairment and blindness, characterized by increased intraocular pressure and damage to the optic nerve, often associated with conditions like hypertension and diabetic retinopathy."
+    }
+  ],
+  "definition": "Carteolol is a nonselective beta-adrenergic blocker used in the treatment of glaucoma and evaluated for its effects on intraocular pressure and conjunctival lymphatics."
+}

@@ -1,0 +1,159 @@
+{
+  "keyword": "primaquine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "drug",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "diagnose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diagnose is the process of identifying the nature or cause of a health condition, disease, or problem through evaluation of symptoms, tests, and analysis."
+        },
+        {
+          "keyword": "treat",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treat involves applying specific criteria or methods to address or manage various conditions, problems, or systems, often with a focus on achieving a desired outcome or stability."
+        },
+        {
+          "keyword": "cure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+        },
+        {
+          "keyword": "prevent",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Prevent refers to the strategies and measures implemented to avert or hinder the onset or progression of medical conditions, such as the use of antibiotics to avert bacterial infections or the design of systems to prevent bridge defects in simulations."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Drug is a substance used to diagnose, treat, cure, or prevent disease, or to enhance physical or mental well-being."
+    },
+    {
+      "keyword": "cure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "symptom",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A symptom is a manifestation or indication of a disease or abnormal condition, often used to describe a specific sign or feeling that signals an underlying health issue."
+        },
+        {
+          "keyword": "condition",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "condition is a state or circumstance that affects a person's health, well-being, or development, often requiring medical attention or intervention."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cure is a process or method applied to achieve the resolution or eradication of a disease, symptom, or condition."
+    },
+    {
+      "keyword": "vivax",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "malaria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
+        },
+        {
+          "keyword": "women",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Women refers to the demographic group primarily affected by conditions such as breast cancer, osteoporosis, and severe eosinophilic asthma, and is involved in various societal roles and events."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasmodium vivax is a species of malaria-causing parasite, with significant prevalence in pregnant women in malaria-endemic areas, and is associated with maternal morbidity, mortality, and adverse birth outcomes."
+    },
+    {
+      "keyword": "ovale",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "Plasmodium",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasmodium is a genus of protozoan parasites that causes malaria in humans, infecting nearly one-third of the world's population."
+        },
+        {
+          "keyword": "malaria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
+        },
+        {
+          "keyword": "relapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Relapses refer to the recurrence of disease symptoms or exacerbation after a period of improvement or remission, often used in the context of monitoring disease progression and response to treatment."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasmodium ovale is a species of parasite that causes malaria in humans, characterized by the potential for relapses and known to be a source of malaria burden in tropical regions."
+    },
+    {
+      "keyword": "falciparum",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "malaria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Malaria is a mosquito-borne disease primarily caused by Plasmodium falciparum, characterized by fever, headache, vomiting, and anemia, and is a significant global health concern with high mortality rates, particularly in Sub-Saharan Africa and Southeast Asia."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasmodium falciparum is a protozoan parasite that infects nearly one-third of the world's population and causes malaria."
+    }
+  ],
+  "definition": "Primaquine is an antimalarial drug used for the radical cure of Plasmodium vivax and P. ovale, and for blocking the transmission of P. falciparum, without the need for G6PD deficiency testing."
+}

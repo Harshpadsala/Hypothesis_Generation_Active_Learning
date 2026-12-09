@@ -1,0 +1,23 @@
+{
+  "keyword": "OCT",
+  "search_phrase": "OCT",
+  "search_forms": [
+    "OCT"
+  ],
+  "definition": "OCT refers to a technique defined by IEEE 802.11ax that enables a Station Management Entity to communicate with a MAC Layer Management Entity using services for transmitting multiple MPDUs across different frequency bands of the same device.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "Tomography",
+    "802.11ax",
+    "Entity",
+    "(MPDUs)",
+    "Bands"
+  ],
+  "supporting_claims": [
+    34626803
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "On-channel tunnelling (OCT) operation defined by IEEE 802.11ax enables system management entity (SME) to instruct MAC layer management entity (MLME) to communicate using OCT services across different frequency bands."
+}

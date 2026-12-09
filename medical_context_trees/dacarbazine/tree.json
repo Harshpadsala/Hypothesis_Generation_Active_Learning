@@ -1,0 +1,130 @@
+{
+  "keyword": "dacarbazine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "melanoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "melanocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Melanocytes are pigment-producing cells in the basal layer of the epithelium responsible for skin and hair pigmentation, and are involved in the biosynthesis of pheomelanins and eumelanins."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Melanoma is a type of cancer that develops from the pigment-producing cells known as melanocytes."
+    },
+    {
+      "keyword": "lymphoma",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "lymphocytes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lymphocytes are a type of blood cell that plays a vital part in human immune function, typically classified into non-granular cells (lymphocytes and monocytes) and granular cells (eosinophils, basophils, and neutrophils)."
+        },
+        {
+          "keyword": "cell",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A cell is a fundamental structural and functional unit of life, capable of performing all necessary activities for survival, including growth, reproduction, and response to stimuli."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+    },
+    {
+      "keyword": "ABVD",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lymphoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Lymphoma refers to a group of blood cancers that develop from lymphocytes, a type of white blood cell"
+        },
+        {
+          "keyword": "chemotherapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+        },
+        {
+          "keyword": "doxorubicin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Doxorubicin is a chemotherapeutic agent used in various regimens for treating cancers such as Hodgkin's lymphoma and breast cancer, and is known for its cardiotoxicity and potential to cause hyperpigmentation."
+        },
+        {
+          "keyword": "bleomycin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "bleomycin is a chemotherapeutic agent used in the treatment of various malignancies, including testicular cancer and Hodgkin's lymphoma, and is associated with pulmonary and cardiac toxicity."
+        },
+        {
+          "keyword": "vinblastine",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Vinblastine is a chemotherapeutic agent that exhibits MDR-reversing activities and is used in combination chemotherapy regimens for various malignancies, including Hodgkin's disease, non-Hodgkin lymphoma, and small cell lung cancer."
+        }
+      ],
+      "duplicate": false,
+      "definition": "ABVD is a chemotherapy regimen for Hodgkin lymphoma comprising doxorubicin, bleomycin, vinblastine, and dacarbazine."
+    }
+  ],
+  "definition": "Dacarbazine is a chemotherapeutic agent used in the treatment of various cancers, including melanoma and Hodgkin's lymphoma, and is part of standard chemotherapy regimens such as ABVD and MOPP/ABVD."
+}

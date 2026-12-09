@@ -1,0 +1,21 @@
+{
+  "keyword": "events",
+  "search_phrase": "events",
+  "search_forms": [
+    "events"
+  ],
+  "definition": "Events in a medical context refer to discrete disturbances that cause transitions between states in discrete-time linear switching systems.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "systems",
+    "disturbances",
+    "transitions"
+  ],
+  "supporting_claims": [
+    33879537
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Events are discrete occurrences that trigger transitions between states in systems, such as switching between modes in linear systems or causing changes in system dynamics."
+}

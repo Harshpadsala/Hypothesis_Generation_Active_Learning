@@ -1,0 +1,116 @@
+{
+  "keyword": "pertuzumab",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibody",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "antigens",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antigens are substances that can be recognized and responded to by the immune system, often used in ELISA tests for detecting antibodies, particularly in veterinary diagnostic laboratories."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+    },
+    {
+      "keyword": "HER-2",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "oncogene",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An oncogene is a gene that, when altered by mutation, amplification, or other genetic changes, can lead to the development of cancer by promoting cell growth and proliferation."
+        },
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "trastuzumab",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Trastuzumab is a humanized monoclonal antibody that specifically targets the extracellular domain of the HER2 protein, overexpressed in some breast cancers."
+        }
+      ],
+      "duplicate": false,
+      "definition": "HER-2, also known as human epidermal growth factor receptor 2 (HER2/neu), is a protein overexpressed in certain types of breast and other cancers, serving as a prognostic factor, predictive factor, and target for therapy."
+    },
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "trastuzumab",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibody",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An antibody is a protein produced by the immune system that recognizes and binds to specific antigens, such as pathogens or foreign substances, to neutralize them or mark them for destruction."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "domain",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Domain refers to a specific area of study or expertise, particularly in the context of mathematical rings and chemotaxis systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Trastuzumab is a humanized monoclonal antibody that specifically targets the extracellular domain of the HER2 protein, overexpressed in some breast cancers."
+    }
+  ],
+  "definition": "Pertuzumab is a monoclonal antibody used for treatment of HER-2 amplified breast cancers, often administered in combination with trastuzumab."
+}

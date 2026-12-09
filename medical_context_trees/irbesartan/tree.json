@@ -1,0 +1,152 @@
+{
+  "keyword": "irbesartan",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "RFID",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RFID is used in medical settings for tracking purposes, monitoring patient environments, and ensuring the integrity of medical procedures and supplies."
+        },
+        {
+          "keyword": "security",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, security refers to the protective measures and systems implemented to ensure the integrity, confidentiality, and availability of health information and the safety of medical procedures and patient care."
+        },
+        {
+          "keyword": "authentication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Authentication is the task of confirming the matching relationship between a data instance and a given identity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a RFID system, a blocker is used to prevent unauthorized communication between tags and readers, enhancing security by blocking signals in a controlled manner."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "failure",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "inefficiency",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Inefficiency in medical contexts refers to suboptimal performance or outcomes, such as inadequate removal of smear layer in root canal treatment, ineffective antidoping processes, and inefficient management systems leading to increased crime inclination or health system challenges."
+        },
+        {
+          "keyword": "malfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Malfunction in a medical context refers to a failure or improper operation of a biological or mechanical system, leading to inadequate performance or dysfunction."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+    },
+    {
+      "keyword": "nephropathy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "albuminuria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Albuminuria is a condition characterized by the presence of albumin in urine, often indicative of kidney damage or disease, and is associated with an increased risk of chronic kidney disease (CKD) and cardiovascular events."
+        },
+        {
+          "keyword": "glomerulosclerosis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glomerulosclerosis is a pathological condition characterized by the scarring or hardening of the glomeruli within the kidney, often leading to chronic kidney disease and end-stage renal disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Nephropathy refers to kidney disease or damage, often indicated by high levels of albumin in urine and associated with conditions such as diabetic nephropathy and glomerulosclerosis."
+    },
+    {
+      "keyword": "hypertrophy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "organ",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An anatomical structure within the body that performs a specific function, such as a sensory organ, a component of the circulatory system, or a part of the musculoskeletal system."
+        },
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "increase",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Increase refers to a rise in certain physiological or pathological parameters, such as blood cell counts or the severity of a condition."
+        },
+        {
+          "keyword": "enlargement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enlargement in a medical context refers to the increase in size or volume of an organ or tissue, often due to pathological conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertrophy is the increase in the size of an organ or tissue due to the enlargement of its cells."
+    }
+  ],
+  "definition": "Irbesartan is an angiotensin II receptor blocker used in the treatment of hypertension, heart failure, and diabetic nephropathy, and has shown effects on reversing left ventricular hypertrophy and improving syndrome factors in diabetic nephropathy."
+}

@@ -1,0 +1,21 @@
+{
+  "keyword": "harm",
+  "search_phrase": "harm",
+  "search_forms": [
+    "harm"
+  ],
+  "definition": "Harm is an undesirable phenomenon in switched linear systems that can negatively affect their steady-state property, caused by adjacent controllers or inappropriate switching functions, necessitating its elimination to ensure system robust stability.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "chattering",
+    "stability"
+  ],
+  "supporting_claims": [
+    8583173,
+    8583173
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Harm is an undesirable phenomenon in switched linear systems caused by chattering, which can damage the steady-state property of these systems, necessitating its elimination to ensure robust stability."
+}

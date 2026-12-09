@@ -1,0 +1,109 @@
+{
+  "keyword": "gout",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "arthritis",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "joints",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Joints are structures that connect bones and facilitate movement, often susceptible to conditions like arthritis and experiencing wear and tear or damage."
+        },
+        {
+          "keyword": "articular",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Refers to the joints in the body, particularly the knee joint where articular cartilage is present and can be affected by conditions such as osteoarthritis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Arthritis is a chronic inflammatory disease that primarily affects the small joints of the hand and can cause systematic and chronic effects, reducing physical functionality and causing articular and fatigue damages."
+    },
+    {
+      "keyword": "acid",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pH",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "pH is a measure used to characterize the acidity or alkalinity of a solution, relevant in the context of soil and groundwater quality assessment for groundwater recharge-discharge areas."
+        },
+        {
+          "keyword": "neutralisation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Neutralisation is the process of reducing or eliminating the acidity or alkalinity of a substance, often through the addition of a base, or the use of neutralising agents such as antacids or buffering systems."
+        },
+        {
+          "keyword": "rate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, acid refers to substances involved in the acid–base neutralisation process, where the liquid level and pH of the liquid in a well stirred neutralisation tank are determined by the flow rate of acid and base."
+    },
+    {
+      "keyword": "crystals",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "PET",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Positron Emission Tomography (PET) is a non-invasive imaging technique used to diagnose diseases associated with the brain, such as dementia, seizures, psychiatric disorders, and sleep apnea."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Crystals are used in medical contexts for their properties in diagnostic imaging, drug formulation, and as part of therapeutic agents."
+    },
+    {
+      "keyword": "hyperuricemia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "acid",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In a medical context, acid refers to substances involved in the acid–base neutralisation process, where the liquid level and pH of the liquid in a well stirred neutralisation tank are determined by the flow rate of acid and base."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "gout",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Gout is a form of arthritis characterized by deposits of monosodium urate monohydrate crystals in soft tissue, triggering intense and acute arthritis with intolerable pain, articular and periarticular inflammation, and potentially promoting chronic inflammatory and erosive arthritis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hyperuricemia is characterized by elevated levels of uric acid in the blood, which can lead to conditions such as gout and is associated with cardiovascular disease."
+    }
+  ],
+  "definition": "Gout is a form of arthritis characterized by deposits of monosodium urate monohydrate crystals in soft tissue, triggering intense and acute arthritis with intolerable pain, articular and periarticular inflammation, and potentially promoting chronic inflammatory and erosive arthritis."
+}

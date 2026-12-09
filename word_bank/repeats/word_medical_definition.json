@@ -1,0 +1,32 @@
+{
+  "keyword": "repeats",
+  "search_phrase": "repeats",
+  "search_forms": [
+    "repeats"
+  ],
+  "definition": "In a biomedical context, repeats refer to the process of generating load pools at local schedulers by pooling various loads from local and non-local buses to manage voltage control on specific buses.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "pools",
+    "schedulers",
+    "control",
+    "buses"
+  ],
+  "supporting_claims": [
+    3013015,
+    33906253,
+    34660733,
+    395642,
+    26217954,
+    25175651,
+    29625551,
+    4275204,
+    16969765,
+    30208112,
+    2265713
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Repeats is a process or action that is performed or occurs again in a sequential or cyclic manner."
+}

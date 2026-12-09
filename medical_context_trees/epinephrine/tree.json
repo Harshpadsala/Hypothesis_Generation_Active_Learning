@@ -1,0 +1,131 @@
+{
+  "keyword": "epinephrine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agent",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "antigen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "An antigen is a substance that, when introduced into the body, prompts the generation of antibodies and can cause an immune response, characterized by its ability to specifically catalyze chemical reactions or be recognized by the immune system."
+        },
+        {
+          "keyword": "antibodies",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibodies are proteins produced by the immune system to identify and neutralize pathogens such as bacteria and viruses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Agent refers to an entity that interacts with an antigen to initiate an immune response, often used in the context of immune system reactions."
+    },
+    {
+      "keyword": "intubation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "airway",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The airway is a critical anatomical structure involved in respiration, where air is directed into and out of the lungs, and is also a focus for medical interventions such as airway management and advanced airway management scenarios."
+        },
+        {
+          "keyword": "trachea",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "The trachea is a tube forming part of the airway through which air passes to and from the lungs."
+        },
+        {
+          "keyword": "tube",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tube is used in medical contexts to describe a cylindrical structure for various purposes such as containing fluids, housing organs, or guiding electrical signals, as seen in microcentrifuge tubes for cell experiments, tubes for patch-clamp experiments, and tubes in electrical circuits for LED lights control."
+        },
+        {
+          "keyword": "anesthesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Intubation is a medical procedure involving the insertion of a tube through the mouth or nose into the trachea to maintain an open airway or to administer drugs or anesthesia."
+    },
+    {
+      "keyword": "anesthesia",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "procedures",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Procedures in the medical context refer to systematic arrangements of actions undertaken to achieve a desired health outcome, such as controlling decoherence in quantum systems to preserve entanglement or fabricating thin-film materials through specific growth and deposition methods."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Anesthesia is a medical procedure that induces a temporary, controlled loss of sensation or consciousness, typically to allow surgical operations, characterized by the use of drugs to achieve sedation, analgesia, or muscle relaxation."
+    },
+    {
+      "keyword": "resuscitation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "life-support",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Life-support refers to a system comprising various medical devices and procedures, such as mechanical ventilation, extracorporeal membrane oxygenation, and monitoring equipment, used to sustain life in patients with critical illness or injury."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Resuscitation refers to the medical procedures and life-support measures employed to restore breathing and circulation in individuals experiencing cardiac arrest or severe respiratory distress."
+    },
+    {
+      "keyword": "neurotransmitter",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "substance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substance refers to various materials and compounds studied for their effects, interactions, and applications in biomedical contexts, including phytoplankton-zooplankton models, control schemes for manipulator systems, poststroke depression, marijuana use, digoxin-like immunoreactive substance, and others."
+        },
+        {
+          "keyword": "impulses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Electrical impulses in biological systems and semiconductor devices, characterized by their frequency-based signal transmission rather than voltage, influencing muscle contraction and neural activity."
+        },
+        {
+          "keyword": "synapses",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synapses are the junctions between neurons where neurotransmitters are released to propagate nerve signals, characterized by their role in neurotransmission, their involvement in various physiological processes such as learning and memory, and their susceptibility to disruption by neurotoxins like neonicotinoids."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A neurotransmitter is a chemical substance that transmits nerve impulses across synapses in the nervous system."
+    }
+  ],
+  "definition": "Epinephrine is a medicinal agent used for intubation, anesthesia, cardiopulmonary resuscitation, and as a neurotransmitter modulator in various physiological and pathological processes."
+}

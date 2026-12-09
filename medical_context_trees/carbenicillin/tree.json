@@ -1,0 +1,115 @@
+{
+  "keyword": "carbenicillin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "agar",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "media",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of the provided evidence, 'media' refers to the various platforms and methods used for communication and data dissemination within the biomedical field, such as publications, data storage, and experimental setups."
+        },
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "fungi",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fungi are microorganisms that grow in warm, moist environments, feed off human perspiration, and contribute to body odor through the chemical waste produced during their digestion process."
+        },
+        {
+          "keyword": "plates",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plates are used in biomedical contexts for culturing cells, such as bone marrow stem cells on α-tricalcium phosphate cement (α-TCP) and titanium discs, and for evaluating osteoconductive properties of these biomaterials."
+        },
+        {
+          "keyword": "identification",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Identification in a medical context refers to the process of recognizing and determining the nature of specific conditions, such as the identification of HIV-1 envelope glycoprotein in serum, or the identification of CMA associated with Papuan's Pometia pinnata at Arboretum."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A substance used in microbiological culture media to support the growth of bacteria and fungi, as evidenced by its use in blood agar plates for bacterial identification and in various culture media for bacterial and fungal isolation and purification."
+    },
+    {
+      "keyword": "ampicillin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        },
+        {
+          "keyword": "coli",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "coli refers to Escherichia coli, a bacterium that can cause colibacillosis, a disease characterized by symptoms such as bloody diarrhea, hemolytic uremic syndrome (HUS), and thrombotic thrombocytopenic purpura (TTP), especially in the postpartum period and in association with various triggers including pregnancy"
+        },
+        {
+          "keyword": "faecalis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Enterococcus faecalis is a bacterium that exhibits proteolytic activity, antibacterial activity against other species, and can cause infections such as urinary tract infections, and is associated with increased relative abundance in colon cancer patients."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ampicillin is an antibiotic that has been shown to be resisted by various bacterial strains, including E. coli and Enterococcus faecalis, and is used in combination with other drugs for treatment."
+    }
+  ],
+  "definition": "Carbenicillin is a β-lactam antibiotic used in potato dextrose agar medium supplemented with carbenicillin and ampicillin for the isolation and characterization of causal pathogens, particularly in plant leaf blight studies."
+}

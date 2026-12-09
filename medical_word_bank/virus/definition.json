@@ -1,0 +1,19 @@
+{
+  "keyword": "virus",
+  "search_phrase": "virus",
+  "search_forms": [
+    "virus"
+  ],
+  "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "agent",
+    "infect",
+    "disease",
+    "replicate",
+    "cells"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

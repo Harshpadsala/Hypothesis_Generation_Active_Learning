@@ -1,0 +1,130 @@
+{
+  "keyword": "mucositis",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "chemotherapy",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "medication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Medication refers to substances used to diagnose, treat, or prevent disease, typically administered or taken orally, injected, inhaled, or applied topically."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Chemotherapy is a medication primarily used for treating cancer, characterized by its ability to eliminate cancer cells and is often employed after surgery, radiotherapy, or as a standalone treatment."
+    },
+    {
+      "keyword": "inflammation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, flow refers to the movement of fluids or cells within biological systems, such as the circulation of blood or the migration of lymphocytes."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability in medical contexts refers to the capacity of substances to pass through biological membranes or tissues, as evidenced by studies on BBB permeability, vascular response to inflammation, and the impact of substances like cephalosporins on plasmalemma permeability."
+        },
+        {
+          "keyword": "infiltration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infiltration in a medical context refers to the penetration or invasion of cells, such as neutrophils, into tumor tissue, or the presence of inflammatory cells in the airway mucosa and around blood vessels in response to histamine."
+        },
+        {
+          "keyword": "redness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Redness in medical context refers to symptoms of inflammation, such as heat, swelling, and pain, as well as skin redness associated with conditions like dry eye, tuberculosis, and reactions to medications or allergens."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+    },
+    {
+      "keyword": "ulceration",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "tissue",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tissue is a cellular organizational level between cells and organs, characterized by a distinct structure and function, and is integral to the body's architecture and physiological processes."
+        },
+        {
+          "keyword": "inflammation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+        },
+        {
+          "keyword": "lesions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lesions are abnormal changes in tissue structure, often associated with disease or injury, as evidenced by their occurrence in various medical conditions such as atopic dermatitis, monkeypox, oral cavity diseases, gastrointestinal issues, brain injuries, and entheseal morphology changes."
+        },
+        {
+          "keyword": "carcinoma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "carcinoma is a type of cancer that begins in the skin or in tissues that line or cover internal organs"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Ulceration is a pathological process characterized by the localized loss of epithelial tissue, often accompanied by inflammation, and can occur in various tissues such as skin, mucous membranes, and organs, frequently as a result of factors like infection, ischemia, or autoimmune conditions."
+    },
+    {
+      "keyword": "cavity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cavities",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cavities are spaces or depressions found within various structures, such as teeth, where decay can occur, or within organs or tissues where abnormalities or diseases may develop."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Cavity refers to a hollow or empty space within the body or an object, often highlighted in medical contexts such as the endometrial cavity with polyps and bone cavities affected by osteomyelitis."
+    }
+  ],
+  "definition": "Mucositis is a common chemotherapy-induced condition characterized by inflammation and ulceration of the mucous membranes, particularly in the oral cavity, often resulting in pain, increased risk of infection, and difficulty in eating and swallowing."
+}

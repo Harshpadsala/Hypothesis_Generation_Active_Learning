@@ -1,0 +1,86 @@
+{
+  "keyword": "covid",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "pandemic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "community",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of epidemiological studies, 'community' refers to a group of individuals involved in research, such as participants in the CLUE I and CLUE II studies."
+        },
+        {
+          "keyword": "number",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Number refers to the quantitative measure of elements or entities within a biomedical context."
+        },
+        {
+          "keyword": "time",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Time is a factor considered in the analysis of particle acceleration and shock structure associated with a relativistic jet propagating into an unmagnetized plasma."
+        }
+      ],
+      "duplicate": false,
+      "definition": "pandemic is a widespread occurrence of an infectious disease affecting a large number of people in a community at the same time"
+    },
+    {
+      "keyword": "(SARS-CoV-2)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coronavirus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "coronavirus is a severe acute respiratory syndrome identified in Wuhan, China in 2019, caused by severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), and declared a pandemic by WHO"
+        },
+        {
+          "keyword": "syndrome",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Syndrome is a condition or pattern of symptoms or signs that characterizes a particular disease or abnormality."
+        },
+        {
+          "keyword": "pandemic",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "pandemic is a widespread occurrence of an infectious disease affecting a large number of people in a community at the same time"
+        },
+        {
+          "keyword": "replication",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Replication in a medical context refers to the process of generating multiple copies of a specific DNA sequence, often used in studies to analyze genetic variations and gene expression."
+        },
+        {
+          "keyword": "evasion",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Evasion in a medical context refers to mechanisms by which pathogens, such as Cryptococcus neoformans, avoid or suppress the host immune response, facilitating infection and disease progression."
+        }
+      ],
+      "duplicate": false,
+      "definition": "SARS-CoV-2 is a novel strain of coronavirus that causes severe acute respiratory syndrome and was declared a global pandemic by WHO, known for its efficient replication in host cells and immune evasion, leading to increased virulence and disease outcome."
+    }
+  ],
+  "definition": "covid is a global pandemic caused by the severe acute respiratory syndrome coronavirus 2 (SARS-CoV-2), leading to widespread healthcare system pressure and varying clinical care for patients."
+}

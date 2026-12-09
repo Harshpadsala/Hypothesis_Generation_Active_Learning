@@ -1,0 +1,22 @@
+{
+  "keyword": "exporter",
+  "search_phrase": "exporter",
+  "search_forms": [
+    "exporter"
+  ],
+  "definition": "In a medical context, an exporter refers to a component involved in the transfer of data or information, such as the IPFIX exporter that carries flow record data and templates between an IPFIX exporting process and a collector.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "transfer",
+    "data",
+    "collector"
+  ],
+  "supporting_claims": [
+    17527331,
+    26957548
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "An exporter is a process or entity that facilitates the transfer of data or goods, such as IP flow information, from one system (exporter) to another (collector), or in the context of goods, the exportation of products like coffee, palm oil, or pharmaceuticals from a country."
+}

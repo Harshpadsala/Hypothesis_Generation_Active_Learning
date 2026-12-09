@@ -1,0 +1,23 @@
+{
+  "keyword": "Disease",
+  "search_phrase": "Disease",
+  "search_forms": [
+    "Disease"
+  ],
+  "definition": "Disease is a condition that arises from an inadequate blood flow through the body's organs, often due to blood loss, infection, or severe allergic reaction, leading to organ failure.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "flow",
+    "organs",
+    "loss",
+    "infection",
+    "reaction"
+  ],
+  "supporting_claims": [
+    7046601
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Disease is characterized by its stability criteria in terms of the basic reproduction number, with a condition that if the basic reproduction number is less than or equal to 1, it is a necessary and sufficient condition for the global stability of the disease-free equilibrium."
+}

@@ -1,0 +1,94 @@
+{
+  "keyword": "adenine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "nucleobase",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "material",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "material refers to the substance or mixture used in various biomedical and material science applications, such as in keying material for cryptographic protocols and in the physical structure of electrodes in electrical resistance measurements."
+        },
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "RNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "RNA is a nucleic acid that plays a crucial role in the coding, decoding, regulation, expression, and transmission of genetic information within a cell and is essential for the synthesis of proteins."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A fundamental building unit of the genetic material, nucleobases are involved in DNA and RNA structure and function."
+    },
+    {
+      "keyword": "DNA",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "molecule",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A molecule is a fundamental unit of chemical substance that can participate in chemical reactions, characterized by its atomic composition and structure."
+        },
+        {
+          "keyword": "genetic",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Genetic refers to the hereditary material and variations that determine the characteristics and functions of organisms, often studied in relation to disease and treatment in clinical and research settings."
+        },
+        {
+          "keyword": "chromosomes",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Chromosomes are structures within cells that contain DNA and proteins, playing a crucial role in genetics, cell division, and heredity."
+        }
+      ],
+      "duplicate": false,
+      "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+    },
+    {
+      "keyword": "thymine",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "DNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "DNA refers to the molecule that carries genetic instructions for the development, functioning, growth, and reproduction of all known organisms and many viruses, and is the chemical substance that comprises chromosomes."
+        },
+        {
+          "keyword": "nucleotide",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A fundamental unit of DNA and RNA, consisting of a nitrogenous base paired with a sugar and phosphate group, forming a structure known as a nucleotide."
+        },
+        {
+          "keyword": "pairing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of medical research, pairing refers to the methodological approach of connecting or correlating specific observations, such as the effects of non-agricultural incomes on poverty indices with the impact on agricultural exclusively, or the association of certain drugs with therapeutic outcomes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Thymine is one of the four nitrogenous bases in DNA, pairing with adenine through hydrogen bonding."
+    }
+  ],
+  "definition": "Adenine is a nucleobase that pairs with thymine in DNA and is one of the four main building blocks of DNA, essential for encoding genetic information."
+}

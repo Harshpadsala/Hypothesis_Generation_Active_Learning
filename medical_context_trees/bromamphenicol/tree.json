@@ -1,0 +1,137 @@
+{
+  "keyword": "bromamphenicol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "antibiotic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "bacteria",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Bacteria are single-celled microorganisms that can cause diseases, have antibiotic resistance, and are used in various optimization algorithms and biological processes."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "treatment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Treatment is a method or process applied to manage, cure, or improve a health condition or disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antibiotic is a compound used to kill or inhibit the growth of bacteria, often used in the treatment of infections."
+    },
+    {
+      "keyword": "adhesin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "biofilm",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Biofilm is a structured community of microorganisms adhering to a surface, enclosed in a self-produced extracellular polymeric matrix and exhibiting distinct phenotypic characteristics."
+        },
+        {
+          "keyword": "pathogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A potentially lethal, highly contagious pathogen elicits cell-mediated immunity involving cytokines and chemokines, primarily forming and maintaining granulomas to contain its spread within the body."
+        },
+        {
+          "keyword": "attachment",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, attachment refers to the process of securing or fastening medical devices or tissues, such as the use of double-needle compass for accurate measurement in clinical studies."
+        },
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Adhesin is a molecule that facilitates the attachment of a pathogen to host cells, often playing a role in biofilm formation and infection, as exemplified by YadA in Yersinia enterocolitica and FadA in Fusobacterium nucleatum."
+    },
+    {
+      "keyword": "haemagglutinin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glycoprotein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glycoprotein is a molecule consisting of a protein and a carbohydrate that plays a role in cellular adhesion and immune response, as evidenced by its involvement in E. coli binding, platelet function, and ulcerative colitis research."
+        },
+        {
+          "keyword": "virus",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Virus is a biological agent that can infect living organisms, often leading to disease, and is characterized by its ability to replicate inside host cells and spread through various transmission methods."
+        },
+        {
+          "keyword": "cells",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cells are the basic structural, functional, and biological units of life, involved in processes such as electropermeabilization and energy storage in batteries."
+        },
+        {
+          "keyword": "agglutination",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agglutination refers to the clumping or sticking together of cells, particles, or molecules, often detected through specific serological tests such as slide agglutination, indicating reactions like auto-agglutination in pathological blood or iso-agglutination among patients with the same disease."
+        },
+        {
+          "keyword": "attachment",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In a medical context, attachment refers to the process of securing or fastening medical devices or tissues, such as the use of double-needle compass for accurate measurement in clinical studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Haemagglutinin is a glycoprotein that causes red blood cells to agglutinate, characteristic of influenza virus structure and function, and involved in virus attachment and entry into host cells."
+    },
+    {
+      "keyword": "interactions",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "dynamics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dynamics in the context of immune response to Mycobacterium tuberculosis involves the formation and maintenance of granulomas, primarily mediated by chemokines."
+        },
+        {
+          "keyword": "stability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stability in a medical context refers to the consistent performance and reliability of a system or process, such as the stability of an amplifier's port impedance matching or the stability of an RFID authentication protocol."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Interactions in a biomedical context refer to the complex coupling and exchanges between various components of a system, such as cellular processes, physiological interactions, and electro-thermal dynamics, which can influence system stability and performance."
+    }
+  ],
+  "definition": "Bromamphenicol is an antibiotic that binds to the adhesin subunit of Dr haemagglutinin, inhibiting its receptor interactions."
+}

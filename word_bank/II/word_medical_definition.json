@@ -1,0 +1,23 @@
+{
+  "keyword": "II",
+  "search_phrase": "II",
+  "search_forms": [
+    "II"
+  ],
+  "definition": "II refers to a dual-mode narrowband SIW filter with a 0.1 dB equal ripple Chebyshev filter of bandwidth 2% designed for operation at a mid-band frequency of f0 = 10 GHz.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "filter",
+    "bandwidth",
+    "frequency",
+    "C0",
+    "C1"
+  ],
+  "supporting_claims": [
+    14787344
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "A type-II compensator implemented with a capacitor and resistor in the loop filter for a voltage-to-duty-cycle controller."
+}

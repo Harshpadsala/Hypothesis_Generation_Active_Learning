@@ -1,0 +1,166 @@
+{
+  "keyword": "thrombin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "coagulation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "blood",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Blood is composed of a variety of cells which play important roles in the health of an organism, including white blood cells responsible for the body's immune response."
+        },
+        {
+          "keyword": "clotting",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "clotting is the process of blood coagulation used to stop bleeding when a blood vessel is broken, and impaired in hereditary genetic disorders like hemophilia."
+        },
+        {
+          "keyword": "hemostasis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hemostasis is a complex process that relies on a sensitive balance between the formation and breakdown of the thrombus, a three-dimensional polymer network of the fibrous protein fibrin, with neither the details of the fibrinogen-fibrin transition nor the exact mechanisms of thrombus degradation fully understood at the molecular or supramolecular level."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Coagulation is a biological process involving the transformation of blood from a liquid to a gel, forming a blood clot, which is crucial in stopping bleeding after vascular injury."
+    },
+    {
+      "keyword": "fibrinogen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "plasma",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Plasma refers to the liquid component of blood in which blood cells are suspended, used in medical treatments and diagnostics, and studied in various research contexts."
+        },
+        {
+          "keyword": "fibrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+        },
+        {
+          "keyword": "formation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Formation in a medical context refers to the process of creating map grids and converting text data sets to attribute words using SuperMap DeskPro for enhanced data processing in geographical information systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fibrinogen is a blood plasma protein that's converted into fibrin during blood clot formation."
+    },
+    {
+      "keyword": "fibrin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coagulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Coagulation is a biological process involving the transformation of blood from a liquid to a gel, forming a blood clot, which is crucial in stopping bleeding after vascular injury."
+        },
+        {
+          "keyword": "fibrinogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrinogen is a blood plasma protein that's converted into fibrin during blood clot formation."
+        },
+        {
+          "keyword": "thrombin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Thrombin is a main enzyme of coagulation involved in the conversion of fibrinogen to fibrin, activation of factors in the coagulation cascade, and endothelial damage, inflammation, and platelet activation."
+        },
+        {
+          "keyword": "specificity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Specificity in a medical context refers to the ability to distinguish between different conditions or diseases based on unique characteristics or markers, as demonstrated in the accurate detection of gastric focal lesions using magnetically controlled capsule endoscopy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+    },
+    {
+      "keyword": "damage",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "stress",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Stress refers to the physiological and psychological response to demands or threats, which can be induced by various factors such as environmental conditions, physiological changes, or psychological stimuli, and is characterized by alterations in bodily functions and mental states."
+        },
+        {
+          "keyword": "dysfunction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Dysfunction refers to impaired or abnormal function, often resulting in negative health outcomes or symptoms, as observed in various medical conditions and systems."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Damage refers to the harm or injury to biological tissues or structures, often resulting from various factors such as oxidative stress, physical impact, or system instability, leading to physiological dysfunction or cellular damage."
+    },
+    {
+      "keyword": "inflammation",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "response",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of immune response to M. tuberculosis, chemokines play a primary role in the formation and maintenance of the granuloma."
+        },
+        {
+          "keyword": "flow",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, flow refers to the movement of fluids or cells within biological systems, such as the circulation of blood or the migration of lymphocytes."
+        },
+        {
+          "keyword": "permeability",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Permeability in medical contexts refers to the capacity of substances to pass through biological membranes or tissues, as evidenced by studies on BBB permeability, vascular response to inflammation, and the impact of substances like cephalosporins on plasmalemma permeability."
+        },
+        {
+          "keyword": "infiltration",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infiltration in a medical context refers to the penetration or invasion of cells, such as neutrophils, into tumor tissue, or the presence of inflammatory cells in the airway mucosa and around blood vessels in response to histamine."
+        },
+        {
+          "keyword": "redness",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Redness in medical context refers to symptoms of inflammation, such as heat, swelling, and pain, as well as skin redness associated with conditions like dry eye, tuberculosis, and reactions to medications or allergens."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Inflammation is a biological response to injury or infection, characterized by increased blood flow, capillary permeability, and leukocyte infiltration, often resulting in redness, swelling, heat, and pain."
+    }
+  ],
+  "definition": "Thrombin is a main enzyme of coagulation involved in the conversion of fibrinogen to fibrin, activation of factors in the coagulation cascade, and endothelial damage, inflammation, and platelet activation."
+}

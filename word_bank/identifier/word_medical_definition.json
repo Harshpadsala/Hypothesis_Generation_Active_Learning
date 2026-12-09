@@ -1,0 +1,22 @@
+{
+  "keyword": "identifier",
+  "search_phrase": "identifier",
+  "search_forms": [
+    "identifier"
+  ],
+  "definition": "In biomedical research, an identifier is a unique reference used to track and manage data, such as patient records, experimental results, or samples, ensuring accurate data attribution and retrieval.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "reference",
+    "tracking",
+    "management"
+  ],
+  "supporting_claims": [
+    123,
+    30239535
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "An identifier is a unique code assigned to an individual study participant, a specific location, or an object to facilitate tracking, data association, and analysis within research and clinical settings."
+}

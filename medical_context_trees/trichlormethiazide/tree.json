@@ -1,0 +1,94 @@
+{
+  "keyword": "trichlormethiazide",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "diuretic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diuresis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diuresis refers to the increased production of urine by the kidneys, often induced by medications such as furosemide or as a physiological response to conditions like hypervolemia."
+        },
+        {
+          "keyword": "kidneys",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Kidneys are organs that filter waste products from the blood, regulate blood pressure, and maintain electrolyte balance, often being involved in various diseases and treatments such as chemotherapy-induced toxicity, hypertension, and transplantation procedures."
+        },
+        {
+          "keyword": "production",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Production in a biomedical context refers to the generation of biogas from organic waste, specifically the conversion of animal, fruit, and vegetable waste into biogas."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A diuretic is a substance that promotes diuresis, the increased production of urine by the kidneys, often used in the treatment of conditions such as hypertension and edema."
+    },
+    {
+      "keyword": "hypertension",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        }
+      ],
+      "duplicate": false,
+      "definition": "Hypertension is a condition characterized by persistently elevated blood pressure, often associated with increased risk of cardiovascular diseases such as heart failure, stroke, and kidney disease."
+    },
+    {
+      "keyword": "recurrence",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        },
+        {
+          "keyword": "improvement",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Improvement in the context of medical treatments refers to the enhancement of patient outcomes, such as symptom reduction, increased efficacy of therapeutic interventions, or better management of a condition."
+        },
+        {
+          "keyword": "remission",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Remission refers to a state in which symptoms of a disease are reduced or disappear, often used in the context of cancer or other medical conditions, and can be assessed through various parameters such as clinical remission rate, hormone levels, and imaging studies."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Recurrence in a medical context refers to the reappearance of a disease or symptoms after a period of improvement or remission."
+    }
+  ],
+  "definition": "Trichlormethiazide is a thiazide diuretic used in the treatment of hypertension and to prevent kidney stone recurrence."
+}

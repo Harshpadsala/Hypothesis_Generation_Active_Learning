@@ -1,0 +1,19 @@
+{
+  "keyword": "organism",
+  "search_phrase": "organism",
+  "search_forms": [
+    "organism"
+  ],
+  "definition": "Organism is a living entity capable of performing vital functions such as growth, reproduction, and response to stimuli.",
+  "context_level_used": "intermediate",
+  "keyword_verified": true,
+  "children": [
+    "entity",
+    "functions",
+    "growth",
+    "reproduction",
+    "stimuli"
+  ],
+  "fix": "07 few-shot retry",
+  "source": "original"
+}

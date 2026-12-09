@@ -1,0 +1,124 @@
+{
+  "keyword": "saccharin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "sweetener",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fructose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fructose is a monosaccharide that serves as a primary sugar in many plants and is involved in various biological processes, including being a predominant component in total soluble sugar, a substrate in glucose uptake following Michaelis–Menten kinetics, and a component in the production of EPS and nanocrystals."
+        },
+        {
+          "keyword": "sucrose",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sucrose is a disaccharide composed of glucose and fructose, utilized in various biological processes and medical applications, including as a substrate in metabolic studies, a component in cryopreservation solutions, and a sweetener in food."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Sweetener is a substance used to impart sweetness, often as a sugar substitute in foods and beverages, with implications for metabolic health and disease."
+    },
+    {
+      "keyword": "aversion",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "behavior",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Behavior refers to the actions or reactions of an organism or system in response to external or internal stimuli, encompassing a range of activities from social interactions to physiological responses."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aversion in medical contexts refers to a strong disinclination or repulsion towards certain stimuli, often leading to avoidance behavior, as observed in various physiological and psychological responses."
+    },
+    {
+      "keyword": "immunosuppression",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "transplantation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Transplantation refers to the process of transferring organs, tissues, or cells from one location to another, either within the same individual or between genetically non-identical individuals of the same species, often to replace damaged or dysfunctional structures."
+        },
+        {
+          "keyword": "therapy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Therapy is a treatment method involving the application of cold to decrease body tissue temperature for the treatment of acute injuries, reducing pain and muscle spasm, and providing vasoconstriction."
+        },
+        {
+          "keyword": "agents",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agents in a multi-agent reinforcement learning approach are used to control power systems and achieve consensus among distributed agents."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Immunosuppression refers to the reduction of the activation or efficacy of the immune system, often induced therapeutically to prevent the rejection of transplanted organs or to treat autoimmune diseases."
+    },
+    {
+      "keyword": "carcinogenic",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "cancer",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+        },
+        {
+          "keyword": "substances",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substances are chemical entities that are studied for their effects on biological systems, including their role in modeling dynamical processes and their impact on health, such as in the context of fractional calculus for describing memory and heredetary effects."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Carcinogenic substances are those that can cause cancer, often through mechanisms such as DNA damage or disruption of cellular processes."
+    },
+    {
+      "keyword": "rodents",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "mammals",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Mammals are vertebrates characterized by the presence of mammary glands which in females produce milk for feeding their young, hair or fur, and three middle ear bones."
+        },
+        {
+          "keyword": "incisors",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Incisors are teeth that are involved in biting and are the most anterior teeth in the dental arch, often subject to various dental studies and treatments."
+        },
+        {
+          "keyword": "gnawing",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Gnawing is a behavior characterized by repetitive chewing or biting, often associated with discomfort, injury, or as a symptom in various medical conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Rodents are a diverse order of mammals characterized by a single pair of continuously growing incisors in each of the upper and lower jaws that must be kept short by gnawing."
+    }
+  ],
+  "definition": "Saccharin is a synthetic sweetener that, at high concentrations, is intensely sweet and has been used in various studies to induce taste aversion, immunosuppression, and carcinogenic effects in rodents."
+}

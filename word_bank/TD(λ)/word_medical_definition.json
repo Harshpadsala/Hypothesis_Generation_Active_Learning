@@ -1,0 +1,24 @@
+{
+  "keyword": "TD(\u03bb)",
+  "search_phrase": "TD(\u03bb)",
+  "search_forms": [
+    "TD(\u03bb)",
+    "TD\u03bb"
+  ],
+  "definition": "TD(\u03bb) is a core algorithm of modern reinforcement learning, known for its equivalence to a clear and conceptually simple forward view and its online implementation in an inexpensive manner.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "learning",
+    "algorithm",
+    "view",
+    "implementation"
+  ],
+  "supporting_claims": [
+    3676,
+    7476131
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "TD(\u03bb) is an algorithm that learns the value function associated to a policy in a Markov Decision Process (MDP), using eligibility traces to propagate rewards along the sequence of state/action pairs visited recently."
+}

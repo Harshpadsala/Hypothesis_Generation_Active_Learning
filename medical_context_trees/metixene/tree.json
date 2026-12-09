@@ -1,0 +1,138 @@
+{
+  "keyword": "metixene",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "cancer",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "diseases",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Diseases are health conditions that impair normal functioning and are typically manifested by distinctive symptoms, signs, or structural changes."
+        },
+        {
+          "keyword": "growth",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growth in a mathematical model context refers to the existence of solutions for multivalued elliptic problems with certain growth conditions."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        }
+      ],
+      "duplicate": false,
+      "definition": "cancer is a group of diseases characterized by uncontrolled cell growth and potential spread to other parts of the body"
+    },
+    {
+      "keyword": "metastases",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "growths",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Growths are undesirable developments that may require surgical removal, such as tumors or vestigial organs, and are to be avoided in design or biological contexts."
+        },
+        {
+          "keyword": "spread",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Spread in a medical context refers to the transmission and proliferation of infectious diseases, such as the transmission of COVID-19 by respiratory droplets and aerosols, and the proliferation of bacteria like K. pneumoniae."
+        },
+        {
+          "keyword": "nodules",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Nodules are small, often spherical growths or lumps that can form in various tissues, such as the lungs, liver, or spleen, and can be indicative of conditions ranging from benign to malignant."
+        },
+        {
+          "keyword": "organs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Organs are anatomical structures that perform specific functions within the body, including sensing, perception, and physiological processes."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Metastases are secondary malignant growths that originate from a primary tumor and spread to other parts of the body, often detected as nodules on organs such as lungs or liver."
+    },
+    {
+      "keyword": "viability",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functionality",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functionality in a biomedical context refers to the operational capacity or performance of biological systems or components, such as the induction of apoptosis in bovine PMN by LPS and TNF-α."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Viability refers to the capability of cells, systems, or structures to maintain functionality, survival, or success under specific conditions or interventions."
+    },
+    {
+      "keyword": "death",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "functions",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Functions in a medical context refer to the specific roles or operations that biological components or systems perform, such as waveguide functions in photonic devices or the functions of hematopoietic stem cells in bone marrow."
+        },
+        {
+          "keyword": "cessation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Cessation refers to the stopping or discontinuation of a process or activity, often used in the context of treatment effects, physiological processes, or disease progression."
+        },
+        {
+          "keyword": "life",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Life refers to the existence of biological organisms, characterized by growth, reproduction, functional activity, and continual change until death."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Death is the cessation of all biological functions that sustain a living organism, leading to the end of life."
+    },
+    {
+      "keyword": "survival",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "progression",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Progression in a medical context refers to the systematic approach to solving problems or advancing in a sequence, such as the iterative process in system identification or the development of control room designs."
+        },
+        {
+          "keyword": "efficacy",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Efficacy is demonstrated as the performance and effectiveness of a method, technique, or treatment in achieving its intended purpose, as shown through simulation results and experimental validation in various biomedical and engineering contexts."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Survival in a medical context refers to the continued existence and functioning of an organism, tissue, or cell, often associated with the duration until death or the occurrence of a specific event, such as disease progression or treatment efficacy."
+    }
+  ],
+  "definition": "Metixene is identified as an effective agent that decreases cellular viability and induces cell death across different metastatic breast cancer subtypes, significantly reducing tumor size and improving survival in models of metastases."
+}

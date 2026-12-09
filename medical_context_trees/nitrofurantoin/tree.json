@@ -1,0 +1,101 @@
+{
+  "keyword": "nitrofurantoin",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "infections",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "microorganisms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Microorganisms are real specimens studied using non-damaging techniques like ODT for high accuracy shape extraction and dynamics study, and are involved in processes such as antimicrobial resistance and environmental decomposition."
+        },
+        {
+          "keyword": "disease",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "disease is a condition that affects the normal functioning of an organism, leading to impairment or dysfunction"
+        },
+        {
+          "keyword": "symptoms",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Symptoms are indications of a disease or a change in health that can be observed or reported by the patient, such as fever, cough, or fatigue."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Infections refer to the invasion and multiplication of microorganisms in body tissues, leading to disease and symptoms."
+    },
+    {
+      "keyword": "coli",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "coli refers to Escherichia coli, a bacterium that can cause colibacillosis, a disease characterized by symptoms such as bloody diarrhea, hemolytic uremic syndrome (HUS), and thrombotic thrombocytopenic purpura (TTP), especially in the postpartum period and in association with various triggers including pregnancy"
+    },
+    {
+      "keyword": "UTIs",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "infection",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Infection refers to the invasion and multiplication of microorganisms such as bacteria, viruses, fungi, or parasites within the body, often leading to disease."
+        },
+        {
+          "keyword": "coli",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "coli refers to Escherichia coli, a bacterium that can cause colibacillosis, a disease characterized by symptoms such as bloody diarrhea, hemolytic uremic syndrome (HUS), and thrombotic thrombocytopenic purpura (TTP), especially in the postpartum period and in association with various triggers including pregnancy"
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        }
+      ],
+      "duplicate": false,
+      "definition": "UTIs are a common type of infection, primarily caused by uropathogenic Escherichia coli, presenting significant therapeutic challenges due to increasing antimicrobial resistance."
+    },
+    {
+      "keyword": "aminoglycosides",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "antibiotics",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Antibiotics are drugs used to treat bacterial infections by either killing bacteria or inhibiting their growth, as evidenced by their use in treating conditions like acute abscesses, urinary tract infections, and severe growth faltering in children."
+        },
+        {
+          "keyword": "synthesis",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Synthesis in a biomedical context refers to the combination of genes most strongly implicated in NDD causation encoding for proteins involved in synaptic architecture, neuro-transmitter synthesis, oxytocin receptors, and cation trafficking."
+        },
+        {
+          "keyword": "resistance",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Resistance in a medical context refers to the ability of a system or organism to withstand or counteract external factors, such as disease, infection, or environmental stress, as demonstrated by the robustness of a proposed drone image registration method to unfavorable factors and the resistance of a system to denial of service attacks."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Aminoglycosides are antibiotics that interfere with various stages of protein synthesis, but some bacterial strains can develop resistance, with the risk of developing resistance being lowered by reducing the time and concentration necessary for treatment."
+    }
+  ],
+  "definition": "Nitrofurantoin is a drug highly resistant to cephalosporins, monobactams, β-lactamase inhibitor combinations, fluoroquinolones, but sensitive to aminoglycosides, norfloxacin, gentamycin, levofloxacin, and trimethoprim/sulfamethoxazole, used for treating urinary tract infections and showing resistance in E. coli isolates from MDRE UTIs."
+}

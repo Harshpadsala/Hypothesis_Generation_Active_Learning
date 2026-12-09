@@ -1,0 +1,94 @@
+{
+  "keyword": "flumethasone",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "agonist",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "glutamate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Glutamate is involved in various biological processes including neurotransmission, metabolism, and as a component in certain drug delivery systems and bioemulsifiers."
+        },
+        {
+          "keyword": "receptor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "A receptor is a protein molecule that receives and responds to chemical signals from outside a cell, often by binding to specific molecules like hormones or neurotransmitters."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An agonist is a substance that binds to a cellular receptor and activates it, mimicking the effect of a natural ligand."
+    },
+    {
+      "keyword": "linc-mipep",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lincRNA",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "lincRNA is a long noncoding RNA transcribed from intergenic regions of yeast and animal genomes, playing important roles in key biological processes."
+        },
+        {
+          "keyword": "micropeptides",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Micropeptides are small proteins encoded by short open reading frames mostly located in long noncoding RNAs."
+        },
+        {
+          "keyword": "protein",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Protein-protein interactions (PPIs) participate in all important biological processes in living organisms, such as catalyzing metabolic reactions, DNA replication, DNA transcription, responding to stimuli, and transporting molecules from one location to another."
+        },
+        {
+          "keyword": "Hmgn1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Hmgn1 is a vertebrate-specific chromatin architectural protein, encoded by two putative lincRNAs (linc-mipep and linc-wrb), required for the development of vertebrate-specific brain cell types, and involved in NMDA receptor-mediated pathways."
+        }
+      ],
+      "duplicate": false,
+      "definition": "linc-mipep is a lincRNA that encodes micropeptides with homology to the vertebrate-specific chromatin architectural protein, Hmgn1, and is required for the development of vertebrate-specific brain cell types."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fibrinogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrinogen is a blood plasma protein that's converted into fibrin during blood clot formation."
+        },
+        {
+          "keyword": "PAI-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PAI-1 is associated with higher levels in pleural effusion and is a marker of fibrinolytic defect, potentially contributing to the presence of pleural based mass and influenced by factors such as LDH, ADA, TGF-β, and lower GLU and t-PA levels."
+        },
+        {
+          "keyword": "ultrasound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ultrasound is a diagnostic imaging technique using high-frequency sound waves to produce images of structures within the body, commonly used for examining the abdomen, heart, blood vessels, and other organs, and for guiding needle placement in minimally invasive procedures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, activity refers to various physiological and diagnostic assessments and measurements, such as evaluating fibrinogen levels and plasminogen activator inhibitor 1 (PAI-1) activity in studies related to thyroidism and cardiovascular health."
+    }
+  ],
+  "definition": "flumethasone is a glucocorticoid receptor agonist that, when assessed on linc-mipep mutants, further exacerbates daytime locomotor activity above control levels and increases nighttime activity in these mutants"
+}

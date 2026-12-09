@@ -1,0 +1,24 @@
+{
+  "keyword": "temperature",
+  "search_phrase": "temperature",
+  "search_forms": [
+    "temperature"
+  ],
+  "definition": "Temperature is a critical physiological variable that influences various biological processes and is monitored in medical contexts, such as in the assessment of fever, body heat distribution, and environmental effects on health.",
+  "medical_evidence": true,
+  "keyword_verified": true,
+  "children": [
+    "fever",
+    "heat"
+  ],
+  "supporting_claims": [
+    22065093,
+    25617294,
+    33138206,
+    28123089,
+    1637561
+  ],
+  "context_level_used": "intermediate",
+  "model": "phi-3.5-mini",
+  "old_definition": "Temperature is a measure of the thermal state of a system, often associated with heat and environmental conditions affecting biological processes and human comfort."
+}

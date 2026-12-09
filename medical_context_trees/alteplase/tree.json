@@ -1,0 +1,144 @@
+{
+  "keyword": "alteplase",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "enzyme",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "catalyst",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "catalyst is an agent that initiates or accelerates a chemical reaction without itself undergoing any change"
+        },
+        {
+          "keyword": "reaction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Reaction refers to the body's response to stressors, including psychological stress, which can manifest as an increase in heart rate or the urge to 'turn up the music' during tense situations."
+        },
+        {
+          "keyword": "substrate",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Substrate refers to a surface or material upon which an enzyme acts or a cell adheres, as indicated by studies on enzyme activity, cell adhesion, and pharmaceutical applications."
+        },
+        {
+          "keyword": "product",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of the provided evidence, 'product' refers to an outcome or result of a biological or technological process, such as a compound, waveguide, or device used in scientific research or medical applications."
+        }
+      ],
+      "duplicate": false,
+      "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+    },
+    {
+      "keyword": "fibrin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "coagulation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Coagulation is a biological process involving the transformation of blood from a liquid to a gel, forming a blood clot, which is crucial in stopping bleeding after vascular injury."
+        },
+        {
+          "keyword": "fibrinogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrinogen is a blood plasma protein that's converted into fibrin during blood clot formation."
+        },
+        {
+          "keyword": "thrombin",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Thrombin is a main enzyme of coagulation involved in the conversion of fibrinogen to fibrin, activation of factors in the coagulation cascade, and endothelial damage, inflammation, and platelet activation."
+        },
+        {
+          "keyword": "specificity",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Specificity in a medical context refers to the ability to distinguish between different conditions or diseases based on unique characteristics or markers, as demonstrated in the accurate detection of gastric focal lesions using magnetically controlled capsule endoscopy."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+    },
+    {
+      "keyword": "plasminogen",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fibrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+        },
+        {
+          "keyword": "plasmin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Plasmin is an enzyme that binds to fibrin polymers within a thrombus, converting plasminogen to plasmin, leading to subsequent degradation of fibrin polymers and the thrombus, and is involved in the fibrinolytic system responsible for the proteolytic degradation of fibrin and fibrinogen."
+        },
+        {
+          "keyword": "(PAI-1)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PAI-1 is plasminogen activator inhibitor-1, a protein that inhibits fibrinolysis and is involved in various pathological conditions such as diabetes, hypertension, and atherosclerosis."
+        },
+        {
+          "keyword": "(TAFI)",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "TAFI is a glycoprotein that, upon activation by the thrombin/thrombomodulin complex, cleaves C-terminal basic residues of fibrin, playing a role in the regulation of fibrinolysis."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasminogen is a precursor to plasmin, involved in the degradation of fibrin in blood clots, with its activity influenced by factors such as plasminogen activator inhibitor-1 (PAI-1) and thrombin activatable fibrinolysis inhibitor (TAFI)."
+    },
+    {
+      "keyword": "plasmin",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "enzyme",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "An enzyme is a biological catalyst that accelerates chemical reactions, such as those involving the conversion of substrates to products, including reactions in the coagulation cascade, immune system processes, and the synthesis of complex molecules like glycosphingolipids."
+        },
+        {
+          "keyword": "fibrin",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Fibrin is a protein that plays a central role in blood coagulation by converting fibrinogen to fibrin and activating other substrates, and is involved in thrombin's substrate specificity through surface binding sites."
+        },
+        {
+          "keyword": "plasminogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Plasminogen is a precursor to plasmin, involved in the degradation of fibrin in blood clots, with its activity influenced by factors such as plasminogen activator inhibitor-1 (PAI-1) and thrombin activatable fibrinolysis inhibitor (TAFI)."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Plasmin is an enzyme that binds to fibrin polymers within a thrombus, converting plasminogen to plasmin, leading to subsequent degradation of fibrin polymers and the thrombus, and is involved in the fibrinolytic system responsible for the proteolytic degradation of fibrin and fibrinogen."
+    }
+  ],
+  "definition": "Alteplase is a thrombolytic enzyme used in the treatment of acute ischemic stroke and myocardial infarction, synthesized by a human melanoma cell line, which binds to fibrin in a thrombus causing conversion of plasminogen to plasmin."
+}

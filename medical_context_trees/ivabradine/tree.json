@@ -1,0 +1,94 @@
+{
+  "keyword": "ivabradine",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "current",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "charge",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In a medical context, charge refers to the responsibility or duty assigned to a specific role, often in relation to diagnostic or autopsy procedures."
+        },
+        {
+          "keyword": "conductor",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In the context of biomedical research, a conductor refers to a material or structure that facilitates the flow of electrical current, often used in the fabrication of devices or studies involving electrical properties of tissues or materials."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Current refers to the flow of electric charge in a conductor, which in medical contexts is associated with the study of electrical properties in biological systems."
+    },
+    {
+      "keyword": "(CHF)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "failure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+        },
+        {
+          "keyword": "proBNP",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "proBNP is a biomarker used to assess heart failure severity and prognosis, often measured in conjunction with other markers like NT-proBNP and cardiac troponins."
+        },
+        {
+          "keyword": "fraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "In medical contexts, fraction refers to a portion or segment of a whole, such as a percentage of body function, blood flow, or data transfer rate."
+        },
+        {
+          "keyword": "index",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "index is an ordered arrangement of items used to identify or locate specific entities or data points."
+        }
+      ],
+      "duplicate": false,
+      "definition": "CHF is associated with elevated plasma N-terminal proBNP levels, reduced left ventricular ejection fraction, and increased left ventricular end-diastolic and end-systolic volumes, with a positive correlation between plasma NT-proBNP levels and left ventricular end-diastolic volume index."
+    },
+    {
+      "keyword": "(LVEF)",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "failure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Failure is a general condition where systems, processes, or expectations do not meet the required standards or outcomes, leading to inefficiency, insecurity, or malfunction."
+        },
+        {
+          "keyword": "fraction",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "In medical contexts, fraction refers to a portion or segment of a whole, such as a percentage of body function, blood flow, or data transfer rate."
+        }
+      ],
+      "duplicate": false,
+      "definition": "LVEF is significantly reduced in patients with heart failure."
+    },
+    {
+      "keyword": "rate",
+      "depth": 2,
+      "children": [],
+      "duplicate": false,
+      "definition": "The rate refers to the speed at which a particular process or change occurs, as well as the efficiency or decay rate in various scientific and medical contexts."
+    }
+  ],
+  "definition": "Ivabradine is a selective inhibitor of the pacemaker If current, used for the treatment of symptomatic CHF with left ventricular ejection fraction ≤35% and heart rate >75 bpm in patients with sinus rhythm who are already taking beta-blockers, or when beta-blockers are contraindicated or not tolerated."
+}

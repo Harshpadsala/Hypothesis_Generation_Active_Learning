@@ -1,0 +1,159 @@
+{
+  "keyword": "bopindolol",
+  "depth": 1,
+  "children": [
+    {
+      "keyword": "beta-blocker",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "falls",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Falls refer to incidents where an individual unintentionally comes into contact with the ground or a surface lower than the one they are standing on, potentially leading to injury."
+        },
+        {
+          "keyword": "risk",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Risk refers to the potential for actuator saturation in control systems, the likelihood of division by zero in control signals, and the possibility of adverse effects due to unaddressed issues in high-order boost-type converters."
+        },
+        {
+          "keyword": "metoprolol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Metoprolol is a medication commonly used to reduce heart rate and blood pressure, typically administered orally or intravenously."
+        },
+        {
+          "keyword": "carvedilol",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Carvedilol is a nonselective beta-blocker with partial alpha-1 adrenergic antagonistic activity, used in the treatment of hypertension, heart failure, and other cardiovascular conditions."
+        }
+      ],
+      "duplicate": false,
+      "definition": "A nonselective beta-blocker associated with an increased risk of falls, especially when replacing metoprolol with carvedilol."
+    },
+    {
+      "keyword": "action",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "lithography",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Lithography in a medical context refers to the fabrication of microstructures using patterned electric field distributions projected onto the surface of a dielectric film to generate growth and accumulation toward regions of highest field gradients."
+        },
+        {
+          "keyword": "pattern",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pattern refers to a specific arrangement or sequence of elements, such as in control systems or signal processing, that is critical for system stability, synchronization, or desired output characteristics."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In the context of lithography, action refers to the process of defining patterns in e-beam resists and by selective oxidation of semiconductor substrates under the STM tip, which can be transferred into the substrate with a dry etch."
+    },
+    {
+      "keyword": "activity",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "fibrinogen",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Fibrinogen is a blood plasma protein that's converted into fibrin during blood clot formation."
+        },
+        {
+          "keyword": "PAI-1",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "PAI-1 is associated with higher levels in pleural effusion and is a marker of fibrinolytic defect, potentially contributing to the presence of pleural based mass and influenced by factors such as LDH, ADA, TGF-β, and lower GLU and t-PA levels."
+        },
+        {
+          "keyword": "ultrasound",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "ultrasound is a diagnostic imaging technique using high-frequency sound waves to produce images of structures within the body, commonly used for examining the abdomen, heart, blood vessels, and other organs, and for guiding needle placement in minimally invasive procedures."
+        }
+      ],
+      "duplicate": false,
+      "definition": "In a medical context, activity refers to various physiological and diagnostic assessments and measurements, such as evaluating fibrinogen levels and plasminogen activator inhibitor 1 (PAI-1) activity in studies related to thyroidism and cardiovascular health."
+    },
+    {
+      "keyword": "2-adrenoceptors",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "agonists",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Agonists are compounds that bind to and activate specific receptors, mimicking the action of naturally occurring substances to produce a biological response."
+        },
+        {
+          "keyword": "tone",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Tone refers to the modulation of sympathetic nervous system activity, which can influence physiological and pathological conditions, and is characterized by its impact on heart rate variability and the response to interventions such as exercise."
+        },
+        {
+          "keyword": "sedation",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Sedation refers to the administration of drugs to induce a state of calm or sleep, often used in medical procedures such as endoscopy, mechanical ventilation, and anesthesia, to manage patient discomfort, facilitate interventions, and optimize patient-ventilator interaction."
+        },
+        {
+          "keyword": "analgesia",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Analgesia refers to the therapeutic relief of pain without loss of consciousness."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "2-adrenoceptors are receptors that are stimulated by beta 2-adrenoceptor agonists, leading to decreased sympathetic tone and various physiological responses including sedation, analgesia, and regulation of blood pressure."
+    },
+    {
+      "keyword": "antihypertensive",
+      "depth": 2,
+      "children": [
+        {
+          "keyword": "drugs",
+          "depth": 3,
+          "children": [],
+          "duplicate": false,
+          "definition": "Drugs are small payloads that can be carried by drones, including cameras, light firearms, toxic chemicals, or explosives, and are associated with misuse such as illegal monitoring and smuggling."
+        },
+        {
+          "keyword": "pressure",
+          "depth": 3,
+          "children": [],
+          "duplicate": true,
+          "definition": "Pressure is a quantitative measure of the internal forces exerted by a fluid or gas on a surface, often leading to stress on structures or requiring adjustments in systems such as traffic flow, communication infrastructure, or sensor-based monitoring."
+        }
+      ],
+      "duplicate": false,
+      "definition": "Antihypertensive refers to drugs or interventions used to lower high blood pressure."
+    }
+  ],
+  "definition": "bopindolol is a non-selective beta-blocker with a prolonged duration of action, mild intrinsic sympathomimetic activity, and antagonist properties towards beta 1 and beta 2 adrenoceptors, used as an antihypertensive agent."
+}
